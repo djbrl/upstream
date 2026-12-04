@@ -1,0 +1,210 @@
+# film
+Blade Runner
+Alien (film)
+Star Wars (film)
+2001: A Space Odyssey (film)
+The Matrix
+Akira (1988 film)
+Ghost in the Shell (1995 film)
+Spirited Away
+My Neighbor Totoro
+Princess Mononoke
+Everything Everywhere All at Once
+Mad Max: Fury Road
+Seven Samurai
+Rashomon (film)
+The Good, the Bad and the Ugly
+Once Upon a Time in the West
+Kill Bill: Volume 1
+Pulp Fiction
+Jaws (film)
+E.T. the Extra-Terrestrial
+The Thing (1982 film)
+Halloween (1978 film)
+The Shining (film)
+Psycho (1960 film)
+Vertigo (film)
+Metropolis (1927 film)
+Nosferatu
+Get Out
+Parasite (2019 film)
+Oldboy (2003 film)
+In the Mood for Love
+Chungking Express
+The Godfather
+Taxi Driver
+Apocalypse Now
+Heat (1995 film)
+Drive (2011 film)
+Blade Runner 2049
+Arrival (film)
+Dune (2021 film)
+Interstellar (film)
+Inception
+The Dark Knight
+Spider-Man: Into the Spider-Verse
+Toy Story
+WALL-E
+Paprika (2006 film)
+Perfect Blue
+Mulholland Drive (film)
+Eraserhead
+Stalker (1979 film)
+Solaris (1972 film)
+The Terminator
+RoboCop
+Back to the Future
+The Goonies
+Stand by Me (film)
+Raiders of the Lost Ark
+The Fifth Element
+Amélie
+Pan's Labyrinth
+Edward Scissorhands
+The Big Lebowski
+Fargo (1996 film)
+No Country for Old Men (film)
+Moonlight (2016 film)
+La La Land
+Whiplash (2014 film)
+Her (film)
+Ex Machina (film)
+# game
+Dark Souls (video game)
+Elden Ring
+Bloodborne
+Hollow Knight
+Super Metroid
+Castlevania: Symphony of the Night
+The Legend of Zelda: Breath of the Wild
+The Legend of Zelda: Ocarina of Time
+Super Mario 64
+Super Mario Bros.
+Shadow of the Colossus
+Ico (video game)
+Half-Life (video game)
+Half-Life 2
+Portal (video game)
+BioShock (video game)
+System Shock
+Deus Ex (video game)
+Doom (1993 video game)
+Quake (video game)
+Metal Gear Solid (1998 video game)
+Silent Hill (video game)
+Resident Evil (1996 video game)
+Final Fantasy VII
+Chrono Trigger
+EarthBound
+Undertale
+Celeste (video game)
+Hades (video game)
+Disco Elysium
+Outer Wilds
+Return of the Obra Dinn
+Journey (2012 video game)
+Minecraft
+Stardew Valley
+Spelunky
+The Binding of Isaac (video game)
+Braid (video game)
+Limbo (video game)
+Inside (video game)
+Death Stranding
+Red Dead Redemption 2
+Grand Theft Auto V
+The Witcher 3: Wild Hunt
+Mass Effect (video game)
+Star Wars: Knights of the Old Republic
+Baldur's Gate 3
+Planescape: Torment
+Fallout (video game)
+StarCraft (video game)
+Tetris
+Pac-Man
+Street Fighter II
+Katamari Damacy
+Okami
+Persona 5
+Kingdom Hearts (video game)
+Cuphead
+Hotline Miami
+Papers, Please
+Firewatch
+# album
+OK Computer
+Kid A
+Abbey Road
+Sgt. Pepper's Lonely Hearts Club Band
+Pet Sounds
+The Dark Side of the Moon
+Wish You Were Here (Pink Floyd album)
+Nevermind
+The Velvet Underground & Nico
+Remain in Light
+Unknown Pleasures
+Low (David Bowie album)
+The Rise and Fall of Ziggy Stardust and the Spiders from Mars
+Thriller (album)
+Purple Rain (album)
+What's Going On (Marvin Gaye album)
+Songs in the Key of Life
+Kind of Blue
+A Love Supreme
+Bitches Brew
+To Pimp a Butterfly
+My Beautiful Dark Twisted Fantasy
+Blonde (Frank Ocean album)
+Illmatic
+The Miseducation of Lauryn Hill
+Discovery (Daft Punk album)
+Random Access Memories
+Homogenic
+Selected Ambient Works 85–92
+Music for Airports
+Loveless (album)
+In the Aeroplane Over the Sea
+Funeral (Arcade Fire album)
+Currents (Tame Impala album)
+Lemonade (Beyoncé album)
+Rumours (album)
+Blue (Joni Mitchell album)
+Highway 61 Revisited
+Paranoid (album)
+Master of Puppets
+# tv
+Stranger Things
+Twin Peaks
+The Twilight Zone (1959 TV series)
+The X-Files
+Breaking Bad
+The Sopranos
+The Wire
+Mad Men
+True Detective season 1
+Lost (TV series)
+Buffy the Vampire Slayer
+Neon Genesis Evangelion
+Cowboy Bebop
+Attack on Titan
+Fullmetal Alchemist: Brotherhood
+Avatar: The Last Airbender
+Adventure Time
+The Simpsons
+Seinfeld
+Arcane (TV series)
+Severance (TV series)
+Black Mirror
+Westworld (TV series)
+Game of Thrones
+The Office (American TV series)
+Fleabag
+Atlanta (TV series)
+Succession (TV series)
+The Bear (TV series)
+Dark (TV series)
+Doctor Who
+Star Trek: The Original Series
+Batman: The Animated Series
+Mr. Robot
+Andor (TV series)

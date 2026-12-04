@@ -4,8 +4,8 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname } from "node:path";
 import { Database } from "@relate/relate";
-import { room, search, chain } from "../lib/graph.mjs";
-import { summaryOf } from "../lib/wiki.mjs";
+import { room, search, chain, roots, kin, like, visit, likes, liked, suggest, validViewer } from "../lib/graph.mjs";
+import { summaryOf, mediaOf } from "../lib/wiki.mjs";
 import { readInto, canRead } from "./read.mjs";
 
 const PORT = Number(process.env.PORT ?? 4500);
@@ -21,6 +21,24 @@ const json = (res, status, body) => {
 const QID = /^Q\d+$/;
 
 // Summaries and free images are fetched the first time a room opens, then kept in the file.
+async function withMedia(r) {
+  if (r.work.media == null) {
+    const media = await mediaOf(r.work.title).catch(() => []);
+    r.work.media = JSON.stringify(media);
+    conn.query("MATCH (e:Entity {qid: $qid}) SET e.media = $media", { qid: r.work.qid, media: r.work.media });
+  }
+  return { ...r, work: { ...r.work, media: JSON.parse(r.work.media) } };
+}
+
+async function body(req) {
+  let text = "";
+  for await (const chunk of req) {
+    text += chunk;
+    if (text.length > 4096) throw new Error("too big");
+  }
+  return text ? JSON.parse(text) : {};
+}
+
 async function withSummary(r) {
   if (r.work.summary == null) {
     const s = await summaryOf(r.work.title).catch(() => null);
@@ -37,15 +55,30 @@ async function api(req, res, url) {
   if (parts[1] === "search") return json(res, 200, search(conn, url.searchParams.get("q") ?? ""));
   if (parts[1] === "room" && QID.test(parts[2] ?? "")) {
     const r = room(conn, parts[2]);
-    return r ? json(res, 200, { ...(await withSummary(r)), canRead: canRead() }) : json(res, 404, { error: "Not on the map yet." });
+    if (!r) return json(res, 404, { error: "Not on the map yet." });
+    const viewer = req.headers["x-viewer"];
+    const full = await withMedia(await withSummary(r));
+    return json(res, 200, { ...full, roots: roots(conn, parts[2]), kin: kin(conn, parts[2]), liked: validViewer(viewer) ? liked(conn, viewer, parts[2]) : false, canRead: canRead() });
   }
   if (parts[1] === "chain") {
     const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
     if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two works." });
     return json(res, 200, chain(conn, a, b) ?? { nodes: [], hops: [] });
   }
+  if (["like", "visit", "for-you", "likes"].includes(parts[1])) {
+    const viewer = req.headers["x-viewer"];
+    if (!validViewer(viewer)) return json(res, 400, { error: "No viewer." });
+    if (parts[1] === "for-you") return json(res, 200, suggest(conn, viewer));
+    if (parts[1] === "likes") return json(res, 200, likes(conn, viewer));
+    if (req.method !== "POST") return json(res, 405, { error: "Use POST." });
+    const b = await body(req);
+    if (!QID.test(b.qid ?? "")) return json(res, 400, { error: "Which work?" });
+    if (parts[1] === "like") like(conn, viewer, b.qid, Boolean(b.on));
+    else visit(conn, viewer, b.qid, QID.test(b.from ?? "") ? b.from : null);
+    return json(res, 200, { ok: true });
+  }
   if (parts[1] === "random") {
-    const rows = conn.query("MATCH (e:Entity {seed: true})-[r]-() WHERE type(r) <> 'CREDITS' WITH e, count(r) AS n WHERE n >= 6 RETURN e.qid AS qid").rows;
+    const rows = conn.query("MATCH (e:Entity {seed: true})-[r:INSPIRED_BY|ADAPTS|SUCCEEDS|REFERENCES]-() WITH e, count(r) AS n WHERE n >= 6 RETURN e.qid AS qid").rows;
     return json(res, 200, rows[Math.floor(Math.random() * rows.length)]);
   }
   if (parts[1] === "read" && QID.test(parts[2] ?? "")) {

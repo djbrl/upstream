@@ -1,0 +1,106 @@
+{
+ "work": {
+  "title": "Fleabag",
+  "qid": "Q16868648",
+  "description": "British black comedy television series",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2016,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q16224046"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q16224046"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "fleabag#0",
+   "section": "Lead",
+   "text": "Fleabag is a British tragicomedy television series created and written by Phoebe Waller-Bridge, based on her one-woman show first performed in 2013 at the Edinburgh Festival Fringe.",
+   "links": [
+    {
+     "text": "tragicomedy",
+     "title": "Tragicomedy",
+     "qid": "Q192881",
+     "description": "Genre of drama and literature",
+     "instanceOf": [
+      "Q223393",
+      "Q7777573"
+     ],
+     "year": null
+    },
+    {
+     "text": "Phoebe Waller-Bridge",
+     "title": "Phoebe Waller-Bridge",
+     "qid": "Q16224046",
+     "description": "English actress, screenwriter and producer (born 1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "one-woman show",
+     "title": "Solo performance",
+     "qid": "Q2319401",
+     "description": "Single person telling a story to entertain an audience",
+     "instanceOf": [
+      "Q7777573"
+     ],
+     "year": null
+    },
+    {
+     "text": "Edinburgh Festival Fringe",
+     "title": "Edinburgh Festival Fringe",
+     "qid": "Q368176",
+     "description": "Scottish annual arts festival",
+     "instanceOf": [
+      "Q11483816",
+      "Q4801521",
+      "Q1751626"
+     ],
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "fleabag#1",
+   "section": "Critical response",
+   "text": "At Metacritic, the first series received a weighted average score of 88 out of 100, based on 19 critics, while the second series received a score of 96, based on 21 critics, both signifying \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

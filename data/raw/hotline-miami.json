@@ -1,0 +1,232 @@
+{
+ "work": {
+  "title": "Hotline Miami",
+  "qid": "Q3389836",
+  "description": "2012 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2012,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q15623283"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "hotline-miami#0",
+   "section": "Lead",
+   "text": "Hotline Miami has been frequently considered one of the greatest video games, as well as one of the most influential indie games.",
+   "links": [
+    {
+     "text": "greatest video games",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "indie games",
+     "title": "Indie game",
+     "qid": "Q2762504",
+     "description": "Class of video game, generally independently published",
+     "instanceOf": [
+      "Q77080538"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hotline-miami#1",
+   "section": "Design",
+   "text": "Another inspiration was Gordon Freeman, the silent protagonist of the Half-Life series.",
+   "links": [
+    {
+     "text": "Gordon Freeman",
+     "title": "Gordon Freeman",
+     "qid": "Q907",
+     "description": "Half-Life protagonist",
+     "instanceOf": [
+      "Q15632617",
+      "Q1569167"
+     ],
+     "year": null
+    },
+    {
+     "text": "Half-Life",
+     "title": "Half-Life (series)",
+     "qid": "Q752241",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hotline-miami#2",
+   "section": "Design",
+   "text": "Some of the characters were based on real people, with Beard being based on artist Niklas Åkerblad, a friend of the developers and owner of the apartment in which the two worked, and the janitors being the developers' self-inserts.",
+   "links": [
+    {
+     "text": "Niklas Åkerblad",
+     "title": "Niklas Åkerblad",
+     "qid": "Q23984530",
+     "description": "Swedish artist and musician",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "self-inserts",
+     "title": "Self-insertion",
+     "qid": "Q7448119",
+     "description": "Literary device where the author writes themself into their fictional story",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hotline-miami#3",
+   "section": "Reception",
+   "text": "On review aggregator website Metacritic, it holds an aggregate score of 85 per cent based on 51 reviews for the PC version, 87 per cent based on 19 reviews for the PlayStation 3 version, and 85 per cent based on 27 reviews for the PlayStation Vita version.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "hotline-miami#4",
+   "section": "Reception",
+   "text": "Graham Smith of PC Gamer wrote that the game was designed to \"inspire a fever\" and that \"once you're hooked, it's easy to get carried away\".",
+   "links": [
+    {
+     "text": "PC Gamer",
+     "title": "PC Gamer",
+     "qid": "Q2283786",
+     "description": "British-American video game magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q72398691"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "hotline-miami#5",
+   "section": "Legacy",
+   "text": "Games influenced by Hotline Miami continued to be made over a decade after its release, ranging from indie games to ones made by larger, big-budget studios like Naughty Dog's The Last of Us Part II (2020).",
+   "links": [
+    {
+     "text": "Naughty Dog",
+     "title": "Naughty Dog",
+     "qid": "Q720871",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "The Last of Us Part II",
+     "title": "The Last of Us Part II",
+     "qid": "Q27950674",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "hotline-miami#6",
+   "section": "Legacy",
+   "text": "Hotline Miami's narrative and handling of violence have been considered by many journalists to be influential within the video game industry, with an impact lasting into the 2020s.",
+   "links": [
+    {
+     "text": "video game industry",
+     "title": "Video game industry",
+     "qid": "Q941594",
+     "description": "Economic sector of video games",
+     "instanceOf": [
+      "Q136653105"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hotline-miami#7",
+   "section": "Sequel and franchise",
+   "text": "Several fan games based on the series have been created, often incorporating elements from other games such as Team Fortress 2 and Half-Life.",
+   "links": [
+    {
+     "text": "fan games",
+     "title": "Fan game",
+     "qid": "Q1395577",
+     "description": "Video game created by fans of a franchise",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Team Fortress 2",
+     "title": "Team Fortress 2",
+     "qid": "Q382108",
+     "description": "2007 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Half-Life",
+     "title": "Half-Life (video game)",
+     "qid": "Q279744",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    }
+   ]
+  }
+ ]
+}

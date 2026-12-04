@@ -1,0 +1,92 @@
+{
+ "work": {
+  "title": "Dark (TV series)",
+  "qid": "Q28443710",
+  "description": "2017 German science-fiction television series",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2017,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q2883803"
+   ],
+   "screenwriter": [
+    "Q76651998",
+    "Q86467216",
+    "Q66057727"
+   ],
+   "composer": [
+    "Q4493066"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q2883803",
+    "Q47021487"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "dark-tv-series#0",
+   "section": "Season 1",
+   "text": "The review aggregator website Rotten Tomatoes gave the first season an approval rating of 90%, with an average rating of 7.4 out of 10, based on 48 critics.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "dark-tv-series#1",
+   "section": "Season 1",
+   "text": "Metacritic, which assigns a weighted average score out of 100 to reviews and ratings from mainstream publications, gave it a score of 61, based on ten reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average score",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

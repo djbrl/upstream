@@ -1,0 +1,715 @@
+{
+ "work": {
+  "title": "Star Wars (film)",
+  "qid": "Q17738",
+  "description": "1977 film by George Lucas",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1977,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q38222"
+   ],
+   "screenwriter": [
+    "Q38222"
+   ],
+   "composer": [
+    "Q131285"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "star-wars-film#0",
+   "section": "Lead",
+   "text": "Lucas had the idea for a science fiction film in the vein of Flash Gordon around the time he completed his first film, THX 1138 (1971), and began working on a treatment after completing American Graffiti (1973).",
+   "links": [
+    {
+     "text": "science fiction film",
+     "title": "Science fiction film",
+     "qid": "Q471839",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "Flash Gordon",
+     "title": "Flash Gordon",
+     "qid": "Q92566",
+     "description": "Comic strip character created 1934",
+     "instanceOf": [
+      "Q15632617",
+      "Q1114461",
+      "Q15773347",
+      "Q15711870",
+      "Q15773317"
+     ],
+     "year": 1934
+    },
+    {
+     "text": "THX 1138",
+     "title": "THX 1138",
+     "qid": "Q783365",
+     "description": "1971 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "treatment",
+     "title": "Film treatment",
+     "qid": "Q2345947",
+     "description": "Prose summary of a planned screenplay or script",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "American Graffiti",
+     "title": "American Graffiti",
+     "qid": "Q375855",
+     "description": "1973 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#1",
+   "section": "Lead",
+   "text": "Often regarded as one of the greatest and most influential films of all time, Star Wars quickly became a worldwide pop culture phenomenon, launching an industry of tie-in products, including novels, comics, video games, amusement park attractions and merchandise such as toys, games, and clothing.",
+   "links": [
+    {
+     "text": "greatest and most influential films of all time",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "quickly became",
+     "title": "Cultural impact of Star Wars",
+     "qid": "Q5193368",
+     "description": "Star Wars saga in popular culture",
+     "instanceOf": [
+      "Q53665230"
+     ],
+     "year": null
+    },
+    {
+     "text": "pop culture",
+     "title": "Popular culture",
+     "qid": "Q131265",
+     "description": "Widespread norms in a society",
+     "instanceOf": [
+      "Q151885",
+      "Q2668072"
+     ],
+     "year": null
+    },
+    {
+     "text": "novels",
+     "title": "List of Star Wars books",
+     "qid": "Q783985",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "comics",
+     "title": "List of Star Wars comic books",
+     "qid": "Q1910941",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "video games",
+     "title": "Star Wars video games",
+     "qid": "Q54300",
+     "description": "Video games based on the Star Wars franchise",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "amusement park attractions",
+     "title": "List of Star Wars theme parks attractions",
+     "qid": "Q39086661",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#2",
+   "section": "Development",
+   "text": "Lucas became motivated to write an original space opera screenplay, inspired by Flash Gordon as well as earlier science fiction works such as Edgar Rice Burroughs' Barsoom series (1912–43) and Edwin Arnold's Lieut.",
+   "links": [
+    {
+     "text": "space opera",
+     "title": "Space opera",
+     "qid": "Q468478",
+     "description": "Subgenre of science fiction and science fantasy",
+     "instanceOf": [
+      "Q1194240"
+     ],
+     "year": null
+    },
+    {
+     "text": "Edgar Rice Burroughs",
+     "title": "Edgar Rice Burroughs",
+     "qid": "Q148234",
+     "description": "American writer (1875–1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Barsoom",
+     "title": "Barsoom",
+     "qid": "Q1501254",
+     "description": "Fictional representation of the planet Mars by Edgar Rice Burroughs",
+     "instanceOf": [
+      "Q1667921"
+     ],
+     "year": 1912
+    },
+    {
+     "text": "Edwin Arnold",
+     "title": "Edwin Arnold",
+     "qid": "Q115371",
+     "description": "English poet and journalist (1832–1904)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lieut. Gullivar Jones: His Vacation",
+     "title": "Lieut. Gullivar Jones: His Vacation",
+     "qid": "Q6544445",
+     "description": "1905 novel by Edwin Lester Arnold",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1905
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#3",
+   "section": "Development",
+   "text": "This treatment borrowed narrative beats from Akira Kurosawa's 1958 film The Hidden Fortress, and follows an elderly general, Luke Skywalker, who escorts a rebel princess to the planet Ophuchi while being pursued by Imperial troops.",
+   "links": [
+    {
+     "text": "Akira Kurosawa",
+     "title": "Akira Kurosawa",
+     "qid": "Q8006",
+     "description": "Japanese filmmaker (1910–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Hidden Fortress",
+     "title": "The Hidden Fortress",
+     "qid": "Q39946",
+     "description": "1958 Japanese film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#4",
+   "section": "Writing",
+   "text": "The narrative's similarities to The Hidden Fortress were reduced as Lucas explored contemporary science fiction magazines and comic books for potential inspiration.",
+   "links": [
+    {
+     "text": "science fiction magazines",
+     "title": "Science fiction magazine",
+     "qid": "Q3399338",
+     "description": "Publication that offers primarily science fiction",
+     "instanceOf": [
+      "Q21114848"
+     ],
+     "year": null
+    },
+    {
+     "text": "comic books",
+     "title": "Comic book",
+     "qid": "Q1760610",
+     "description": "Publication of comics art",
+     "instanceOf": [
+      "Q26971562",
+      "Q18602566"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#5",
+   "section": "Writing",
+   "text": "Chewbacca became Han's co-pilot; this decision was inspired by Lucas' Alaskan Malamute dog, Indiana, who often sat in the passenger seat of his car while he was driving.",
+   "links": [
+    {
+     "text": "Alaskan Malamute",
+     "title": "Alaskan Malamute",
+     "qid": "Q21206",
+     "description": "Dog breed",
+     "instanceOf": [
+      "Q39367"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#6",
+   "section": "Design",
+   "text": "In November 1974, he commissioned the artist Ralph McQuarrie to illustrate scenes from the film, providing Kurtz with a visual reference to help estimate cost.",
+   "links": [
+    {
+     "text": "Ralph McQuarrie",
+     "title": "Ralph McQuarrie",
+     "qid": "Q508242",
+     "description": "American concept artist and illustrator (1929–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#7",
+   "section": "Post-production",
+   "text": "To inspire the visual effects team, Lucas spliced together clips of kinetic aerial dogfights from old war films; he had taped many of these clips from television in late 1973 whilst writing Star Wars.",
+   "links": [
+    {
+     "text": "dogfights",
+     "title": "Dogfight",
+     "qid": "Q830494",
+     "description": "Combat between aircraft that is conducted at close range",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#8",
+   "section": "Soundtrack",
+   "text": "The \"Main Title Theme\" was inspired by the theme from the 1942 film Kings Row, scored by Erich Wolfgang Korngold, and the \"Dune Sea of Tatooine\" was influenced by the music of the 1948 film Bicycle Thieves, scored by Alessandro Cicognini.",
+   "links": [
+    {
+     "text": "Kings Row",
+     "title": "Kings Row",
+     "qid": "Q1620416",
+     "description": "1942 film directed by Sam Wood",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1942
+    },
+    {
+     "text": "Erich Wolfgang Korngold",
+     "title": "Erich Wolfgang Korngold",
+     "qid": "Q313371",
+     "description": "Austrian-born American composer and conductor (1897–1957)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bicycle Thieves",
+     "title": "Bicycle Thieves",
+     "qid": "Q172837",
+     "description": "1948 film by Vittorio De Sica",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1948
+    },
+    {
+     "text": "Alessandro Cicognini",
+     "title": "Alessandro Cicognini",
+     "qid": "Q326646",
+     "description": "Italian composer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#9",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 90 out of 100, based on 24 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#10",
+   "section": "Accolades",
+   "text": "It has also been featured in several high-profile audience polls: In 1997, it ranked as the 10th Greatest American Film on the Los Angeles Daily News Readers' Poll; in 2002, Star Wars and its sequel The Empire Strikes Back were voted the greatest films ever made in Channel 4's 100 Greatest Films poll; in 2011, Star Wars ranked as Best Sci-Fi Film on Best in Film: The Greatest Movies of Our Time, a primetime special aired by ABC that ranked the best films as chosen by fans, based on results of a poll conducted by ABC and People magazine; and in 2014, the film placed 11th in a poll by The Hollywood Reporter, which balloted every studio, agency, publicity firm, and production house in the Hollywood region.",
+   "links": [
+    {
+     "text": "Los Angeles Daily News",
+     "title": "Los Angeles Daily News",
+     "qid": "Q499188",
+     "description": "Daily newspaper in Los Angeles",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032"
+     ],
+     "year": 1911
+    },
+    {
+     "text": "Channel 4",
+     "title": "Channel 4",
+     "qid": "Q501070",
+     "description": "British free-to-air television channel",
+     "instanceOf": [
+      "Q1616075",
+      "Q15265344",
+      "Q2001305"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "ABC",
+     "title": "American Broadcasting Company",
+     "qid": "Q169889",
+     "description": "American broadcast television network",
+     "instanceOf": [
+      "Q1616075",
+      "Q1254874",
+      "Q1061197",
+      "Q1762059"
+     ],
+     "year": 1943
+    },
+    {
+     "text": "People magazine",
+     "title": "People (magazine)",
+     "qid": "Q33659",
+     "description": "American weekly magazine",
+     "instanceOf": [
+      "Q12340140",
+      "Q35127"
+     ],
+     "year": 1974
+    },
+    {
+     "text": "The Hollywood Reporter",
+     "title": "The Hollywood Reporter",
+     "qid": "Q61503",
+     "description": "American magazine and website",
+     "instanceOf": [
+      "Q41298",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1930
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#11",
+   "section": "Special Edition",
+   "text": "A particularly controversial change where Greedo was edited to shoot at Han Solo inspired the saying \"Han shot first\".",
+   "links": [
+    {
+     "text": "Han shot first",
+     "title": "Han shot first",
+     "qid": "Q3007182",
+     "description": "Controversy about a scene of Star Wars",
+     "instanceOf": [
+      "Q1255828",
+      "Q187931"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#12",
+   "section": "Cinematic and literary allusions",
+   "text": "Star Wars features many elements ostensibly derived from Flash Gordon, such as the conflict between rebels and imperial forces; the wipe transitions between scenes; and the text crawl at the beginning of the film.",
+   "links": [
+    {
+     "text": "wipe transitions",
+     "title": "Wipe (transition)",
+     "qid": "Q3562761",
+     "description": "Film transition in which a shot replaces another by traveling across the screen",
+     "instanceOf": [
+      "Q4129855"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#13",
+   "section": "Cinematic and literary allusions",
+   "text": "Lucas also reportedly drew from Joseph Campbell's 1949 book The Hero with a Thousand Faces and Akira Kurosawa's 1958 film The Hidden Fortress.",
+   "links": [
+    {
+     "text": "Joseph Campbell",
+     "title": "Joseph Campbell",
+     "qid": "Q295516",
+     "description": "American mythologist, writer, and lecturer (1904–1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Hero with a Thousand Faces",
+     "title": "The Hero with a Thousand Faces",
+     "qid": "Q176734",
+     "description": "1949 book on comparative mythology by Joseph Campbell",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1949
+    },
+    {
+     "text": "Akira Kurosawa",
+     "title": "Akira Kurosawa",
+     "qid": "Q8006",
+     "description": "Japanese filmmaker (1910–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Hidden Fortress",
+     "title": "The Hidden Fortress",
+     "qid": "Q39946",
+     "description": "1958 Japanese film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#14",
+   "section": "Cinematic and literary allusions",
+   "text": "Tim Robey of The Telegraph has suggested that the Mos Eisley cantina brawl was influenced by Kurosawa's Yojimbo (1961), and that the scene in which Luke and his friends hide under the floor of the Millennium Falcon was derived from that film's sequel, Sanjuro (1962).",
+   "links": [
+    {
+     "text": "The Telegraph",
+     "title": "The Daily Telegraph",
+     "qid": "Q192621",
+     "description": "British daily broadsheet newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q1002697"
+     ],
+     "year": 1855
+    },
+    {
+     "text": "Mos Eisley",
+     "title": "Mos Eisley",
+     "qid": "Q946074",
+     "description": "Fictional city in Star Wars",
+     "instanceOf": [
+      "Q1964689",
+      "Q108059698"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yojimbo",
+     "title": "Yojimbo",
+     "qid": "Q20475",
+     "description": "1961 jidaigeki film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "Millennium Falcon",
+     "title": "Millennium Falcon",
+     "qid": "Q19901",
+     "description": "Fictional starship in the Star Wars franchise",
+     "instanceOf": [
+      "Q14637321"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sanjuro",
+     "title": "Sanjuro",
+     "qid": "Q575014",
+     "description": "1962 Japanese jidaigeki film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#15",
+   "section": "Cinematic and literary allusions",
+   "text": "Star Wars makes references to spice mines and a spice freighter; Arrakis is the source of a longevity spice.",
+   "links": [
+    {
+     "text": "longevity spice",
+     "title": "Melange (Dune)",
+     "qid": "Q928070",
+     "description": "Fictional drug central to the Dune series by Frank Herbert",
+     "instanceOf": [
+      "Q16236249",
+      "Q110916415"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#16",
+   "section": "In popular culture",
+   "text": "He cited Quark, a 1977 sitcom that parodied science fiction, and Donny & Marie, a 1970s variety show that featured a 12-minute musical adaptation of Star Wars, as \"television's two most infamous examples\".",
+   "links": [
+    {
+     "text": "Quark",
+     "title": "Quark (TV series)",
+     "qid": "Q7269159",
+     "description": "1977 American science fiction sitcom",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "sitcom",
+     "title": "Sitcom",
+     "qid": "Q170238",
+     "description": "Broadcast genre; recurring cast comedy",
+     "instanceOf": [
+      "Q5151404",
+      "Q139821015",
+      "Q21484471"
+     ],
+     "year": null
+    },
+    {
+     "text": "Donny & Marie",
+     "title": "Donny & Marie (1976 TV series)",
+     "qid": "Q5296720",
+     "description": "Television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "variety show",
+     "title": "Variety show",
+     "qid": "Q336181",
+     "description": "Entertainment made up of a variety of acts",
+     "instanceOf": [
+      "Q15961987"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#17",
+   "section": "Cinematic influence",
+   "text": "In his book The Great Movies, Roger Ebert called Star Wars \"a technical watershed\" that influenced many subsequent films.",
+   "links": [
+    {
+     "text": "The Great Movies",
+     "title": "The Great Movies",
+     "qid": "Q20001903",
+     "description": "Publication",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-wars-film#18",
+   "section": "Cinematic influence",
+   "text": "Filmmakers who have been influenced by Star Wars include J.",
+   "links": [
+    {
+     "text": "J. J. Abrams",
+     "title": "J. J. Abrams",
+     "qid": "Q188137",
+     "description": "American filmmaker (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

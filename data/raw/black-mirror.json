@@ -1,0 +1,466 @@
+{
+ "work": {
+  "title": "Black Mirror",
+  "qid": "Q558112",
+  "description": "British anthology television series",
+  "instanceOf": [
+   "Q5398426",
+   "Q1259759"
+  ],
+  "year": 2011,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q18030214",
+    "Q2663889",
+    "Q18030243",
+    "Q18030292",
+    "Q18030304",
+    "Q18030319",
+    "Q118817",
+    "Q5214505",
+    "Q2057920",
+    "Q4584624",
+    "Q6135721",
+    "Q5321636",
+    "Q41351",
+    "Q552814",
+    "Q713066",
+    "Q371455",
+    "Q15622802"
+   ],
+   "screenwriter": [
+    "Q2960837",
+    "Q3290309",
+    "Q3048171",
+    "Q540608",
+    "Q1929297"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q2960837"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "black-mirror#0",
+   "section": "Lead",
+   "text": "The series is inspired by The Twilight Zone and uses the themes of technology and media to comment on contemporary social issues.",
+   "links": [
+    {
+     "text": "The Twilight Zone",
+     "title": "The Twilight Zone",
+     "qid": "Q742103",
+     "description": "American TV anthology series (1959–1964)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#1",
+   "section": "Development and writing",
+   "text": "The title was inspired by the Arcade Fire song of the same name, with Brooker using it to refer to the empty screen of an electronic device once it is turned off.",
+   "links": [
+    {
+     "text": "Arcade Fire",
+     "title": "Arcade Fire",
+     "qid": "Q58608",
+     "description": "Canadian indie rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "of the same name",
+     "title": "Black Mirror (song)",
+     "qid": "Q3430031",
+     "description": "2007 single by Arcade Fire",
+     "instanceOf": [
+      "Q7366"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#2",
+   "section": "Development and writing",
+   "text": "On \"Nosedive\", Michael Schur wrote the first half of the script and Rashida Jones wrote the second half, based on ideas and a story outline from Brooker.",
+   "links": [
+    {
+     "text": "Michael Schur",
+     "title": "Michael Schur",
+     "qid": "Q1929297",
+     "description": "American television producer and writer (born 1975)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rashida Jones",
+     "title": "Rashida Jones",
+     "qid": "Q540608",
+     "description": "American actress (born 1976)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#3",
+   "section": "Genre and themes",
+   "text": "As Black Mirror is an anthology series, each episode is standalone and can be watched in any order, although some episodes may contain references and easter eggs to previous episodes.",
+   "links": [
+    {
+     "text": "anthology series",
+     "title": "Anthology series",
+     "qid": "Q23653",
+     "description": "Form of broadcast entertainment",
+     "instanceOf": [
+      "Q15961983",
+      "Q12343431",
+      "Q140354053"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#4",
+   "section": "Connections between episodes",
+   "text": "Later episodes include Easter egg allusions—small references to other installments.",
+   "links": [
+    {
+     "text": "Easter egg",
+     "title": "Easter egg (media)",
+     "qid": "Q330574",
+     "description": "Something hidden within a work",
+     "instanceOf": [
+      "Q628523",
+      "Q310661"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#5",
+   "section": "Connections between episodes",
+   "text": "After the release of the third series, he said that a line in \"Hated in the Nation\" that references the central crime in \"White Bear\" established a \"canonical\" connection between them.",
+   "links": [
+    {
+     "text": "White Bear",
+     "title": "White Bear (Black Mirror)",
+     "qid": "Q18029974",
+     "description": "2nd episode of the 2nd series of Black Mirror",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#6",
+   "section": "\"White Christmas\"",
+   "text": "\"White Christmas\" was a portmanteau of three stories, inspired by works such as the 1983 science fiction film Twilight Zone: The Movie.",
+   "links": [
+    {
+     "text": "Twilight Zone: The Movie",
+     "title": "Twilight Zone: The Movie",
+     "qid": "Q1330737",
+     "description": "1983 American science fiction horror anthology film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#7",
+   "section": "Critical response",
+   "text": "Brian Tallerico from Roger Ebert.com described in comparison to the prior seasons as \"more artistically consistent than the last couple\", also writing that \"it contains one of the best chapters in the show's history\".",
+   "links": [
+    {
+     "text": "Roger Ebert.com",
+     "title": "RogerEbert.com",
+     "qid": "Q30588211",
+     "description": "American film review website",
+     "instanceOf": [
+      "Q35127",
+      "Q130735522"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#8",
+   "section": "Critics' rankings",
+   "text": "At the end of 2019 and 2020, a number of publications also created lists of the best television shows of the 21st century to date: readers of Digital Spy voted that Black Mirror was 13th-best, The Guardian included it in 23rd place and Deadline Hollywood reported that it was one of the 21 \"most influential\" programmes.",
+   "links": [
+    {
+     "text": "Deadline Hollywood",
+     "title": "Deadline Hollywood",
+     "qid": "Q4037100",
+     "description": "Online entertainment news magazine",
+     "instanceOf": [
+      "Q35127",
+      "Q17232649"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#9",
+   "section": "In fiction",
+   "text": "A 2019 reboot of The Twilight Zone, the primary show to inspire Black Mirror, can be seen as an example of this.",
+   "links": [
+    {
+     "text": "2019 reboot",
+     "title": "The Twilight Zone (2019 TV series)",
+     "qid": "Q57270033",
+     "description": "2019 American anthology television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#10",
+   "section": "In fiction",
+   "text": "The serialised British dystopia Years and Years (2019) follows a family from 2019 to 2034, and drew many comparisons to Black Mirror in themes and its near-future technology.",
+   "links": [
+    {
+     "text": "Years and Years",
+     "title": "Years and Years (TV series)",
+     "qid": "Q60776367",
+     "description": "2019 British television series",
+     "instanceOf": [
+      "Q1259759",
+      "Q5398426"
+     ],
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#11",
+   "section": "In fiction",
+   "text": "The One, a science-fiction programme with the same premise, was also seen as lesser than Black Mirror by critics, who cited its poor dialogue, storylines and pacing.",
+   "links": [
+    {
+     "text": "The One",
+     "title": "The One (TV series)",
+     "qid": "Q105919737",
+     "description": "British science fiction television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#12",
+   "section": "Comparisons to reality",
+   "text": "Chatbots with similar functionality and personalisation have been compared to this premise, as has a 2022 announcement that a future Amazon Alexa feature will imitate voices of dead loved ones.",
+   "links": [
+    {
+     "text": "Chatbots",
+     "title": "Chatbot",
+     "qid": "Q870780",
+     "description": "Conversational software",
+     "instanceOf": [
+      "Q4485156"
+     ],
+     "year": null
+    },
+    {
+     "text": "Amazon Alexa",
+     "title": "Amazon Alexa",
+     "qid": "Q28022144",
+     "description": "Voice assistants developed by Amazon",
+     "instanceOf": [
+      "Q3467906",
+      "Q146813",
+      "Q125180532"
+     ],
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#13",
+   "section": "Comparisons to reality",
+   "text": "\"Fifteen Million Merits\" features a talent show with a virtual animated audience based on Britain's Got Talent.",
+   "links": [
+    {
+     "text": "Britain's Got Talent",
+     "title": "Britain's Got Talent",
+     "qid": "Q556444",
+     "description": "Televised British talent competition",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#14",
+   "section": "Games",
+   "text": "A Nosedive board game based on the episode of the same name was produced by Asmodee.",
+   "links": [
+    {
+     "text": "Nosedive board game",
+     "title": "Nosedive (Black Mirror)",
+     "qid": "Q27877341",
+     "description": "1st episode of the 3rd series of Black Mirror",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Asmodee",
+     "title": "Asmodee",
+     "qid": "Q2866722",
+     "description": "Board games publisher and distributor",
+     "instanceOf": [
+      "Q3579158"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#15",
+   "section": "Games",
+   "text": "The fictional game Nohzdyve, which is featured in Bandersnatch and named after the episode \"Nosedive\", was created by Netflix for a ZX Spectrum emulator and released on a Bandersnatch tie-in website.",
+   "links": [
+    {
+     "text": "ZX Spectrum",
+     "title": "ZX Spectrum",
+     "qid": "Q23882",
+     "description": "1982 home computer",
+     "instanceOf": [
+      "Q60484681"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#16",
+   "section": "Soundtracks",
+   "text": "The song \"On a Roll\" from \"Rachel, Jack and Ashley Too\" is based on the Nine Inch Nails song \"Head Like a Hole\".",
+   "links": [
+    {
+     "text": "On a Roll",
+     "title": "On a Roll",
+     "qid": "Q64624343",
+     "description": "2019 promotional single by Ashley O",
+     "instanceOf": [
+      "Q134556",
+      "Q7366"
+     ],
+     "year": 2019
+    },
+    {
+     "text": "Nine Inch Nails",
+     "title": "Nine Inch Nails",
+     "qid": "Q11647",
+     "description": "American industrial rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Head Like a Hole",
+     "title": "Head Like a Hole",
+     "qid": "Q1034643",
+     "description": "1990 single by Nine Inch Nails",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#17",
+   "section": "Webisodes",
+   "text": "The Breakup features Krzysztof Gonciarz and Kasia Mecinski: it used realism and ordinary technology, such as a Panasonic Lumix DC-GH5 that emulates vlog aesthetics.",
+   "links": [
+    {
+     "text": "Krzysztof Gonciarz",
+     "title": "Krzysztof Gonciarz",
+     "qid": "Q30902724",
+     "description": "Polish internet creator, filmmaker, journalist and YouTuber",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Panasonic Lumix DC-GH5",
+     "title": "Panasonic Lumix DC-GH5",
+     "qid": "Q28456857",
+     "description": "Digital camera model",
+     "instanceOf": [
+      "Q20741022"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "vlog",
+     "title": "Vlog",
+     "qid": "Q674926",
+     "description": "Form of blog for which the medium is video",
+     "instanceOf": [
+      "Q129768629"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "black-mirror#18",
+   "section": "Other",
+   "text": "A 2017 museum exhibit at the Barbican Centre, entitled Into the Unknown: A Journey Through Science Fiction, included an installation based on \"Fifteen Million Merits\".",
+   "links": [
+    {
+     "text": "Barbican Centre",
+     "title": "Barbican Centre",
+     "qid": "Q653858",
+     "description": "Performing arts centre in London, England",
+     "instanceOf": [
+      "Q3469910",
+      "Q207694",
+      "Q24354",
+      "Q1060829"
+     ],
+     "year": 1982
+    }
+   ]
+  }
+ ]
+}

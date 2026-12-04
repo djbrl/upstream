@@ -1,0 +1,381 @@
+{
+ "work": {
+  "title": "The Office (American TV series)",
+  "qid": "Q23831",
+  "description": "American mockumentary sitcom (2005–2013)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2005,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q6166609"
+   ],
+   "developer": [
+    "Q1544904"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-office-american-tv-series#0",
+   "section": "Lead",
+   "text": "It is based on the BBC series The Office created by Ricky Gervais and Stephen Merchant, and adapted for NBC by Greg Daniels.",
+   "links": [
+    {
+     "text": "BBC",
+     "title": "BBC",
+     "qid": "Q9531",
+     "description": "British public service broadcaster",
+     "instanceOf": [
+      "Q1126006",
+      "Q141255352"
+     ],
+     "year": 1922
+    },
+    {
+     "text": "The Office",
+     "title": "The Office (British TV series)",
+     "qid": "Q23829",
+     "description": "British mockumentary television sitcom (2001–2003)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Ricky Gervais",
+     "title": "Ricky Gervais",
+     "qid": "Q23517",
+     "description": "English comedian (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stephen Merchant",
+     "title": "Stephen Merchant",
+     "qid": "Q23814",
+     "description": "English comedian, writer and actor (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "NBC",
+     "title": "NBC",
+     "qid": "Q13974",
+     "description": "American broadcast television network",
+     "instanceOf": [
+      "Q1254874",
+      "Q1061197",
+      "Q11396960"
+     ],
+     "year": 1926
+    },
+    {
+     "text": "Greg Daniels",
+     "title": "Greg Daniels",
+     "qid": "Q1544904",
+     "description": "American screenwriter, television producer, and director (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#1",
+   "section": "Characters",
+   "text": "Loosely based on David Brent, Gervais' character in the British series, Scott is a well-intentioned man whose oblivious attempts at humor often offend and annoy his peers and employees, and sometimes draw reprimands from his superiors.",
+   "links": [
+    {
+     "text": "David Brent",
+     "title": "David Brent",
+     "qid": "Q16205183",
+     "description": "Character from The Office",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#2",
+   "section": "Characters",
+   "text": "Rainn Wilson portrays Dwight Schrute, based on Gareth Keenan, who is a salesman and the Assistant to the Regional Manager, an imaginary title created by Michael.",
+   "links": [
+    {
+     "text": "Rainn Wilson",
+     "title": "Rainn Wilson",
+     "qid": "Q349548",
+     "description": "American actor (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dwight Schrute",
+     "title": "Dwight Schrute",
+     "qid": "Q4169030",
+     "description": "Fictional character in NBC's The Office US",
+     "instanceOf": [
+      "Q15773317",
+      "Q15632617"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gareth Keenan",
+     "title": "Gareth Keenan",
+     "qid": "Q5522888",
+     "description": "Fictional character from The Office (British TV series)",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#3",
+   "section": "Characters",
+   "text": "Halpert is based upon Tim Canterbury and, at the start of the series, is known to have feelings for receptionist Pam Beesly, who is engaged to warehouse worker Roy.",
+   "links": [
+    {
+     "text": "Tim Canterbury",
+     "title": "Tim Canterbury",
+     "qid": "Q7803276",
+     "description": "Fictional character from The Office (UK)",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pam Beesly",
+     "title": "Pam Beesly",
+     "qid": "Q2027359",
+     "description": "Fictional character on NBC's \"The Office\"",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#4",
+   "section": "Characters",
+   "text": "Pam, played by Jenna Fischer, is based on Dawn Tinsley.",
+   "links": [
+    {
+     "text": "Jenna Fischer",
+     "title": "Jenna Fischer",
+     "qid": "Q238877",
+     "description": "American actress (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dawn Tinsley",
+     "title": "The Office (British TV series)",
+     "qid": "Q23829",
+     "description": "British mockumentary television sitcom (2001–2003)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#5",
+   "section": "Characters",
+   "text": "Rounding out the office are the laconic salesman Stanley Hudson (Leslie David Baker), who cannot stand Michael's time-wasting meetings and constant references to his Black American heritage; the matronly saleswoman Phyllis Lapin (Phyllis Smith), who dates and then marries Bob Vance (Robert R.",
+   "links": [
+    {
+     "text": "Stanley Hudson",
+     "title": "List of The Office (American TV series) characters",
+     "qid": "Q6599894",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Leslie David Baker",
+     "title": "Leslie David Baker",
+     "qid": "Q1050211",
+     "description": "American actor (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Black American",
+     "title": "African Americans",
+     "qid": "Q49085",
+     "description": "Ethnic and cultural group in the United States",
+     "instanceOf": [
+      "Q108788952",
+      "Q25380035",
+      "Q41710"
+     ],
+     "year": null
+    },
+    {
+     "text": "Phyllis Lapin",
+     "title": "List of The Office (American TV series) characters",
+     "qid": "Q6599894",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Phyllis Smith",
+     "title": "Phyllis Smith",
+     "qid": "Q508280",
+     "description": "American actress (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robert R. Shafer",
+     "title": "Robert R. Shafer",
+     "qid": "Q7349121",
+     "description": "American actor (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#6",
+   "section": "Critical reviews and commentary",
+   "text": "The first season of The Office was met with a mixed response from critics, with some of them comparing it to the short-lived NBC series Coupling, which was also based on a British version.",
+   "links": [
+    {
+     "text": "Coupling",
+     "title": "Coupling (American TV series)",
+     "qid": "Q5178036",
+     "description": "U.S. TV series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "British version",
+     "title": "Coupling (British TV series)",
+     "qid": "Q1137587",
+     "description": "2000 British TV series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#7",
+   "section": "Critical reviews and commentary",
+   "text": "The New York Daily News called it \"so diluted there's little left but muddy water,\" and USA Today called it a \"passable imitation of a miles-better BBC original.\"",
+   "links": [
+    {
+     "text": "New York Daily News",
+     "title": "New York Daily News",
+     "qid": "Q627827",
+     "description": "Daily tabloid newspaper based in New Jersey",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1919
+    },
+    {
+     "text": "USA Today",
+     "title": "USA Today",
+     "qid": "Q39681",
+     "description": "American national daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q35127"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#8",
+   "section": "Cultural impact",
+   "text": "The show is often paid tribute by the band Relient K.",
+   "links": [
+    {
+     "text": "Relient K",
+     "title": "Relient K",
+     "qid": "Q1145957",
+     "description": "American alternative rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "the-office-american-tv-series#9",
+   "section": "Cultural impact",
+   "text": "Noooo—\" upon seeing Toby in the season 5 episode \"Frame Toby\" and a meme called \"They're the same picture\" based on a quote by Pam in the season 7 finale \"Search Committee\".",
+   "links": [
+    {
+     "text": "Frame Toby",
+     "title": "The Office (American TV series) season 5",
+     "qid": "Q3468990",
+     "description": "Season of television series",
+     "instanceOf": [
+      "Q3464665"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Search Committee",
+     "title": "Search Committee",
+     "qid": "Q7441624",
+     "description": "25th and 26th episodes of the 7th season of The Office",
+     "instanceOf": [
+      "Q21664088"
+     ],
+     "year": 2011
+    }
+   ]
+  }
+ ]
+}

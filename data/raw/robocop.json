@@ -1,0 +1,510 @@
+{
+ "work": {
+  "title": "RoboCop",
+  "qid": "Q372514",
+  "description": "1987 film by Paul Verhoeven",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1987,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q129079"
+   ],
+   "screenwriter": [
+    "Q246321",
+    "Q3308384"
+   ],
+   "composer": [
+    "Q83906"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "robocop#0",
+   "section": "Conception and writing",
+   "text": "Neumeier was influenced to kill off his main character early by the psychological horror film Psycho (1960), whose main character is killed early in the film.",
+   "links": [
+    {
+     "text": "kill off",
+     "title": "Killing off",
+     "qid": "Q1505435",
+     "description": "Device in fiction",
+     "instanceOf": [
+      "Q841154"
+     ],
+     "year": null
+    },
+    {
+     "text": "Psycho",
+     "title": "Psycho (1960 film)",
+     "qid": "Q163038",
+     "description": "1960 film directed by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "robocop#1",
+   "section": "Conception and writing",
+   "text": "He noted the increasing aggression of American financial services in response to growing Japanese influence and the popularity on Wall Street of The Book of Five Rings, a 17th-century book about how to kill more effectively.",
+   "links": [
+    {
+     "text": "Wall Street",
+     "title": "Wall Street",
+     "qid": "Q11690",
+     "description": "Street in Manhattan, New York",
+     "instanceOf": [
+      "Q79007"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Book of Five Rings",
+     "title": "The Book of Five Rings",
+     "qid": "Q572180",
+     "description": "Text on kenjutsu and the martial arts in general",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1642
+    }
+   ]
+  },
+  {
+   "id": "robocop#2",
+   "section": "Post-production",
+   "text": "He was influenced by Piet Mondrian's art, which featured stark black lines separating colored squares.",
+   "links": [
+    {
+     "text": "Piet Mondrian",
+     "title": "Piet Mondrian",
+     "qid": "Q151803",
+     "description": "Dutch painter (1872–1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "robocop#3",
+   "section": "Special effects",
+   "text": "Emil's melting condition was inspired by the 1977 science-fiction film The Incredible Melting Man.",
+   "links": [
+    {
+     "text": "The Incredible Melting Man",
+     "title": "The Incredible Melting Man",
+     "qid": "Q2069757",
+     "description": "1977 film by William Sachs",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "robocop#4",
+   "section": "RoboCop",
+   "text": "Bottin was also influenced by robot designs in Metropolis (1927), The Day the Earth Stood Still (1951), and several comic-book superheroes.",
+   "links": [
+    {
+     "text": "Metropolis",
+     "title": "Metropolis (1927 film)",
+     "qid": "Q151599",
+     "description": "German silent science-fiction film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1927
+    },
+    {
+     "text": "The Day the Earth Stood Still",
+     "title": "The Day the Earth Stood Still",
+     "qid": "Q425992",
+     "description": "1951 science fiction film by Robert Wise",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "robocop#5",
+   "section": "RoboCop",
+   "text": "He developed about 50 designs based on feedback from Verhoeven (who pushed for a more machine-like character), before settling on a sleek aesthetic inspired by the work of Japanese illustrator Hajime Sorayama.",
+   "links": [
+    {
+     "text": "Hajime Sorayama",
+     "title": "Hajime Sorayama",
+     "qid": "Q276692",
+     "description": "Japanese illustrator (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "robocop#6",
+   "section": "ED-209",
+   "text": "Davies was influenced by killer whales and a United States Air Force LTV A-7 Corsair II.",
+   "links": [
+    {
+     "text": "killer whales",
+     "title": "Orca",
+     "qid": "Q26843",
+     "description": "Largest living species of dolphin",
+     "instanceOf": [
+      "Q16521"
+     ],
+     "year": null
+    },
+    {
+     "text": "United States Air Force",
+     "title": "United States Air Force",
+     "qid": "Q11223",
+     "description": "Air service branch of the U.S. military",
+     "instanceOf": [
+      "Q61883",
+      "Q20857065"
+     ],
+     "year": 1947
+    },
+    {
+     "text": "LTV A-7 Corsair II",
+     "title": "LTV A-7 Corsair II",
+     "qid": "Q248224",
+     "description": "American attack aircraft family",
+     "instanceOf": [
+      "Q15056993"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "robocop#7",
+   "section": "Other effects and designs",
+   "text": "The 6000 SUX driven by Boddicker and others was an Oldsmobile Cutlass Supreme, modified by Gene Winfield and based on a design by Chip Foose.",
+   "links": [
+    {
+     "text": "Oldsmobile Cutlass Supreme",
+     "title": "Oldsmobile Cutlass Supreme",
+     "qid": "Q2018871",
+     "description": "Mid-sized car produced by Oldsmobile (1965-1997)",
+     "instanceOf": [
+      "Q3231690"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "Gene Winfield",
+     "title": "Gene Winfield",
+     "qid": "Q5531531",
+     "description": "American automotive customizer (1927–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chip Foose",
+     "title": "Chip Foose",
+     "qid": "Q916108",
+     "description": "American designer, artist, and TV personality",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "robocop#8",
+   "section": "Critical response",
+   "text": "Critics noticed influences in the film from the action of The Terminator (1984) and Aliens (1986), and the narratives of Frankenstein (1931), Repo Man (1984) and the television series Miami Vice.",
+   "links": [
+    {
+     "text": "Aliens",
+     "title": "Aliens (film)",
+     "qid": "Q104814",
+     "description": "1986 film by James Cameron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Frankenstein",
+     "title": "Frankenstein (1931 film)",
+     "qid": "Q546829",
+     "description": "1931 film by James Whale",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1931
+    },
+    {
+     "text": "Repo Man",
+     "title": "Repo Man (film)",
+     "qid": "Q1280565",
+     "description": "1984 film by Alex Cox",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Miami Vice",
+     "title": "Miami Vice",
+     "qid": "Q559321",
+     "description": "American crime drama television series (1984–1990)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "robocop#9",
+   "section": "Critical response",
+   "text": "Variety cited Nancy Allen as providing the only human warmth in the film, and Kurtwood Smith as a well-cast \"sicko sadist\".",
+   "links": [
+    {
+     "text": "Variety",
+     "title": "Variety (magazine)",
+     "qid": "Q471728",
+     "description": "American entertainment trade magazine",
+     "instanceOf": [
+      "Q2305295",
+      "Q106652786",
+      "Q35127"
+     ],
+     "year": 1905
+    }
+   ]
+  },
+  {
+   "id": "robocop#10",
+   "section": "Cultural influence",
+   "text": "Doom Eternal (2020) creative director Hugo Martin cited it as an inspiration.",
+   "links": [
+    {
+     "text": "Doom Eternal",
+     "title": "Doom Eternal",
+     "qid": "Q55662649",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "robocop#11",
+   "section": "Cultural influence",
+   "text": "The character was a design inspiration for the Nintendo Power Glove (1989), and appeared in advertisements for KFC in 2019 (again voiced by Weller), and Direct Line in 2020 with the Teenage Mutant Ninja Turtles and Bumblebee.",
+   "links": [
+    {
+     "text": "Nintendo",
+     "title": "Nintendo",
+     "qid": "Q8093",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q1058914",
+      "Q1137109",
+      "Q891723",
+      "Q210167"
+     ],
+     "year": 1889
+    },
+    {
+     "text": "Power Glove",
+     "title": "Power Glove",
+     "qid": "Q1326011",
+     "description": "Controller accessory for the Nintendo Entertainment System",
+     "instanceOf": [
+      "Q135911675"
+     ],
+     "year": null
+    },
+    {
+     "text": "KFC",
+     "title": "KFC",
+     "qid": "Q524757",
+     "description": "American fast food restaurant chain",
+     "instanceOf": [
+      "Q18509232",
+      "Q431289",
+      "Q891723"
+     ],
+     "year": 1930
+    },
+    {
+     "text": "Direct Line",
+     "title": "Direct Line",
+     "qid": "Q325156",
+     "description": "British insurance company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Teenage Mutant Ninja Turtles",
+     "title": "Teenage Mutant Ninja Turtles",
+     "qid": "Q1381762",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q14623646",
+      "Q15720567",
+      "Q14406742"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bumblebee",
+     "title": "Bumblebee (Transformers)",
+     "qid": "Q305245",
+     "description": "Transformers character",
+     "instanceOf": [
+      "Q126351",
+      "Q15711870"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "robocop#12",
+   "section": "Cultural influence",
+   "text": "For the 30th anniversary of RoboCop's release in 2017, Weller attended a screening by Alamo Drafthouse Cinema at Dallas City Hall (in his home town) and called the film an homage to the city.",
+   "links": [
+    {
+     "text": "Alamo Drafthouse Cinema",
+     "title": "Alamo Drafthouse Cinema",
+     "qid": "Q4705954",
+     "description": "American movie theater chain",
+     "instanceOf": [
+      "Q20679540"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "robocop#13",
+   "section": "Modern reception",
+   "text": "Several publications have listed it as one of the greatest action films of all time: On review aggregator Rotten Tomatoes, it has an 84% approval rating based on 184 reviews.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "robocop#14",
+   "section": "Modern reception",
+   "text": "The film has a score of 70 out of 100 on Metacritic based on 17 \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "robocop#15",
+   "section": "Modern reception",
+   "text": "Filmmakers have spoken about their appreciation for RoboCop and cited it as an inspiration in their own careers, including Anna Boden and Ryan Fleck, Neill Blomkamp, Leigh Whannell and Ken Russell, who called it the best science fiction film since Fritz Lang's Metropolis (1927).",
+   "links": [
+    {
+     "text": "Anna Boden and Ryan Fleck",
+     "title": "Anna Boden and Ryan Fleck",
+     "qid": "Q33093747",
+     "description": "American filmmaking duo",
+     "instanceOf": [
+      "Q10648343"
+     ],
+     "year": null
+    },
+    {
+     "text": "Neill Blomkamp",
+     "title": "Neill Blomkamp",
+     "qid": "Q715838",
+     "description": "South African-Canadian filmmaker (born 1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Leigh Whannell",
+     "title": "Leigh Whannell",
+     "qid": "Q471215",
+     "description": "Australian filmmaker and actor (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ken Russell",
+     "title": "Ken Russell",
+     "qid": "Q55249",
+     "description": "British film director (1927–2011)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fritz Lang",
+     "title": "Fritz Lang",
+     "qid": "Q19504",
+     "description": "Austrian filmmaker (1890–1976)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

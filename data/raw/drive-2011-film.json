@@ -1,0 +1,446 @@
+{
+ "work": {
+  "title": "Drive (2011 film)",
+  "qid": "Q732960",
+  "description": "American action drama film by Nicolas Winding Refn",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2011,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q359397"
+   ],
+   "screenwriter": [
+    "Q1371315",
+    "Q736143"
+   ],
+   "composer": [
+    "Q455964"
+   ],
+   "developer": [],
+   "performer": [
+    "Q455964"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "drive-2011-film#0",
+   "section": "Lead",
+   "text": "The screenplay, written by Hossein Amini, is based on James Sallis's 2005 novel.",
+   "links": [
+    {
+     "text": "Hossein Amini",
+     "title": "Hossein Amini",
+     "qid": "Q1371315",
+     "description": "Iranian-born British screenwriter and film director (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "James Sallis",
+     "title": "James Sallis",
+     "qid": "Q736143",
+     "description": "American writer (1944–2026)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "2005 novel",
+     "title": "Drive (novel)",
+     "qid": "Q16630058",
+     "description": "Novel by James Sallis",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#1",
+   "section": "Style and inspiration",
+   "text": "Reuters' Nick Vinocur described a series of comic gore, resulting in \"a bizarre concoction ... reminiscent of David Lynch's Mulholland Drive ...",
+   "links": [
+    {
+     "text": "Reuters",
+     "title": "Reuters",
+     "qid": "Q130879",
+     "description": "International news agency",
+     "instanceOf": [
+      "Q192283",
+      "Q4830453"
+     ],
+     "year": 1851
+    },
+    {
+     "text": "David Lynch",
+     "title": "David Lynch",
+     "qid": "Q2071",
+     "description": "American filmmaker (1946–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mulholland Drive",
+     "title": "Mulholland Drive (film)",
+     "qid": "Q272608",
+     "description": "2001 film by David Lynch",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#2",
+   "section": "Style and inspiration",
+   "text": "Drive has been described as a tough, hard-edged, neo-noir, art house feature, extremely violent and very stylish, with European art and exploitation influences.",
+   "links": [
+    {
+     "text": "neo-noir",
+     "title": "Neo-noir",
+     "qid": "Q2421031",
+     "description": "Film genre; modern form of film noir",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "art house",
+     "title": "Art film",
+     "qid": "Q1135802",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "exploitation",
+     "title": "Exploitation film",
+     "qid": "Q1067324",
+     "description": "Informal film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#3",
+   "section": "Style and inspiration",
+   "text": "Drive's title sequence is hot-pink, which was inspired by Risky Business (1983).",
+   "links": [
+    {
+     "text": "title sequence",
+     "title": "Credits",
+     "qid": "Q635115",
+     "description": "List of people involved in the production of media",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Risky Business",
+     "title": "Risky Business",
+     "qid": "Q1325589",
+     "description": "1983 film by Paul Brickman",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#4",
+   "section": "Style and inspiration",
+   "text": "Refn has also indicated that the film's romance was partly inspired by the films of writer-director John Hughes.",
+   "links": [
+    {
+     "text": "John Hughes",
+     "title": "John Hughes",
+     "qid": "Q311263",
+     "description": "American filmmaker (1950–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#5",
+   "section": "Style and inspiration",
+   "text": "Refn's inspiration for Drive came partly from reading Grimms' Fairy Tales, and his goal was to make \"a fairy tale that takes Los Angeles as the background,\" with The Driver as the hero.",
+   "links": [
+    {
+     "text": "Grimms' Fairy Tales",
+     "title": "Grimms' Fairy Tales",
+     "qid": "Q163027",
+     "description": "Collection of German fairy tales",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1812
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#6",
+   "section": "Style and inspiration",
+   "text": "The director said he was also inspired by films such as Point Blank (1967), Two-Lane Blacktop (1971), The Driver (1978), and Thief (1981).",
+   "links": [
+    {
+     "text": "Point Blank",
+     "title": "Point Blank (1967 film)",
+     "qid": "Q595047",
+     "description": "1967 American crime film directed by John Boorman",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Two-Lane Blacktop",
+     "title": "Two-Lane Blacktop",
+     "qid": "Q737109",
+     "description": "1971 film by Monte Hellman",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "The Driver",
+     "title": "The Driver",
+     "qid": "Q1259427",
+     "description": "1978 film by Walter Hill",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Thief",
+     "title": "Thief (film)",
+     "qid": "Q1193098",
+     "description": "1981 film by Michael Mann",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#7",
+   "section": "Style and inspiration",
+   "text": "Jean-Pierre Melville's crime productions influenced the cinematography.",
+   "links": [
+    {
+     "text": "Jean-Pierre Melville",
+     "title": "Jean-Pierre Melville",
+     "qid": "Q168693",
+     "description": "French filmmaker and actor (1917–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#8",
+   "section": "Style and inspiration",
+   "text": "The Driver's wardrobe, in particular the satin jacket with the logo of a golden scorpion on the back, was inspired by the band Kiss, and Kenneth Anger's 1964 experimental film Scorpio Rising.",
+   "links": [
+    {
+     "text": "Kiss",
+     "title": "Kiss (band)",
+     "qid": "Q124179",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Kenneth Anger",
+     "title": "Kenneth Anger",
+     "qid": "Q505580",
+     "description": "American filmmaker and writer (1927–2023)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "experimental film",
+     "title": "Experimental film",
+     "qid": "Q790192",
+     "description": "Cinematic works that are experimental form or content",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Scorpio Rising",
+     "title": "Scorpio Rising (film)",
+     "qid": "Q647939",
+     "description": "1963 short film by Kenneth Anger",
+     "instanceOf": [
+      "Q24862"
+     ],
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#9",
+   "section": "Style and inspiration",
+   "text": "According to reviewer Peter Canavese, the jacket is a reference to the fable of the Scorpion and the Frog, mentioned in the film, which evokes its use in the Orson Welles film Mr.",
+   "links": [
+    {
+     "text": "the Scorpion and the Frog",
+     "title": "The Scorpion and the Frog",
+     "qid": "Q1202969",
+     "description": "Modern fable",
+     "instanceOf": [
+      "Q693"
+     ],
+     "year": null
+    },
+    {
+     "text": "Orson Welles",
+     "title": "Orson Welles",
+     "qid": "Q24829",
+     "description": "American actor and filmmaker (1915–1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mr. Arkadin",
+     "title": "Mr. Arkadin",
+     "qid": "Q1877554",
+     "description": "1955 film by Orson Welles",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#10",
+   "section": "Style and inspiration",
+   "text": "Drive would later serve as a major influence for many elements of the 2012 game Hotline Miami, including the minimalist plot, protagonist, use of dialogue, portrayal of violence, and visual/musical style.",
+   "links": [
+    {
+     "text": "Hotline Miami",
+     "title": "Hotline Miami",
+     "qid": "Q3389836",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#11",
+   "section": "Music",
+   "text": "Refn gave him a sampling of songs he liked and asked Martinez to emulate the sound, resulting in \"a kind of retro, 80ish, synthesizer europop\".",
+   "links": [
+    {
+     "text": "retro",
+     "title": "Retro style",
+     "qid": "Q1054537",
+     "description": "Historically derivative styles",
+     "instanceOf": [
+      "Q1292119",
+      "Q4442611"
+     ],
+     "year": null
+    },
+    {
+     "text": "80ish, synthesizer",
+     "title": "Synth-pop",
+     "qid": "Q1298934",
+     "description": "Music genre in which the synthesizer is the main instrument",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "europop",
+     "title": "Europop",
+     "qid": "Q517415",
+     "description": "European pop music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#12",
+   "section": "Critical response",
+   "text": "Review aggregator Rotten Tomatoes reports an approval rating of 93% based on 275 reviews, and an average rating of 8.30/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "drive-2011-film#13",
+   "section": "Critical response",
+   "text": "Metacritic, another review aggregator, gave it a score of 79 out of 100, based on 43 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,400 @@
+{
+ "work": {
+  "title": "Rumours (album)",
+  "qid": "Q695405",
+  "description": "1977 studio album by Fleetwood Mac",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1977,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q106648"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "rumours-album#0",
+   "section": "Music",
+   "text": "Inspired by triple step dancing patterns, \"Don't Stop\" includes both conventional acoustic and tack piano.",
+   "links": [
+    {
+     "text": "dancing patterns",
+     "title": "Dance move",
+     "qid": "Q384748",
+     "description": "One, self-contained, planned sequence of movements while dancing",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "conventional acoustic",
+     "title": "Piano",
+     "qid": "Q5994",
+     "description": "Keyboard instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": 1720
+    },
+    {
+     "text": "tack piano",
+     "title": "Tack piano",
+     "qid": "Q7673920",
+     "description": "Musical instrument",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "rumours-album#1",
+   "section": "Music",
+   "text": "\"Go Your Own Way\" is more guitar-oriented and has a four-to-the-floor dance beat influenced by the Rolling Stones' \"Street Fighting Man\".",
+   "links": [
+    {
+     "text": "four-to-the-floor",
+     "title": "Four on the floor (music)",
+     "qid": "Q1029197",
+     "description": "Rhythm used in contemporary music",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "the Rolling Stones",
+     "title": "The Rolling Stones",
+     "qid": "Q11036",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380",
+      "Q127334927"
+     ],
+     "year": 1962
+    },
+    {
+     "text": "Street Fighting Man",
+     "title": "Street Fighting Man",
+     "qid": "Q2738219",
+     "description": "1968 single by the Rolling Stones",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "rumours-album#2",
+   "section": "Music",
+   "text": "Inspired by R&B, \"You Make Loving Fun\" has a simpler composition and features a clavinet, a special type of keyboard instrument, while the rhythm section plays interlocking notes and beats.",
+   "links": [
+    {
+     "text": "R&B",
+     "title": "Rhythm and blues",
+     "qid": "Q45981",
+     "description": "Music genre originating in the 1940s in the United States",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1938
+    },
+    {
+     "text": "clavinet",
+     "title": "Clavinet",
+     "qid": "Q1099153",
+     "description": "Electric keyboard instrument",
+     "instanceOf": [
+      "Q29982117"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "rumours-album#3",
+   "section": "Music",
+   "text": "Influenced by the music of Buddy Holly, Buckingham and Nicks created it in 1974 before they were in Fleetwood Mac.",
+   "links": [
+    {
+     "text": "Buddy Holly",
+     "title": "Buddy Holly",
+     "qid": "Q5977",
+     "description": "American musician (1936–1959)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "rumours-album#4",
+   "section": "Music",
+   "text": "The album ends with \"Gold Dust Woman\", a song inspired by free jazz, which has music from a harpsichord, a Fender Stratocaster guitar, and a dobro, an acoustic guitar whose sound is produced by one or more metal cones.",
+   "links": [
+    {
+     "text": "free jazz",
+     "title": "Free jazz",
+     "qid": "Q211781",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "harpsichord",
+     "title": "Harpsichord",
+     "qid": "Q81982",
+     "description": "Plucked-string keyboard instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": 1500
+    },
+    {
+     "text": "Fender Stratocaster",
+     "title": "Fender Stratocaster",
+     "qid": "Q208173",
+     "description": "Solid-body electric guitar",
+     "instanceOf": [
+      "Q29982117"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "dobro",
+     "title": "Dobro",
+     "qid": "Q1056351",
+     "description": "American guitar brand",
+     "instanceOf": [
+      "Q4830453",
+      "Q431289"
+     ],
+     "year": 1928
+    }
+   ]
+  },
+  {
+   "id": "rumours-album#5",
+   "section": "Critical reception",
+   "text": "According to Slant Magazine's Barry Walsh, Fleetwood Mac drew on romantic dysfunction and personal turmoil to create a timeless, five-star record, while Andy Gill of The Independent claimed it \"represents, along with The Eagles Greatest Hits, the high-water mark of America's Seventies rock-culture expansion, the quintessence of a counter-cultural mindset lured into coke-fuelled hedonism\".",
+   "links": [
+    {
+     "text": "Slant Magazine",
+     "title": "Slant Magazine",
+     "qid": "Q2086297",
+     "description": "American online entertainment magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "The Independent",
+     "title": "The Independent",
+     "qid": "Q11149",
+     "description": "British online daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1153191"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "The Eagles Greatest Hits",
+     "title": "Their Greatest Hits (1971–1975)",
+     "qid": "Q2282662",
+     "description": "1976 greatest hits album by the Eagles",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "rumours-album#6",
+   "section": "Legacy",
+   "text": "In 1998, Fleetwood produced and released Legacy: A Tribute to Fleetwood Mac's Rumours, an album that consisted of one cover of each song off Rumours by an act influenced by it, including alternative rock bands Tonic, Matchbox 20, and Goo Goo Dolls; Celtic rock groups The Corrs and The Cranberries; and singer-songwriters Elton John, Duncan Sheik, and Jewel.",
+   "links": [
+    {
+     "text": "alternative rock",
+     "title": "Alternative rock",
+     "qid": "Q11366",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q589183"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Tonic",
+     "title": "Tonic (band)",
+     "qid": "Q841514",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Matchbox 20",
+     "title": "Matchbox Twenty",
+     "qid": "Q482444",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Goo Goo Dolls",
+     "title": "Goo Goo Dolls",
+     "qid": "Q730046",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "The Corrs",
+     "title": "The Corrs",
+     "qid": "Q192915",
+     "description": "Irish musical group",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "The Cranberries",
+     "title": "The Cranberries",
+     "qid": "Q483810",
+     "description": "Irish rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Elton John",
+     "title": "Elton John",
+     "qid": "Q2808",
+     "description": "British musician and songwriter (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Duncan Sheik",
+     "title": "Duncan Sheik",
+     "qid": "Q1265451",
+     "description": "American singer-songwriter & composer (1969–2026)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jewel",
+     "title": "Jewel (singer)",
+     "qid": "Q229018",
+     "description": "American musician (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "rumours-album#7",
+   "section": "Legacy",
+   "text": "Other acts influenced by Rumours include Tori Amos, hard rock group Saliva, indie rock band Death Cab for Cutie, and art pop singer Lorde, who called it a \"perfect record\".",
+   "links": [
+    {
+     "text": "Tori Amos",
+     "title": "Tori Amos",
+     "qid": "Q193744",
+     "description": "American singer-songwriter (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "hard rock",
+     "title": "Hard rock",
+     "qid": "Q83270",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Saliva",
+     "title": "Saliva (band)",
+     "qid": "Q1753914",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "indie rock",
+     "title": "Indie rock",
+     "qid": "Q183504",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Death Cab for Cutie",
+     "title": "Death Cab for Cutie",
+     "qid": "Q16414",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "art pop",
+     "title": "Art pop",
+     "qid": "Q25094849",
+     "description": "Style of pop music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "Lorde",
+     "title": "Lorde",
+     "qid": "Q13476175",
+     "description": "New Zealand singer-songwriter (born 1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

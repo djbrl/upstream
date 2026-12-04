@@ -1,0 +1,209 @@
+{
+ "work": {
+  "title": "A Love Supreme",
+  "qid": "Q5106",
+  "description": "1965 studio album by John Coltrane",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1965,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q7346"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "a-love-supreme#0",
+   "section": "Composition",
+   "text": "Coltrane's home in Dix Hills, Long Island, may have inspired the album.",
+   "links": [
+    {
+     "text": "Coltrane's home",
+     "title": "John Coltrane Home",
+     "qid": "Q6226775",
+     "description": "Historic house in New York, United States",
+     "instanceOf": [
+      "Q5773747"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dix Hills",
+     "title": "Dix Hills, New York",
+     "qid": "Q3459205",
+     "description": "Hamlet and census-designated place in New York, United States",
+     "instanceOf": [
+      "Q498162",
+      "Q17343829"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "a-love-supreme#1",
+   "section": "Composition",
+   "text": "Another influence may have been Ahmadiyya Islam.",
+   "links": [
+    {
+     "text": "Ahmadiyya",
+     "title": "Ahmadiyya",
+     "qid": "Q171764",
+     "description": "Islamic messianic movement founded by Mirza Ghulam Ahmad",
+     "instanceOf": [
+      "Q43229"
+     ],
+     "year": 1889
+    }
+   ]
+  },
+  {
+   "id": "a-love-supreme#2",
+   "section": "Composition",
+   "text": "Some scholars have suggested that this performance is an homage to the sermons of African-American preachers.",
+   "links": [
+    {
+     "text": "sermons",
+     "title": "Sermon",
+     "qid": "Q60797",
+     "description": "Oration by a preacher",
+     "instanceOf": [
+      "Q18342738",
+      "Q483394"
+     ],
+     "year": null
+    },
+    {
+     "text": "African-American",
+     "title": "African Americans",
+     "qid": "Q49085",
+     "description": "Ethnic and cultural group in the United States",
+     "instanceOf": [
+      "Q108788952",
+      "Q25380035",
+      "Q41710"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "a-love-supreme#3",
+   "section": "Reception and legacy",
+   "text": "Miles Davis, Coltrane's former bandleader, said the record \"reached out and influenced those people who were into peace.",
+   "links": [
+    {
+     "text": "Miles Davis",
+     "title": "Miles Davis",
+     "qid": "Q93341",
+     "description": "American jazz musician (1926–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "a-love-supreme#4",
+   "section": "Legacy",
+   "text": "Musicians such as Joshua Redman and U2, who mention the album in their song \"Angel of Harlem\", have mentioned the influence of the album on their own work.",
+   "links": [
+    {
+     "text": "Joshua Redman",
+     "title": "Joshua Redman",
+     "qid": "Q361927",
+     "description": "American jazz saxophonist and composer (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "U2",
+     "title": "U2",
+     "qid": "Q396",
+     "description": "Irish rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Angel of Harlem",
+     "title": "Angel of Harlem",
+     "qid": "Q1822502",
+     "description": "1988 single by U2",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "a-love-supreme#5",
+   "section": "Legacy",
+   "text": "Guitarists Carlos Santana and John McLaughlin called the album one of their biggest early influences, and they teamed up to record Love Devotion Surrender in 1973 as a tribute.",
+   "links": [
+    {
+     "text": "Carlos Santana",
+     "title": "Carlos Santana",
+     "qid": "Q819016",
+     "description": "Mexican and American guitarist (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "John McLaughlin",
+     "title": "John McLaughlin (musician)",
+     "qid": "Q164757",
+     "description": "English jazz fusion guitarist (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Love Devotion Surrender",
+     "title": "Love Devotion Surrender",
+     "qid": "Q1112343",
+     "description": "1973 studio album by Santana & McLaughlin",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "a-love-supreme#6",
+   "section": "Legacy",
+   "text": "The American singer Will Downing's debut single, \"A Love Supreme\", (1988) was inspired by the vocal section at the end of \"A Love Supreme, Pt.",
+   "links": [
+    {
+     "text": "Will Downing",
+     "title": "Will Downing",
+     "qid": "Q3568284",
+     "description": "American singer and songwriter (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

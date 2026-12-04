@@ -1,0 +1,576 @@
+{
+ "work": {
+  "title": "Pac-Man",
+  "qid": "Q173626",
+  "description": "1980 video game",
+  "instanceOf": [
+   "Q7889",
+   "Q112144412"
+  ],
+  "year": 1980,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q309996"
+   ],
+   "performer": [],
+   "creator": [
+    "Q956020"
+   ],
+   "author": [],
+   "designer": [
+    "Q956020"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "pac-man#0",
+   "section": "Lead",
+   "text": "Although the inspiration for the Pac-Man character was the image of a pizza with a slice removed, Iwatani has said he rounded out the Japanese character for mouth, kuchi (Japanese: 口).",
+   "links": [
+    {
+     "text": "Japanese",
+     "title": "Japanese language",
+     "qid": "Q5287",
+     "description": "Japonic language",
+     "instanceOf": [
+      "Q33742",
+      "Q1288568",
+      "Q1322198"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pac-man#1",
+   "section": "Lead",
+   "text": "The original Japanese title of Puck Man was derived from the Japanese phrase paku paku taberu, which refers to gobbling something up; the title was changed to Pac-Man for the North American release due to fears of vandals defacing cabinets by converting the P into an F, as in fuck.",
+   "links": [
+    {
+     "text": "vandals",
+     "title": "Vandalism",
+     "qid": "Q6160",
+     "description": "Deliberate damage or defacement of an object or structure",
+     "instanceOf": [
+      "Q24902509"
+     ],
+     "year": null
+    },
+    {
+     "text": "fuck",
+     "title": "Fuck",
+     "qid": "Q31928",
+     "description": "English-language profanity",
+     "instanceOf": [
+      "Q8171",
+      "Q184439"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pac-man#2",
+   "section": "Lead",
+   "text": "Pac-Man is regarded as one of the most influential and greatest video games of all time.",
+   "links": [
+    {
+     "text": "one of the most influential and greatest video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pac-man#3",
+   "section": "Development",
+   "text": "The idea for energizers was a concept that Iwatani borrowed from Popeye, a cartoon character who temporarily acquires superhuman strength after eating spinach.",
+   "links": [
+    {
+     "text": "Popeye",
+     "title": "Popeye",
+     "qid": "Q199796",
+     "description": "Comic and cartoon character",
+     "instanceOf": [
+      "Q15632617",
+      "Q1114461",
+      "Q15711870",
+      "Q15773347",
+      "Q4686758"
+     ],
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "pac-man#4",
+   "section": "Development",
+   "text": "Frank Fogleman, the cofounder of Gremlin Industries, believes that the maze-chase gameplay of Pac-Man was inspired by Sega's Head On (1979), a similar arcade game that was popular in Japan.",
+   "links": [
+    {
+     "text": "Gremlin Industries",
+     "title": "Gremlin Industries",
+     "qid": "Q5607341",
+     "description": "American arcade game manufacturer",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Sega",
+     "title": "Sega",
+     "qid": "Q122741",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "Head On",
+     "title": "Head On (video game)",
+     "qid": "Q1592239",
+     "description": "1979 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "pac-man#5",
+   "section": "Development",
+   "text": "He was inspired by the television series Casper the Friendly Ghost and the manga series Obake no Q-Taro.",
+   "links": [
+    {
+     "text": "Casper the Friendly Ghost",
+     "title": "Casper the Friendly Ghost",
+     "qid": "Q1442531",
+     "description": "Fictional cartoon ghost",
+     "instanceOf": [
+      "Q30061299",
+      "Q15711870",
+      "Q55740544",
+      "Q15773347"
+     ],
+     "year": null
+    },
+    {
+     "text": "manga",
+     "title": "Manga",
+     "qid": "Q8274",
+     "description": "Japanese comics or graphic novels",
+     "instanceOf": [
+      "Q26971562",
+      "Q20087698",
+      "Q627436"
+     ],
+     "year": null
+    },
+    {
+     "text": "Obake no Q-Taro",
+     "title": "Obake no Q-Tarō",
+     "qid": "Q2723478",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342",
+      "Q63952888",
+      "Q14946528"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pac-man#6",
+   "section": "Commercial performance",
+   "text": "II Computing also listed the Atarisoft port tenth on the magazine's list of top Apple II games as of late 1985, based on sales and market-share data.",
+   "links": [
+    {
+     "text": "Atarisoft",
+     "title": "Atarisoft",
+     "qid": "Q3627878",
+     "description": "Brand name by Atari, Inc.",
+     "instanceOf": [
+      "Q2608849",
+      "Q1137109"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Apple II",
+     "title": "Apple II",
+     "qid": "Q201652",
+     "description": "1977–1993 series of microcomputers",
+     "instanceOf": [
+      "Q60484681"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "pac-man#7",
+   "section": "Impact",
+   "text": "It is often cited as the first game with cutscenes (in the form of brief comical interludes about Pac-Man and Blinky chasing each other), though actually Space Invaders Part II employed a similar style of between-level intermissions in 1979.",
+   "links": [
+    {
+     "text": "cutscenes",
+     "title": "Cutscene",
+     "qid": "Q245056",
+     "description": "Sequence in a video game that is not interactive, breaking up the gameplay",
+     "instanceOf": [
+      "Q55070019"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pac-Man",
+     "title": "Pac-Man (character)",
+     "qid": "Q2913000",
+     "description": "Video game character",
+     "instanceOf": [
+      "Q1569167"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Blinky",
+     "title": "Ghosts (Pac-Man)",
+     "qid": "Q5557393",
+     "description": "Antagonists in the Pac-Man games",
+     "instanceOf": [
+      "Q15831596",
+      "Q14514600"
+     ],
+     "year": null
+    },
+    {
+     "text": "Space Invaders Part II",
+     "title": "Space Invaders Part II",
+     "qid": "Q25377021",
+     "description": "1979 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "pac-man#8",
+   "section": "Impact",
+   "text": "Pac-Man inspired 3D variants of the concept, such as Monster Maze (1982), Spectre (1982), and early first-person shooters such as MIDI Maze (1987; which had similar character designs).",
+   "links": [
+    {
+     "text": "Monster Maze",
+     "title": "Monster Maze",
+     "qid": "Q104841422",
+     "description": "1982 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": null
+    },
+    {
+     "text": "Spectre",
+     "title": "Spectre (1982 video game)",
+     "qid": "Q7575223",
+     "description": "Apple II video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "first-person shooters",
+     "title": "First-person shooter",
+     "qid": "Q185029",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "MIDI Maze",
+     "title": "MIDI Maze",
+     "qid": "Q335946",
+     "description": "1987 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "pac-man#9",
+   "section": "Impact",
+   "text": "John Romero credited Pac-Man as the game that had the biggest influence on his career; Wolfenstein 3D includes a Pac-Man level from a first-person perspective.",
+   "links": [
+    {
+     "text": "John Romero",
+     "title": "John Romero",
+     "qid": "Q280045",
+     "description": "American video game designer (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wolfenstein 3D",
+     "title": "Wolfenstein 3D",
+     "qid": "Q18940",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "pac-man#10",
+   "section": "Impact",
+   "text": "The game's artificial intelligence inspired programmers who later worked for companies like Bethesda.",
+   "links": [
+    {
+     "text": "Bethesda",
+     "title": "Bethesda Softworks",
+     "qid": "Q684425",
+     "description": "American video game publisher",
+     "instanceOf": [
+      "Q1137109",
+      "Q210167"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "pac-man#11",
+   "section": "Legacy",
+   "text": "The business term \"Pac-Man defense\" in mergers and acquisitions refers to a hostile takeover target that attempts to reverse the situation and instead acquire its attempted acquirer, a reference to Pac-Man's energizers.",
+   "links": [
+    {
+     "text": "Pac-Man defense",
+     "title": "Pac-Man defense",
+     "qid": "Q626771",
+     "description": "Tactic to counteract a hostile takeover",
+     "instanceOf": [
+      "Q135903355"
+     ],
+     "year": null
+    },
+    {
+     "text": "mergers and acquisitions",
+     "title": "Mergers and acquisitions",
+     "qid": "Q731112",
+     "description": "Processes through which companies combine or transfer ownership",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "hostile takeover",
+     "title": "Takeover",
+     "qid": "Q1416898",
+     "description": "Purchase of a company by another company",
+     "instanceOf": [
+      "Q851587"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pac-man#12",
+   "section": "Film",
+   "text": "In Sword Art Online The Movie: Ordinal Scale, Kirito and his friends beat a virtual reality game called PAC-Man 2026, which is loosely based on Pac-Man 256.",
+   "links": [
+    {
+     "text": "Sword Art Online The Movie: Ordinal Scale",
+     "title": "Sword Art Online the Movie: Ordinal Scale",
+     "qid": "Q24238538",
+     "description": "2017 anime film by Tomohiko Itō",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "virtual reality",
+     "title": "Virtual reality",
+     "qid": "Q170519",
+     "description": "Computer-simulated experience",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Pac-Man 256",
+     "title": "Pac-Man 256",
+     "qid": "Q21061092",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "pac-man#13",
+   "section": "Film",
+   "text": "In the 2010 film Scott Pilgrim vs. the World, the titular character makes reference to the original Japanese name.",
+   "links": [
+    {
+     "text": "Scott Pilgrim vs. the World",
+     "title": "Scott Pilgrim vs. the World",
+     "qid": "Q753899",
+     "description": "2010 film by Edgar Wright",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "pac-man#14",
+   "section": "Film",
+   "text": "In 2008, a live-action film based on the series was in development at Crystal Sky.",
+   "links": [
+    {
+     "text": "Crystal Sky",
+     "title": "Crystal Sky Pictures",
+     "qid": "Q5191357",
+     "description": "American film production company",
+     "instanceOf": [
+      "Q1762059"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pac-man#15",
+   "section": "Other gaming media",
+   "text": "In 1982, Milton Bradley Company released a board game based on Pac-Man.",
+   "links": [
+    {
+     "text": "Milton Bradley Company",
+     "title": "Milton Bradley Company",
+     "qid": "Q2150493",
+     "description": "American board game company",
+     "instanceOf": [
+      "Q4830453",
+      "Q3579158"
+     ],
+     "year": 1860
+    }
+   ]
+  },
+  {
+   "id": "pac-man#16",
+   "section": "Other gaming media",
+   "text": "Between 1982 and 1983, the Hanna-Barbera animated series Pac-Man aired on ABC, a Saturday-morning cartoon based on a video game.",
+   "links": [
+    {
+     "text": "Hanna-Barbera",
+     "title": "Hanna-Barbera",
+     "qid": "Q736464",
+     "description": "American animation studio and production company",
+     "instanceOf": [
+      "Q4830453",
+      "Q1107679"
+     ],
+     "year": 1957
+    },
+    {
+     "text": "Pac-Man",
+     "title": "Pac-Man (TV series)",
+     "qid": "Q2734604",
+     "description": "TV series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "ABC",
+     "title": "ABC News (United States)",
+     "qid": "Q287171",
+     "description": "News division of ABC",
+     "instanceOf": [
+      "Q561068",
+      "Q1153191"
+     ],
+     "year": 1945
+    },
+    {
+     "text": "cartoon",
+     "title": "Cartoon",
+     "qid": "Q627603",
+     "description": "Type of two-dimensional visual art",
+     "instanceOf": [
+      "Q116479606"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pac-man#17",
+   "section": "Remakes and sequels",
+   "text": "Pac-Man inspired its own line of remakes, including Ms.",
+   "links": [
+    {
+     "text": "Ms. Pac-Man Maze Madness",
+     "title": "Ms. Pac-Man Maze Madness",
+     "qid": "Q3282014",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "pac-man#18",
+   "section": "Remakes and sequels",
+   "text": "This pack introduced a ghost called 'Creepy', based on the Creeper.",
+   "links": [
+    {
+     "text": "Creeper",
+     "title": "Creeper (Minecraft)",
+     "qid": "Q13164404",
+     "description": "Fictional Minecraft species",
+     "instanceOf": [
+      "Q1569167",
+      "Q111303445",
+      "Q113904998",
+      "Q142327217"
+     ],
+     "year": 2009
+    }
+   ]
+  }
+ ]
+}

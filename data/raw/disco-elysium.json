@@ -1,0 +1,573 @@
+{
+ "work": {
+  "title": "Disco Elysium",
+  "qid": "Q71693825",
+  "description": "2019 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2019,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q920131"
+   ],
+   "developer": [
+    "Q20529838"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [
+    "Q16404726",
+    "Q115193536"
+   ],
+   "designer": [
+    "Q16404726"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "disco-elysium#0",
+   "section": "Lead",
+   "text": "The game is based on a tabletop role-playing game setting that Kurvitz had created before forming ZA/UM in 2016 to adapt it into a video game.",
+   "links": [
+    {
+     "text": "tabletop role-playing game",
+     "title": "Tabletop role-playing game",
+     "qid": "Q1643932",
+     "description": "Form of role-playing game for leisure",
+     "instanceOf": [
+      "Q66152509"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#1",
+   "section": "Gameplay",
+   "text": "Upgrading these skills helps the player character pass skill checks, which are based on a random roll of two six-sided dice, but potentially result in negative effects and character quirks, discouraging minmaxing.",
+   "links": [
+    {
+     "text": "minmaxing",
+     "title": "Glossary of video game terms",
+     "qid": "Q8023663",
+     "description": "",
+     "instanceOf": [
+      "Q63254493"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#2",
+   "section": "Development",
+   "text": "The group then created a collective of artists and musicians, which included oil painter Aleksander Rostov, the lead artist of Disco Elysium, to expand upon the work of that night and developed a tabletop role-playing game based on Dungeons & Dragons on this steampunk-like concept.",
+   "links": [
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    },
+    {
+     "text": "steampunk",
+     "title": "Steampunk",
+     "qid": "Q223685",
+     "description": "Subgenre of science fiction",
+     "instanceOf": [
+      "Q1194240",
+      "Q5484828",
+      "Q11796169"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#3",
+   "section": "Development",
+   "text": "Kurvitz established the ZA/UM team to create the game, using the name \"za um\", a reference to the Zaum constructed language created by Russian avant-garde poets in the early 1900s.",
+   "links": [
+    {
+     "text": "Zaum",
+     "title": "Zaum",
+     "qid": "Q2543744",
+     "description": "Linguistic experiments in sound symbolism and language creation",
+     "instanceOf": [
+      "Q33215",
+      "Q560311"
+     ],
+     "year": 1913
+    },
+    {
+     "text": "constructed language",
+     "title": "Constructed language",
+     "qid": "Q33215",
+     "description": "Intentionally devised human language",
+     "instanceOf": [
+      "Q20829075",
+      "Q941501"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#4",
+   "section": "Influences and inspirations",
+   "text": "Additionally, the name of the in-game hostel-cafeteria Whirling-in-Rags is derived from a lyric in the song \"Hail Holy Queen\" from the 2013 album Machineries of Joy.",
+   "links": [
+    {
+     "text": "Machineries of Joy",
+     "title": "Machineries of Joy",
+     "qid": "Q6723736",
+     "description": "2013 studio album by British Sea Power",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#5",
+   "section": "Influences and inspirations",
+   "text": "One major influence is the 1999 video game Planescape: Torment, which, like Disco Elysium, features an amnesiac player character, heavily emphasises dialogue, and is rendered isometrically.",
+   "links": [
+    {
+     "text": "Planescape: Torment",
+     "title": "Planescape: Torment",
+     "qid": "Q847638",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#6",
+   "section": "Influences and inspirations",
+   "text": "The television show The Wire was also used as an influence for the game's working class setting, while Émile Zola's writings shared stories on the misery of human life that narrative writer Helen Hindpere said she felt resonated within the game.",
+   "links": [
+    {
+     "text": "The Wire",
+     "title": "The Wire",
+     "qid": "Q478360",
+     "description": "American crime drama television series (2002–2008)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "working class",
+     "title": "Working class",
+     "qid": "Q191159",
+     "description": "Social class of people working for a living",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Émile Zola",
+     "title": "Émile Zola",
+     "qid": "Q504",
+     "description": "French writer (1840–1902)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#7",
+   "section": "Influences and inspirations",
+   "text": "Other works that influenced Disco Elysium included the video game Kentucky Route Zero; television shows True Detective and The Shield; literary references include Émile Zola's Germinal, Dashiell Hammett's The Glass Key, China Miéville's The City & The City (although this influence was denied by Kurvitz in an interview), and the Soviet sci-fi authors Arkady and Boris Strugatsky.",
+   "links": [
+    {
+     "text": "Kentucky Route Zero",
+     "title": "Kentucky Route Zero",
+     "qid": "Q6392377",
+     "description": "2020 adventure video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "True Detective",
+     "title": "True Detective",
+     "qid": "Q7847400",
+     "description": "American anthology crime drama TV series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "The Shield",
+     "title": "The Shield",
+     "qid": "Q265152",
+     "description": "American crime drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Émile Zola",
+     "title": "Émile Zola",
+     "qid": "Q504",
+     "description": "French writer (1840–1902)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Germinal",
+     "title": "Germinal (novel)",
+     "qid": "Q137869",
+     "description": "1885 novel by Émile Zola",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1885
+    },
+    {
+     "text": "Dashiell Hammett",
+     "title": "Dashiell Hammett",
+     "qid": "Q186335",
+     "description": "American writer (1894–1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Glass Key",
+     "title": "The Glass Key",
+     "qid": "Q6035197",
+     "description": "1931 novel by Dashiell Hammett",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1931
+    },
+    {
+     "text": "China Miéville",
+     "title": "China Miéville",
+     "qid": "Q319196",
+     "description": "English author and critic (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The City & The City",
+     "title": "The City & the City",
+     "qid": "Q3520291",
+     "description": "2009 science fiction novel by China Miéville",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Soviet",
+     "title": "Soviet Union",
+     "qid": "Q15180",
+     "description": "Country in Eurasia from 1922 to 1991",
+     "instanceOf": [
+      "Q512187",
+      "Q842112",
+      "Q3024240",
+      "Q3624078",
+      "Q849866",
+      "Q1323642",
+      "Q1335818",
+      "Q160016",
+      "Q6688521",
+      "Q113393649",
+      "Q7275",
+      "Q17007978",
+      "Q6256"
+     ],
+     "year": 1922
+    },
+    {
+     "text": "Arkady and Boris Strugatsky",
+     "title": "Arkady and Boris Strugatsky",
+     "qid": "Q153796",
+     "description": "Soviet and Russian brothers, writer duo",
+     "instanceOf": [
+      "Q125258836",
+      "Q16684349"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#8",
+   "section": "Influences and inspirations",
+   "text": "For visual references, the developers mentioned painters Rembrandt, Ilya Repin, Jenny Saville, Alex Kanevsky, and Wassily Kandinsky.",
+   "links": [
+    {
+     "text": "Rembrandt",
+     "title": "Rembrandt",
+     "qid": "Q5598",
+     "description": "Dutch painter and printmaker (1606–1669)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ilya Repin",
+     "title": "Ilya Repin",
+     "qid": "Q172911",
+     "description": "Ukrainian-born Russian painter (1844–1930)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jenny Saville",
+     "title": "Jenny Saville",
+     "qid": "Q441461",
+     "description": "British painter (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alex Kanevsky",
+     "title": "Alex Kanevsky",
+     "qid": "Q28655128",
+     "description": "American painter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wassily Kandinsky",
+     "title": "Wassily Kandinsky",
+     "qid": "Q61064",
+     "description": "Russian painter and art theorist (1866–1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#9",
+   "section": "Influences and inspirations",
+   "text": "Soviet artists Vladimir Mayakovsky and Viktor Tsoi as well as German philosophers Karl Marx and Friedrich Engels were notable political influences on the developers, with Hindpere thanking the four figures in her team's acceptance speech at The Game Awards.",
+   "links": [
+    {
+     "text": "Vladimir Mayakovsky",
+     "title": "Vladimir Mayakovsky",
+     "qid": "Q132964",
+     "description": "Russian poet (1893–1930)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Viktor Tsoi",
+     "title": "Viktor Tsoi",
+     "qid": "Q487125",
+     "description": "Soviet musician and actor (1962–1990)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Karl Marx",
+     "title": "Karl Marx",
+     "qid": "Q9061",
+     "description": "German philosopher and socialist (1818–1883)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Friedrich Engels",
+     "title": "Friedrich Engels",
+     "qid": "Q34787",
+     "description": "German philosopher and socialist (1820–1895)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Game Awards",
+     "title": "The Game Awards 2019",
+     "qid": "Q70329347",
+     "description": "American video game awards",
+     "instanceOf": [
+      "Q4504495"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#10",
+   "section": "Influences and inspirations",
+   "text": "Émile Zola is a significant literary influence on Disco Elysium.",
+   "links": [
+    {
+     "text": "Émile Zola",
+     "title": "Émile Zola",
+     "qid": "Q504",
+     "description": "French writer (1840–1902)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#11",
+   "section": "Influences and inspirations",
+   "text": "Studio founder Robert Kurvitz has similarly acknowledged Zola's impact, stating during a conference in France that he does not consider himself a writer, as he prefers not to draw comparisons with literary figures of Zola's stature: “You are not going to be a better writer than Émile Zola.”",
+   "links": [
+    {
+     "text": "Robert Kurvitz",
+     "title": "Robert Kurvitz",
+     "qid": "Q16404726",
+     "description": "Estonian novelist, musician, and game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#12",
+   "section": "Influences and inspirations",
+   "text": "The main protagonist of Disco Elysium was directly inspired by producer Kaur Kender's father, who served as a detective in the Soviet police.",
+   "links": [
+    {
+     "text": "Kaur Kender",
+     "title": "Kaur Kender",
+     "qid": "Q384298",
+     "description": "Estonian author and entrepreneur (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#13",
+   "section": "Influences and inspirations",
+   "text": "During a livestream, Robert Kurvitz cited Fallout as an influence, describing Disco Elysium as being “from the Fallout school of RPG.”",
+   "links": [
+    {
+     "text": "Fallout",
+     "title": "Fallout (franchise)",
+     "qid": "Q125507102",
+     "description": "Video game seriеs",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#14",
+   "section": "Reception",
+   "text": "In June 2020, ZA/UM and dj2 Entertainment announced that a television series based on the game was under development.",
+   "links": [
+    {
+     "text": "dj2 Entertainment",
+     "title": "Dmitri M. Johnson",
+     "qid": "Q136036743",
+     "description": "American film producer (born 1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#15",
+   "section": "Legacy",
+   "text": "After leaving ZA/UM, Kurvitz and Rostov launched Red Info in June 2022, a development studio to work on a spiritual successor to Disco Elysium.",
+   "links": [
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#16",
+   "section": "Legacy",
+   "text": "Disco Elysium's non-traditional approach to a role-playing game has inspired at least one developer to follow a similar path for Esoteric Ebb.",
+   "links": [
+    {
+     "text": "Esoteric Ebb",
+     "title": "Esoteric Ebb",
+     "qid": "Q131438861",
+     "description": "2026 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2026
+    }
+   ]
+  },
+  {
+   "id": "disco-elysium#17",
+   "section": "Legacy",
+   "text": "The game was inspired by both Disco Elysium and Planescape: Torment, taking place in a more traditional fantasy setting, and like Disco Elysium does not have direct combat but instead skill checks made against the player-character's various internal voices representing different character attributes.",
+   "links": [
+    {
+     "text": "Planescape: Torment",
+     "title": "Planescape: Torment",
+     "qid": "Q847638",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "work": {
+  "title": "Abbey Road",
+  "qid": "Q173643",
+  "description": "1969 studio album by the Beatles",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1969,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q1299"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "abbey-road#0",
+   "section": "Lead",
+   "text": "The album's cover, featuring the Beatles walking across the zebra crossing outside Abbey Road Studios (then officially named EMI Studios), is one of the most famous and imitated in music history.",
+   "links": [
+    {
+     "text": "zebra crossing",
+     "title": "Zebra crossing",
+     "qid": "Q7328304",
+     "description": "Type of pedestrian crossing",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Abbey Road Studios",
+     "title": "Abbey Road Studios",
+     "qid": "Q209651",
+     "description": "Recording studio in London, England",
+     "instanceOf": [
+      "Q746369",
+      "Q67605749",
+      "Q67604973"
+     ],
+     "year": 1931
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#1",
+   "section": "\"Come Together\"",
+   "text": "The song was later the subject of a lawsuit brought against Lennon by Morris Levy because the opening line in \"Come Together\" – \"Here come old flat-top\" – was admittedly lifted from a line in Chuck Berry's \"You Can't Catch Me\".",
+   "links": [
+    {
+     "text": "lawsuit",
+     "title": "Come Together",
+     "qid": "Q210482",
+     "description": "1969 single by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Morris Levy",
+     "title": "Morris Levy",
+     "qid": "Q1948511",
+     "description": "American music executive (1927–1990)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chuck Berry",
+     "title": "Chuck Berry",
+     "qid": "Q5921",
+     "description": "American musician (1926–2017)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "You Can't Catch Me",
+     "title": "You Can't Catch Me",
+     "qid": "Q4022964",
+     "description": "1956 single by Chuck Berry",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#2",
+   "section": "\"Something\"",
+   "text": "Harrison was inspired to write \"Something\" during sessions for the White Album by listening to his label-mate James Taylor's \"Something in the Way She Moves\" from his album James Taylor.",
+   "links": [
+    {
+     "text": "Something",
+     "title": "Something (Beatles song)",
+     "qid": "Q210485",
+     "description": "1969 single by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "James Taylor",
+     "title": "James Taylor",
+     "qid": "Q310300",
+     "description": "American musician (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Something in the Way She Moves",
+     "title": "Something in the Way She Moves",
+     "qid": "Q17036486",
+     "description": "1968 song by American singer-songwriter James Taylor",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "James Taylor",
+     "title": "James Taylor (album)",
+     "qid": "Q1131411",
+     "description": "1968 studio album by James Taylor",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#3",
+   "section": "\"Octopus's Garden\"",
+   "text": "It was inspired by a trip with his family to Sardinia aboard Peter Sellers's yacht after Starr left the band for two weeks during the sessions for the White Album.",
+   "links": [
+    {
+     "text": "Sardinia",
+     "title": "Sardinia",
+     "qid": "Q1462",
+     "description": "Island in the Mediterranean and region of Italy",
+     "instanceOf": [
+      "Q1710033"
+     ],
+     "year": null
+    },
+    {
+     "text": "Peter Sellers",
+     "title": "Peter Sellers",
+     "qid": "Q177984",
+     "description": "English actor and comedian (1925–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#4",
+   "section": "\"I Want You (She's So Heavy)\"",
+   "text": "Author Tom Maginnis writes that the song had a progressive rock influence, with its unusual length and structure, repeating guitar riff, and white noise effects, though he noted the \"I Want You\" section has a straightforward blues structure.",
+   "links": [
+    {
+     "text": "progressive rock",
+     "title": "Progressive rock",
+     "qid": "Q49451",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "white noise",
+     "title": "White noise",
+     "qid": "Q381287",
+     "description": "Type of signal in signal processing",
+     "instanceOf": [
+      "Q4854529"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#5",
+   "section": "\"Because\"",
+   "text": "\"Because\" was inspired by Lennon listening to Ono playing Ludwig van Beethoven's \"Moonlight Sonata\" on the piano.",
+   "links": [
+    {
+     "text": "Because",
+     "title": "Because (Beatles song)",
+     "qid": "Q210395",
+     "description": "1969 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Ludwig van Beethoven",
+     "title": "Ludwig van Beethoven",
+     "qid": "Q255",
+     "description": "German composer (1770–1827)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Moonlight Sonata",
+     "title": "Piano Sonata No. 14 (Beethoven)",
+     "qid": "Q12008",
+     "description": "1801 piano sonata by Ludwig van Beethoven",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1802
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#6",
+   "section": "Medley",
+   "text": "McCartney has said the band's dispute over Allen Klein and what McCartney viewed as Klein's empty promises were the inspiration for the song's lyrics.",
+   "links": [
+    {
+     "text": "Allen Klein",
+     "title": "Allen Klein",
+     "qid": "Q324737",
+     "description": "American businessman and talent manager (1931–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#7",
+   "section": "Medley",
+   "text": "These in turn are followed by four McCartney songs, \"She Came In Through the Bathroom Window\" (written after a fan entered McCartney's residence via his bathroom window), \"Golden Slumbers\" (based on Thomas Dekker's 17th-century poem set to new music), \"Carry That Weight\" (reprising elements from \"You Never Give Me Your Money\", and featuring chorus vocals from all four Beatles), and closing with \"The End\".",
+   "links": [
+    {
+     "text": "She Came In Through the Bathroom Window",
+     "title": "She Came In Through the Bathroom Window",
+     "qid": "Q210306",
+     "description": "1969 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Golden Slumbers",
+     "title": "Golden Slumbers",
+     "qid": "Q210406",
+     "description": "1969 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Thomas Dekker",
+     "title": "Thomas Dekker (writer)",
+     "qid": "Q336189",
+     "description": "English dramatist and pamphleteer (c. 1572–1632)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Carry That Weight",
+     "title": "Carry That Weight",
+     "qid": "Q1045409",
+     "description": "1969 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "The End",
+     "title": "The End (Beatles song)",
+     "qid": "Q210301",
+     "description": "1969 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#8",
+   "section": "Cover photo",
+   "text": "The front cover was a photograph of the group walking on a zebra crossing, based on ideas that McCartney sketched, and taken on 8 August 1969 outside EMI Studios on Abbey Road.",
+   "links": [
+    {
+     "text": "EMI Studios",
+     "title": "Abbey Road Studios",
+     "qid": "Q209651",
+     "description": "Recording studio in London, England",
+     "instanceOf": [
+      "Q746369",
+      "Q67605749",
+      "Q67604973"
+     ],
+     "year": 1931
+    },
+    {
+     "text": "Abbey Road",
+     "title": "Abbey Road, London",
+     "qid": "Q479469",
+     "description": "Road in London",
+     "instanceOf": [
+      "Q34442",
+      "Q79007"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#9",
+   "section": "Retrospective",
+   "text": "Neil McCormick of The Daily Telegraph dubbed it the Beatles' \"last love letter to the world\" and praised its \"big, modern sound\", calling it \"lush, rich, smooth, epic, emotional and utterly gorgeous\".",
+   "links": [
+    {
+     "text": "The Daily Telegraph",
+     "title": "The Daily Telegraph",
+     "qid": "Q192621",
+     "description": "British daily broadsheet newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q1002697"
+     ],
+     "year": 1855
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#10",
+   "section": "Cover versions and influence",
+   "text": "In author Peter Doggett's description, \"Too contrived for the rock underground to copy, too complex for the bubblegum pop brigade to copy, the album influenced no one – except [Paul McCartney]\", who spent years trying to emulate its scope in his solo career.",
+   "links": [
+    {
+     "text": "Peter Doggett",
+     "title": "Peter Doggett",
+     "qid": "Q22007392",
+     "description": "English music journalist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "rock underground",
+     "title": "Underground music",
+     "qid": "Q1373485",
+     "description": "Music perceived as outside or opposed to mainstream popular music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "bubblegum pop",
+     "title": "Bubblegum music",
+     "qid": "Q997481",
+     "description": "Genre of pop music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#11",
+   "section": "Cover versions and influence",
+   "text": "Writing for Classic Rock in 2014, Jon Anderson of the progressive rock band Yes said his group were constantly influenced by the Beatles from Revolver onwards, but it was the feeling that side two was \"one complete idea\" that inspired him to create long-form pieces of music.",
+   "links": [
+    {
+     "text": "Classic Rock",
+     "title": "Classic Rock (magazine)",
+     "qid": "Q509854",
+     "description": "British rock music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Jon Anderson",
+     "title": "Jon Anderson",
+     "qid": "Q313749",
+     "description": "English musician and singer (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yes",
+     "title": "Yes (band)",
+     "qid": "Q184386",
+     "description": "English progressive rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Revolver",
+     "title": "Revolver (Beatles album)",
+     "qid": "Q185121",
+     "description": "1966 studio album by the Beatles",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "abbey-road#12",
+   "section": "Cover versions and influence",
+   "text": "Several artists have covered some or all of the side-two medley, including Phil Collins (for the Martin/Beatles tribute album In My Life), The String Cheese Incident, Transatlantic and Tenacious D (who performed the medley with Phish keyboardist Page McConnell).",
+   "links": [
+    {
+     "text": "Phil Collins",
+     "title": "Phil Collins",
+     "qid": "Q144622",
+     "description": "English musician (born 1951)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "tribute album",
+     "title": "Album",
+     "qid": "Q482994",
+     "description": "Collection of audio recordings",
+     "instanceOf": [
+      "Q106043376"
+     ],
+     "year": null
+    },
+    {
+     "text": "In My Life",
+     "title": "In My Life (George Martin album)",
+     "qid": "Q2556792",
+     "description": "1998 studio album by George Martin",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "The String Cheese Incident",
+     "title": "The String Cheese Incident",
+     "qid": "Q493697",
+     "description": "American jam band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Transatlantic",
+     "title": "Transatlantic (band)",
+     "qid": "Q845515",
+     "description": "Multinational progressive rock supergroup",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Tenacious D",
+     "title": "Tenacious D",
+     "qid": "Q205780",
+     "description": "American comedy rock duo",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Phish",
+     "title": "Phish",
+     "qid": "Q921267",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Page McConnell",
+     "title": "Page McConnell",
+     "qid": "Q2344087",
+     "description": "American music artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,385 @@
+{
+ "work": {
+  "title": "Kind of Blue",
+  "qid": "Q283221",
+  "description": "1959 studio album by Miles Davis",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1959,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q93341"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "kind-of-blue#0",
+   "section": "Lead",
+   "text": "Influenced in part by Evans, who had been a member of the ensemble in 1958 and was called back for this album, Davis departed further from his early hard bop style in favor of greater experimentation with musical modes, as on the title track of his previous album, Milestones (1958).",
+   "links": [
+    {
+     "text": "hard bop",
+     "title": "Hard bop",
+     "qid": "Q181010",
+     "description": "Subgenre of jazz music",
+     "instanceOf": [
+      "Q188451",
+      "Q28820001"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "musical modes",
+     "title": "Mode (music)",
+     "qid": "Q731978",
+     "description": "Type of musical scale and characteristic behaviors",
+     "instanceOf": [
+      "Q115211517",
+      "Q12812139"
+     ],
+     "year": null
+    },
+    {
+     "text": "Milestones",
+     "title": "Milestones (Miles Davis album)",
+     "qid": "Q1754368",
+     "description": "1958 studio album by Miles Davis",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#1",
+   "section": "Lead",
+   "text": "It remained the highest-certified jazz album until August 2026, when Vince Guaraldi's A Charlie Brown Christmas was certified 6x platinum, making Kind of Blue the second-best-selling jazz album in the United States based on RIAA certification.",
+   "links": [
+    {
+     "text": "Vince Guaraldi",
+     "title": "Vince Guaraldi",
+     "qid": "Q706953",
+     "description": "American jazz pianist and composer (1928–1976)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "A Charlie Brown Christmas",
+     "title": "A Charlie Brown Christmas (soundtrack)",
+     "qid": "Q2304393",
+     "description": "1965 soundtrack album by Vince Guaraldi",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#2",
+   "section": "Background",
+   "text": "In 1953, the composer and theorist George Russell published his Lydian Chromatic Concept of Tonal Organization, which offered an alternative to improvisation based on chords.",
+   "links": [
+    {
+     "text": "George Russell",
+     "title": "George Russell (composer)",
+     "qid": "Q535308",
+     "description": "American jazz pianist, composer, and theorist (1923–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lydian Chromatic Concept of Tonal Organization",
+     "title": "Lydian Chromatic Concept of Tonal Organization",
+     "qid": "Q6707707",
+     "description": "1953 jazz music theory book by George Russell",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#3",
+   "section": "Background",
+   "text": "Influenced by Russell's ideas, Davis implemented his first modal composition with the title track of his studio album Milestones (1958).",
+   "links": [
+    {
+     "text": "Milestones",
+     "title": "Milestones (Miles Davis album)",
+     "qid": "Q1754368",
+     "description": "1958 studio album by Miles Davis",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#4",
+   "section": "Composition",
+   "text": "Davis himself had previously used the same method on his 1958 Milestones album, the '58 Sessions, and Porgy and Bess (1958), on which he used modal influences for collaborator Gil Evans's third stream compositions.",
+   "links": [
+    {
+     "text": "Milestones",
+     "title": "Milestones (Miles Davis album)",
+     "qid": "Q1754368",
+     "description": "1958 studio album by Miles Davis",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Porgy and Bess",
+     "title": "Porgy and Bess (Miles Davis album)",
+     "qid": "Q1654786",
+     "description": "1959 studio album by Miles Davis",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Gil Evans",
+     "title": "Gil Evans",
+     "qid": "Q348477",
+     "description": "Canadian-American jazz pianist (1912–1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "third stream",
+     "title": "Third stream",
+     "qid": "Q539089",
+     "description": "Musical genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#5",
+   "section": "Reception and legacy",
+   "text": "Evans formed his influential jazz trio with bassist Scott LaFaro and drummer Paul Motian; \"Cannonball\" Adderley fronted popular bands with his brother Nat; Kelly, Chambers and Cobb continued as a touring unit, recording under Kelly's name as well as in support of Coltrane and Wes Montgomery, among others; and Coltrane went on to become one of the most revered and innovative of all jazz musicians.",
+   "links": [
+    {
+     "text": "Scott LaFaro",
+     "title": "Scott LaFaro",
+     "qid": "Q707857",
+     "description": "American bassist (1936–1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Paul Motian",
+     "title": "Paul Motian",
+     "qid": "Q740581",
+     "description": "American jazz drummer, percussionist, and composer (1931–2011)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nat",
+     "title": "Nat Adderley",
+     "qid": "Q499649",
+     "description": "American jazz trumpeter and composer (1931–2000)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wes Montgomery",
+     "title": "Wes Montgomery",
+     "qid": "Q298601",
+     "description": "American jazz guitarist (1923–1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#6",
+   "section": "Reception and legacy",
+   "text": "In selecting the album as number 12 on its 2003 list of the 500 greatest albums of all time, maintaining the rating in a 2012 revised list, Rolling Stone magazine stated: \"This painterly masterpiece is one of the most important, influential and popular albums in jazz\".",
+   "links": [
+    {
+     "text": "the 500 greatest albums of all time",
+     "title": "Rolling Stone's 500 Greatest Albums of All Time",
+     "qid": "Q240550",
+     "description": "Recurring music ranking",
+     "instanceOf": [
+      "Q98645843"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#7",
+   "section": "Influence",
+   "text": "Many improvisatory rock musicians of the 1960s referred to Kind of Blue for inspiration, along with other Davis albums, as well as Coltrane's modal records My Favorite Things (1961) and A Love Supreme (1965).",
+   "links": [
+    {
+     "text": "My Favorite Things",
+     "title": "My Favorite Things (John Coltrane album)",
+     "qid": "Q1956380",
+     "description": "1961 studio album by John Coltrane",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "A Love Supreme",
+     "title": "A Love Supreme",
+     "qid": "Q5106",
+     "description": "1965 studio album by John Coltrane",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#8",
+   "section": "Influence",
+   "text": "Pink Floyd keyboardist Richard Wright said that the chord progressions on the album influenced the structure of the introductory chords to the song \"Breathe\" on the album The Dark Side of the Moon (1973).",
+   "links": [
+    {
+     "text": "Pink Floyd",
+     "title": "Pink Floyd",
+     "qid": "Q2306",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "Richard Wright",
+     "title": "Richard Wright (musician)",
+     "qid": "Q190251",
+     "description": "English keyboardist and musician (1943–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Breathe",
+     "title": "Breathe (Pink Floyd song)",
+     "qid": "Q526812",
+     "description": "1973 song by Pink Floyd",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "The Dark Side of the Moon",
+     "title": "The Dark Side of the Moon",
+     "qid": "Q150901",
+     "description": "1973 studio album by Pink Floyd",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#9",
+   "section": "Influence",
+   "text": "Renowned hip-hop artist and rapper Q-Tip reaffirmed the album's reputation and influence when discussing the significance of Kind of Blue, stating \"It's like the Bible—you just have one in your house.\"",
+   "links": [
+    {
+     "text": "Q-Tip",
+     "title": "Q-Tip (musician)",
+     "qid": "Q42025",
+     "description": "American rapper (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kind-of-blue#10",
+   "section": "Release history",
+   "text": "In 2005, a DualDisc release included the original album, a digital remastering in 5.1 Surround Sound and LPCM Stereo, and a 25-minute documentary Made in Heaven about the making and influence of Kind of Blue.",
+   "links": [
+    {
+     "text": "DualDisc",
+     "title": "DualDisc",
+     "qid": "Q596905",
+     "description": "Double-sided optical disc",
+     "instanceOf": [
+      "Q193395"
+     ],
+     "year": null
+    },
+    {
+     "text": "digital remastering",
+     "title": "Remaster",
+     "qid": "Q1971087",
+     "description": "Process of changing the quality of previously created media",
+     "instanceOf": [
+      "Q59913930"
+     ],
+     "year": null
+    },
+    {
+     "text": "5.1 Surround Sound",
+     "title": "Surround sound",
+     "qid": "Q569874",
+     "description": "System with loudspeakers that surround the listener",
+     "instanceOf": [
+      "Q2441645"
+     ],
+     "year": null
+    },
+    {
+     "text": "LPCM Stereo",
+     "title": "Pulse-code modulation",
+     "qid": "Q13043846",
+     "description": "Digital representation of sampled analog signals",
+     "instanceOf": [
+      "Q758871"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

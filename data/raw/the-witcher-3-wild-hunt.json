@@ -1,0 +1,258 @@
+{
+ "work": {
+  "title": "The Witcher 3: Wild Hunt",
+  "qid": "Q4267401",
+  "description": "2015 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2015,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q109991844"
+   ],
+   "composer": [
+    "Q19005369",
+    "Q19005837"
+   ],
+   "developer": [
+    "Q1172164"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-witcher-3-wild-hunt#0",
+   "section": "Lead",
+   "text": "The game takes place in a fictional fantasy world based on Slavic folklore.",
+   "links": [
+    {
+     "text": "fantasy world",
+     "title": "Fantasy world",
+     "qid": "Q16798524",
+     "description": "Imaginary world created for fictional media",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Slavic folklore",
+     "title": "Slavic folklore",
+     "qid": "Q55858818",
+     "description": "Folklore of the Slavic peoples",
+     "instanceOf": [
+      "Q7216460"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#1",
+   "section": "Lead",
+   "text": "It holds more than 200 game of the year awards and has been cited as one of the greatest video games ever made.",
+   "links": [
+    {
+     "text": "game of the year",
+     "title": "List of Game of the Year awards",
+     "qid": "Q541142",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "greatest video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#2",
+   "section": "Gameplay",
+   "text": "The game uses dynamic environments, for instance, the day-night cycle influences some monsters; a werewolf becomes powerful during the night of a full moon.",
+   "links": [
+    {
+     "text": "werewolf",
+     "title": "Werewolf",
+     "qid": "Q9410",
+     "description": "Mythological human able to transform into a wolf",
+     "instanceOf": [
+      "Q15831596"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#3",
+   "section": "Setting",
+   "text": "The game is set in the Continent, a fictional fantasy world based on Slavic folklore.",
+   "links": [
+    {
+     "text": "fantasy world",
+     "title": "Fantasy world",
+     "qid": "Q16798524",
+     "description": "Imaginary world created for fictional media",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Slavic folklore",
+     "title": "Slavic folklore",
+     "qid": "Q55858818",
+     "description": "Folklore of the Slavic peoples",
+     "instanceOf": [
+      "Q7216460"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#4",
+   "section": "Development",
+   "text": "While the game is based on Andrzej Sapkowski's novels, it is not an official continuation of them, and Sapkowski's involvement with the game was limited to the creation of its in-game map.",
+   "links": [
+    {
+     "text": "Andrzej Sapkowski",
+     "title": "Andrzej Sapkowski",
+     "qid": "Q312101",
+     "description": "Polish fantasy writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#5",
+   "section": "Development",
+   "text": "Game director Konrad Tomaszkiewicz and senior game designer Damien Monnier cited Dark Souls and Demon's Souls as influences on Wild Hunt's combat system, and level designer Miles Tost and senior environment artist Jonas Mattsson cited The Legend of Zelda series and Red Dead Redemption as influencing the game's level designs and environments.",
+   "links": [
+    {
+     "text": "Dark Souls",
+     "title": "Dark Souls",
+     "qid": "Q99431276",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673",
+      "Q559618"
+     ],
+     "year": null
+    },
+    {
+     "text": "Demon's Souls",
+     "title": "Demon's Souls",
+     "qid": "Q1153708",
+     "description": "2009 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "The Legend of Zelda",
+     "title": "The Legend of Zelda",
+     "qid": "Q12393",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Red Dead Redemption",
+     "title": "Red Dead Redemption",
+     "qid": "Q548203",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#6",
+   "section": "Development",
+   "text": "The developers also cited the Gothic series as a big influence.",
+   "links": [
+    {
+     "text": "Gothic series",
+     "title": "Gothic (series)",
+     "qid": "Q1088631",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#7",
+   "section": "Development",
+   "text": "Areas of the open world were based on Poland, Amsterdam, and Scandinavia.",
+   "links": [
+    {
+     "text": "Amsterdam",
+     "title": "Amsterdam",
+     "qid": "Q727",
+     "description": "Capital and largest city of the Netherlands",
+     "instanceOf": [
+      "Q515",
+      "Q13539802",
+      "Q1549591",
+      "Q2264924",
+      "Q1852859",
+      "Q1392581",
+      "Q51929311",
+      "Q108178728"
+     ],
+     "year": 1300
+    },
+    {
+     "text": "Scandinavia",
+     "title": "Scandinavia",
+     "qid": "Q21195",
+     "description": "Subregion of northern Europe",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-witcher-3-wild-hunt#8",
+   "section": "\"Next-Gen\" update",
+   "text": "The \"Next-Gen\" update included new outfits and a quest inspired by the Netflix series, improved visuals, performance, and bug fixes as well as all previously released downloadable content.",
+   "links": [
+    {
+     "text": "the Netflix series",
+     "title": "The Witcher (TV series)",
+     "qid": "Q47500433",
+     "description": "Fantasy drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2019
+    }
+   ]
+  }
+ ]
+}

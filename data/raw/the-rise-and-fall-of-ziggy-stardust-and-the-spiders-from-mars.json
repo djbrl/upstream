@@ -1,0 +1,510 @@
+{
+ "work": {
+  "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+  "qid": "Q682846",
+  "description": "1972 studio album by David Bowie",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1972,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q5383",
+    "Q2399204"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#0",
+   "section": "Lead",
+   "text": "The character was inspired by numerous musicians, including Vince Taylor.",
+   "links": [
+    {
+     "text": "Vince Taylor",
+     "title": "Vince Taylor",
+     "qid": "Q1417221",
+     "description": "English rock and roll singer (1939–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#1",
+   "section": "Lead",
+   "text": "The glam rock and proto-punk musical styles were influenced by Marc Bolan, Iggy Pop and the Velvet Underground.",
+   "links": [
+    {
+     "text": "glam rock",
+     "title": "Glam rock",
+     "qid": "Q76092",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "proto-punk",
+     "title": "Proto-punk",
+     "qid": "Q27190",
+     "description": "Music that foreshadowed the punk rock genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "Marc Bolan",
+     "title": "Marc Bolan",
+     "qid": "Q287514",
+     "description": "English guitarist and singer (1947–1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Iggy Pop",
+     "title": "Iggy Pop",
+     "qid": "Q182665",
+     "description": "American rock musician (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Velvet Underground",
+     "title": "The Velvet Underground",
+     "qid": "Q103550",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#2",
+   "section": "Lead",
+   "text": "Bowie had ideas for a musical based on the album, although this project never came to fruition; ideas were later used for Diamond Dogs (1974).",
+   "links": [
+    {
+     "text": "Diamond Dogs",
+     "title": "Diamond Dogs",
+     "qid": "Q1629619",
+     "description": "1974 studio album by David Bowie",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#3",
+   "section": "Background",
+   "text": "After his promotional tour of the United States in February 1971, David Bowie returned to Haddon Hall in England and began writing songs, many of which were inspired by the diverse musical genres that were present in America.",
+   "links": [
+    {
+     "text": "David Bowie",
+     "title": "David Bowie",
+     "qid": "Q5383",
+     "description": "English musician and actor (1947–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#4",
+   "section": "Inspirations",
+   "text": "One of the main inspirations for Ziggy Stardust was the English singer Vince Taylor, whom Bowie met after Taylor had a mental breakdown and believed himself to be a cross between a god and an alien.",
+   "links": [
+    {
+     "text": "Vince Taylor",
+     "title": "Vince Taylor",
+     "qid": "Q1417221",
+     "description": "English rock and roll singer (1939–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#5",
+   "section": "Inspirations",
+   "text": "Iggy Pop, the singer of the proto-punk band the Stooges, provided another main inspiration.",
+   "links": [
+    {
+     "text": "Iggy Pop",
+     "title": "Iggy Pop",
+     "qid": "Q182665",
+     "description": "American rock musician (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Stooges",
+     "title": "The Stooges",
+     "qid": "Q208767",
+     "description": "American punk rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#6",
+   "section": "Inspirations",
+   "text": "Other influences for the character included Bowie's earlier album The Man Who Sold the World, Lou Reed, the singer and guitarist of the Velvet Underground; Marc Bolan, the singer and guitarist of the glam rock band T.",
+   "links": [
+    {
+     "text": "Lou Reed",
+     "title": "Lou Reed",
+     "qid": "Q189080",
+     "description": "American rock musician (1942–2013)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Velvet Underground",
+     "title": "The Velvet Underground",
+     "qid": "Q103550",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "Marc Bolan",
+     "title": "Marc Bolan",
+     "qid": "Q287514",
+     "description": "English guitarist and singer (1947–1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "T. Rex",
+     "title": "T. Rex (band)",
+     "qid": "Q211770",
+     "description": "English rock band (1967–1977)",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#7",
+   "section": "Inspirations",
+   "text": "Woodmansey also cited the guitarist and singer Jimi Hendrix and the progressive rock band King Crimson as being influences.",
+   "links": [
+    {
+     "text": "Jimi Hendrix",
+     "title": "Jimi Hendrix",
+     "qid": "Q5928",
+     "description": "American guitarist (1942–1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "King Crimson",
+     "title": "King Crimson",
+     "qid": "Q189382",
+     "description": "English progressive rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#8",
+   "section": "Inspirations",
+   "text": "In 2015, Tanja Stark proposed that due to Bowie's well-known fascination with esoterica and his self-identification as 'Jungian', the Ziggy character may be a neologism influenced by Carl Jung, Greek and Gnostic concepts of Syzygy with their connotations of androgyny, the conjunction of male and female, and union of celestial bodies \"hinting perhaps, at 'Syzygy' Stardust as futuristic alchemical theatre ... foreshadow[ing] the double-headed mannequin of 'Where Are We Now?' (2013)\".",
+   "links": [
+    {
+     "text": "Jungian",
+     "title": "Carl Jung",
+     "qid": "Q41532",
+     "description": "Swiss psychiatrist and psychotherapist (1875–1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "neologism",
+     "title": "Neologism",
+     "qid": "Q130989",
+     "description": "Recent term gaining acceptance",
+     "instanceOf": [
+      "Q1047050",
+      "Q135929641"
+     ],
+     "year": null
+    },
+    {
+     "text": "Carl Jung",
+     "title": "Carl Jung",
+     "qid": "Q41532",
+     "description": "Swiss psychiatrist and psychotherapist (1875–1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Syzygy",
+     "title": "Syzygy (astronomy)",
+     "qid": "Q13567909",
+     "description": "Alignment of celestial bodies",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Where Are We Now?",
+     "title": "Where Are We Now?",
+     "qid": "Q2855714",
+     "description": "2013 song by David Bowie",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#9",
+   "section": "Musical styles",
+   "text": "Iain Ellis of PopMatters wrote that, by comparison with Bowie's earlier music, \"here, Mick Ronson’s crunching guitar rounded into faster, catchier riffs, while the song structures tightened into three-minute pop-rock anthems",
+   "links": [
+    {
+     "text": "PopMatters",
+     "title": "PopMatters",
+     "qid": "Q1322364",
+     "description": "International online pop culture magazine",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "pop-rock",
+     "title": "Pop rock",
+     "qid": "Q484641",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#10",
+   "section": "Musical styles",
+   "text": "The songwriting includes a wide variety of influences, from singer Elton John and poet Lord Alfred Douglas (\"Lady Stardust\"), Little Richard (\"Suffragette City\"), \"Over the Rainbow\" from the 1939 film The Wizard of Oz (\"Starman\"), and the Velvet Underground (\"Suffragette City\" and \"Velvet Goldmine\").",
+   "links": [
+    {
+     "text": "Elton John",
+     "title": "Elton John",
+     "qid": "Q2808",
+     "description": "British musician and songwriter (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lord Alfred Douglas",
+     "title": "Lord Alfred Douglas",
+     "qid": "Q460660",
+     "description": "English poet and journalist (1870–1945)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Little Richard",
+     "title": "Little Richard",
+     "qid": "Q82222",
+     "description": "American musician (1932–2020)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Over the Rainbow",
+     "title": "Over the Rainbow",
+     "qid": "Q161402",
+     "description": "1939 song by Harold Arlen and Yip Harburg",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "The Wizard of Oz",
+     "title": "The Wizard of Oz",
+     "qid": "Q193695",
+     "description": "1939 film based on L. Frank Baum's book",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1939
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#11",
+   "section": "Musical styles",
+   "text": "As well as covering Chuck Berry's \"Around and Around\" during the sessions, Berry and Eddie Cochran influence the straightforward rock songs \"Hang On to Yourself\" and \"Suffragette City\".",
+   "links": [
+    {
+     "text": "Chuck Berry",
+     "title": "Chuck Berry",
+     "qid": "Q5921",
+     "description": "American musician (1926–2017)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eddie Cochran",
+     "title": "Eddie Cochran",
+     "qid": "Q5969",
+     "description": "American rock and roll pioneer (1938–1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#12",
+   "section": "Release and promotion",
+   "text": "The album returned to the UK chart on 31 January 1981, peaking at No. 73, amid the New Romantic era that Bowie had helped inspire.",
+   "links": [
+    {
+     "text": "New Romantic",
+     "title": "New Romantic",
+     "qid": "Q597240",
+     "description": "1970s popular culture movement originating in the UK",
+     "instanceOf": [
+      "Q968159",
+      "Q188451"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#13",
+   "section": "Influence and legacy",
+   "text": "In retrospectives for The Independent and Record Collector, Barney Hoskyns and Mark Paytress respectively, contrasted Bowie against Marc Bolan, who became a star a year before Bowie and influenced his glam persona of Ziggy Stardust, but who was unable to stay in a position of stardom in the long run due to a lack of adaptability.",
+   "links": [
+    {
+     "text": "The Independent",
+     "title": "The Independent",
+     "qid": "Q11149",
+     "description": "British online daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1153191"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Record Collector",
+     "title": "Record Collector",
+     "qid": "Q1246561",
+     "description": "British music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#14",
+   "section": "Influence and legacy",
+   "text": "The American singer Chappell Roan's stage name and persona has been compared to the Ziggy Stardust character and the title of her album The Rise and Fall of a Midwest Princess (2023) was inspired by The Rise and Fall of Ziggy Stardust and the Spiders from Mars.",
+   "links": [
+    {
+     "text": "Chappell Roan",
+     "title": "Chappell Roan",
+     "qid": "Q110281146",
+     "description": "American singer and songwriter (born 1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Rise and Fall of a Midwest Princess",
+     "title": "The Rise and Fall of a Midwest Princess",
+     "qid": "Q122955702",
+     "description": "2023 studio album by Chappell Roan",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#15",
+   "section": "Reissues",
+   "text": "Two years later, the label announced the release of Waiting in the Sky, an alternate version of the album based on a tracklist made before the recording of \"Starman\", for Record Store Day 2024.",
+   "links": [
+    {
+     "text": "Record Store Day",
+     "title": "Record Store Day",
+     "qid": "Q2222130",
+     "description": "Annual event to celebrate independent record stores",
+     "instanceOf": [
+      "Q15275719"
+     ],
+     "year": 2007
+    }
+   ]
+  }
+ ]
+}

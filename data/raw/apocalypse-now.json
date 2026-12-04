@@ -1,0 +1,612 @@
+{
+ "work": {
+  "title": "Apocalypse Now",
+  "qid": "Q182692",
+  "description": "1979 film by Francis Ford Coppola",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1979,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q56094"
+   ],
+   "screenwriter": [
+    "Q56094",
+    "Q937835",
+    "Q83859"
+   ],
+   "composer": [
+    "Q658614",
+    "Q56094"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "apocalypse-now#0",
+   "section": "Lead",
+   "text": "The screenplay, written by Coppola and John Milius, with narration written by Michael Herr, is inspired by Joseph Conrad's 1899 novella Heart of Darkness, with the setting changed from the late 19th-century Congo to the Vietnam War.",
+   "links": [
+    {
+     "text": "John Milius",
+     "title": "John Milius",
+     "qid": "Q83859",
+     "description": "American screenwriter and director (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Michael Herr",
+     "title": "Michael Herr",
+     "qid": "Q937835",
+     "description": "American journalist (1940–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Joseph Conrad",
+     "title": "Joseph Conrad",
+     "qid": "Q82925",
+     "description": "Polish-British writer (1857–1924)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Heart of Darkness",
+     "title": "Heart of Darkness",
+     "qid": "Q129778",
+     "description": "1899 novella by Joseph Conrad",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1899
+    },
+    {
+     "text": "late 19th-century Congo",
+     "title": "Congo Free State",
+     "qid": "Q76048",
+     "description": "Territory in Central Africa (1885–1908)",
+     "instanceOf": [
+      "Q3024240"
+     ],
+     "year": 1885
+    },
+    {
+     "text": "Vietnam War",
+     "title": "Vietnam War",
+     "qid": "Q8740",
+     "description": "1955–1975 war in Southeast Asia",
+     "instanceOf": [
+      "Q864113",
+      "Q8465"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#1",
+   "section": "Lead",
+   "text": "After Lucas became unavailable, Coppola took over directorial control, and was influenced by Werner Herzog's Aguirre, the Wrath of God (1972) in his approach to the material.",
+   "links": [
+    {
+     "text": "Werner Herzog",
+     "title": "Werner Herzog",
+     "qid": "Q44131",
+     "description": "German director, producer, screenwriter (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Aguirre, the Wrath of God",
+     "title": "Aguirre, the Wrath of God",
+     "qid": "Q325662",
+     "description": "1972 film by Werner Herzog",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#2",
+   "section": "Plot",
+   "text": "Lance activates a smoke grenade while under the influence of LSD, attracting enemy fire and Mr.",
+   "links": [
+    {
+     "text": "LSD",
+     "title": "LSD",
+     "qid": "Q23118",
+     "description": "Psychedelic drug",
+     "instanceOf": [
+      "Q113145171"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#3",
+   "section": "Adaptation",
+   "text": "Although inspired by Joseph Conrad's Heart of Darkness, it is not a direct adaptation.",
+   "links": [
+    {
+     "text": "Joseph Conrad",
+     "title": "Joseph Conrad",
+     "qid": "Q82925",
+     "description": "Polish-British writer (1857–1924)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Heart of Darkness",
+     "title": "Heart of Darkness",
+     "qid": "Q129778",
+     "description": "1899 novella by Joseph Conrad",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1899
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#4",
+   "section": "Adaptation",
+   "text": "The novella, based on Conrad's experience as a steamboat captain in Africa, is set in the Congo Free State during the 19th century.",
+   "links": [
+    {
+     "text": "Congo Free State",
+     "title": "Congo Free State",
+     "qid": "Q76048",
+     "description": "Territory in Central Africa (1885–1908)",
+     "instanceOf": [
+      "Q3024240"
+     ],
+     "year": 1885
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#5",
+   "section": "Adaptation",
+   "text": "It is often speculated that Coppola's interpretation of the Kurtz character was modeled on Tony Poe, a highly decorated Vietnam-era paramilitary officer from the CIA's Special Activities Division.",
+   "links": [
+    {
+     "text": "Kurtz",
+     "title": "Kurtz (Heart of Darkness)",
+     "qid": "Q6447249",
+     "description": "Fictional character",
+     "instanceOf": [
+      "Q15632617",
+      "Q3658341"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tony Poe",
+     "title": "Anthony Poshepny",
+     "qid": "Q1964376",
+     "description": "American CIA paramilitary officer (1924–2003)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Special Activities Division",
+     "title": "Special Activities Center",
+     "qid": "Q1974176",
+     "description": "Covert and paramilitary unit of the CIA",
+     "instanceOf": [
+      "Q207320"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#6",
+   "section": "Adaptation",
+   "text": "Coppola denies that Poe was a primary influence and says the character was loosely based on Special Forces Colonel Robert Rheault, who was the actual head of 5th Special Forces Group (May to July 1969) and whose 1969 arrest over the murder of suspected double agent Thai Khac Chuyen in Nha Trang generated substantial contemporary news coverage, in the Green Beret Affair, including making public the phrase \"terminate with extreme prejudice\", which was used prominently in the movie.",
+   "links": [
+    {
+     "text": "Robert Rheault",
+     "title": "Robert Rheault",
+     "qid": "Q7341746",
+     "description": "United States Army colonel (1925–2013)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Thai Khac Chuyen",
+     "title": "Project GAMMA",
+     "qid": "Q7249100",
+     "description": "US special forces unit (1967–70) active in Cambodia during the Vietnam War",
+     "instanceOf": [
+      "Q176799"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nha Trang",
+     "title": "Nha Trang",
+     "qid": "Q138640987",
+     "description": "Ward in Khánh Hòa province, Vietnam",
+     "instanceOf": [
+      "Q56061"
+     ],
+     "year": null
+    },
+    {
+     "text": "Green Beret Affair",
+     "title": "Project GAMMA",
+     "qid": "Q7249100",
+     "description": "US special forces unit (1967–70) active in Cambodia during the Vietnam War",
+     "instanceOf": [
+      "Q176799"
+     ],
+     "year": null
+    },
+    {
+     "text": "terminate with extreme prejudice",
+     "title": "Project GAMMA",
+     "qid": "Q7249100",
+     "description": "US special forces unit (1967–70) active in Cambodia during the Vietnam War",
+     "instanceOf": [
+      "Q176799"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#7",
+   "section": "Use of T. S. Eliot's poetry",
+   "text": "Two books seen opened on Kurtz's desk in the film are From Ritual to Romance by Jessie Weston and The Golden Bough by Sir James Frazer, the two books that Eliot cited as the chief sources and inspiration for his poem \"The Waste Land\".",
+   "links": [
+    {
+     "text": "From Ritual to Romance",
+     "title": "From Ritual to Romance",
+     "qid": "Q5505497",
+     "description": "1920 book by Jessie Weston",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "Jessie Weston",
+     "title": "Jessie Weston (scholar)",
+     "qid": "Q3808161",
+     "description": "English scholar (1850–1928)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Golden Bough",
+     "title": "The Golden Bough",
+     "qid": "Q651283",
+     "description": "1890 book by James Frazer",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1890
+    },
+    {
+     "text": "Sir James Frazer",
+     "title": "James George Frazer",
+     "qid": "Q151936",
+     "description": "Scottish social anthropologist and folklorist (1854–1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Waste Land",
+     "title": "The Waste Land",
+     "qid": "Q581458",
+     "description": "1922 poem by T. S. Eliot",
+     "instanceOf": [
+      "Q47461344",
+      "Q474090"
+     ],
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#8",
+   "section": "Development",
+   "text": "The title Apocalypse Now was inspired by a button badge popular with hippies during the 1960s that said \"Nirvana Now\".",
+   "links": [
+    {
+     "text": "hippies",
+     "title": "Hippie",
+     "qid": "Q339747",
+     "description": "1960s subculture",
+     "instanceOf": [
+      "Q264965",
+      "Q4442611",
+      "Q188976"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#9",
+   "section": "Development",
+   "text": "He was influenced by an article by Michael Herr, \"The Battle for Khe Sanh\", which referred to drugs, rock 'n' roll, and people calling airstrikes down on themselves.",
+   "links": [
+    {
+     "text": "Michael Herr",
+     "title": "Michael Herr",
+     "qid": "Q937835",
+     "description": "American journalist (1940–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "airstrikes",
+     "title": "Airstrike",
+     "qid": "Q2380335",
+     "description": "Offensive military operation",
+     "instanceOf": [
+      "Q11613868",
+      "Q125092269"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#10",
+   "section": "Development",
+   "text": "He was also inspired by such films as Dr.",
+   "links": [
+    {
+     "text": "Dr. Strangelove",
+     "title": "Dr. Strangelove",
+     "qid": "Q105702",
+     "description": "1964 film directed by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#11",
+   "section": "Development",
+   "text": "Milius says the classic line \"Charlie don't surf\" was inspired by a comment Ariel Sharon made during the Six-Day War, when he went skin diving after capturing enemy territory and announced, \"We're eating their fish.\"",
+   "links": [
+    {
+     "text": "Ariel Sharon",
+     "title": "Ariel Sharon",
+     "qid": "Q60206",
+     "description": "Prime Minister of Israel from 2001 to 2006",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Six-Day War",
+     "title": "Six-Day War",
+     "qid": "Q49077",
+     "description": "1967 war between Pan-Arab states and Israel",
+     "instanceOf": [
+      "Q198"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "skin diving",
+     "title": "Freediving",
+     "qid": "Q392409",
+     "description": "Underwater diving without breathing apparatus",
+     "instanceOf": [
+      "Q349"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#12",
+   "section": "Post-production and audio",
+   "text": "In January 1978, Michael Herr received a call from Zoetrope, asking him if he could write the film's narration based on his well-received book about Vietnam, Dispatches.",
+   "links": [
+    {
+     "text": "Michael Herr",
+     "title": "Michael Herr",
+     "qid": "Q937835",
+     "description": "American journalist (1940–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dispatches",
+     "title": "Dispatches (book)",
+     "qid": "Q4801413",
+     "description": "1977 book by Michael Herr",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#13",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, Apocalypse Now holds an approval rating of 91% based on 150 reviews, with an average rating of 9.3/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#14",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 94 out of 100 based on 15 critics, indicating \"universal acclaim.\"",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#15",
+   "section": "Legacy",
+   "text": "It was also listed as the second-best war film by viewers on Channel 4's 100 Greatest War Films, and was the second-best war movie of all time based on the Movifone list (after Schindler's List) and the IMDb War movie list (after The Longest Day).",
+   "links": [
+    {
+     "text": "Channel 4",
+     "title": "Channel 4",
+     "qid": "Q501070",
+     "description": "British free-to-air television channel",
+     "instanceOf": [
+      "Q1616075",
+      "Q15265344",
+      "Q2001305"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Schindler's List",
+     "title": "Schindler's List",
+     "qid": "Q483941",
+     "description": "1993 film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "The Longest Day",
+     "title": "The Longest Day (film)",
+     "qid": "Q468484",
+     "description": "1962 war film produced by Darryl F. Zanuck",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#16",
+   "section": "Legacy",
+   "text": "On January 25, 2017, Coppola announced that he was seeking funding through Kickstarter for a horror role-playing video game based on Apocalypse Now.",
+   "links": [
+    {
+     "text": "Kickstarter",
+     "title": "Kickstarter",
+     "qid": "Q34755",
+     "description": "US-based crowdfunding platform",
+     "instanceOf": [
+      "Q78443472",
+      "Q42336871",
+      "Q6576792"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#17",
+   "section": "Legacy",
+   "text": "The Seiko 6105 and its subsequent reissues have been nicknamed the \"Captain Willard,\" in reference to its use by the eponymous character.",
+   "links": [
+    {
+     "text": "Seiko",
+     "title": "Seiko",
+     "qid": "Q322601",
+     "description": "Japanese manufacturing company",
+     "instanceOf": [
+      "Q891723",
+      "Q167270",
+      "Q4830453",
+      "Q219577"
+     ],
+     "year": 1881
+    }
+   ]
+  },
+  {
+   "id": "apocalypse-now#18",
+   "section": "Legacy",
+   "text": "In 2025, President Donald Trump made a reference to Apocalypse Now in a Truth Social post where he voiced support for a military occupation of Chicago.",
+   "links": [
+    {
+     "text": "Donald Trump",
+     "title": "Donald Trump",
+     "qid": "Q22686",
+     "description": "President of the United States (2017–2021; since 2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

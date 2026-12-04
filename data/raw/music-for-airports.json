@@ -1,0 +1,132 @@
+{
+ "work": {
+  "title": "Ambient 1: Music for Airports",
+  "qid": "Q127100",
+  "description": "1979 studio album by Brian Eno",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1979,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q569003"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "music-for-airports#0",
+   "section": "Background",
+   "text": "The experience inspired his album Discreet Music (1975).",
+   "links": [
+    {
+     "text": "Discreet Music",
+     "title": "Discreet Music",
+     "qid": "Q2058212",
+     "description": "1975 studio album by Brian Eno",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "music-for-airports#1",
+   "section": "Background",
+   "text": "Eno also named the Ray Conniff Singers and the \"Borgesian idea\" of a self-generated \"world in reverse\", centred around music, as inspirations.",
+   "links": [
+    {
+     "text": "Ray Conniff Singers",
+     "title": "Ray Conniff",
+     "qid": "Q206304",
+     "description": "American bandleader (1916–2002)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Borgesian",
+     "title": "Jorge Luis Borges",
+     "qid": "Q909",
+     "description": "Argentine writer (1899–1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "music-for-airports#2",
+   "section": "Recording and composition",
+   "text": "They are based on irregular repetition rather than a perceptible pulse.",
+   "links": [
+    {
+     "text": "pulse",
+     "title": "Pulse (music)",
+     "qid": "Q1550652",
+     "description": "Series of musical beats",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "music-for-airports#3",
+   "section": "Legacy",
+   "text": "Due in part to Music for Airports, perception of Eno's career shifted and he became aligned with influential minimalist composers including Steve Reich, Philip Glass, Terry Riley and La Monte Young.",
+   "links": [
+    {
+     "text": "Steve Reich",
+     "title": "Steve Reich",
+     "qid": "Q262791",
+     "description": "American composer (born 1936)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Philip Glass",
+     "title": "Philip Glass",
+     "qid": "Q189729",
+     "description": "American composer (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Terry Riley",
+     "title": "Terry Riley",
+     "qid": "Q365243",
+     "description": "American composer and musician (born 1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "La Monte Young",
+     "title": "La Monte Young",
+     "qid": "Q432822",
+     "description": "American avant-garde composer (born 1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "work": {
+  "title": "Mass Effect (video game)",
+  "qid": "Q275960",
+  "description": "2007 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2007,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q96263435",
+    "Q1258747"
+   ],
+   "composer": [
+    "Q3117657",
+    "Q9320102",
+    "Q2121109"
+   ],
+   "developer": [
+    "Q219758",
+    "Q2737798",
+    "Q3705312"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "mass-effect-video-game#0",
+   "section": "Development",
+   "text": "Classic space exploration games such as Starflight and Star Control were cited as a major inspiration.",
+   "links": [
+    {
+     "text": "Starflight",
+     "title": "Starflight",
+     "qid": "Q1462499",
+     "description": "1986 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Star Control",
+     "title": "Star Control",
+     "qid": "Q614831",
+     "description": "1990 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "mass-effect-video-game#1",
+   "section": "Development",
+   "text": "Star Control II would also be an inspiration for their writing and character design.",
+   "links": [
+    {
+     "text": "Star Control II",
+     "title": "Star Control II",
+     "qid": "Q3968290",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "mass-effect-video-game#2",
+   "section": "Development",
+   "text": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences on the atmosphere and artistic qualities of the game.",
+   "links": [
+    {
+     "text": "Star Wars",
+     "title": "Star Wars (film)",
+     "qid": "Q17738",
+     "description": "1977 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "Star Trek II: The Wrath of Khan",
+     "title": "Star Trek II: The Wrath of Khan",
+     "qid": "Q465478",
+     "description": "1982 US science fiction film by Nicholas Meyer",
+     "instanceOf": [
+      "Q11424",
+      "Q61283808"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Starship Troopers",
+     "title": "Starship Troopers (film)",
+     "qid": "Q478626",
+     "description": "1997 film by Paul Verhoeven",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Final Fantasy: The Spirits Within",
+     "title": "Final Fantasy: The Spirits Within",
+     "qid": "Q752541",
+     "description": "2001 American-Japanese animated science fiction film",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

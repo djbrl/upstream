@@ -1,0 +1,176 @@
+{
+ "work": {
+  "title": "Mad Max: Fury Road",
+  "qid": "Q1757288",
+  "description": "2015 film by George Miller",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2015,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q446960"
+   ],
+   "screenwriter": [
+    "Q4960985",
+    "Q446960",
+    "Q7028802"
+   ],
+   "composer": [
+    "Q266429"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "mad-max-fury-road#0",
+   "section": "Development",
+   "text": "On 5 March 2009, it was announced that an R-rated animated feature film inspired by Japanese anime, but adapted for Western audiences, was in pre-production that would be taking much of the plot from Fury Road and would not feature Gibson's voice.",
+   "links": [
+    {
+     "text": "R-rated",
+     "title": "Motion Picture Association film rating system",
+     "qid": "Q1987792",
+     "description": "American film rating system",
+     "instanceOf": [
+      "Q14775294"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-max-fury-road#1",
+   "section": "Development",
+   "text": "Miller was also developing an action-adventure tie-in video game based on the fourth film with God of War II designer Cory Barlog.",
+   "links": [
+    {
+     "text": "tie-in",
+     "title": "Tie-in",
+     "qid": "Q1187053",
+     "description": "Work of fiction",
+     "instanceOf": [
+      "Q483394"
+     ],
+     "year": null
+    },
+    {
+     "text": "God of War II",
+     "title": "God of War II",
+     "qid": "Q2252689",
+     "description": "2007 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Cory Barlog",
+     "title": "Cory Barlog",
+     "qid": "Q5173545",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-max-fury-road#2",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 91 out of 100, based on 53 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-max-fury-road#3",
+   "section": "Accolades and recognition",
+   "text": "It also appeared (unranked) on The New York Times' \"The 10 Most Influential Films of the Decade (and 20 Other Favorites)\", Wired's \"The 24 Absolute Best Movies of the 2010s\", and the Los Angeles Times' \"The Best Movies of the Decade: Kenneth Turan and Justin Chang's Essential Picks\".",
+   "links": [
+    {
+     "text": "Wired",
+     "title": "Wired (magazine)",
+     "qid": "Q520154",
+     "description": "American technology magazine",
+     "instanceOf": [
+      "Q113772731",
+      "Q17232649"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Los Angeles Times",
+     "title": "Los Angeles Times",
+     "qid": "Q188515",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1881
+    },
+    {
+     "text": "Kenneth Turan",
+     "title": "Kenneth Turan",
+     "qid": "Q2353410",
+     "description": "American film critic",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Justin Chang",
+     "title": "Justin Chang",
+     "qid": "Q30687995",
+     "description": "American film critic (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

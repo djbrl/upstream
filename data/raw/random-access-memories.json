@@ -1,0 +1,308 @@
+{
+ "work": {
+  "title": "Random Access Memories",
+  "qid": "Q8119033",
+  "description": "2013 studio album by Daft Punk",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2013,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q185828"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "random-access-memories#0",
+   "section": "Lead",
+   "text": "The album pays tribute to late 1970s and early 1980s American music, particularly from Los Angeles.",
+   "links": [
+    {
+     "text": "1970s",
+     "title": "Music history of the United States in the 1970s",
+     "qid": "Q6941906",
+     "description": "",
+     "instanceOf": [
+      "Q17524420"
+     ],
+     "year": null
+    },
+    {
+     "text": "1980s",
+     "title": "Music history of the United States in the 1980s",
+     "qid": "Q6941909",
+     "description": "",
+     "instanceOf": [
+      "Q17524420"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#1",
+   "section": "Theme and influences",
+   "text": "The record pays homage to Michael Jackson, the Cars, and Steely Dan.",
+   "links": [
+    {
+     "text": "Michael Jackson",
+     "title": "Michael Jackson",
+     "qid": "Q2831",
+     "description": "American singer and songwriter (1958–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Cars",
+     "title": "The Cars",
+     "qid": "Q858388",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Steely Dan",
+     "title": "Steely Dan",
+     "qid": "Q852435",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#2",
+   "section": "Theme and influences",
+   "text": "The recording of live synthesizers was inspired by progressive rock, with the pop sensibilities of Wizzard and the Move.",
+   "links": [
+    {
+     "text": "progressive rock",
+     "title": "Progressive rock",
+     "qid": "Q49451",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Wizzard",
+     "title": "Wizzard",
+     "qid": "Q426015",
+     "description": "British 1970s rock and roll band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "the Move",
+     "title": "The Move",
+     "qid": "Q1133828",
+     "description": "English band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#3",
+   "section": "Composition",
+   "text": "\"Instant Crush\" was based on a demo that Daft Punk presented to the Strokes singer Julian Casablancas; he became enthused upon hearing it and provided vocals.",
+   "links": [
+    {
+     "text": "Instant Crush",
+     "title": "Instant Crush",
+     "qid": "Q15279409",
+     "description": "2013 single by Daft Punk featuring Julian Casablancas",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Strokes",
+     "title": "The Strokes",
+     "qid": "Q211583",
+     "description": "American indie rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Julian Casablancas",
+     "title": "Julian Casablancas",
+     "qid": "Q350511",
+     "description": "American singer (born 1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#4",
+   "section": "Composition",
+   "text": "Louis Lepron of Kombini saw the multitude of styles and science fiction aesthetics as a homage to musical films including Phantom of the Paradise, the soundtrack of which Williams had composed.",
+   "links": [
+    {
+     "text": "Phantom of the Paradise",
+     "title": "Phantom of the Paradise",
+     "qid": "Q1170086",
+     "description": "1974 film by Brian De Palma",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#5",
+   "section": "Composition",
+   "text": "Todd Edwards said the lyrics of \"Fragments of Time\" were inspired by his desire to capture the moments and emotions he experienced during the recording sessions in California.",
+   "links": [
+    {
+     "text": "Todd Edwards",
+     "title": "Todd Edwards",
+     "qid": "Q7812349",
+     "description": "American musician",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fragments of Time",
+     "title": "Fragments of Time",
+     "qid": "Q16839017",
+     "description": "2013 song by Daft Punk featuring Todd Edwards",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#6",
+   "section": "Composition",
+   "text": "The Japan-exclusive bonus track \"Horizon\" is a slow-tempo composition reminiscent of Pink Floyd.",
+   "links": [
+    {
+     "text": "Pink Floyd",
+     "title": "Pink Floyd",
+     "qid": "Q2306",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#7",
+   "section": "The Collaborators",
+   "text": "He summarized his experience in the studio recording \"Fragments of Time\" as being life-changing, as the sessions inspired him to move from New Jersey to California on a permanent basis.",
+   "links": [
+    {
+     "text": "Fragments of Time",
+     "title": "Fragments of Time",
+     "qid": "Q16839017",
+     "description": "2013 song by Daft Punk featuring Todd Edwards",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#8",
+   "section": "Critical reception",
+   "text": "At Metacritic, which assigns a weighted mean rating out of 100 to reviews from mainstream critics, Random Access Memories has an average score of 87 based on 47 reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted mean",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#9",
+   "section": "Critical reception",
+   "text": "Resident Advisor stated that \"it's an album rooted in a now-ancient aesthetic\", noting the influence of music born out of California and New York in the 1970s.",
+   "links": [
+    {
+     "text": "Resident Advisor",
+     "title": "Resident Advisor",
+     "qid": "Q3427703",
+     "description": "Online music magazine and community platform",
+     "instanceOf": [
+      "Q1824338",
+      "Q35127",
+      "Q62069207"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "random-access-memories#10",
+   "section": "Legacy",
+   "text": "Shadows cited Random Access Memories as a major inspiration for their album Life Is But a Dream..., praising its approach to analog production and sonic experimentation.",
+   "links": [
+    {
+     "text": "Life Is But a Dream...",
+     "title": "Life Is But a Dream...",
+     "qid": "Q117168348",
+     "description": "2023 studio album by Avenged Sevenfold",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2023
+    }
+   ]
+  }
+ ]
+}

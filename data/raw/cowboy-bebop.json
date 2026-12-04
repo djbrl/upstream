@@ -1,0 +1,483 @@
+{
+ "work": {
+  "title": "Cowboy Bebop",
+  "qid": "Q101244908",
+  "description": "1998 space western anime television series",
+  "instanceOf": [
+   "Q63952888"
+  ],
+  "year": 1998,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q11469537"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "cowboy-bebop#0",
+   "section": "Genre and themes",
+   "text": "Jonathan Clements also identified blaxploitation, martial arts films and Westerns among the series' stylistic influences, alongside the Lupin III franchise.",
+   "links": [
+    {
+     "text": "Jonathan Clements",
+     "title": "Jonathan Clements",
+     "qid": "Q2634813",
+     "description": "British author and scriptwriter (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "blaxploitation",
+     "title": "Blaxploitation",
+     "qid": "Q883179",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "martial arts films",
+     "title": "Martial arts film",
+     "qid": "Q1033891",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lupin III",
+     "title": "Lupin the Third",
+     "qid": "Q876182",
+     "description": "Japanese media franchise created by Monkey Punch",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#1",
+   "section": "Genre and themes",
+   "text": "The series also makes specific references to or pastiches multiple films, including the works of John Woo and Bruce Lee, Midnight Run, 2001: A Space Odyssey, and Alien.",
+   "links": [
+    {
+     "text": "John Woo",
+     "title": "John Woo",
+     "qid": "Q55432",
+     "description": "Hong Kong filmmaker (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bruce Lee",
+     "title": "Bruce Lee",
+     "qid": "Q16397",
+     "description": "Martial artist and actor (1940–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Midnight Run",
+     "title": "Midnight Run",
+     "qid": "Q847802",
+     "description": "1988 film by Martin Brest",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#2",
+   "section": "Genre and themes",
+   "text": "Additionally, the series incorporates extensive references and elements from science fiction, bearing strong similarities to the cyberpunk fiction of William Gibson.",
+   "links": [
+    {
+     "text": "science fiction",
+     "title": "Science fiction",
+     "qid": "Q24925",
+     "description": "Literary genre",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "William Gibson",
+     "title": "William Gibson",
+     "qid": "Q188987",
+     "description": "American-Canadian speculative fiction novelist (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#3",
+   "section": "Genre and themes",
+   "text": "Clements and McCarthy further highlighted the visual contrasts between cityscapes reminiscent of kung fu cinema, futuristic architecture influenced by Blade Runner, and frontier settlements in the Martian desert.",
+   "links": [
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#4",
+   "section": "Characters",
+   "text": "The former had her behavior based on the antics of Yoko Kanno as observed by Watanabe when he first met her.",
+   "links": [
+    {
+     "text": "Yoko Kanno",
+     "title": "Yoko Kanno",
+     "qid": "Q224981",
+     "description": "Japanese composer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#5",
+   "section": "Concept",
+   "text": "His main inspiration for Cowboy Bebop was the first series of the anime Lupin III, a crime drama focusing on the exploits of the series' titular character.",
+   "links": [
+    {
+     "text": "the first series",
+     "title": "Lupin the 3rd Part I",
+     "qid": "Q5389984",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "Lupin III",
+     "title": "Lupin the Third",
+     "qid": "Q876182",
+     "description": "Japanese media franchise created by Monkey Punch",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    },
+    {
+     "text": "series' titular character",
+     "title": "Lupin III (character)",
+     "qid": "Q2294962",
+     "description": "Fictional character created by Monkey Punch",
+     "instanceOf": [
+      "Q15632617",
+      "Q87576284",
+      "Q80447738",
+      "Q1569167"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#6",
+   "section": "Concept",
+   "text": "Co-writer Keiko Nobumoto was also inspired by British acid jazz Jamiroquai's song \"Space Cowboy\".",
+   "links": [
+    {
+     "text": "Keiko Nobumoto",
+     "title": "Keiko Nobumoto",
+     "qid": "Q3302187",
+     "description": "Japanese screenwriter (1964–2021)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jamiroquai",
+     "title": "Jamiroquai",
+     "qid": "Q202041",
+     "description": "English acid jazz band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Space Cowboy",
+     "title": "Space Cowboy (Jamiroquai song)",
+     "qid": "Q1448352",
+     "description": "1994 single by Jamiroquai",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#7",
+   "section": "Development",
+   "text": "The city locations of the show were generally inspired by New York and Hong Kong.",
+   "links": [
+    {
+     "text": "New York",
+     "title": "New York City",
+     "qid": "Q60",
+     "description": "Most populous city in the United States",
+     "instanceOf": [
+      "Q208511",
+      "Q2264924",
+      "Q1093829",
+      "Q515",
+      "Q1549591",
+      "Q51929311",
+      "Q15063611",
+      "Q200250",
+      "Q174844"
+     ],
+     "year": 1624
+    },
+    {
+     "text": "Hong Kong",
+     "title": "Hong Kong",
+     "qid": "Q8646",
+     "description": "Special administrative region of China",
+     "instanceOf": [
+      "Q779415",
+      "Q515",
+      "Q1549591",
+      "Q200250",
+      "Q208511",
+      "Q161243",
+      "Q133442",
+      "Q125470455",
+      "Q3337001"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#8",
+   "section": "Super Robot Wars T",
+   "text": "In 2024, skins based on Cowboy Bebop characters were added to Blizzard Entertainment's first-person shooter Overwatch 2.",
+   "links": [
+    {
+     "text": "skins",
+     "title": "Glossary of video game terms",
+     "qid": "Q8023663",
+     "description": "",
+     "instanceOf": [
+      "Q63254493"
+     ],
+     "year": null
+    },
+    {
+     "text": "Blizzard Entertainment",
+     "title": "Blizzard Entertainment",
+     "qid": "Q178824",
+     "description": "American video game publisher and developer",
+     "instanceOf": [
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Overwatch 2",
+     "title": "Overwatch (2023 video game)",
+     "qid": "Q73163646",
+     "description": "2023 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#9",
+   "section": "Super Robot Wars T",
+   "text": "In 2025, skins based on Cowboy Bebop characters Spike Spiegel and Faye Valentine were added to Epic Games' Fortnite Battle Royale.",
+   "links": [
+    {
+     "text": "Spike Spiegel",
+     "title": "Spike Spiegel",
+     "qid": "Q2570349",
+     "description": "Fictional character from Cowboy Bebop",
+     "instanceOf": [
+      "Q15632617",
+      "Q80447738",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Faye Valentine",
+     "title": "List of Cowboy Bebop characters",
+     "qid": "Q749192",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Epic Games",
+     "title": "Epic Games",
+     "qid": "Q739711",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Fortnite Battle Royale",
+     "title": "Fortnite Battle Royale",
+     "qid": "Q50822580",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#10",
+   "section": "Critical reception",
+   "text": "On review aggregator Rotten Tomatoes, the series has an approval rating of 100% based on 23 reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#11",
+   "section": "Accolades",
+   "text": "A 2004 poll in Newtype USA, the US edition of the Japanese magazine Newtype, asked its readers to vote the \"Top 25 Anime Titles of All Time\"; Cowboy Bebop ranked second on the list, after Neon Genesis Evangelion, placing it as one of the most socially relevant and influential anime series ever created.",
+   "links": [
+    {
+     "text": "Newtype",
+     "title": "Newtype",
+     "qid": "Q482793",
+     "description": "Japanese pop culture magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "Neon Genesis Evangelion",
+     "title": "Neon Genesis Evangelion",
+     "qid": "Q662",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "cowboy-bebop#12",
+   "section": "Legacy",
+   "text": "American filmmaker Rian Johnson has cited Cowboy Bebop as a visual influence on his films, most notably Brick (2005).",
+   "links": [
+    {
+     "text": "Rian Johnson",
+     "title": "Rian Johnson",
+     "qid": "Q621818",
+     "description": "American filmmaker (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Brick",
+     "title": "Brick (film)",
+     "qid": "Q913439",
+     "description": "2005 film directed by Rian Johnson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2005
+    }
+   ]
+  }
+ ]
+}

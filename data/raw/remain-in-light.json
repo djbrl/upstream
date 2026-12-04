@@ -1,0 +1,482 @@
+{
+ "work": {
+  "title": "Remain in Light",
+  "qid": "Q843416",
+  "description": "1980 studio album by Talking Heads",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1980,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q205001"
+   ],
+   "creator": [
+    "Q7800486"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "remain-in-light#0",
+   "section": "Lead",
+   "text": "Drawing influence from Nigerian Afrobeat musician Fela Kuti, they blended African polyrhythms and funk with electronics, recording instrumental tracks as a series of looping grooves.",
+   "links": [
+    {
+     "text": "Afrobeat",
+     "title": "Afrobeat",
+     "qid": "Q388296",
+     "description": "West African music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Fela Kuti",
+     "title": "Fela Kuti",
+     "qid": "Q313868",
+     "description": "Nigerian musician and activist (1938–1997)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "polyrhythms",
+     "title": "Polyrhythm",
+     "qid": "Q747529",
+     "description": "Simultaneous use of two or more conflicting rhythms",
+     "instanceOf": [
+      "Q115211517"
+     ],
+     "year": null
+    },
+    {
+     "text": "funk",
+     "title": "Funk",
+     "qid": "Q164444",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "looping",
+     "title": "Loop (music)",
+     "qid": "Q1758908",
+     "description": "Repeating section of sound material in electroacoustic music",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#1",
+   "section": "Lead",
+   "text": "Byrne struggled with writer's block, but adopted a scattered, stream of consciousness lyrical style inspired by early rap and academic literature on Africa.",
+   "links": [
+    {
+     "text": "writer's block",
+     "title": "Writer's block",
+     "qid": "Q178927",
+     "description": "Condition in which an author experiences creative slowdown",
+     "instanceOf": [
+      "Q813912"
+     ],
+     "year": null
+    },
+    {
+     "text": "stream of consciousness",
+     "title": "Stream of consciousness",
+     "qid": "Q3284176",
+     "description": "Narrative device used in literature",
+     "instanceOf": [
+      "Q745775",
+      "Q223393"
+     ],
+     "year": null
+    },
+    {
+     "text": "rap",
+     "title": "Hip-hop",
+     "qid": "Q11401",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#2",
+   "section": "Recording and production",
+   "text": "According to Harrison, the band's ambition was to blend rock and African genres rather than simply imitate African music.",
+   "links": [
+    {
+     "text": "African music",
+     "title": "Music of Africa",
+     "qid": "Q369820",
+     "description": "",
+     "instanceOf": [
+      "Q75054287",
+      "Q188451"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#3",
+   "section": "Music and lyrics",
+   "text": "Remain in Light has been described as new wave, post-punk, worldbeat, dance-rock, art pop, art rock, avant-pop, and psychedelic funk with Afrobeat influences.",
+   "links": [
+    {
+     "text": "new wave",
+     "title": "New wave music",
+     "qid": "Q187760",
+     "description": "Music genre from the 1970s and 1980s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "post-punk",
+     "title": "Post-punk",
+     "qid": "Q598929",
+     "description": "Subgenre and period of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "worldbeat",
+     "title": "Worldbeat",
+     "qid": "Q2064394",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "dance-rock",
+     "title": "Dance-rock",
+     "qid": "Q2281409",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "art pop",
+     "title": "Art pop",
+     "qid": "Q25094849",
+     "description": "Style of pop music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "art rock",
+     "title": "Art rock",
+     "qid": "Q217467",
+     "description": "Subgenre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "avant-pop",
+     "title": "Avant-pop",
+     "qid": "Q9162904",
+     "description": "Experimental genre of popular music",
+     "instanceOf": [
+      "Q968159",
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "psychedelic funk",
+     "title": "Psychedelic funk",
+     "qid": "Q29025044",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "Afrobeat",
+     "title": "Afrobeat",
+     "qid": "Q388296",
+     "description": "West African music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#4",
+   "section": "Music and lyrics",
+   "text": "Byrne included a bibliography with the album press kit along with a statement that explained how the album was inspired by African mythologies and rhythms.",
+   "links": [
+    {
+     "text": "mythologies",
+     "title": "Myth",
+     "qid": "Q12827256",
+     "description": "Type of traditional narrative",
+     "instanceOf": [
+      "Q4263830"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#5",
+   "section": "Music and lyrics",
+   "text": "Like the other tracks, album opener \"Born Under Punches (The Heat Goes On)\" borrows from \"preaching, shouting and ranting\".",
+   "links": [
+    {
+     "text": "Born Under Punches (The Heat Goes On)",
+     "title": "Born Under Punches (The Heat Goes On)",
+     "qid": "Q4945861",
+     "description": "1981 single by Talking Heads",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#6",
+   "section": "Music and lyrics",
+   "text": "The expression \"And the Heat Goes On\", used in the title and repeated in the chorus, is based on a New York Post headline Eno read in the summer of 1980, while Byrne rewrote the song title \"Don't Worry About the Government\" from Talking Heads' debut studio album, Talking Heads: 77 (1977), into the lyric \"Look at the hands of a government man\".",
+   "links": [
+    {
+     "text": "New York Post",
+     "title": "New York Post",
+     "qid": "Q211374",
+     "description": "American conservative newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q106650967",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1801
+    },
+    {
+     "text": "Talking Heads: 77",
+     "title": "Talking Heads: 77",
+     "qid": "Q1066535",
+     "description": "1977 studio album by Talking Heads",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#7",
+   "section": "Music and lyrics",
+   "text": "Facts are lazy and facts are late\"—was influenced by early hip-hop, specifically Kurtis Blow's \"The Breaks\", which was given to Byrne by Frantz.",
+   "links": [
+    {
+     "text": "early hip-hop",
+     "title": "Old-school hip-hop",
+     "qid": "Q868855",
+     "description": "Historical musical period",
+     "instanceOf": [
+      "Q188451",
+      "Q12020884"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Kurtis Blow",
+     "title": "Kurtis Blow",
+     "qid": "Q961447",
+     "description": "American rapper (born 1959)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Breaks",
+     "title": "The Breaks (song)",
+     "qid": "Q2410017",
+     "description": "1980 single by Kurtis Blow",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#8",
+   "section": "Music and lyrics",
+   "text": "\"Once in a Lifetime\" pays homage to early rap techniques and the music of the Velvet Underground.",
+   "links": [
+    {
+     "text": "the Velvet Underground",
+     "title": "The Velvet Underground",
+     "qid": "Q103550",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#9",
+   "section": "Music and lyrics",
+   "text": "\"Listening Wind\" features Arabic music influences, with Belew adding textural content via the Electric Mistress and \"[bending] the sound up and down while working a delay and the volume control on my guitar\".",
+   "links": [
+    {
+     "text": "Arabic music",
+     "title": "Arabic music",
+     "qid": "Q624044",
+     "description": "Music of the Arab World",
+     "instanceOf": [
+      "Q106537557",
+      "Q188451",
+      "Q75054287"
+     ],
+     "year": null
+    },
+    {
+     "text": "bending",
+     "title": "String bending",
+     "qid": "Q25303634",
+     "description": "Guitar playing technique",
+     "instanceOf": [
+      "Q12774177"
+     ],
+     "year": null
+    },
+    {
+     "text": "delay",
+     "title": "Delay (audio effect)",
+     "qid": "Q3021489",
+     "description": "Echo-like effect",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#10",
+   "section": "Packaging and title",
+   "text": "Using Melody Attack as inspiration, the couple created a collage of red warplanes flying in formation over the Himalayas.",
+   "links": [
+    {
+     "text": "formation",
+     "title": "Military organization",
+     "qid": "Q15627509",
+     "description": "Structuring of armed forces of a state",
+     "instanceOf": [
+      "Q17197366"
+     ],
+     "year": null
+    },
+    {
+     "text": "Himalayas",
+     "title": "Himalayas",
+     "qid": "Q5451",
+     "description": "Mountain range in Asia",
+     "instanceOf": [
+      "Q46831"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#11",
+   "section": "Critical reception",
+   "text": "AllMusic's William Ruhlmann wrote that Talking Heads' musical transition, first witnessed in Fear of Music, came to full fruition in Remain in Light: \"Talking Heads were connecting with an audience ready to follow their musical evolution, and the album was so inventive and influential.\"",
+   "links": [
+    {
+     "text": "AllMusic",
+     "title": "AllMusic",
+     "qid": "Q31181",
+     "description": "American online music database",
+     "instanceOf": [
+      "Q59825643",
+      "Q35127"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#12",
+   "section": "Accolades and legacy",
+   "text": "Radiohead credited Remain in Light as an influence on their fourth album, Kid A (2000).",
+   "links": [
+    {
+     "text": "Radiohead",
+     "title": "Radiohead",
+     "qid": "Q44190",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "Kid A",
+     "title": "Kid A",
+     "qid": "Q220726",
+     "description": "2000 studio album by Radiohead",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "remain-in-light#13",
+   "section": "Accolades and legacy",
+   "text": "In 2023, they expanded the project to a full North American tour, and included material from Belew's period in the Talking Heads-influenced 1980s incarnation of King Crimson.",
+   "links": [
+    {
+     "text": "King Crimson",
+     "title": "King Crimson",
+     "qid": "Q189382",
+     "description": "English progressive rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1968
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,682 @@
+{
+ "work": {
+  "title": "Dune (2021 film)",
+  "qid": "Q60834962",
+  "description": "Film by Denis Villeneuve",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2021,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q548823"
+   ],
+   "screenwriter": [
+    "Q942932",
+    "Q6271612",
+    "Q548823"
+   ],
+   "composer": [
+    "Q76364"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [
+    "Q7934"
+   ],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "dune-2021-film#0",
+   "section": "Lead",
+   "text": "A sequel, Dune: Part Two, was released on March 1, 2024, covering the novel's second half, and another sequel, Dune: Part Three, based on Herbert's 1969 novel Dune Messiah, is scheduled to be released on December 18, 2026.",
+   "links": [
+    {
+     "text": "Dune: Part Two",
+     "title": "Dune: Part Two",
+     "qid": "Q109228991",
+     "description": "2024 film by Denis Villeneuve",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2023
+    },
+    {
+     "text": "Dune: Part Three",
+     "title": "Dune: Part Three",
+     "qid": "Q124714245",
+     "description": "2026 film by Denis Villeneuve",
+     "instanceOf": [
+      "Q18011172"
+     ],
+     "year": 2026
+    },
+    {
+     "text": "Dune Messiah",
+     "title": "Dune Messiah",
+     "qid": "Q437383",
+     "description": "1969 science fiction novel by Frank Herbert",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#1",
+   "section": "Background",
+   "text": "Attempts to make an adaptation based on the book were considered to be \"unfilmable\" due to its breadth of content.",
+   "links": [
+    {
+     "text": "unfilmable",
+     "title": "Unfilmability",
+     "qid": "Q85811956",
+     "description": "Concept in media production",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#2",
+   "section": "Writing",
+   "text": "When writing the script, Villeneuve chose not to take inspiration from Lynch's Dune or concepts Jodorowsky envisioned for his Dune film.",
+   "links": [
+    {
+     "text": "Dune",
+     "title": "Dune (1984 film)",
+     "qid": "Q114819",
+     "description": "American space opera by David Lynch",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#3",
+   "section": "Writing",
+   "text": "Villeneuve felt the novel portrayed the Baron as a caricature, and he sought to depict him instead as a complex antagonist in the film, taking inspiration from the character Colonel Kurtz in Apocalypse Now (1979).",
+   "links": [
+    {
+     "text": "Colonel Kurtz",
+     "title": "Colonel Kurtz",
+     "qid": "Q3459134",
+     "description": "Fictional character in Apocalypse Now",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347"
+     ],
+     "year": null
+    },
+    {
+     "text": "Apocalypse Now",
+     "title": "Apocalypse Now",
+     "qid": "Q182692",
+     "description": "1979 film by Francis Ford Coppola",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#4",
+   "section": "Set and props",
+   "text": "The team's early mood boards for the visual language of the film consisted of Mesopotamian ziggurat architecture, Egyptian references, World War II bunkers, Brazilian and Soviet brutalist architecture, minimalist megastructures and dams designed by Superstudio, and imagery of glaciers taking over mountains.",
+   "links": [
+    {
+     "text": "mood boards",
+     "title": "Mood board",
+     "qid": "Q1474956",
+     "description": "Visual presentation to convey a general idea",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "ziggurat",
+     "title": "Ziggurat",
+     "qid": "Q170153",
+     "description": "Type of massive terraced structure of ancient Mesopotamia",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "World War II",
+     "title": "World War II",
+     "qid": "Q362",
+     "description": "Global conflict from 1939 to 1945",
+     "instanceOf": [
+      "Q103495",
+      "Q11514315"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "brutalist architecture",
+     "title": "Brutalist architecture",
+     "qid": "Q994776",
+     "description": "Architectural style",
+     "instanceOf": [
+      "Q32880"
+     ],
+     "year": 1950
+    },
+    {
+     "text": "Superstudio",
+     "title": "Superstudio",
+     "qid": "Q617456",
+     "description": "Architectural firm (1966-78)",
+     "instanceOf": [
+      "Q4387609"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#5",
+   "section": "Set and props",
+   "text": "Meanwhile, the interior sets of Caladan were inspired by medieval Japanese aesthetics, particularly that of Paul's training room, containing intricate screens and diffused lighting.",
+   "links": [
+    {
+     "text": "aesthetics",
+     "title": "Japanese aesthetics",
+     "qid": "Q1586170",
+     "description": "Set of ancient and modern ideals",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#6",
+   "section": "Set and props",
+   "text": "The original design for the sandworm was deemed \"prehistoric\", inspired by whales with baleen in their mouths.",
+   "links": [
+    {
+     "text": "sandworm",
+     "title": "Sandworm (Dune)",
+     "qid": "Q1038225",
+     "description": "Fictional extraterrestrial creature",
+     "instanceOf": [
+      "Q15702752"
+     ],
+     "year": null
+    },
+    {
+     "text": "baleen",
+     "title": "Baleen",
+     "qid": "Q275426",
+     "description": "Keratin structure in whales, used for flexible stiffening",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#7",
+   "section": "Set and props",
+   "text": "The team was inspired by WWII bunkers, Mayan temples, and Brazilian modernism.",
+   "links": [
+    {
+     "text": "Mayan temples",
+     "title": "Maya architecture",
+     "qid": "Q2005167",
+     "description": "Architecture style",
+     "instanceOf": [
+      "Q32880",
+      "Q99527323",
+      "Q65442304"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#8",
+   "section": "Costumes",
+   "text": "She took primary inspiration from the Middle Ages, particularly envisioning what it would look like in the future.",
+   "links": [
+    {
+     "text": "Middle Ages",
+     "title": "Middle Ages",
+     "qid": "Q12554",
+     "description": "European history from the 5th to 15th centuries",
+     "instanceOf": [
+      "Q17522177",
+      "Q11514315"
+     ],
+     "year": 476
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#9",
+   "section": "Costumes",
+   "text": "Additionally, she took inspiration from Giotto, Francisco Goya, Caravaggio, and British art historian John Berger, while emulating styles from the fashion of Balenciaga, the Bedouin, and Tuareg people.",
+   "links": [
+    {
+     "text": "Giotto",
+     "title": "Giotto",
+     "qid": "Q7814",
+     "description": "Italian painter and architect (c. 1267–1337)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Francisco Goya",
+     "title": "Francisco Goya",
+     "qid": "Q5432",
+     "description": "Spanish painter and printmaker (1746–1828)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Caravaggio",
+     "title": "Caravaggio",
+     "qid": "Q42207",
+     "description": "Italian painter (1571–1610)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "John Berger",
+     "title": "John Berger",
+     "qid": "Q382604",
+     "description": "English painter, critic and writer (1926–2017)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Balenciaga",
+     "title": "Balenciaga",
+     "qid": "Q1530892",
+     "description": "France-based Spanish luxury fashion house",
+     "instanceOf": [
+      "Q43229"
+     ],
+     "year": 1917
+    },
+    {
+     "text": "Bedouin",
+     "title": "Bedouin",
+     "qid": "Q180688",
+     "description": "Nomadic Arab tribes",
+     "instanceOf": [
+      "Q41710"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tuareg people",
+     "title": "Tuareg people",
+     "qid": "Q58843",
+     "description": "Berber ethnic group of the Sahara desert",
+     "instanceOf": [
+      "Q41710"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#10",
+   "section": "Costumes",
+   "text": "The Bene Gesserit sorceresses' costumes were based on tarot cards and chess pieces, while the Harkonnen armor was designed to resemble a bug's shell, using medieval drawings of \"insects, spiders, ants, praying mantises and lizards\" as reference.",
+   "links": [
+    {
+     "text": "tarot cards",
+     "title": "Tarot",
+     "qid": "Q583269",
+     "description": "Cards used for games or divination",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "chess pieces",
+     "title": "Chess piece",
+     "qid": "Q208440",
+     "description": "Game piece for playing chess",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#11",
+   "section": "Costumes",
+   "text": "Meanwhile, the Atreides' costumes were based on the Romanovs, describing their costumes as having a \"simplicity ... that was regal\".",
+   "links": [
+    {
+     "text": "Romanovs",
+     "title": "House of Romanov",
+     "qid": "Q112707",
+     "description": "Imperial dynasty of Russia (1613–1917)",
+     "instanceOf": [
+      "Q164950",
+      "Q2006518"
+     ],
+     "year": 1613
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#12",
+   "section": "Costumes",
+   "text": "Lady Jessica's dresses in the first half of the film were inspired by the works of Cristóbal Balenciaga, while the turmeric-toned gown she wears while landing on Arrakis was influenced by Middle Eastern clothing and paintings of women in North Africa.",
+   "links": [
+    {
+     "text": "Cristóbal Balenciaga",
+     "title": "Cristóbal Balenciaga",
+     "qid": "Q381088",
+     "description": "Spanish fashion designer (1895–1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#13",
+   "section": "Costumes",
+   "text": "West cited the films Lawrence of Arabia (1962), Doctor Zhivago (1965), and Fahrenheit 451 (1966) as further inspirations for costume diversity.",
+   "links": [
+    {
+     "text": "Lawrence of Arabia",
+     "title": "Lawrence of Arabia (film)",
+     "qid": "Q228186",
+     "description": "1962 film directed by David Lean",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1962
+    },
+    {
+     "text": "Doctor Zhivago",
+     "title": "Doctor Zhivago (film)",
+     "qid": "Q323827",
+     "description": "1965 epic film by David Lean",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "Fahrenheit 451",
+     "title": "Fahrenheit 451 (1966 film)",
+     "qid": "Q261546",
+     "description": "Film by François Truffaut",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#14",
+   "section": "Costumes",
+   "text": "She dyed the gauze for Fremen cloth in desert colors, inspired by the sand and rocks in Jordanian filming locations.",
+   "links": [
+    {
+     "text": "gauze",
+     "title": "Gauze",
+     "qid": "Q618710",
+     "description": "Thin translucent fabric with an open weave",
+     "instanceOf": [
+      "Q28823"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#15",
+   "section": "Visual effects and design",
+   "text": "The sand ripples created by the worms were inspired by implicit visual cues of the shark from Jaws (1975).",
+   "links": [
+    {
+     "text": "Jaws",
+     "title": "Jaws (film)",
+     "qid": "Q189505",
+     "description": "1975 film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#16",
+   "section": "Visual effects and design",
+   "text": "Instead, they used the Houdini software to have sand emulate the motion of water.",
+   "links": [
+    {
+     "text": "Houdini",
+     "title": "Houdini (software)",
+     "qid": "Q2595529",
+     "description": "3D animation software",
+     "instanceOf": [
+      "Q7397"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#17",
+   "section": "Visual effects and design",
+   "text": "The creosote bush hologram was created by projecting different \"slices\" of light on Chalamet's face during plate photography based on his filming location using a projector.",
+   "links": [
+    {
+     "text": "creosote bush",
+     "title": "Larrea tridentata",
+     "qid": "Q965954",
+     "description": "Species of plant",
+     "instanceOf": [
+      "Q16521"
+     ],
+     "year": null
+    },
+    {
+     "text": "projector",
+     "title": "Projector",
+     "qid": "Q311666",
+     "description": "Optical device that projects an image or moving images onto a surface",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#18",
+   "section": "Music",
+   "text": "He avoided watching Lynch's Dune so as not to be influenced by Toto's music, instead spending a week in a Utah desert to incorporate its sounds into the score.",
+   "links": [
+    {
+     "text": "Toto",
+     "title": "Toto (band)",
+     "qid": "Q207472",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Utah",
+     "title": "Utah",
+     "qid": "Q829",
+     "description": "U.S. state",
+     "instanceOf": [
+      "Q35657"
+     ],
+     "year": 1896
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#19",
+   "section": "Marketing",
+   "text": "In September 2020, McFarlane Toys started a line of 7-inch figures modeled after characters from the film.",
+   "links": [
+    {
+     "text": "McFarlane Toys",
+     "title": "McFarlane Toys",
+     "qid": "Q3303650",
+     "description": "American toy company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#20",
+   "section": "Critical response",
+   "text": "Metacritic gave the film a weighted average score of 74 out of 100, based on 68 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#21",
+   "section": "Critical response",
+   "text": "In June 2025, cinematographer Jomo Fray cited Dune as among his favorite films of the 21st century.",
+   "links": [
+    {
+     "text": "Jomo Fray",
+     "title": "Jomo Fray",
+     "qid": "Q116960057",
+     "description": "American cinematographer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#22",
+   "section": "Analysis",
+   "text": "Villeneuve has talked about how his Dune films were strongly influenced by David Lean's Lawrence of Arabia.",
+   "links": [
+    {
+     "text": "David Lean",
+     "title": "David Lean",
+     "qid": "Q55260",
+     "description": "English filmmaker and editor (1908–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": " Lawrence of Arabia",
+     "title": "Lawrence of Arabia (film)",
+     "qid": "Q228186",
+     "description": "1962 film directed by David Lean",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#23",
+   "section": "Analysis",
+   "text": "Other commentators and academics also perceived the film to have neglected and appropriated Arabian and Islamic elements which influenced Dune, and to have excluded MENA actors.",
+   "links": [
+    {
+     "text": "appropriated",
+     "title": "Cultural appropriation",
+     "qid": "Q5193258",
+     "description": "Adoption of culture and cultural identity perceived as inappropriate",
+     "instanceOf": [
+      "Q1969448"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#24",
+   "section": "Analysis",
+   "text": "Ph.D. student in history at Princeton University Haris Durrari deemed it to be Orientalist as he opined it reduced Arab influences to \"exotic aesthetics\" and \"broad abstractions\".",
+   "links": [
+    {
+     "text": "Princeton University",
+     "title": "Princeton University",
+     "qid": "Q21578",
+     "description": "Private university in Princeton, New Jersey, US",
+     "instanceOf": [
+      "Q902104",
+      "Q15936437",
+      "Q1188663",
+      "Q23002054",
+      "Q96888669"
+     ],
+     "year": 1746
+    }
+   ]
+  },
+  {
+   "id": "dune-2021-film#25",
+   "section": "Sequels and spin-offs",
+   "text": "Villeneuve expressed interest in making a third film based on Dune Messiah, the second novel in the series, adding that the possibility for the film depended on the success of Dune: Part Two.",
+   "links": [
+    {
+     "text": "Dune Messiah",
+     "title": "Dune Messiah",
+     "qid": "Q437383",
+     "description": "1969 science fiction novel by Frank Herbert",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1969
+    }
+   ]
+  }
+ ]
+}

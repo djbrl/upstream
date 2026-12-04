@@ -1,0 +1,410 @@
+{
+ "work": {
+  "title": "Princess Mononoke",
+  "qid": "Q186572",
+  "description": "1997 Japanese animated film by Hayao Miyazaki",
+  "instanceOf": [
+   "Q20650540"
+  ],
+  "year": 1997,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q55400"
+   ],
+   "screenwriter": [
+    "Q55400"
+   ],
+   "composer": [
+    "Q275900"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "princess-mononoke#0",
+   "section": "Lead",
+   "text": "The film explores themes of environmentalism and societal diversity, partly inspired by Miyazaki's readings into novel historical and cultural studies, and presents a feminist portrayal of its characters.",
+   "links": [
+    {
+     "text": "environmentalism",
+     "title": "Environmentalism",
+     "qid": "Q2855609",
+     "description": "Philosophy about Earth protection",
+     "instanceOf": [
+      "Q12909644",
+      "Q49773",
+      "Q99541875",
+      "Q7257"
+     ],
+     "year": null
+    },
+    {
+     "text": "feminist",
+     "title": "Feminism",
+     "qid": "Q7252",
+     "description": "Range of socio-political movements and ideologies",
+     "instanceOf": [
+      "Q1323572",
+      "Q1406161",
+      "Q26256810",
+      "Q49773",
+      "Q2738074",
+      "Q7257",
+      "Q351682",
+      "Q301751",
+      "Q28640",
+      "Q34394"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#1",
+   "section": "Lead",
+   "text": "It also blends fantastical elements with its depiction of medieval Japanese history, influenced by the jidaigeki style.",
+   "links": [
+    {
+     "text": "jidaigeki",
+     "title": "Jidaigeki",
+     "qid": "Q629917",
+     "description": "Japanese media and theatre genre",
+     "instanceOf": [
+      "Q201658",
+      "Q7777573",
+      "Q15961987"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#2",
+   "section": "Early concepts and pre-production",
+   "text": "The story was roughly based on the \"Beauty and the Beast\" (1740) fairy tale, set in historical Japan.",
+   "links": [
+    {
+     "text": "Beauty and the Beast",
+     "title": "Beauty and the Beast",
+     "qid": "Q495442",
+     "description": "French fairy tale",
+     "instanceOf": [
+      "Q47451145",
+      "Q699",
+      "Q1221280"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#3",
+   "section": "Early concepts and pre-production",
+   "text": "Inspired by the writings of Yoshie Hotta, Miyazaki also considered creating a film adaptation of the Hōjōki (1212), a Japanese literary classic on the ephemerality of life.",
+   "links": [
+    {
+     "text": "Yoshie Hotta",
+     "title": "Yoshie Hotta",
+     "qid": "Q927759",
+     "description": "Japanese writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hōjōki",
+     "title": "Hōjōki",
+     "qid": "Q636364",
+     "description": "Short work of the Kamakura period by Kamo no Chōmei",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1212
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#4",
+   "section": "Early concepts and pre-production",
+   "text": "That month, Miyazaki took four of the art directors to visit the island of Yakushima, which had already inspired some environments in Nausicaä of the Valley of the Wind, to achieve the environmental depiction that he was seeking to portray.",
+   "links": [
+    {
+     "text": "Yakushima",
+     "title": "Yakushima",
+     "qid": "Q242176",
+     "description": "Island in Kagoshima Prefecture, Japan",
+     "instanceOf": [
+      "Q23442"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#5",
+   "section": "Early concepts and pre-production",
+   "text": "The fifth art director, Kazuo Oga, went to the Shirakami-Sanchi mountains to draw inspiration for the Emishi village.",
+   "links": [
+    {
+     "text": "Kazuo Oga",
+     "title": "Kazuo Oga",
+     "qid": "Q2632277",
+     "description": "Japanese art director and illustrator (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Shirakami-Sanchi",
+     "title": "Shirakami-Sanchi",
+     "qid": "Q501638",
+     "description": "UNESCO World Heritage Site in Tōhoku, Japan",
+     "instanceOf": [
+      "Q1286517",
+      "Q1141462",
+      "Q46831"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#7",
+   "section": "Conflicts of nature, technology, and humanity",
+   "text": "He was inspired for the film's concept by the Epic of Gilgamesh (c. 2100–1200 BCE), an ancient epic poem that depicts the death of the forest god and the ruin of humanity.",
+   "links": [
+    {
+     "text": "Epic of Gilgamesh",
+     "title": "Epic of Gilgamesh",
+     "qid": "Q8272",
+     "description": "Epic poem from Mesopotamia",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    },
+    {
+     "text": "epic poem",
+     "title": "Epic poetry",
+     "qid": "Q37484",
+     "description": "Lengthy poem dealing with supernatural forces",
+     "instanceOf": [
+      "Q223393",
+      "Q968159"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#8",
+   "section": "Heterogeneity of society",
+   "text": "The film scholar Shiro Yoshioka felt that the writing of Yoshihiko Amino, another historical scholar, influenced Miyazaki's writing in this regard.",
+   "links": [
+    {
+     "text": "Yoshihiko Amino",
+     "title": "Yoshihiko Amino",
+     "qid": "Q8015317",
+     "description": "Japanese Marxist historian and public intellectual",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#9",
+   "section": "Heterogeneity of society",
+   "text": "He was also inspired to portray people with leprosy after visiting the Tama Zenshoen Sanatorium near his home in Tokyo.",
+   "links": [
+    {
+     "text": "Tama Zenshoen Sanatorium",
+     "title": "Tama Zenshoen Sanatorium",
+     "qid": "Q4660977",
+     "description": "Hospital in Tokyo, Japan",
+     "instanceOf": [
+      "Q16917",
+      "Q11421213",
+      "Q4287745"
+     ],
+     "year": 1909
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#10",
+   "section": "Style",
+   "text": "The film exaggerates its historical perspective to facilitate the narrative; Irontown, for example, was inspired primarily by metalworking settlements in China as well as a tatara furnace in the Shimane Prefecture.",
+   "links": [
+    {
+     "text": "tatara",
+     "title": "Tatara (furnace)",
+     "qid": "Q3131218",
+     "description": "Traditional Japanese furnace used to smelt iron and steel",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Shimane Prefecture",
+     "title": "Shimane Prefecture",
+     "qid": "Q132751",
+     "description": "Prefecture of Japan",
+     "instanceOf": [
+      "Q50337"
+     ],
+     "year": 1871
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#11",
+   "section": "Style",
+   "text": "Miyazaki lacked a historical reference for the Emishi people's garments, so the clothing worn by the girls in Ashitaka's village is influenced by styles from Bhutan and Thailand, and other characters' embroidered fabrics resemble traditional Ainu clothing.",
+   "links": [
+    {
+     "text": "Ainu clothing",
+     "title": "Ainu culture",
+     "qid": "Q11282348",
+     "description": "Overview of the culture of the Japanese indigenous people",
+     "instanceOf": [
+      "Q120870093",
+      "Q465299"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#12",
+   "section": "Home media and other releases",
+   "text": "Several related books have been published, including a manga series derived from the film's cels, art books with early sketches and storyboards, and reference works written by various academics.",
+   "links": [
+    {
+     "text": "reference works",
+     "title": "Reference work",
+     "qid": "Q13136",
+     "description": "Publication to which one can refer for confirmed facts",
+     "instanceOf": [
+      "Q223393",
+      "Q133449656"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#13",
+   "section": "Critical response",
+   "text": "On the review aggregator website Metacritic, the film was assigned a weighted average score of 78 out of 100 based on 31 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#14",
+   "section": "Legacy",
+   "text": "It has since become a cult film due to its sustained popularity among fans, and Pett wrote that the film is now an \"established cultural touchstone\", identifying multiple other works that it had influenced.",
+   "links": [
+    {
+     "text": "cult film",
+     "title": "Cult film",
+     "qid": "Q219557",
+     "description": "Films with a devoted fanbase",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#15",
+   "section": "Legacy",
+   "text": "James Cameron, for example, cited the film as an influence on his science fiction film Avatar (2009).",
+   "links": [
+    {
+     "text": "James Cameron",
+     "title": "James Cameron",
+     "qid": "Q42574",
+     "description": "Canadian filmmaker and explorer (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Avatar",
+     "title": "Avatar (2009 film)",
+     "qid": "Q24871",
+     "description": "2009 film by James Cameron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "princess-mononoke#16",
+   "section": "Legacy",
+   "text": "Critics have also named a number of video games that take influence from the film, including Ori and the Blind Forest (2015) and The Legend of Zelda: Breath of the Wild (2017).",
+   "links": [
+    {
+     "text": "Ori and the Blind Forest",
+     "title": "Ori and the Blind Forest",
+     "qid": "Q17513672",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "The Legend of Zelda: Breath of the Wild",
+     "title": "The Legend of Zelda: Breath of the Wild",
+     "qid": "Q17185964",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,397 @@
+{
+ "work": {
+  "title": "Kill Bill: Volume 1",
+  "qid": "Q165325",
+  "description": "2003 American film by Quentin Tarantino",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2003,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q3772"
+   ],
+   "screenwriter": [
+    "Q3772"
+   ],
+   "composer": [
+    "Q52447"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "kill-bill-volume-1#0",
+   "section": "Lead",
+   "text": "Kill Bill was inspired by 1970s exploitation films and martial arts films.",
+   "links": [
+    {
+     "text": "exploitation films",
+     "title": "Exploitation film",
+     "qid": "Q1067324",
+     "description": "Informal film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "martial arts films",
+     "title": "Martial arts film",
+     "qid": "Q1033891",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#1",
+   "section": "Writing",
+   "text": "Thurman cited Clint Eastwood's performance as Blondie in the 1966 film The Good, the Bad and the Ugly as an inspiration.",
+   "links": [
+    {
+     "text": "Clint Eastwood",
+     "title": "Clint Eastwood",
+     "qid": "Q43203",
+     "description": "American actor and filmmaker (born 1930)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Blondie",
+     "title": "Man with No Name",
+     "qid": "Q596978",
+     "description": "Character of actor Clint Eastwood",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Good, the Bad and the Ugly",
+     "title": "The Good, the Bad and the Ugly",
+     "qid": "Q41483",
+     "description": "1966 film directed by Sergio Leone",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#2",
+   "section": "Influences",
+   "text": "Kill Bill was inspired by exploitation films that played in cheap US theaters in the 1970s, including martial arts films, samurai cinema, blaxploitation films and spaghetti westerns.",
+   "links": [
+    {
+     "text": "exploitation films",
+     "title": "Exploitation film",
+     "qid": "Q1067324",
+     "description": "Informal film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "cheap US theaters",
+     "title": "Grindhouse",
+     "qid": "Q654526",
+     "description": "Low-budget movie theater",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "martial arts",
+     "title": "Martial arts film",
+     "qid": "Q1033891",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "samurai cinema",
+     "title": "Samurai cinema",
+     "qid": "Q169672",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "blaxploitation",
+     "title": "Blaxploitation",
+     "qid": "Q883179",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "spaghetti westerns",
+     "title": "Spaghetti Western",
+     "qid": "Q212781",
+     "description": "Italian Western subgenre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#3",
+   "section": "Influences",
+   "text": "It pays homage to the Shaw Brothers Studio, known for its martial arts films, with the inclusion of the ShawScope logo in the opening titles and the \"crashing zoom\", a fast zoom usually ending in a close-up commonly used in Shaw Brothers films.",
+   "links": [
+    {
+     "text": "Shaw Brothers Studio",
+     "title": "Shaw Brothers Studio",
+     "qid": "Q947354",
+     "description": "Film production company in Hong Kong",
+     "instanceOf": [
+      "Q1762059"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "zoom",
+     "title": "Zooming (filmmaking)",
+     "qid": "Q220285",
+     "description": "In filmmaking refers to the technique of changing the focal length of a zoom lens",
+     "instanceOf": [
+      "Q1439691",
+      "Q1001378"
+     ],
+     "year": null
+    },
+    {
+     "text": "close-up",
+     "title": "Close-up",
+     "qid": "Q296001",
+     "description": "Photography and film term referring to framing a shot",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#4",
+   "section": "Influences",
+   "text": "The animated sequence pays homage to the anime ultraviolence shown in Golgo 13: The Professional (1983) as well as the urban gothic elements of Wicked City (1987).",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Golgo 13: The Professional",
+     "title": "Golgo 13: The Professional",
+     "qid": "Q583684",
+     "description": "1983 Japanese anime film by Osamu Dezaki",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "urban gothic",
+     "title": "Urban Gothic",
+     "qid": "Q7899913",
+     "description": "Subgenre of Gothic fiction, film horror and television",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wicked City",
+     "title": "Wicked City (1987 film)",
+     "qid": "Q10943025",
+     "description": "1987 Japanese film by Yoshiaki Kawajiri",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#5",
+   "section": "Influences",
+   "text": "Tarantino stated in the supplementary material on the Kill Bill DVD that the character Hattori Hanzō was named in tribute to Sonny Chiba's former role as Hattori Hanzō (the historical 16th-century Iga ninja) in the 1980s Japanese TV series Shadow Warriors.",
+   "links": [
+    {
+     "text": "Iga ninja",
+     "title": "Iga-ryū",
+     "qid": "Q3275530",
+     "description": "Ninja tradition of Japan",
+     "instanceOf": [
+      "Q2386338"
+     ],
+     "year": null
+    },
+    {
+     "text": "Shadow Warriors",
+     "title": "Shadow Warriors (TV series)",
+     "qid": "Q924383",
+     "description": "1980 Japanese TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#6",
+   "section": "Influences",
+   "text": "This homage was arranged by the production coordinator Shinji Higuchi, who worked on both films.",
+   "links": [
+    {
+     "text": "Shinji Higuchi",
+     "title": "Shinji Higuchi",
+     "qid": "Q900501",
+     "description": "Japanese film director (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#7",
+   "section": "Influences",
+   "text": "According to Tarantino, the animated sequence was inspired by the 2001 Indian film Aalavandhan.",
+   "links": [
+    {
+     "text": "Aalavandhan",
+     "title": "Aalavandhan",
+     "qid": "Q3424207",
+     "description": "2001 Indian film directed by Suresh Krissna",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#8",
+   "section": "Reception",
+   "text": "On the review aggregator Rotten Tomatoes, Kill Bill: Volume 1 has a score of 85% based on reviews from 238 critics.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#9",
+   "section": "Reception",
+   "text": "At Metacritic, which assigns a weighted average score 69 out of 100 based on 43 reviews from mainstream critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#10",
+   "section": "Legacy",
+   "text": "The 2023 single \"Kill Bill\" by the American singer-songwriter SZA was inspired by the film.",
+   "links": [
+    {
+     "text": "Kill Bill",
+     "title": "Kill Bill (song)",
+     "qid": "Q115706733",
+     "description": "2023 single by SZA",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 2023
+    },
+    {
+     "text": "SZA",
+     "title": "SZA",
+     "qid": "Q16210722",
+     "description": "American singer-songwriter (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kill-bill-volume-1#11",
+   "section": "Legacy",
+   "text": "The 2026 single \"Tarantino\" by the Thai rapper and singer Lisa, was inspired by the director and the film.",
+   "links": [
+    {
+     "text": "Tarantino",
+     "title": "Tarantino (song)",
+     "qid": "Q141775659",
+     "description": "2026 single by Lisa",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 2026
+    },
+    {
+     "text": "Lisa",
+     "title": "Lisa (rapper)",
+     "qid": "Q26707663",
+     "description": "Thai rapper and singer (born 1997)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

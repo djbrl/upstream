@@ -1,0 +1,218 @@
+{
+ "work": {
+  "title": "Castlevania: Symphony of the Night",
+  "qid": "Q2007022",
+  "description": "1997 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1997,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q59503228",
+    "Q2713547"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q2698275"
+   ],
+   "developer": [
+    "Q45700"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "castlevania-symphony-of-the-night#0",
+   "section": "Lead",
+   "text": "The game garnered acclaim, often cited by critics as one of the greatest video games ever made, praising its gameplay innovations, atmosphere, visuals and soundtrack with criticism directed towards the voice acting.",
+   "links": [
+    {
+     "text": "greatest video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "castlevania-symphony-of-the-night#1",
+   "section": "Lead",
+   "text": "It is also considered the definitive pioneer of the Metroidvania genre, combining the two games and inspiring numerous exploration-based action-adventure games ever since.",
+   "links": [
+    {
+     "text": "Metroidvania",
+     "title": "Metroidvania",
+     "qid": "Q19643088",
+     "description": "Video game sub-genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "action-adventure games",
+     "title": "Action-adventure game",
+     "qid": "Q343568",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "castlevania-symphony-of-the-night#2",
+   "section": "Development",
+   "text": "Igarashi looked to Nintendo's The Legend of Zelda series, which involved much exploration and backtracking to extend the amount of gameplay, but by making it a side-scroller, it thus became similar to Metroid; Symphony of the Night was also directly influenced by Super Metroid.",
+   "links": [
+    {
+     "text": "The Legend of Zelda",
+     "title": "The Legend of Zelda",
+     "qid": "Q12393",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Metroid",
+     "title": "Metroid",
+     "qid": "Q12397",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Super Metroid",
+     "title": "Super Metroid",
+     "qid": "Q1194825",
+     "description": "1994 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "castlevania-symphony-of-the-night#3",
+   "section": "Development",
+   "text": "Her designs for the game are heavily influenced by bishōnen-style art.",
+   "links": [
+    {
+     "text": "bishōnen",
+     "title": "Bishōnen",
+     "qid": "Q866369",
+     "description": "Japanese term for an attractive young man",
+     "instanceOf": [
+      "Q136926369"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "castlevania-symphony-of-the-night#4",
+   "section": "PlayStation and Saturn",
+   "text": "The Japanese release was packaged with an art book containing a small manga based on the game and a soundtrack compiled from most of the previous Castlevania games.",
+   "links": [
+    {
+     "text": "manga",
+     "title": "Manga",
+     "qid": "Q8274",
+     "description": "Japanese comics or graphic novels",
+     "instanceOf": [
+      "Q26971562",
+      "Q20087698",
+      "Q627436"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "castlevania-symphony-of-the-night#5",
+   "section": "Re-releases",
+   "text": "Android and iOS ports of the game were released on March 4, 2020, based on the Dracula X Chronicles version.",
+   "links": [
+    {
+     "text": "Android",
+     "title": "Android (operating system)",
+     "qid": "Q94",
+     "description": "Operating system for mobile devices",
+     "instanceOf": [
+      "Q920890",
+      "Q241317",
+      "Q1130645"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "iOS",
+     "title": "IOS",
+     "qid": "Q48493",
+     "description": "Mobile operating system by Apple",
+     "instanceOf": [
+      "Q920890",
+      "Q14656",
+      "Q241317"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "castlevania-symphony-of-the-night#6",
+   "section": "Re-releases",
+   "text": "In 2010, Castlevania Puzzle: Encore of the Night, a puzzle game based on Symphony of the Night, was released for iOS.",
+   "links": [
+    {
+     "text": "Castlevania Puzzle: Encore of the Night",
+     "title": "Castlevania Puzzle: Encore of the Night",
+     "qid": "Q3663095",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "puzzle game",
+     "title": "Puzzle video game",
+     "qid": "Q54767",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "iOS",
+     "title": "IOS",
+     "qid": "Q48493",
+     "description": "Mobile operating system by Apple",
+     "instanceOf": [
+      "Q920890",
+      "Q14656",
+      "Q241317"
+     ],
+     "year": 2007
+    }
+   ]
+  }
+ ]
+}

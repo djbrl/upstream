@@ -1,0 +1,245 @@
+{
+ "work": {
+  "title": "System Shock",
+  "qid": "Q1151634",
+  "description": "1994 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1994,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q3090724"
+   ],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q1131475"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "system-shock#0",
+   "section": "Lead",
+   "text": "System Shock's 3D engine, physics simulation and complex gameplay have been cited as both innovative and influential.",
+   "links": [
+    {
+     "text": "3D",
+     "title": "3D computer graphics",
+     "qid": "Q189177",
+     "description": "Graphics that use a three-dimensional representation of geometric data",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "system-shock#1",
+   "section": "Initial design",
+   "text": "Here, Grossman took influence from Edgar Lee Masters' Spoon River Anthology, a collection of poems written as the epitaphs of fictional individuals.",
+   "links": [
+    {
+     "text": "Edgar Lee Masters",
+     "title": "Edgar Lee Masters",
+     "qid": "Q468247",
+     "description": "American poet (1868–1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Spoon River Anthology",
+     "title": "Spoon River Anthology",
+     "qid": "Q461760",
+     "description": "1916 poetry collection by Edgar Lee Masters",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 1915
+    }
+   ]
+  },
+  {
+   "id": "system-shock#2",
+   "section": "Production",
+   "text": "Afterward, her voice was heavily edited in post-production, which created a robotic effect inspired by the voice of Max Headroom.",
+   "links": [
+    {
+     "text": "Max Headroom",
+     "title": "Max Headroom",
+     "qid": "Q16203925",
+     "description": "American fictional character developed for British TV",
+     "instanceOf": [
+      "Q1792372",
+      "Q66481339",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "system-shock#3",
+   "section": "Legacy",
+   "text": "In a Gamasutra feature, Patrick Redding of Ubisoft attested that \"the fact that so many of System Shock's features are now virtually de rigueur in modern sci-fi shooters is a testament to the influence exerted by this one game\".",
+   "links": [
+    {
+     "text": "Gamasutra",
+     "title": "Game Developer (website)",
+     "qid": "Q1007902",
+     "description": "Video game developer website",
+     "instanceOf": [
+      "Q72398691",
+      "Q43229"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Ubisoft",
+     "title": "Ubisoft",
+     "qid": "Q188273",
+     "description": "French video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q1137109",
+      "Q43229"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "sci-fi",
+     "title": "Science fiction",
+     "qid": "Q24925",
+     "description": "Literary genre",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "system-shock#4",
+   "section": "Legacy",
+   "text": "Eurogamer called the System Shock series \"the benchmark for intelligent first-person gaming\" and noted that it \"kick-start[ed] the revolution which ... has influenced the design of countless other games\".",
+   "links": [
+    {
+     "text": "Eurogamer",
+     "title": "Eurogamer",
+     "qid": "Q281243",
+     "description": "Video games news and reviews website",
+     "instanceOf": [
+      "Q72398691"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "system-shock#5",
+   "section": "Legacy",
+   "text": "The game has been cited as a key popularizer of emergent gameplay, and alongside Thief and Deus Ex, is considered one of the defining games of the immersive sim genre.",
+   "links": [
+    {
+     "text": "emergent gameplay",
+     "title": "Emergent gameplay",
+     "qid": "Q5370763",
+     "description": "Aspect of gameplay",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "immersive sim",
+     "title": "Immersive sim",
+     "qid": "Q30680823",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "system-shock#6",
+   "section": "Legacy",
+   "text": "System Shock was one of the key inspirations behind Irrational's BioShock.",
+   "links": [
+    {
+     "text": "BioShock",
+     "title": "BioShock",
+     "qid": "Q57270",
+     "description": "2007 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "system-shock#7",
+   "section": "Sequels and remakes",
+   "text": "Metacritic calculated an average score of 85 out of 100, based on nine critic reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "system-shock#8",
+   "section": "Sequels and remakes",
+   "text": "Zen Studios released a pinball table based on System Shock for both Pinball FX and Pinball M on February 15, 2024, with the wizard mode featuring a showdown with SHODAN.",
+   "links": [
+    {
+     "text": "Zen Studios",
+     "title": "Zen Studios",
+     "qid": "Q779114",
+     "description": "Hungarian video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Pinball FX",
+     "title": "Pinball FX (2023 video game)",
+     "qid": "Q120802737",
+     "description": "2023 pinball video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2023
+    },
+    {
+     "text": "Pinball M",
+     "title": "Pinball FX (2023 video game)",
+     "qid": "Q120802737",
+     "description": "2023 pinball video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2023
+    }
+   ]
+  }
+ ]
+}

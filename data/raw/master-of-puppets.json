@@ -1,0 +1,496 @@
+{
+ "work": {
+  "title": "Master of Puppets",
+  "qid": "Q187507",
+  "description": "1986 studio album by Metallica",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1986,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q15920"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "master-of-puppets#0",
+   "section": "Lead",
+   "text": "It is widely regarded to be one of the greatest and most influential metal albums of all time, and is credited with consolidating the American thrash metal scene.",
+   "links": [
+    {
+     "text": "thrash metal",
+     "title": "Thrash metal",
+     "qid": "Q483352",
+     "description": "Subgenre of heavy metal",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#1",
+   "section": "Background and recording",
+   "text": "The album revitalized the American metal underground scene, and inspired similar records by contemporaries.",
+   "links": [
+    {
+     "text": "metal",
+     "title": "Heavy metal music",
+     "qid": "Q38848",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451",
+      "Q14946528"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "underground scene",
+     "title": "Underground music",
+     "qid": "Q1373485",
+     "description": "Music perceived as outside or opposed to mainstream popular music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#2",
+   "section": "Background and recording",
+   "text": "The album was recorded with the following equipment: Hammett's guitars were a 1974 Gibson Flying V, a Jackson Randy Rhoads, and a Fernandes Stratocaster copy; Hetfield used a Jackson King V played through a Mesa/Boogie Mark IIC+ amplifier modified as a pre-amp; Burton played an Aria Pro II SB1000 through Mesa/Boogie amplifier heads and cabinets; Ulrich played Tama drum equipment, and borrowed a rare Ludwig Black Beauty snare drum from Def Leppard drummer Rick Allen.",
+   "links": [
+    {
+     "text": "Gibson Flying V",
+     "title": "Gibson Flying V",
+     "qid": "Q58228",
+     "description": "Electric guitar",
+     "instanceOf": [
+      "Q29982117"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Jackson Randy Rhoads",
+     "title": "Jackson Rhoads",
+     "qid": "Q544437",
+     "description": "Model of electric guitar",
+     "instanceOf": [
+      "Q29982117"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fernandes",
+     "title": "Fernandes Guitars",
+     "qid": "Q509507",
+     "description": "Japanese musical instrument manufacturer",
+     "instanceOf": [
+      "Q4830453",
+      "Q55190325"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Jackson King V",
+     "title": "Jackson King V",
+     "qid": "Q835795",
+     "description": "Electric guitar model",
+     "instanceOf": [
+      "Q29982117"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mesa/Boogie Mark IIC+",
+     "title": "Mesa/Boogie Mark IIC+",
+     "qid": "Q138942581",
+     "description": "Model of guitar amplifier",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Aria Pro II SB1000",
+     "title": "Aria (guitar company)",
+     "qid": "Q654180",
+     "description": "Japanese musical instrument manufacturer",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1956
+    },
+    {
+     "text": "Tama",
+     "title": "Tama Drums",
+     "qid": "Q1536520",
+     "description": "Japanese drum brand",
+     "instanceOf": [
+      "Q4830453",
+      "Q55190325",
+      "Q6881511",
+      "Q431289"
+     ],
+     "year": 1962
+    },
+    {
+     "text": "Def Leppard",
+     "title": "Def Leppard",
+     "qid": "Q182890",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Rick Allen",
+     "title": "Rick Allen (drummer)",
+     "qid": "Q323356",
+     "description": "English drummer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#3",
+   "section": "Music and lyrics",
+   "text": "\"The Thing That Should Not Be\" was inspired by the Cthulhu Mythos created by famed horror writer H.P.",
+   "links": [
+    {
+     "text": "Cthulhu Mythos",
+     "title": "Cthulhu Mythos",
+     "qid": "Q621596",
+     "description": "Shared fictional universe based on the work of H. P. Lovecraft",
+     "instanceOf": [
+      "Q559618",
+      "Q3275581",
+      "Q7725310"
+     ],
+     "year": null
+    },
+    {
+     "text": "H.P. Lovecraft",
+     "title": "H. P. Lovecraft",
+     "qid": "Q169566",
+     "description": "American writer (1890–1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#4",
+   "section": "Music and lyrics",
+   "text": "Lovecraft, with notable direct references to The Shadow over Innsmouth and to Cthulhu himself, who is the subject matter of the song's chorus.",
+   "links": [
+    {
+     "text": "The Shadow over Innsmouth",
+     "title": "The Shadow over Innsmouth",
+     "qid": "Q1068054",
+     "description": "1936 horror novella by H. P. Lovecraft",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1936
+    },
+    {
+     "text": "Cthulhu",
+     "title": "Cthulhu",
+     "qid": "Q12038",
+     "description": "Fictional cosmic entity",
+     "instanceOf": [
+      "Q841818"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#5",
+   "section": "Music and lyrics",
+   "text": "The Black Sabbath-influenced guitars are down-tuned, creating slow and moody ambience.",
+   "links": [
+    {
+     "text": "Black Sabbath",
+     "title": "Black Sabbath",
+     "qid": "Q47670",
+     "description": "English heavy metal band",
+     "instanceOf": [
+      "Q56816954"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#6",
+   "section": "Music and lyrics",
+   "text": "\"Welcome Home (Sanitarium)\" was based on Ken Kesey's novel One Flew Over the Cuckoo's Nest and conveys the thoughts of a patient unjustly caged in a mental institution.",
+   "links": [
+    {
+     "text": "Welcome Home (Sanitarium)",
+     "title": "Welcome Home (Sanitarium)",
+     "qid": "Q848605",
+     "description": "1986 song by Metallica",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Ken Kesey",
+     "title": "Ken Kesey",
+     "qid": "Q244390",
+     "description": "American writer and countercultural figure (1935–2001)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "One Flew Over the Cuckoo's Nest",
+     "title": "One Flew Over the Cuckoo's Nest (novel)",
+     "qid": "Q857313",
+     "description": "1962 novel by Ken Kesey",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#7",
+   "section": "Music and lyrics",
+   "text": "It starts with a series of reversed bass chords based on the chorale prelude of Bach's \"Come, Sweet Death\".",
+   "links": [
+    {
+     "text": "Bach",
+     "title": "Johann Sebastian Bach",
+     "qid": "Q1339",
+     "description": "German composer (1685–1750)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Come, Sweet Death",
+     "title": "Komm, süßer Tod, komm selge Ruh",
+     "qid": "Q1779999",
+     "description": "1736 song by Johann Sebastian Bach",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#8",
+   "section": "Music and lyrics",
+   "text": "The song then jumps into a rapid rhythm with a pedal-point riff in E that Hammett says was influenced by Deep Purple.",
+   "links": [
+    {
+     "text": "Deep Purple",
+     "title": "Deep Purple",
+     "qid": "Q101505",
+     "description": "British rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#9",
+   "section": "Reception",
+   "text": "By contrast, Spin's Judge I-Rankin was disappointed with the album and said, although the production is exceptional and Metallica's experimentation is commendable, it eschews the less \"intellectual\" approach of Kill 'Em All for a MDC-inspired direction that is inconsistent.",
+   "links": [
+    {
+     "text": "Spin",
+     "title": "Spin (magazine)",
+     "qid": "Q1025912",
+     "description": "American music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "MDC",
+     "title": "MDC (band)",
+     "qid": "Q1785354",
+     "description": "American punk rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#10",
+   "section": "Reception",
+   "text": "Bassist Robert Trujillo cited Master of Puppets as his favorite album, \"I feel Master of Puppets has a lot of everything.",
+   "links": [
+    {
+     "text": "Robert Trujillo",
+     "title": "Robert Trujillo",
+     "qid": "Q213229",
+     "description": "American bassist (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#11",
+   "section": "Legacy",
+   "text": "Kerrang! released a tribute album titled Master of Puppets: Remastered with the April 8, 2006, edition of the magazine to celebrate the 20th anniversary of Master of Puppets.",
+   "links": [
+    {
+     "text": "Kerrang!",
+     "title": "Kerrang!",
+     "qid": "Q43281",
+     "description": "British rock, punk and heavy metal music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#12",
+   "section": "Legacy",
+   "text": "The album featured cover versions of Metallica songs by Machine Head, Bullet for My Valentine, Chimaira, Mastodon, Mendeed, and Trivium—all of which are influenced by Metallica.",
+   "links": [
+    {
+     "text": "Machine Head",
+     "title": "Machine Head (band)",
+     "qid": "Q319458",
+     "description": "American heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Bullet for My Valentine",
+     "title": "Bullet for My Valentine",
+     "qid": "Q485385",
+     "description": "Welsh heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Chimaira",
+     "title": "Chimaira",
+     "qid": "Q1073095",
+     "description": "American heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Mastodon",
+     "title": "Mastodon (band)",
+     "qid": "Q548844",
+     "description": "American heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Mendeed",
+     "title": "Mendeed",
+     "qid": "Q1461363",
+     "description": "Scottish heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Trivium",
+     "title": "Trivium (band)",
+     "qid": "Q390684",
+     "description": "American metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#13",
+   "section": "Later live performances",
+   "text": "While filming its 3D movie Metallica: Through the Never (2013) at Rogers Arena in Vancouver, crosses were rising from the stage during the song, reminiscent of the album's cover art.",
+   "links": [
+    {
+     "text": "Metallica: Through the Never",
+     "title": "Metallica: Through the Never",
+     "qid": "Q13642259",
+     "description": "2013 American concert film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Rogers Arena",
+     "title": "Rogers Arena",
+     "qid": "Q517318",
+     "description": "Multi-purpose arena in Vancouver, Canada",
+     "instanceOf": [
+      "Q641226"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "master-of-puppets#14",
+   "section": "2017 deluxe box set",
+   "text": "Classic Rock magazine's Philip Wilding praised the remastered songs and cited the working mixes and demos as the box set's highlights, writing: \"It's a wonderful insight into the machinations of one of the biggest bands in the world, as well as the fallibility that can only be overcome by hard graft and equal amounts of inspiration.\"",
+   "links": [
+    {
+     "text": "Classic Rock",
+     "title": "Classic Rock (magazine)",
+     "qid": "Q509854",
+     "description": "British rock music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1998
+    }
+   ]
+  }
+ ]
+}

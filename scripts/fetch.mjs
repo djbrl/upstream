@@ -7,7 +7,7 @@ import { parse } from "node-html-parser";
 
 const API = "https://en.wikipedia.org/w/api.php";
 const WD = "https://www.wikidata.org/w/api.php";
-const UA = { "User-Agent": "upstream-spike/0.1 (hackathon research; contact via GitHub)" };
+const UA = { "User-Agent": "UpstreamBot/0.1 (https://github.com/djbrl/upstream) node-fetch bot" };
 const OUT = new URL("../data/raw/", import.meta.url);
 
 // Words that mark a sentence as being about where a work came from or what it led to.

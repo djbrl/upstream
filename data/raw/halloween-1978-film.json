@@ -1,0 +1,327 @@
+{
+ "work": {
+  "title": "Halloween (1978 film)",
+  "qid": "Q221103",
+  "description": "Film by John Carpenter",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1978,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q95008"
+   ],
+   "screenwriter": [
+    "Q95008",
+    "Q262102"
+   ],
+   "composer": [
+    "Q95008"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "halloween-1978-film#0",
+   "section": "Themes",
+   "text": "According to Gill, the dangers of suburbia is another major theme that runs throughout the film and the slasher genre at large: Gill states that slasher films \"seem to mock white flight to gated communities, in particular the attempts of parents to shield their children from the dangerous influences represented by the city.\"",
+   "links": [
+    {
+     "text": "suburbia",
+     "title": "Suburb",
+     "qid": "Q188509",
+     "description": "Human settlement within a metropolitan area",
+     "instanceOf": [
+      "Q15700808",
+      "Q137015716"
+     ],
+     "year": null
+    },
+    {
+     "text": "white flight",
+     "title": "White flight",
+     "qid": "Q2989605",
+     "description": "Mass exodus of white people from areas becoming more diverse",
+     "instanceOf": [
+      "Q33104069"
+     ],
+     "year": null
+    },
+    {
+     "text": "gated communities",
+     "title": "Gated community",
+     "qid": "Q75848",
+     "description": "Residential community with controlled entrances",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#1",
+   "section": "Screenplay",
+   "text": "By Hill's recollection, the script took three weeks to write, and much of the inspiration behind the plot came from Celtic traditions of Halloween such as the festival of Samhain.",
+   "links": [
+    {
+     "text": "Celtic",
+     "title": "Ancient Celtic religion",
+     "qid": "Q263031",
+     "description": "Religion practised by ancient Celtic people",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Samhain",
+     "title": "Samhain",
+     "qid": "Q207365",
+     "description": "Gaelic festival marking the start of winter",
+     "instanceOf": [
+      "Q134485952"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#2",
+   "section": "Screenplay",
+   "text": "Many script details were drawn from Carpenter's and Hill's own backgrounds and early careers: The fictional town of Haddonfield, Illinois was derived from Haddonfield, New Jersey, where Hill was raised, while several of the street names were taken from Carpenter's hometown of Bowling Green, Kentucky.",
+   "links": [
+    {
+     "text": "Haddonfield, New Jersey",
+     "title": "Haddonfield, New Jersey",
+     "qid": "Q1089224",
+     "description": "Borough in Camden County, New Jersey, US",
+     "instanceOf": [
+      "Q2911266"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bowling Green, Kentucky",
+     "title": "Bowling Green, Kentucky",
+     "qid": "Q694545",
+     "description": "City in Kentucky, United States",
+     "instanceOf": [
+      "Q1093829",
+      "Q62049"
+     ],
+     "year": 1798
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#3",
+   "section": "Screenplay",
+   "text": "Homage is paid to Alfred Hitchcock with two characters' names: Tommy Doyle is named after Lt.",
+   "links": [
+    {
+     "text": "Alfred Hitchcock",
+     "title": "Alfred Hitchcock",
+     "qid": "Q7374",
+     "description": "English filmmaker (1899–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#4",
+   "section": "Screenplay",
+   "text": "Loomis' name was derived from Sam Loomis (John Gavin) from Psycho, the boyfriend of Marion Crane (Janet Leigh, who is the real-life mother of Jamie Lee Curtis).",
+   "links": [
+    {
+     "text": "Sam Loomis",
+     "title": "Psycho (1960 film)",
+     "qid": "Q163038",
+     "description": "1960 film directed by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "John Gavin",
+     "title": "John Gavin",
+     "qid": "Q145627",
+     "description": "American actor (1931–2018)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Psycho",
+     "title": "Psycho (1960 film)",
+     "qid": "Q163038",
+     "description": "1960 film directed by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "Marion Crane",
+     "title": "Marion Crane",
+     "qid": "Q6765157",
+     "description": "Fictional character from the 1959 novel Psycho; portrayed by Janet Leigh in the 1960 film",
+     "instanceOf": [
+      "Q15773347",
+      "Q15632617"
+     ],
+     "year": null
+    },
+    {
+     "text": "Janet Leigh",
+     "title": "Janet Leigh",
+     "qid": "Q205314",
+     "description": "American actress and author (1927–2004)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#5",
+   "section": "Screenplay",
+   "text": "Carpenter also took inspiration from the character of The Gunslinger from Westworld (1973) for Michael Myers.",
+   "links": [
+    {
+     "text": "Westworld",
+     "title": "Westworld (film)",
+     "qid": "Q503343",
+     "description": "1973 science fiction film directed by Michael Crichton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#6",
+   "section": "Retrospective",
+   "text": "On the review aggregation website Rotten Tomatoes, which records both contemporaneous and more recent reviews, Halloween holds a 97% approval rating based on 92 critic reviews, with an average rating of 9.0/10.",
+   "links": [
+    {
+     "text": "review aggregation",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "average rating",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#7",
+   "section": "Retrospective",
+   "text": "On Metacritic, the film has a weighted average score of 91 out of 100 based on 21 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "halloween-1978-film#8",
+   "section": "Novelization and video games",
+   "text": "In 2025, IllFonic announced Halloween: The Game, a stealth survival horror game based on the 1978 film and co-published with Gun Interactive.",
+   "links": [
+    {
+     "text": "IllFonic",
+     "title": "IllFonic",
+     "qid": "Q19802998",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q1589009",
+      "Q210167"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Halloween: The Game",
+     "title": "Halloween: The Game",
+     "qid": "Q135916780",
+     "description": "2026 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2026
+    },
+    {
+     "text": "stealth",
+     "title": "Stealth game",
+     "qid": "Q858523",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "survival horror",
+     "title": "Survival horror",
+     "qid": "Q333967",
+     "description": "Video game subgenre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gun Interactive",
+     "title": "Gun Interactive",
+     "qid": "Q26260375",
+     "description": "American video game publisher",
+     "instanceOf": [
+      "Q1137109"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "work": {
+  "title": "Bloodborne",
+  "qid": "Q17154554",
+  "description": "2015 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2015,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q11454590"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q5185888",
+    "Q23001789"
+   ],
+   "developer": [
+    "Q2414469",
+    "Q334904"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "bloodborne#0",
+   "section": "Lead",
+   "text": "The game follows a Hunter through the decrepit Gothic, Victorian-era inspired city of Yharnam, whose inhabitants are afflicted with a blood-borne disease.",
+   "links": [
+    {
+     "text": "Gothic",
+     "title": "Gothic architecture",
+     "qid": "Q176483",
+     "description": "Architectural style of medieval Europe",
+     "instanceOf": [
+      "Q32880"
+     ],
+     "year": null
+    },
+    {
+     "text": "Victorian-era",
+     "title": "Victorian era",
+     "qid": "Q182688",
+     "description": "Queen Victoria's reign, 1837 to 1901",
+     "instanceOf": [
+      "Q11514315",
+      "Q186408"
+     ],
+     "year": 1837
+    },
+    {
+     "text": "Yharnam",
+     "title": "Yharnam",
+     "qid": "Q104867564",
+     "description": "Fictional city",
+     "instanceOf": [
+      "Q65630486"
+     ],
+     "year": null
+    },
+    {
+     "text": "blood-borne disease",
+     "title": "Blood-borne disease",
+     "qid": "Q4927522",
+     "description": "Medical condition",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "bloodborne#1",
+   "section": "Lead",
+   "text": "Bearing many similarities to FromSoftware's Dark Souls series, Bloodborne was inspired by the literary works of authors H.",
+   "links": [
+    {
+     "text": "Dark Souls",
+     "title": "Dark Souls",
+     "qid": "Q99431276",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673",
+      "Q559618"
+     ],
+     "year": null
+    },
+    {
+     "text": "H. P. Lovecraft",
+     "title": "H. P. Lovecraft",
+     "qid": "Q169566",
+     "description": "American writer (1890–1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "bloodborne#2",
+   "section": "Lead",
+   "text": "Bloodborne has been cited as one of the greatest video games ever made, with praise directed at its gameplay, atmosphere, sound design, Lovecraftian themes and interconnected world design.",
+   "links": [
+    {
+     "text": "greatest video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "bloodborne#3",
+   "section": "Development",
+   "text": "The game's Victorian Gothic setting was partly inspired by the novel Dracula, and the architecture of locations in Romania and the Czech Republic.",
+   "links": [
+    {
+     "text": "Dracula",
+     "title": "Dracula",
+     "qid": "Q41542",
+     "description": "1897 novel by Bram Stoker",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1897
+    }
+   ]
+  },
+  {
+   "id": "bloodborne#4",
+   "section": "Release",
+   "text": "An officially licensed card game, based on the game's Chalice Dungeons, was published by CoolMiniOrNot and released in November 2016.",
+   "links": [
+    {
+     "text": "CoolMiniOrNot",
+     "title": "CMON Limited",
+     "qid": "Q16833752",
+     "description": "Chinese miniatures and board game company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "bloodborne#5",
+   "section": "Film adaptation",
+   "text": "In April 2026, Sony Pictures announced an adult animated feature film based on the game, with YouTuber Seán McLoughlin (jacksepticeye) on board as producer.",
+   "links": [
+    {
+     "text": "Sony Pictures",
+     "title": "Sony Pictures",
+     "qid": "Q822314",
+     "description": "American media and entertainment company",
+     "instanceOf": [
+      "Q658255",
+      "Q1762059"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "YouTuber",
+     "title": "YouTuber",
+     "qid": "Q17125263",
+     "description": "Creator producing YouTube videos",
+     "instanceOf": [
+      "Q12737077"
+     ],
+     "year": null
+    },
+    {
+     "text": "Seán McLoughlin (jacksepticeye)",
+     "title": "Jacksepticeye",
+     "qid": "Q20089050",
+     "description": "Irish YouTuber (born 1990)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

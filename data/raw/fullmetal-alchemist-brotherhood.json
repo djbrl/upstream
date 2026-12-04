@@ -1,0 +1,55 @@
+{
+ "work": {
+  "title": "Fullmetal Alchemist: Brotherhood",
+  "qid": "Q437808",
+  "description": "Japanese anime television series",
+  "instanceOf": [
+   "Q63952888"
+  ],
+  "year": 2009,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q8049983"
+   ],
+   "screenwriter": [
+    "Q5771158"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "fullmetal-alchemist-brotherhood#0",
+   "section": "Reception",
+   "text": "On review aggregator site Rotten Tomatoes, the series holds an approval rating of 100% based on 14 reviews, with an average rating of 8/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  }
+ ]
+}

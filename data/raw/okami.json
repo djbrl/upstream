@@ -1,0 +1,497 @@
+{
+ "work": {
+  "title": "Ōkami",
+  "qid": "Q385184",
+  "description": "2006 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2006,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q555749"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q2828942"
+   ],
+   "developer": [
+    "Q1102774",
+    "Q1340558"
+   ],
+   "performer": [
+    "Q3131538"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "okami#0",
+   "section": "Lead",
+   "text": "It features a sumi-e-inspired cel-shaded visual style and the Celestial Brush, a gesture-system to perform miracles.",
+   "links": [
+    {
+     "text": "sumi-e",
+     "title": "Ink wash painting",
+     "qid": "Q756712",
+     "description": "Chinese painting style using black ink",
+     "instanceOf": [
+      "Q1231896",
+      "Q968159"
+     ],
+     "year": null
+    },
+    {
+     "text": "cel-shaded",
+     "title": "Cel shading",
+     "qid": "Q1049253",
+     "description": "Computer graphics rendering technique used to mimic the look of 2D animation",
+     "instanceOf": [
+      "Q3516833",
+      "Q129102445"
+     ],
+     "year": null
+    },
+    {
+     "text": "gesture-system",
+     "title": "Pointing device gesture",
+     "qid": "Q658018",
+     "description": "Computer input method",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#1",
+   "section": "Lead",
+   "text": "The gameplay is modeled on The Legend of Zelda, one of director Hideki Kamiya's favorite series.",
+   "links": [
+    {
+     "text": "The Legend of Zelda",
+     "title": "The Legend of Zelda",
+     "qid": "Q12393",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Hideki Kamiya",
+     "title": "Hideki Kamiya",
+     "qid": "Q555749",
+     "description": "Japanese video game designer and director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#2",
+   "section": "Lead",
+   "text": "A spiritual successor on the Nintendo DS, Ōkamiden, was released in Japan in September 2010, followed by North America and Europe in March 2011.",
+   "links": [
+    {
+     "text": "Nintendo DS",
+     "title": "Nintendo DS",
+     "qid": "Q170323",
+     "description": "Handheld game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Ōkamiden",
+     "title": "Ōkamiden",
+     "qid": "Q1054901",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "okami#3",
+   "section": "Gameplay",
+   "text": "The gameplay style is a mix of action, platform, and puzzle gaming genres, and has been noted by many reviewers to have numerous similarities in overall gameplay style to The Legend of Zelda series, an inspiration that director Hideki Kamiya, a self-proclaimed Zelda fan, has admitted has influenced his general game design.",
+   "links": [
+    {
+     "text": "The Legend of Zelda series",
+     "title": "The Legend of Zelda",
+     "qid": "Q12393",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "okami#4",
+   "section": "Gameplay",
+   "text": "Weapons inspired by the Imperial Regalia of Japan (the Reflector, the Rosaries, and the Glaive) can be equipped on Amaterasu as either main or sub-weapons (one each), and used in addition to other melee attacks that the player can have Amaterasu learn through the course of the game.",
+   "links": [
+    {
+     "text": "Imperial Regalia of Japan",
+     "title": "Imperial Regalia of Japan",
+     "qid": "Q327465",
+     "description": "Three legendary treasures",
+     "instanceOf": [
+      "Q119814",
+      "Q29430681"
+     ],
+     "year": null
+    },
+    {
+     "text": "Reflector",
+     "title": "Yata no Kagami",
+     "qid": "Q2610017",
+     "description": "Sacred mirror that is part of the Imperial Regalia of Japan",
+     "instanceOf": [
+      "Q11591009"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rosaries",
+     "title": "Magatama",
+     "qid": "Q334232",
+     "description": "Japanese curved beads",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Glaive",
+     "title": "Kusanagi no Tsurugi",
+     "qid": "Q14944",
+     "description": "Legendary sword of the Imperial Regalia of Japan",
+     "instanceOf": [
+      "Q1378080",
+      "Q11610935"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#5",
+   "section": "Celestial Brush",
+   "text": "These techniques are learned through the course of the game by completing constellations to release the Celestial Brush gods (inspired by the Chinese zodiac) from their hiding spots.",
+   "links": [
+    {
+     "text": "constellations",
+     "title": "Constellation",
+     "qid": "Q8928",
+     "description": "Group of stars on the celestial sphere",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Chinese zodiac",
+     "title": "Chinese zodiac",
+     "qid": "Q1976204",
+     "description": "Lunar calendar classification in a 12-year cycle",
+     "instanceOf": [
+      "Q5962346"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#6",
+   "section": "Characters",
+   "text": "He leads the Tao Troopers whose members Abe and Kamo are based on two famous onmyōji: Abe no Seimei and Kamo no Yasunori.",
+   "links": [
+    {
+     "text": "onmyōji",
+     "title": "Onmyōdō",
+     "qid": "Q1340540",
+     "description": "Traditional Japanese esoteric cosmology and divination system",
+     "instanceOf": [
+      "Q2998321",
+      "Q131505",
+      "Q1043197",
+      "Q172904"
+     ],
+     "year": 600
+    },
+    {
+     "text": "Abe no Seimei",
+     "title": "Abe no Seimei",
+     "qid": "Q1150151",
+     "description": "Japanese mystic",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kamo no Yasunori",
+     "title": "Kamo no Yasunori",
+     "qid": "Q6358935",
+     "description": "Japanese onmyōji",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#7",
+   "section": "Development",
+   "text": "While the team tried to optimize the game engine, character designer Kenichiro Yoshimura drew the wolf character using a brush, which inspired Kamiya and other leads to adopt the Ukiyo-e and sumi-e style, both Japanese watercolor and wood carving techniques used in notable works such as those of Hokusai, and which better conveyed the connection of restoring nature, while also resolving the performance issues.",
+   "links": [
+    {
+     "text": "Ukiyo-e",
+     "title": "Ukiyo-e",
+     "qid": "Q185905",
+     "description": "Genre of Japanese art",
+     "instanceOf": [
+      "Q1792379",
+      "Q968159"
+     ],
+     "year": 1700
+    },
+    {
+     "text": "sumi-e",
+     "title": "Ink wash painting",
+     "qid": "Q756712",
+     "description": "Chinese painting style using black ink",
+     "instanceOf": [
+      "Q1231896",
+      "Q968159"
+     ],
+     "year": null
+    },
+    {
+     "text": "Japanese watercolor",
+     "title": "Japanese painting",
+     "qid": "Q1683295",
+     "description": "Art of painting in Japan",
+     "instanceOf": [
+      "Q25621246"
+     ],
+     "year": null
+    },
+    {
+     "text": "wood carving",
+     "title": "Woodblock printing in Japan",
+     "qid": "Q1192525",
+     "description": "Ancient technique for reproducing images or text",
+     "instanceOf": [
+      "Q3921059",
+      "Q16295560"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hokusai",
+     "title": "Hokusai",
+     "qid": "Q5586",
+     "description": "Japanese artist (1760–1849)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#8",
+   "section": "Development",
+   "text": "Waka's character was aimed to be a Tatsunoko-like character, with the hood designed to be reminiscent of those worn by the Gatchaman.",
+   "links": [
+    {
+     "text": "Tatsunoko",
+     "title": "Tatsunoko Production",
+     "qid": "Q1323459",
+     "description": "Japanese animation studio",
+     "instanceOf": [
+      "Q1107679"
+     ],
+     "year": 1962
+    },
+    {
+     "text": "Gatchaman",
+     "title": "Science Ninja Team Gatchaman",
+     "qid": "Q700127",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "okami#9",
+   "section": "Development",
+   "text": "Orochi in Japanese mythology is a gigantic creature, so lead character designer Sawaki Takeyasu designed the back of the demon to include a garden and palace; this inspired the game designers to include a bell in those structures that would be Orochi's fatal weakness in the game.",
+   "links": [
+    {
+     "text": "Sawaki Takeyasu",
+     "title": "Sawaki Takeyasu",
+     "qid": "Q11599060",
+     "description": "Video game artist, producer and director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#10",
+   "section": "Naming and allusions",
+   "text": "Throughout the game, Ōkami includes several references (in visual effects, animation, or dialogue) to other Capcom games such as Viewtiful Joe, which Clover Studio also developed.",
+   "links": [
+    {
+     "text": "Viewtiful Joe",
+     "title": "Viewtiful Joe (video game)",
+     "qid": "Q1886410",
+     "description": "2003 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "okami#11",
+   "section": "Legacy",
+   "text": "Ben Mattes, producer for the 2008 Prince of Persia video game, cited Ōkami, Ico, and Shadow of the Colossus as influences on the gameplay and artwork for the game.",
+   "links": [
+    {
+     "text": "Prince of Persia",
+     "title": "Prince of Persia (2008 video game)",
+     "qid": "Q852583",
+     "description": "2008 video game",
+     "instanceOf": [
+      "Q111223304"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Ico",
+     "title": "Ico",
+     "qid": "Q1324448",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Shadow of the Colossus",
+     "title": "Shadow of the Colossus",
+     "qid": "Q846051",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "okami#12",
+   "section": "Legacy",
+   "text": "Capcom's Street Fighter IV is stated to have character designs influenced by Ōkami with hand-drawn images and brushstroke-like effects.",
+   "links": [
+    {
+     "text": "Street Fighter IV",
+     "title": "Street Fighter IV",
+     "qid": "Q914286",
+     "description": "2008 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "okami#13",
+   "section": "Legacy",
+   "text": "After Clover's dissolution and most of its staff's subsequent reformation as PlatinumGames, one of their next games, Bayonetta, contains several references to Ōkami; the most notable of these is when Bayonetta transforms into a panther and, like Amaterasu, a trail of flowers and plant life follows her.",
+   "links": [
+    {
+     "text": "Bayonetta",
+     "title": "Bayonetta (video game)",
+     "qid": "Q791569",
+     "description": "2009 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Bayonetta",
+     "title": "Bayonetta (character)",
+     "qid": "Q4874693",
+     "description": "Video game character",
+     "instanceOf": [
+      "Q1569167",
+      "Q80447738",
+      "Q15632617"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "okami#14",
+   "section": "Legacy",
+   "text": "For the 2010 San Diego Comic-Con, Capcom raffled a limited run of T-shirts designed by Gerald de Jesus and iam8bit that placed Amaterasu, Shiranui, and Chibiterasu (from Ōkamiden) into a homage to the Three Wolf Moon t-shirt.",
+   "links": [
+    {
+     "text": "San Diego Comic-Con",
+     "title": "San Diego Comic-Con",
+     "qid": "Q279385",
+     "description": "Multi-genre entertainment and comic convention in California, US",
+     "instanceOf": [
+      "Q1129398",
+      "Q163740"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "iam8bit",
+     "title": "Iam8bit",
+     "qid": "Q5980677",
+     "description": "American video game and art publisher",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Three Wolf Moon",
+     "title": "Three Wolf Moon",
+     "qid": "Q7797922",
+     "description": "T-shirt with three wolves howling at the Moon",
+     "instanceOf": [
+      "Q2927074",
+      "Q131151"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

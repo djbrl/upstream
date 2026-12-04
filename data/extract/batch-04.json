@@ -1,0 +1,1722 @@
+[
+ {
+  "sentence": "ok-computer#2",
+  "from": "Q202996",
+  "to": "Q206939",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke identified \"I'll Wear It Proudly\" by Elvis Costello, \"Fall on Me\" by R.E.M., \"Dress\" by PJ Harvey and \"A Day in the Life\" by the Beatles as particularly influential"
+ },
+ {
+  "sentence": "ok-computer#2",
+  "from": "Q202996",
+  "to": "Q1419723",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke identified \"I'll Wear It Proudly\" by Elvis Costello, \"Fall on Me\" by R.E.M., \"Dress\" by PJ Harvey and \"A Day in the Life\" by the Beatles as particularly influential"
+ },
+ {
+  "sentence": "ok-computer#2",
+  "from": "Q202996",
+  "to": "Q5307034",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke identified \"I'll Wear It Proudly\" by Elvis Costello, \"Fall on Me\" by R.E.M., \"Dress\" by PJ Harvey and \"A Day in the Life\" by the Beatles as particularly influential"
+ },
+ {
+  "sentence": "ok-computer#2",
+  "from": "Q202996",
+  "to": "Q300385",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke identified \"I'll Wear It Proudly\" by Elvis Costello, \"Fall on Me\" by R.E.M., \"Dress\" by PJ Harvey and \"A Day in the Life\" by the Beatles as particularly influential"
+ },
+ {
+  "sentence": "ok-computer#3",
+  "from": "Q202996",
+  "to": "Q23848",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Radiohead drew further inspiration from the film soundtrack composer Ennio Morricone and the krautrock band Can"
+ },
+ {
+  "sentence": "ok-computer#3",
+  "from": "Q202996",
+  "to": "Q170132",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Radiohead drew further inspiration from the film soundtrack composer Ennio Morricone and the krautrock band Can"
+ },
+ {
+  "sentence": "ok-computer#4",
+  "from": "Q202996",
+  "to": "Q49451",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics suggested a stylistic debt to 1970s progressive rock"
+ },
+ {
+  "sentence": "ok-computer#5",
+  "from": "Q202996",
+  "to": "Q9049",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke also drew inspiration from books, including Noam Chomsky's political writing, Eric Hobsbawm's The Age of Extremes, Will Hutton's The State We're In, Jonathan Coe's What a Carve Up! and Philip K"
+ },
+ {
+  "sentence": "ok-computer#5",
+  "from": "Q202996",
+  "to": "Q1368077",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke also drew inspiration from books, including Noam Chomsky's political writing, Eric Hobsbawm's The Age of Extremes, Will Hutton's The State We're In, Jonathan Coe's What a Carve Up! and Philip K"
+ },
+ {
+  "sentence": "ok-computer#5",
+  "from": "Q202996",
+  "to": "Q1430036",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke also drew inspiration from books, including Noam Chomsky's political writing, Eric Hobsbawm's The Age of Extremes, Will Hutton's The State We're In, Jonathan Coe's What a Carve Up! and Philip K"
+ },
+ {
+  "sentence": "ok-computer#5",
+  "from": "Q202996",
+  "to": "Q3519092",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke also drew inspiration from books, including Noam Chomsky's political writing, Eric Hobsbawm's The Age of Extremes, Will Hutton's The State We're In, Jonathan Coe's What a Carve Up! and Philip K"
+ },
+ {
+  "sentence": "ok-computer#5",
+  "from": "Q202996",
+  "to": "Q171091",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke also drew inspiration from books, including Noam Chomsky's political writing, Eric Hobsbawm's The Age of Extremes, Will Hutton's The State We're In, Jonathan Coe's What a Carve Up! and Philip K"
+ },
+ {
+  "sentence": "ok-computer#6",
+  "from": "Q202996",
+  "to": "Q217716",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by the music of DJ Shadow"
+ },
+ {
+  "sentence": "ok-computer#7",
+  "from": "Q202996",
+  "to": "Q597697",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by a magazine article titled \"An Airbag Saved My Life\" and The Tibetan Book of the Dead"
+ },
+ {
+  "sentence": "ok-computer#8",
+  "from": "Q202996",
+  "to": "Q140201",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "The BBC wrote about the influence of J"
+ },
+ {
+  "sentence": "ok-computer#9",
+  "from": "Q202996",
+  "to": "Q1416923",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The unconventional structure was inspired by the Beatles' \"Happiness Is a Warm Gun\" and Queen's \"Bohemian Rhapsody\""
+ },
+ {
+  "sentence": "ok-computer#9",
+  "from": "Q202996",
+  "to": "Q187745",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The unconventional structure was inspired by the Beatles' \"Happiness Is a Warm Gun\" and Queen's \"Bohemian Rhapsody\""
+ },
+ {
+  "sentence": "ok-computer#10",
+  "from": "Q202996",
+  "to": "Q188464",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its musical style was also inspired by the music of the Pixies"
+ },
+ {
+  "sentence": "ok-computer#11",
+  "from": "Q202996",
+  "to": "Q264685",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Its title and lyrics are a reference to Marvin the Paranoid Android"
+ },
+ {
+  "sentence": "ok-computer#12",
+  "from": "Q202996",
+  "to": "Q2430567",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Its title references the Bob Dylan song \"Subterranean Homesick Blues\""
+ },
+ {
+  "sentence": "ok-computer#13",
+  "from": "Q202996",
+  "to": "Q6774741",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The lyrics were inspired by an assignment from Yorke's time at Abingdon School to write a piece of \"Martian poetry\""
+ },
+ {
+  "sentence": "ok-computer#14",
+  "from": "Q202996",
+  "to": "Q83186",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "William Shakespeare's Romeo and Juliet inspired the lyrics for \"Exit Music (For a Film)\""
+ },
+ {
+  "sentence": "ok-computer#15",
+  "from": "Q202996",
+  "to": "Q191352",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an attempt to emulate the sound of trip hop group Portishead"
+ },
+ {
+  "sentence": "ok-computer#16",
+  "from": "Q202996",
+  "to": "Q213793",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "O'Brien said the song was influenced by Phil Spector"
+ },
+ {
+  "sentence": "ok-computer#17",
+  "from": "Q202996",
+  "to": "Q7225532",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "with lyrics inspired by the poll tax riots"
+ },
+ {
+  "sentence": "ok-computer#18",
+  "from": "Q202996",
+  "to": "Q1213103",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The song was also inspired by Chomsky's Manufacturing Consent"
+ },
+ {
+  "sentence": "ok-computer#20",
+  "from": "Q202996",
+  "to": "Q2571069",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by modern classical composer Krzysztof Penderecki's Threnody to the Victims of Hiroshima"
+ },
+ {
+  "sentence": "ok-computer#22",
+  "from": "Q202996",
+  "to": "Q919198",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "electric guitar (inspired by the Beach Boys' \"Wouldn't It Be Nice\")"
+ },
+ {
+  "sentence": "ok-computer#23",
+  "from": "Q6697831",
+  "to": "Q181533",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "\"Lucky\" was inspired by the Bosnian War"
+ },
+ {
+  "sentence": "ok-computer#29",
+  "from": "Q205838",
+  "to": "Q202996",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Bloc Party and TV on the Radio listened to or were influenced by OK Computer"
+ },
+ {
+  "sentence": "ok-computer#29",
+  "from": "Q829138",
+  "to": "Q202996",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Bloc Party and TV on the Radio listened to or were influenced by OK Computer"
+ },
+ {
+  "sentence": "pulp-fiction#1",
+  "from": "Q104123",
+  "to": "Q1159969",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Butch's look was modeled on Aldo Ray in Nightfall"
+ },
+ {
+  "sentence": "pulp-fiction#1",
+  "from": "Q104123",
+  "to": "Q2061752",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "his demeanor based on Ralph Meeker's portrayal of Mike Hammer in Robert Aldrich's Kiss Me Deadly"
+ },
+ {
+  "sentence": "pulp-fiction#3",
+  "from": "Q104123",
+  "to": "Q961100",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Her casting and character were inspired by her performance in the 1991 short film Curdled"
+ },
+ {
+  "sentence": "pulp-fiction#4",
+  "from": "Q104123",
+  "to": "Q2270855",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The initial inspiration was the three-part horror anthology film Black Sabbath (1963)"
+ },
+ {
+  "sentence": "pulp-fiction#5",
+  "from": "Q104123",
+  "to": "Q3284432",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The adrenaline scene was inspired by the Martin Scorsese documentary American Boy: A Profile of Steven Prince"
+ },
+ {
+  "sentence": "pulp-fiction#6",
+  "from": "Q104123",
+  "to": "Q168693",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Tarantino took his inspiration from French director Jean-Pierre Melville"
+ },
+ {
+  "sentence": "pulp-fiction#11",
+  "from": "Q2546056",
+  "to": "Q104123",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Among the first Hollywood films cited as its imitators were Destiny Turns on the Radio (1995), in which Tarantino acted, Things to Do in Denver When You're Dead (1995), and 2 Days in the Valley (1996)"
+ },
+ {
+  "sentence": "pulp-fiction#11",
+  "from": "Q1169589",
+  "to": "Q104123",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Among the first Hollywood films cited as its imitators were Destiny Turns on the Radio (1995), in which Tarantino acted, Things to Do in Denver When You're Dead (1995), and 2 Days in the Valley (1996)"
+ },
+ {
+  "sentence": "pulp-fiction#11",
+  "from": "Q222873",
+  "to": "Q104123",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Among the first Hollywood films cited as its imitators were Destiny Turns on the Radio (1995), in which Tarantino acted, Things to Do in Denver When You're Dead (1995), and 2 Days in the Valley (1996)"
+ },
+ {
+  "sentence": "pulp-fiction#14",
+  "from": "Q104123",
+  "to": "Q336519",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Elmore Leonard, whose influence Tarantino has acknowledged, as the film's primary literary antecedent"
+ },
+ {
+  "sentence": "pulp-fiction#16",
+  "from": "Q104123",
+  "to": "Q841335",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "essentially of two films that Tarantino can't seem to get out of his mind: Mean Streets [1973; directed by Martin Scorsese, who loved Pulp Fiction and the way the film was told] and The Killing"
+ },
+ {
+  "sentence": "pulp-fiction#16",
+  "from": "Q104123",
+  "to": "Q592072",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "essentially of two films that Tarantino can't seem to get out of his mind: Mean Streets [1973; directed by Martin Scorsese, who loved Pulp Fiction and the way the film was told] and The Killing"
+ },
+ {
+  "sentence": "pulp-fiction#17",
+  "from": "Q104123",
+  "to": "Q1211216",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Tarantino, however, credits a scene in the Jean-Luc Godard film Bande à part (1964) with the inspiration"
+ },
+ {
+  "sentence": "pulp-fiction#19",
+  "from": "Q104123",
+  "to": "Q1280565",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Pulp Fiction may also owe \"a debt of inspiration\" to the glowing car trunk in that film"
+ },
+ {
+  "sentence": "pulp-fiction#20",
+  "from": "Q104123",
+  "to": "Q351732",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Tarantino's primary inspiration for the speech was the work of Japanese martial arts star Sonny Chiba"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#1",
+  "from": "Q945926",
+  "to": "Q11401",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Having written songs for artists in gospel, hip-hop, and R&B, she drew on these influences and experiences"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#1",
+  "from": "Q945926",
+  "to": "Q850412",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Having written songs for artists in gospel, hip-hop, and R&B, she drew on these influences and experiences"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#2",
+  "from": "Q945926",
+  "to": "Q313260",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "1960s–1970s influences from Aretha Franklin, Al Green, and Sam Cooke"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#2",
+  "from": "Q945926",
+  "to": "Q295919",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "1960s–1970s influences from Aretha Franklin, Al Green, and Sam Cooke"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#3",
+  "from": "Q945926",
+  "to": "Q39069690",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Its hook interpolates Sister Nancy's \"Bam Bam\""
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#4",
+  "from": "Q945926",
+  "to": "Q2525354",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "\"Forgive Them Father\" is an interpretation of \"Concrete Jungle\" by Bob Marley and the Wailers"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#5",
+  "from": "Q945926",
+  "to": "Q7731603",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Hill originally wanted to title the album after Sonny Carson's autobiographical novel The Education of Sonny Carson"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#6",
+  "from": "Q945926",
+  "to": "Q5047158",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "her collaborators urged a more \"self-deprecating\" title, inspired by Carter G"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#10",
+  "from": "Q121507",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "MTV's Kyle Anderson reflected on the album's influence on subsequent efforts from neo soul artists such as Erykah Badu, Alicia Keys, and Jill Scott"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#10",
+  "from": "Q232592",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "MTV's Kyle Anderson reflected on the album's influence on subsequent efforts from neo soul artists such as Erykah Badu, Alicia Keys, and Jill Scott"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#11",
+  "from": "Q23905116",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Its feminist themes and autobiographical songwriting have been acknowledged as the herald of Lemonade (2016) by Beyoncé, Ctrl (2017) by SZA, and Dirty Computer (2018) by Janelle Monáe"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#11",
+  "from": "Q30598066",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Its feminist themes and autobiographical songwriting have been acknowledged as the herald of Lemonade (2016) by Beyoncé, Ctrl (2017) by SZA, and Dirty Computer (2018) by Janelle Monáe"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#11",
+  "from": "Q52213432",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Its feminist themes and autobiographical songwriting have been acknowledged as the herald of Lemonade (2016) by Beyoncé, Ctrl (2017) by SZA, and Dirty Computer (2018) by Janelle Monáe"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#11",
+  "from": "Q1125266",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "its lyrical honesty and vulnerability went on to inspire Confessions (2004) by Usher"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#12",
+  "from": "Q4035151",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Influences of The Miseducation's musical style have been noted on Black Diamond (1999) by Angie Stone"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#12",
+  "from": "Q7582447",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Influences of The Miseducation's musical style have been noted on Black Diamond (1999) by Angie Stone, Who Is Jill Scott?: Words and Sounds Vol. 1 (2000)"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#12",
+  "from": "Q238235",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Influences of The Miseducation's musical style have been noted on Black Diamond (1999) by Angie Stone, Who Is Jill Scott?: Words and Sounds Vol. 1 (2000) by Jill Scott, 4 (2011) by Beyoncé"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#12",
+  "from": "Q112323577",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Miseducation's musical style have been noted on Black Diamond (1999) by Angie Stone, Who Is Jill Scott?: Words and Sounds Vol. 1 (2000) by Jill Scott, 4 (2011) by Beyoncé, and Ivory (2022)"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#13",
+  "from": "Q747526",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Rappers Kanye West and Pusha T have credited The Miseducation of Lauryn Hill for influencing their albums The College Dropout (2004) and Daytona (2018)"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#13",
+  "from": "Q54171177",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Rappers Kanye West and Pusha T have credited The Miseducation of Lauryn Hill for influencing their albums The College Dropout (2004) and Daytona (2018)"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#13",
+  "from": "Q20813664",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Lizzo employed Hill's rap-singing style and political themes on her debut studio album Lizzobangers (2013)"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#14",
+  "from": "Q1246237",
+  "to": "Q945926",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Freddie Gibbs with his mixtape The Miseducation of Freddie Gibbs (2009), whose cover artwork also imitates Hill's"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#14",
+  "from": "Q229379",
+  "to": "Q945926",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Lil' Kim with her 2007 track \"Mis-education of Lil' Kim\", which heavily samples and interpolates \"Lost Ones\""
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#15",
+  "from": "Q217268",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Jesse Carmichael of the pop rock band Maroon 5 credited it with determining the sound of the band's debut studio album Songs About Jane (2002)"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#16",
+  "from": "Q8036516",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Lucinda Williams drew on The Miseducation of Lauryn Hill to incorporate soul stylings to her album World Without Tears (2003)"
+ },
+ {
+  "sentence": "the-miseducation-of-lauryn-hill#17",
+  "from": "Q52477911",
+  "to": "Q945926",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Sweetener (2018) by the pop singer Ariana Grande was also influenced by The Miseducation of Lauryn Hill"
+ },
+ {
+  "sentence": "game-of-thrones#0",
+  "from": "Q23572",
+  "to": "Q45875",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Game of Thrones is roughly based on the storylines of the A Song of Ice and Fire book series"
+ },
+ {
+  "sentence": "game-of-thrones#1",
+  "from": "Q23572",
+  "to": "Q212685",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Most of Westeros is reminiscent of high medieval Europe"
+ },
+ {
+  "sentence": "game-of-thrones#4",
+  "from": "Q23572",
+  "to": "Q3671179",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The designs for the series's costumes were inspired by several sources, such as Japanese and Persian armor"
+ },
+ {
+  "sentence": "game-of-thrones#4",
+  "from": "Q23572",
+  "to": "Q7170231",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The designs for the series's costumes were inspired by several sources, such as Japanese and Persian armor"
+ },
+ {
+  "sentence": "game-of-thrones#5",
+  "from": "Q23572",
+  "to": "Q207939",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Björk's Alexander McQueen high-neckline dresses inspired Margaery Tyrell's funnel-neck outfit"
+ },
+ {
+  "sentence": "game-of-thrones#5",
+  "from": "Q23572",
+  "to": "Q42455",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Björk's Alexander McQueen high-neckline dresses inspired Margaery Tyrell's funnel-neck outfit"
+ },
+ {
+  "sentence": "game-of-thrones#6",
+  "from": "Q63664373",
+  "to": "Q23572",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "For the Throne: Music Inspired by the HBO Series Game of Thrones"
+ },
+ {
+  "sentence": "game-of-thrones#12",
+  "from": "Q37814092",
+  "to": "Q23572",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "several songs on her 2017 album Reputation were inspired by Game of Thrones characters and plots"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#0",
+  "from": "Q103474",
+  "to": "Q2688051",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its plot was inspired by several short stories optioned from Clarke, primarily \"The Sentinel\" (1951) and \"Encounter in the Dawn\" (1953)"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#0",
+  "from": "Q103474",
+  "to": "Q5375577",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its plot was inspired by several short stories optioned from Clarke, primarily \"The Sentinel\" (1951) and \"Encounter in the Dawn\" (1953)"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#3",
+  "from": "Q103474",
+  "to": "Q1331230",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "notes possible inspirations in the late 1950s, including British productions featuring dramas on satellites and aliens modifying early humans, Metro-Goldwyn-Mayer"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#3",
+  "from": "Q103474",
+  "to": "Q28859760",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the slick widescreen cinematography and set design of Japanese kaiju (monster film) productions (such as Ishirō Honda and Eiji Tsuburaya's Godzilla films and Koji Shima's Warning from Space)"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#3",
+  "from": "Q103474",
+  "to": "Q7969831",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the slick widescreen cinematography and set design of Japanese kaiju (monster film) productions (such as Ishirō Honda and Eiji Tsuburaya's Godzilla films and Koji Shima's Warning from Space)"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#4",
+  "from": "Q103474",
+  "to": "Q7894196",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Two educational films, the National Film Board of Canada's 1960 animated short documentary Universe and the 1964 New York World's Fair film To the Moon and Beyond, were major influences"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#4",
+  "from": "Q103474",
+  "to": "Q7811290",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Two educational films, the National Film Board of Canada's 1960 animated short documentary Universe and the 1964 New York World's Fair film To the Moon and Beyond, were major influences"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#5",
+  "from": "Q103474",
+  "to": "Q5375577",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Clarke said that his 1953 story \"Encounter in the Dawn\" inspired the film's \"Dawn of Man\" sequence"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#6",
+  "from": "Q103474",
+  "to": "Q35160",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kubrick used Homer's The Odyssey as both a model of literary merit and a source of inspiration for the title"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#7",
+  "from": "Q103474",
+  "to": "Q790192",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kubrick was in part inspired to make the scene by seeing abstract effects in experimental films"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#13",
+  "from": "Q103474",
+  "to": "Q568506",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an in utero foetus that draws on the work of Lennart Nilsson"
+ },
+ {
+  "sentence": "2001-a-space-odyssey-film#17",
+  "from": "Q25191",
+  "to": "Q103474",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Christopher Nolan, who has spoken of 2001's influence on his career"
+ },
+ {
+  "sentence": "spirited-away#1",
+  "from": "Q155653",
+  "to": "Q1051229",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Miyazaki often sought inspiration by visiting the Edo-Tokyo Open Air Architectural Museum in Koganei, Tokyo"
+ },
+ {
+  "sentence": "spirited-away#3",
+  "from": "Q155653",
+  "to": "Q1037748",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The Dōgo Onsen was also an inspiration for the film's bathhouse"
+ },
+ {
+  "sentence": "spirited-away#5",
+  "from": "Q155653",
+  "to": "Q2376391",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyazaki's own influences by European films such as The Snow Queen"
+ },
+ {
+  "sentence": "spirited-away#6",
+  "from": "Q155653",
+  "to": "Q812767",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "heavily influenced by Japanese Shinto-Buddhist folklore"
+ },
+ {
+  "sentence": "spirited-away#6",
+  "from": "Q155653",
+  "to": "Q736311",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "heavily influenced by Japanese Shinto-Buddhist folklore"
+ },
+ {
+  "sentence": "spirited-away#12",
+  "from": "Q5815826",
+  "to": "Q155653",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "was inspired by its spiritual elements to utilize similar themes in Coco"
+ },
+ {
+  "sentence": "spirited-away#13",
+  "from": "Q23894629",
+  "to": "Q155653",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited the film as one of the influences that helped them explore \"ideas of morality and humanity\" in Eternals"
+ },
+ {
+  "sentence": "spirited-away#14",
+  "from": "Q104845027",
+  "to": "Q155653",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Turning Red's director Domee Shi named Spirited Away as one of her favorite animated films and one of the influences for her film"
+ },
+ {
+  "sentence": "spirited-away#16",
+  "from": "Q126374965",
+  "to": "Q155653",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Billie Eilish released the song \"Chihiro\", inspired by the film"
+ },
+ {
+  "sentence": "stalker-1979-film#0",
+  "from": "Q200437",
+  "to": "Q848517",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "loosely based on their 1972 novel Roadside Picnic"
+ },
+ {
+  "sentence": "stalker-1979-film#8",
+  "from": "Q5016070",
+  "to": "Q200437",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The film heavily influenced the Cacophony Society"
+ },
+ {
+  "sentence": "stalker-1979-film#9",
+  "from": "Q17572811",
+  "to": "Q200437",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Jonathan Nolan, co-creator of Westworld (2016–2022), cites Stalker as an influence on his work for the HBO series"
+ },
+ {
+  "sentence": "stalker-1979-film#12",
+  "from": "Q7597278",
+  "to": "Q200437",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Stalker was the inspiration for the 1995 album of the same title"
+ },
+ {
+  "sentence": "stalker-1979-film#13",
+  "from": "Q14777519",
+  "to": "Q200437",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The lyrics of the 2013 album Pelagial by the progressive metal band The Ocean are inspired by the film"
+ },
+ {
+  "sentence": "stalker-1979-film#14",
+  "from": "Q215861",
+  "to": "Q200437",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "very loosely based on the film, the original novel, and the real-life Chernobyl disaster"
+ },
+ {
+  "sentence": "stalker-1979-film#14",
+  "from": "Q215861",
+  "to": "Q486",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "very loosely based on the film, the original novel, and the real-life Chernobyl disaster"
+ },
+ {
+  "sentence": "seinfeld#1",
+  "from": "Q23733",
+  "to": "Q3638",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "More than 120 episodes make reference to the Superman franchise"
+ },
+ {
+  "sentence": "seinfeld#2",
+  "from": "Q7760503",
+  "to": "Q13979",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "George's storyline in \"The Revenge\" is based on Larry David's experience at Saturday Night Live"
+ },
+ {
+  "sentence": "seinfeld#5",
+  "from": "Q7767027",
+  "to": "Q2115975",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "\"The Strike\" is based on Dan O'Keefe's dad, who made up his own holiday: Festivus"
+ },
+ {
+  "sentence": "seinfeld#6",
+  "from": "Q7717385",
+  "to": "Q3028771",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "\"The Betrayal\" is famous for using reverse chronology and was inspired by a similar plot device in a Harold Pinter play, Betrayal"
+ },
+ {
+  "sentence": "seinfeld#7",
+  "from": "Q23733",
+  "to": "Q3763674",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "has cited The Abbott and Costello Show as an influence on Seinfeld"
+ },
+ {
+  "sentence": "seinfeld#10",
+  "from": "Q23733",
+  "to": "Q10307877",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Peterman catalog (based on John Peterman)"
+ },
+ {
+  "sentence": "seinfeld#11",
+  "from": "Q6116288",
+  "to": "Q1346641",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Jackie Chiles, who was based on Johnnie Cochran"
+ },
+ {
+  "sentence": "cowboy-bebop#0",
+  "from": "Q101244908",
+  "to": "Q883179",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Jonathan Clements also identified blaxploitation, martial arts films and Westerns among the series' stylistic influences, alongside the Lupin III franchise"
+ },
+ {
+  "sentence": "cowboy-bebop#0",
+  "from": "Q101244908",
+  "to": "Q1033891",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Jonathan Clements also identified blaxploitation, martial arts films and Westerns among the series' stylistic influences, alongside the Lupin III franchise"
+ },
+ {
+  "sentence": "cowboy-bebop#0",
+  "from": "Q101244908",
+  "to": "Q876182",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Jonathan Clements also identified blaxploitation, martial arts films and Westerns among the series' stylistic influences, alongside the Lupin III franchise"
+ },
+ {
+  "sentence": "cowboy-bebop#1",
+  "from": "Q101244908",
+  "to": "Q55432",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes specific references to or pastiches multiple films, including the works of John Woo and Bruce Lee, Midnight Run, 2001: A Space Odyssey, and Alien"
+ },
+ {
+  "sentence": "cowboy-bebop#1",
+  "from": "Q101244908",
+  "to": "Q16397",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes specific references to or pastiches multiple films, including the works of John Woo and Bruce Lee, Midnight Run, 2001: A Space Odyssey, and Alien"
+ },
+ {
+  "sentence": "cowboy-bebop#1",
+  "from": "Q101244908",
+  "to": "Q847802",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes specific references to or pastiches multiple films, including the works of John Woo and Bruce Lee, Midnight Run, 2001: A Space Odyssey, and Alien"
+ },
+ {
+  "sentence": "cowboy-bebop#1",
+  "from": "Q101244908",
+  "to": "Q103474",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes specific references to or pastiches multiple films, including the works of John Woo and Bruce Lee, Midnight Run, 2001: A Space Odyssey, and Alien"
+ },
+ {
+  "sentence": "cowboy-bebop#1",
+  "from": "Q101244908",
+  "to": "Q103569",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes specific references to or pastiches multiple films, including the works of John Woo and Bruce Lee, Midnight Run, 2001: A Space Odyssey, and Alien"
+ },
+ {
+  "sentence": "cowboy-bebop#3",
+  "from": "Q101244908",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "futuristic architecture influenced by Blade Runner"
+ },
+ {
+  "sentence": "cowboy-bebop#4",
+  "from": "Q101244908",
+  "to": "Q224981",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The former had her behavior based on the antics of Yoko Kanno as observed by Watanabe when he first met her"
+ },
+ {
+  "sentence": "cowboy-bebop#5",
+  "from": "Q101244908",
+  "to": "Q5389984",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "His main inspiration for Cowboy Bebop was the first series of the anime Lupin III"
+ },
+ {
+  "sentence": "cowboy-bebop#6",
+  "from": "Q101244908",
+  "to": "Q1448352",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Co-writer Keiko Nobumoto was also inspired by British acid jazz Jamiroquai's song \"Space Cowboy\""
+ },
+ {
+  "sentence": "cowboy-bebop#7",
+  "from": "Q101244908",
+  "to": "Q60",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The city locations of the show were generally inspired by New York and Hong Kong"
+ },
+ {
+  "sentence": "cowboy-bebop#7",
+  "from": "Q101244908",
+  "to": "Q8646",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The city locations of the show were generally inspired by New York and Hong Kong"
+ },
+ {
+  "sentence": "cowboy-bebop#12",
+  "from": "Q913439",
+  "to": "Q101244908",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Rian Johnson has cited Cowboy Bebop as a visual influence on his films, most notably Brick (2005)"
+ },
+ {
+  "sentence": "kill-bill-volume-1#0",
+  "from": "Q165325",
+  "to": "Q1067324",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kill Bill was inspired by 1970s exploitation films and martial arts films"
+ },
+ {
+  "sentence": "kill-bill-volume-1#0",
+  "from": "Q165325",
+  "to": "Q1033891",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kill Bill was inspired by 1970s exploitation films and martial arts films"
+ },
+ {
+  "sentence": "kill-bill-volume-1#1",
+  "from": "Q165325",
+  "to": "Q41483",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Thurman cited Clint Eastwood's performance as Blondie in the 1966 film The Good, the Bad and the Ugly as an inspiration"
+ },
+ {
+  "sentence": "kill-bill-volume-1#2",
+  "from": "Q165325",
+  "to": "Q1067324",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kill Bill was inspired by exploitation films that played in cheap US theaters in the 1970s, including martial arts films, samurai cinema, blaxploitation films and spaghetti westerns"
+ },
+ {
+  "sentence": "kill-bill-volume-1#2",
+  "from": "Q165325",
+  "to": "Q1033891",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kill Bill was inspired by exploitation films that played in cheap US theaters in the 1970s, including martial arts films, samurai cinema, blaxploitation films and spaghetti westerns"
+ },
+ {
+  "sentence": "kill-bill-volume-1#2",
+  "from": "Q165325",
+  "to": "Q169672",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kill Bill was inspired by exploitation films that played in cheap US theaters in the 1970s, including martial arts films, samurai cinema, blaxploitation films and spaghetti westerns"
+ },
+ {
+  "sentence": "kill-bill-volume-1#2",
+  "from": "Q165325",
+  "to": "Q883179",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kill Bill was inspired by exploitation films that played in cheap US theaters in the 1970s, including martial arts films, samurai cinema, blaxploitation films and spaghetti westerns"
+ },
+ {
+  "sentence": "kill-bill-volume-1#2",
+  "from": "Q165325",
+  "to": "Q212781",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kill Bill was inspired by exploitation films that played in cheap US theaters in the 1970s, including martial arts films, samurai cinema, blaxploitation films and spaghetti westerns"
+ },
+ {
+  "sentence": "kill-bill-volume-1#3",
+  "from": "Q165325",
+  "to": "Q947354",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "It pays homage to the Shaw Brothers Studio, known for its martial arts films"
+ },
+ {
+  "sentence": "kill-bill-volume-1#4",
+  "from": "Q165325",
+  "to": "Q583684",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The animated sequence pays homage to the anime ultraviolence shown in Golgo 13: The Professional (1983) as well as the urban gothic elements of Wicked City (1987)"
+ },
+ {
+  "sentence": "kill-bill-volume-1#4",
+  "from": "Q165325",
+  "to": "Q10943025",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The animated sequence pays homage to the anime ultraviolence shown in Golgo 13: The Professional (1983) as well as the urban gothic elements of Wicked City (1987)"
+ },
+ {
+  "sentence": "kill-bill-volume-1#5",
+  "from": "Q165325",
+  "to": "Q924383",
+  "kind": "REFERENCES",
+  "evidence": "creator",
+  "quote": "named in tribute to Sonny Chiba's former role as Hattori Hanzō (the historical 16th-century Iga ninja) in the 1980s Japanese TV series Shadow Warriors"
+ },
+ {
+  "sentence": "kill-bill-volume-1#7",
+  "from": "Q165325",
+  "to": "Q3424207",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "According to Tarantino, the animated sequence was inspired by the 2001 Indian film Aalavandhan"
+ },
+ {
+  "sentence": "kill-bill-volume-1#10",
+  "from": "Q115706733",
+  "to": "Q165325",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The 2023 single \"Kill Bill\" by the American singer-songwriter SZA was inspired by the film"
+ },
+ {
+  "sentence": "kill-bill-volume-1#11",
+  "from": "Q141775659",
+  "to": "Q165325",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by the director and the film"
+ },
+ {
+  "sentence": "blue-joni-mitchell-album#1",
+  "from": "Q804554",
+  "to": "Q354496",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "displayed the influence of Stephen Stills's \"aggressive\" guitar playing"
+ },
+ {
+  "sentence": "blue-joni-mitchell-album#4",
+  "from": "Q804554",
+  "to": "Q406845",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "Aside from its musical references to \"Jingle Bells\""
+ },
+ {
+  "sentence": "blue-joni-mitchell-album#7",
+  "from": "Q858750",
+  "to": "Q804554",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "it has been cited as a significant influence on her album Red (2012)"
+ },
+ {
+  "sentence": "blue-joni-mitchell-album#8",
+  "from": "Q3047985",
+  "to": "Q804554",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Bob Dylan's \"Tangled Up in Blue\" namechecks the album within its title"
+ },
+ {
+  "sentence": "blue-joni-mitchell-album#8",
+  "from": "Q300854",
+  "to": "Q804554",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the original recordings for Blood on the Tracks (1975) have been noted as heavily influenced by the work of Mitchell"
+ },
+ {
+  "sentence": "blue-joni-mitchell-album#9",
+  "from": "Q87070663",
+  "to": "Q804554",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "American rock band Haim also cited Blue, specifically its title track, as a reference point for their album Women in Music Pt"
+ },
+ {
+  "sentence": "the-simpsons#0",
+  "from": "Q886",
+  "to": "Q2936904",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "These calls were apparently based on a series of prank calls known as the Tube Bar recordings"
+ },
+ {
+  "sentence": "the-simpsons#1",
+  "from": "Q886",
+  "to": "Q963194",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "says he borrowed the phrase from James Finlayson"
+ },
+ {
+  "sentence": "the-simpsons#2",
+  "from": "Q242596",
+  "to": "Q886",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The Simpsons has also influenced live-action shows like Malcolm in the Middle"
+ },
+ {
+  "sentence": "the-simpsons#3",
+  "from": "Q23829",
+  "to": "Q886",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ricky Gervais called The Simpsons an influence on The Office"
+ },
+ {
+  "sentence": "the-simpsons#3",
+  "from": "Q114231",
+  "to": "Q886",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "fellow British sitcom Spaced was, according to its director Edgar Wright, \"an attempt to do a live-action The Simpsons\""
+ },
+ {
+  "sentence": "eraserhead#0",
+  "from": "Q11618",
+  "to": "Q184222",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Franz Kafka's 1915 novella The Metamorphosis and Nikolai Gogol's 1836 short story \"The Nose\" were strong influences on the screenplay"
+ },
+ {
+  "sentence": "eraserhead#0",
+  "from": "Q11618",
+  "to": "Q785580",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Franz Kafka's 1915 novella The Metamorphosis and Nikolai Gogol's 1836 short story \"The Nose\" were strong influences on the screenplay"
+ },
+ {
+  "sentence": "eraserhead#2",
+  "from": "Q190908",
+  "to": "Q11618",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "which has been imitated in works such as David Fincher's 1995 thriller Seven and the Coen brothers' 1991 black comedy Barton Fink"
+ },
+ {
+  "sentence": "eraserhead#2",
+  "from": "Q237215",
+  "to": "Q11618",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "which has been imitated in works such as David Fincher's 1995 thriller Seven and the Coen brothers' 1991 black comedy Barton Fink"
+ },
+ {
+  "sentence": "eraserhead#6",
+  "from": "Q1892607",
+  "to": "Q11618",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "considering the film an inspiration for his own work"
+ },
+ {
+  "sentence": "eraserhead#7",
+  "from": "Q186341",
+  "to": "Q11618",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Eraserhead also served as an influence on Kubrick's 1980 film The Shining"
+ },
+ {
+  "sentence": "eraserhead#8",
+  "from": "Q185884",
+  "to": "Q11618",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Eraserhead is also credited with influencing the 1989 Japanese cyberpunk film Tetsuo: The Iron Man, the experimental 1989 horror film Begotten, and Darren Aronofsky's 1998 directorial debut Pi"
+ },
+ {
+  "sentence": "eraserhead#8",
+  "from": "Q374207",
+  "to": "Q11618",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Eraserhead is also credited with influencing the 1989 Japanese cyberpunk film Tetsuo: The Iron Man, the experimental 1989 horror film Begotten, and Darren Aronofsky's 1998 directorial debut Pi"
+ },
+ {
+  "sentence": "eraserhead#8",
+  "from": "Q937762",
+  "to": "Q11618",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Eraserhead is also credited with influencing the 1989 Japanese cyberpunk film Tetsuo: The Iron Man, the experimental 1989 horror film Begotten, and Darren Aronofsky's 1998 directorial debut Pi"
+ },
+ {
+  "sentence": "nevermind#5",
+  "from": "Q17444",
+  "to": "Q37643",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Novoselic said the inspiration for the title was the band's cynicism about the public's reaction to Operation Desert Storm"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#0",
+  "from": "Q4267401",
+  "to": "Q55858818",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game takes place in a fictional fantasy world based on Slavic folklore"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#3",
+  "from": "Q4267401",
+  "to": "Q55858818",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game is set in the Continent, a fictional fantasy world based on Slavic folklore"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#4",
+  "from": "Q4267401",
+  "to": "Q312101",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "While the game is based on Andrzej Sapkowski's novels"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#5",
+  "from": "Q4267401",
+  "to": "Q99431276",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Dark Souls and Demon's Souls as influences on Wild Hunt's combat system"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#5",
+  "from": "Q4267401",
+  "to": "Q1153708",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Dark Souls and Demon's Souls as influences on Wild Hunt's combat system"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#5",
+  "from": "Q4267401",
+  "to": "Q12393",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited The Legend of Zelda series and Red Dead Redemption as influencing the game's level designs and environments"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#5",
+  "from": "Q4267401",
+  "to": "Q548203",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited The Legend of Zelda series and Red Dead Redemption as influencing the game's level designs and environments"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#6",
+  "from": "Q4267401",
+  "to": "Q1088631",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The developers also cited the Gothic series as a big influence"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#7",
+  "from": "Q4267401",
+  "to": "Q727",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Areas of the open world were based on Poland, Amsterdam, and Scandinavia"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#7",
+  "from": "Q4267401",
+  "to": "Q21195",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Areas of the open world were based on Poland, Amsterdam, and Scandinavia"
+ },
+ {
+  "sentence": "the-witcher-3-wild-hunt#8",
+  "from": "Q4267401",
+  "to": "Q47500433",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a quest inspired by the Netflix series"
+ },
+ {
+  "sentence": "parasite-2019-film#0",
+  "from": "Q61448040",
+  "to": "Q49729",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Bong said he was inspired by the Korean film The Housemaid (1960) and the 1930s Christine and Léa Papin incident"
+ },
+ {
+  "sentence": "parasite-2019-film#0",
+  "from": "Q61448040",
+  "to": "Q771306",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Bong said he was inspired by the Korean film The Housemaid (1960) and the 1930s Christine and Léa Papin incident"
+ },
+ {
+  "sentence": "parasite-2019-film#3",
+  "from": "Q61448040",
+  "to": "Q49729",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Bong said the film was influenced by the 1960 Korean \"domestic Gothic\" film The Housemaid"
+ },
+ {
+  "sentence": "parasite-2019-film#4",
+  "from": "Q61448040",
+  "to": "Q244878",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Bong further referenced the design of the wealthy protagonist's house in Kurosawa's 1963 film High and Low as an important visual influence"
+ },
+ {
+  "sentence": "parasite-2019-film#4",
+  "from": "Q61448040",
+  "to": "Q771306",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "as an important visual influence, as was the incident of Christine and Léa Papin to the story"
+ },
+ {
+  "sentence": "wish-you-were-here-pink-floyd-album#1",
+  "from": "Q1122893",
+  "to": "Q173061",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "\"Shine On You Crazy Diamond\", a nine-part tribute to Syd Barrett"
+ },
+ {
+  "sentence": "wish-you-were-here-pink-floyd-album#4",
+  "from": "Q200872",
+  "to": "Q173061",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the lyrics of which were penned as a tribute to Syd Barrett"
+ },
+ {
+  "sentence": "wish-you-were-here-pink-floyd-album#6",
+  "from": "Q200872",
+  "to": "Q753488",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "A subtle refrain performed by Wright, lifted from \"See Emily Play\""
+ },
+ {
+  "sentence": "starcraft-video-game#3",
+  "from": "Q165929",
+  "to": "Q235077",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "some of the music owed much of its inspiration to Jerry Goldsmith's score for the film Alien"
+ },
+ {
+  "sentence": "inside-video-game#2",
+  "from": "Q22019785",
+  "to": "Q186572",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Grøntved took inspiration from the motion of Nago the demon form of the boar god from Princess Mononoke, the squishiness of the main character of the game Gish, and human behavior during crowd surfing"
+ },
+ {
+  "sentence": "inside-video-game#2",
+  "from": "Q22019785",
+  "to": "Q2666964",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Grøntved took inspiration from the motion of Nago the demon form of the boar god from Princess Mononoke, the squishiness of the main character of the game Gish, and human behavior during crowd surfing"
+ },
+ {
+  "sentence": "inside-video-game#2",
+  "from": "Q22019785",
+  "to": "Q1141718",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Grøntved took inspiration from the motion of Nago the demon form of the boar god from Princess Mononoke, the squishiness of the main character of the game Gish, and human behavior during crowd surfing"
+ },
+ {
+  "sentence": "inside-video-game#4",
+  "from": "Q22019785",
+  "to": "Q441461",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a mix of art styles borrowed from the sculptures of John Isaacs, and the art of Jenny Saville and Rembrandt"
+ },
+ {
+  "sentence": "inside-video-game#4",
+  "from": "Q22019785",
+  "to": "Q5598",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a mix of art styles borrowed from the sculptures of John Isaacs, and the art of Jenny Saville and Rembrandt"
+ },
+ {
+  "sentence": "inside-video-game#5",
+  "from": "Q22019785",
+  "to": "Q223770",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Andersen was inspired by 1980s B horror films"
+ },
+ {
+  "sentence": "inside-video-game#5",
+  "from": "Q22019785",
+  "to": "Q200092",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Andersen was inspired by 1980s B horror films"
+ },
+ {
+  "sentence": "paprika-2006-film#0",
+  "from": "Q578595",
+  "to": "Q7133130",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "It is based on the 1993 novel by Yasutaka Tsutsui"
+ },
+ {
+  "sentence": "paprika-2006-film#2",
+  "from": "Q25188",
+  "to": "Q578595",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "arguing that Inception was influenced by Paprika"
+ },
+ {
+  "sentence": "death-stranding#1",
+  "from": "Q24666782",
+  "to": "Q17091099",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The film director was modelled after Jordan Vogt-Roberts"
+ },
+ {
+  "sentence": "death-stranding#2",
+  "from": "Q24666782",
+  "to": "Q486740",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "comedian Conan O'Brien revealed a character modeled after him in-game"
+ },
+ {
+  "sentence": "paranoid-album#3",
+  "from": "Q271787",
+  "to": "Q44122",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Django Reinhardt's jazz influence is apparent on Iommi's guitar playing"
+ },
+ {
+  "sentence": "hollow-knight#1",
+  "from": "Q29300592",
+  "to": "Q1398972",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspirations for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "hollow-knight#1",
+  "from": "Q29300592",
+  "to": "Q12397",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspirations for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "hollow-knight#1",
+  "from": "Q29300592",
+  "to": "Q187339",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspirations for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "hollow-knight#1",
+  "from": "Q29300592",
+  "to": "Q2747942",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspirations for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "hollow-knight#2",
+  "from": "Q29300592",
+  "to": "Q1398972",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Influences for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "hollow-knight#2",
+  "from": "Q29300592",
+  "to": "Q12397",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Influences for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "hollow-knight#2",
+  "from": "Q29300592",
+  "to": "Q187339",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Influences for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "hollow-knight#2",
+  "from": "Q29300592",
+  "to": "Q2747942",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Influences for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X"
+ },
+ {
+  "sentence": "atlanta-tv-series#0",
+  "from": "Q23016639",
+  "to": "Q387943",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Glover revealed that the second season takes inspiration from Tiny Toon Adventures, specifically How I Spent My Vacation"
+ },
+ {
+  "sentence": "atlanta-tv-series#0",
+  "from": "Q23016639",
+  "to": "Q1315247",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Glover revealed that the second season takes inspiration from Tiny Toon Adventures, specifically How I Spent My Vacation"
+ },
+ {
+  "sentence": "outer-wilds#0",
+  "from": "Q19631660",
+  "to": "Q106428",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He was inspired by the \"spirit of space exploration\" in an uncontrollable environment in the films Apollo 13 (1995) and 2001: A Space Odyssey (1968)"
+ },
+ {
+  "sentence": "outer-wilds#0",
+  "from": "Q19631660",
+  "to": "Q103474",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He was inspired by the \"spirit of space exploration\" in an uncontrollable environment in the films Apollo 13 (1995) and 2001: A Space Odyssey (1968)"
+ },
+ {
+  "sentence": "outer-wilds#0",
+  "from": "Q19631660",
+  "to": "Q852563",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "took cues from The Legend of Zelda: The Wind Waker's (2002) non-player characters"
+ },
+ {
+  "sentence": "outer-wilds#0",
+  "from": "Q19631660",
+  "to": "Q732943",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the sense of impending doom of The Legend of Zelda: Majora's Mask"
+ },
+ {
+  "sentence": "outer-wilds#2",
+  "from": "Q19631660",
+  "to": "Q351",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Timber Hearth is based on Yellowstone National Park, Sequoia National Park, and Mount Rainier"
+ },
+ {
+  "sentence": "outer-wilds#2",
+  "from": "Q19631660",
+  "to": "Q152660",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Timber Hearth is based on Yellowstone National Park, Sequoia National Park, and Mount Rainier"
+ },
+ {
+  "sentence": "outer-wilds#2",
+  "from": "Q19631660",
+  "to": "Q194057",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Timber Hearth is based on Yellowstone National Park, Sequoia National Park, and Mount Rainier"
+ }
+]

@@ -1,0 +1,780 @@
+{
+ "work": {
+  "title": "The X-Files",
+  "qid": "Q2744",
+  "description": "American television series",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 1993,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q693016"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q534413"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q437267"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-x-files#0",
+   "section": "Lead",
+   "text": "The X-Files drew inspiration from earlier television series that combined elements of suspense, horror, and speculative science fiction, including The Twilight Zone, Night Gallery, Tales from the Darkside, Twin Peaks and, most notably, Kolchak: The Night Stalker.",
+   "links": [
+    {
+     "text": "The Twilight Zone",
+     "title": "The Twilight Zone",
+     "qid": "Q742103",
+     "description": "American TV anthology series (1959–1964)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Night Gallery",
+     "title": "Night Gallery",
+     "qid": "Q639433",
+     "description": "American anthology TV series (1970–1973)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Tales from the Darkside",
+     "title": "Tales from the Darkside",
+     "qid": "Q1759140",
+     "description": "American horror anthology television series (1983–1988)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Twin Peaks",
+     "title": "Twin Peaks",
+     "qid": "Q2085",
+     "description": "American drama television series (1990–91, 2017)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Kolchak: The Night Stalker",
+     "title": "Kolchak: The Night Stalker",
+     "qid": "Q1290328",
+     "description": "American television series (1974–1975)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#1",
+   "section": "Conception",
+   "text": "Carter worked with NYPD Blue producer Daniel Sackheim to further develop the pilot, drawing stylistic inspiration from the 1988 documentary The Thin Blue Line and the British television series Prime Suspect.",
+   "links": [
+    {
+     "text": "NYPD Blue",
+     "title": "NYPD Blue",
+     "qid": "Q609274",
+     "description": "American television police procedural (1993–2005)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Daniel Sackheim",
+     "title": "Daniel Sackheim",
+     "qid": "Q3014648",
+     "description": "American director (born 1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Thin Blue Line",
+     "title": "The Thin Blue Line (1988 film)",
+     "qid": "Q162997",
+     "description": "1988 documentary directed by Errol Morris",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Prime Suspect",
+     "title": "Prime Suspect",
+     "qid": "Q1518758",
+     "description": "British police procedural TV series (1991–2006)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#2",
+   "section": "Conception",
+   "text": "Inspiration also came from Carter's memories of The Twilight Zone as well as from The Silence of the Lambs, which provided the impetus for framing the series around agents from the FBI, to provide the characters with a more plausible reason for being involved in each case than Carter believed was present in Kolchak.",
+   "links": [
+    {
+     "text": "The Twilight Zone",
+     "title": "The Twilight Zone (franchise)",
+     "qid": "Q14329491",
+     "description": "Media franchise based on an American television anthology series",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Silence of the Lambs",
+     "title": "The Silence of the Lambs (film)",
+     "qid": "Q133654",
+     "description": "1991 horror film by Jonathan Demme",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "FBI",
+     "title": "Federal Bureau of Investigation",
+     "qid": "Q8333",
+     "description": "U.S. federal law enforcement agency",
+     "instanceOf": [
+      "Q47913",
+      "Q20858006",
+      "Q20857065"
+     ],
+     "year": 1908
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#3",
+   "section": "Conception",
+   "text": "The early 1990s series Twin Peaks was a major influence on the show's dark atmosphere and its often surreal blend of drama and irony.",
+   "links": [
+    {
+     "text": "Twin Peaks",
+     "title": "Twin Peaks",
+     "qid": "Q2085",
+     "description": "American drama television series (1990–91, 2017)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#4",
+   "section": "Conception",
+   "text": "The producers and writers cited All the President's Men, Three Days of the Condor, Close Encounters of the Third Kind, Raiders of the Lost Ark, Rashomon, The Thing, The Boys from Brazil, The Silence of the Lambs and JFK as other influences.",
+   "links": [
+    {
+     "text": "All the President's Men",
+     "title": "All the President's Men (film)",
+     "qid": "Q466781",
+     "description": "1976 film by Alan J. Pakula",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Three Days of the Condor",
+     "title": "Three Days of the Condor",
+     "qid": "Q458033",
+     "description": "1975 film by Sydney Pollack",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Close Encounters of the Third Kind",
+     "title": "Close Encounters of the Third Kind",
+     "qid": "Q320588",
+     "description": "1977 science fiction film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Raiders of the Lost Ark",
+     "title": "Raiders of the Lost Ark",
+     "qid": "Q174284",
+     "description": "1981 adventure film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Rashomon",
+     "title": "Rashomon",
+     "qid": "Q135465",
+     "description": "1950 film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1950
+    },
+    {
+     "text": "The Thing",
+     "title": "The Thing (1982 film)",
+     "qid": "Q210756",
+     "description": "1982 film directed by John Carpenter",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "The Boys from Brazil",
+     "title": "The Boys from Brazil (film)",
+     "qid": "Q464111",
+     "description": "1978 film by Franklin J. Schaffner",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "JFK",
+     "title": "JFK (film)",
+     "qid": "Q741823",
+     "description": "1991 American political thriller film directed by Oliver Stone",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#5",
+   "section": "Minor recurring characters",
+   "text": "Glen Morgan and James Wong's early influence on The X-Files mythology led to their introduction of popular secondary characters who continued for years in episodes written by others: Scully's father, William (Don S.",
+   "links": [
+    {
+     "text": "Glen Morgan",
+     "title": "Glen Morgan",
+     "qid": "Q954319",
+     "description": "American television producer, writer, and director (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "James Wong",
+     "title": "James Wong (filmmaker)",
+     "qid": "Q698951",
+     "description": "American film and television director, screenwriter and producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "secondary characters",
+     "title": "List of The X-Files characters",
+     "qid": "Q13443130",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Don S. Davis",
+     "title": "Don S. Davis",
+     "qid": "Q313814",
+     "description": "American actor (1942–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#6",
+   "section": "Minor recurring characters",
+   "text": "The conspiracy-inspired trio The Lone Gunmen were also secondary characters.",
+   "links": [
+    {
+     "text": "The Lone Gunmen",
+     "title": "The Lone Gunmen",
+     "qid": "Q1415412",
+     "description": "Trio of fictional characters from The X-Files and their own eponymous series",
+     "instanceOf": [
+      "Q14514600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#7",
+   "section": "Music",
+   "text": "The theme song's famous whistle effect was inspired by the track \"How Soon Is Now?\" from the US edition of The Smiths' 1985 album Meat Is Murder.",
+   "links": [
+    {
+     "text": "How Soon Is Now?",
+     "title": "How Soon Is Now?",
+     "qid": "Q1302678",
+     "description": "1985 single by the Smiths",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "The Smiths",
+     "title": "The Smiths",
+     "qid": "Q180598",
+     "description": "English rock band (1982–1987)",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Meat Is Murder",
+     "title": "Meat Is Murder",
+     "qid": "Q1065599",
+     "description": "1985 studio album by the Smiths",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#8",
+   "section": "Music",
+   "text": "Snow commented that the fast percussion featured in some tracks was inspired by the track \"Prospectors Quartet\" from the There Will Be Blood soundtrack.",
+   "links": [
+    {
+     "text": "There Will Be Blood",
+     "title": "There Will Be Blood",
+     "qid": "Q244315",
+     "description": "2007 film by Paul Thomas Anderson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#9",
+   "section": "Nielsen ratings",
+   "text": "While news outlets cited declining ratings because of lackluster stories and poor writing, The X-Files production crew blamed September 11 terrorist attacks as the main factor.",
+   "links": [
+    {
+     "text": "September 11 terrorist attacks",
+     "title": "September 11 attacks",
+     "qid": "Q10806",
+     "description": "2001 terror attacks in the United States",
+     "instanceOf": [
+      "Q898712",
+      "Q750215",
+      "Q217327"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#10",
+   "section": "Films",
+   "text": "The X-Files: I Want to Believe became the second film based on the series, after 1998's The X-Files: Fight the Future.",
+   "links": [
+    {
+     "text": "The X-Files: I Want to Believe",
+     "title": "The X-Files: I Want to Believe",
+     "qid": "Q421875",
+     "description": "2008 science fiction film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#11",
+   "section": "Films",
+   "text": "Metacritic, which assigns a rating out of 100 reviews from mainstream film critics, reported \"mixed or average\" reviews, with an average score of 47 based on 33 reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#12",
+   "section": "Critical reception",
+   "text": "The Evening Herald said the show had \"overwhelming influence\" on television, in front of such shows as The Simpsons.",
+   "links": [
+    {
+     "text": "Evening Herald",
+     "title": "The Herald (Ireland)",
+     "qid": "Q5416608",
+     "description": "Tabloid newspaper published in Ireland",
+     "instanceOf": [
+      "Q1110794"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Simpsons",
+     "title": "The Simpsons",
+     "qid": "Q886",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#13",
+   "section": "Fandom",
+   "text": "Other groups arose to pay tribute to the stars or their characters, while others joined the subculture of \"slash\" fiction.",
+   "links": [
+    {
+     "text": "slash",
+     "title": "Slash fiction",
+     "qid": "Q1075191",
+     "description": "Genre of same-sex romantic fan fiction",
+     "instanceOf": [
+      "Q108465955"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#14",
+   "section": "Merchandise",
+   "text": "The X-Files has inspired four video games.",
+   "links": [
+    {
+     "text": "video games",
+     "title": "Video game",
+     "qid": "Q7889",
+     "description": "Electronic game with user interface and visual feedback",
+     "instanceOf": [
+      "Q56055944",
+      "Q17155032"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#15",
+   "section": "Legacy",
+   "text": "The X-Files directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls, with key aspects carried over to more standard crime dramas, such as Eleventh Hour and Bones.",
+   "links": [
+    {
+     "text": "Strange World",
+     "title": "Strange World (TV series)",
+     "qid": "Q3500043",
+     "description": "American sci-fi crime drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "The Burning Zone",
+     "title": "The Burning Zone",
+     "qid": "Q1016803",
+     "description": "American television series (1996–97 season)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Special Unit 2",
+     "title": "Special Unit 2",
+     "qid": "Q475202",
+     "description": "2001 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Mysterious Ways",
+     "title": "Mysterious Ways (TV series)",
+     "qid": "Q722086",
+     "description": "2000 drama series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Lost",
+     "title": "Lost (TV series)",
+     "qid": "Q23567",
+     "description": "American television series (2004–2010)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Dark Skies",
+     "title": "Dark Skies (TV series)",
+     "qid": "Q1166230",
+     "description": "Television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "The Visitor",
+     "title": "The Visitor (TV series)",
+     "qid": "Q2336020",
+     "description": "1997 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Fringe",
+     "title": "Fringe (TV series)",
+     "qid": "Q3815",
+     "description": "American science fiction television series (2008–2013)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Warehouse 13",
+     "title": "Warehouse 13",
+     "qid": "Q595889",
+     "description": "American science fiction television series (2009–2014)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Supernatural",
+     "title": "Supernatural (American TV series)",
+     "qid": "Q130585",
+     "description": "Dark fantasy television series (2005–2020)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Gravity Falls",
+     "title": "Gravity Falls",
+     "qid": "Q550555",
+     "description": "American animated television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Eleventh Hour",
+     "title": "Eleventh Hour (American TV series)",
+     "qid": "Q1116894",
+     "description": "2008 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Bones",
+     "title": "Bones (TV series)",
+     "qid": "Q207803",
+     "description": "American procedural drama television series (2005–2017)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#16",
+   "section": "Legacy",
+   "text": "Russell T Davies said The X-Files had been an inspiration on his series Torchwood, describing it as \"dark, wild and sexy...",
+   "links": [
+    {
+     "text": "Russell T Davies",
+     "title": "Russell T Davies",
+     "qid": "Q361981",
+     "description": "Welsh screenwriter and television producer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Torchwood",
+     "title": "Torchwood",
+     "qid": "Q390120",
+     "description": "British science fiction television series (2006–2011)",
+     "instanceOf": [
+      "Q5398426",
+      "Q3033548",
+      "Q122981"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#17",
+   "section": "Legacy",
+   "text": "For example, Buffy the Vampire Slayer drew from the mood and coloring of The X-Files, as well as from its occasional blend of horror and humor; creator Joss Whedon described his show as \"a cross between The X-Files and My So-Called Life\".",
+   "links": [
+    {
+     "text": "Buffy the Vampire Slayer",
+     "title": "Buffy the Vampire Slayer",
+     "qid": "Q183513",
+     "description": "American supernatural television series (1997–2003)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Joss Whedon",
+     "title": "Joss Whedon",
+     "qid": "Q298025",
+     "description": "American filmmaker, comic book writer, and composer (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "My So-Called Life",
+     "title": "My So-Called Life",
+     "qid": "Q1161822",
+     "description": "American drama",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#18",
+   "section": "Legacy",
+   "text": "It also inspired themes in video games Deus Ex and Perfect Dark.",
+   "links": [
+    {
+     "text": "Deus Ex",
+     "title": "Deus Ex (video game)",
+     "qid": "Q644793",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Perfect Dark",
+     "title": "Perfect Dark",
+     "qid": "Q1408723",
+     "description": "2000 Nintendo 64 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "the-x-files#19",
+   "section": "Legacy",
+   "text": "American singer and songwriter Bree Sharp wrote a song in 1999 called \"David Duchovny\" about the actor that heavily references the show.",
+   "links": [
+    {
+     "text": "Bree Sharp",
+     "title": "Bree Sharp",
+     "qid": "Q4960165",
+     "description": "American singer-songwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Duchovny",
+     "title": "David Duchovny (song)",
+     "qid": "Q16989188",
+     "description": "1999 single by Bree Sharp",
+     "instanceOf": [
+      "Q7366"
+     ],
+     "year": 1999
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,614 @@
+{
+ "work": {
+  "title": "Interstellar (film)",
+  "qid": "Q13417189",
+  "description": "2014 film by Christopher Nolan",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2014,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q25191"
+   ],
+   "screenwriter": [
+    "Q25191",
+    "Q372788"
+   ],
+   "composer": [
+    "Q76364"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "interstellar-film#0",
+   "section": "Development and financing",
+   "text": "The two conceived a scenario, based on Thorne's work, about \"the most exotic events in the universe suddenly becoming accessible to humans\", and attracted Steven Spielberg's interest in directing.",
+   "links": [
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#1",
+   "section": "Development and financing",
+   "text": "The film began development in June 2006, when Spielberg and Paramount Pictures announced plans for a science fiction film based on an eight-page treatment written by Obst and Thorne.",
+   "links": [
+    {
+     "text": "Paramount Pictures",
+     "title": "Paramount Pictures",
+     "qid": "Q159846",
+     "description": "American film and distribution company",
+     "instanceOf": [
+      "Q1762059",
+      "Q2537117",
+      "Q368290"
+     ],
+     "year": 1912
+    },
+    {
+     "text": "science fiction film",
+     "title": "Science fiction film",
+     "qid": "Q471839",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "treatment",
+     "title": "Film treatment",
+     "qid": "Q2345947",
+     "description": "Prose summary of a planned screenplay or script",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#2",
+   "section": "Development and financing",
+   "text": "Warner Bros. sought a stake in Nolan's production of Interstellar from Paramount, despite their traditional rivalry, and agreed to give Paramount its rights to co-finance the next film in the Friday the 13th horror franchise, with a stake in a future film based on the television series South Park, the second after South Park: Bigger, Longer & Uncut (1999).",
+   "links": [
+    {
+     "text": "Friday the 13th",
+     "title": "Friday the 13th (franchise)",
+     "qid": "Q1138878",
+     "description": "American horror franchise",
+     "instanceOf": [
+      "Q130371093"
+     ],
+     "year": null
+    },
+    {
+     "text": "South Park",
+     "title": "South Park",
+     "qid": "Q16538",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "South Park: Bigger, Longer & Uncut",
+     "title": "South Park: Bigger, Longer & Uncut",
+     "qid": "Q656118",
+     "description": "1999 film directed by Trey Parker",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#3",
+   "section": "Writing and casting",
+   "text": "He was pessimistic about the Space Shuttle program ending and how NASA lacked financing for a human mission to Mars, drawing inspiration from science-fiction films with apocalyptic themes, such as WALL-E (2008) and Avatar (2009).",
+   "links": [
+    {
+     "text": "Space Shuttle program",
+     "title": "Space Shuttle program",
+     "qid": "Q1775296",
+     "description": "1972–2011 United States human spaceflight program",
+     "instanceOf": [
+      "Q21605492",
+      "Q13226541"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "human mission to Mars",
+     "title": "Human mission to Mars",
+     "qid": "Q51075",
+     "description": "Proposed crewed spaceflight to Mars",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "apocalyptic",
+     "title": "Apocalyptic and post-apocalyptic fiction",
+     "qid": "Q197949",
+     "description": "Genre of fiction",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "WALL-E",
+     "title": "WALL-E",
+     "qid": "Q104905",
+     "description": "2008 film by Andrew Stanton",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Avatar",
+     "title": "Avatar (2009 film)",
+     "qid": "Q24871",
+     "description": "2009 film by James Cameron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#4",
+   "section": "Writing and casting",
+   "text": "The setting was inspired by the Dust Bowl that took place in the United States during the Great Depression in the 1930s.",
+   "links": [
+    {
+     "text": "Dust Bowl",
+     "title": "Dust Bowl",
+     "qid": "Q726501",
+     "description": "1930s period of severe dust storms in North America",
+     "instanceOf": [
+      "Q3193890"
+     ],
+     "year": 1930
+    },
+    {
+     "text": "Great Depression",
+     "title": "Great Depression",
+     "qid": "Q8698",
+     "description": "Worldwide economic depression (1929–1939)",
+     "instanceOf": [
+      "Q290178",
+      "Q176494",
+      "Q11514315",
+      "Q6428674"
+     ],
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#5",
+   "section": "Writing and casting",
+   "text": "After watching the 2012 documentary The Dust Bowl for inspiration, Christopher contacted the director, Ken Burns, and the producer, Dayton Duncan.",
+   "links": [
+    {
+     "text": "The Dust Bowl",
+     "title": "The Dust Bowl (miniseries)",
+     "qid": "Q7731250",
+     "description": "2012 American TV series or program",
+     "instanceOf": [
+      "Q506240"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Ken Burns",
+     "title": "Ken Burns",
+     "qid": "Q616886",
+     "description": "American documentarian and filmmaker (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#6",
+   "section": "Production design",
+   "text": "Production designer Nathan Crowley said the Endurance was based on the International Space Station: \"It's a real mish-mash of different kinds of technology.",
+   "links": [
+    {
+     "text": "International Space Station",
+     "title": "International Space Station",
+     "qid": "Q25271",
+     "description": "Modular space station in low Earth orbit",
+     "instanceOf": [
+      "Q139444619",
+      "Q1471432",
+      "Q12832168"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#7",
+   "section": "Themes and influences",
+   "text": "Nolan was influenced by what he called \"key touchstones\" of science fiction cinema, including Metropolis (1927), 2001: A Space Odyssey (1968), Blade Runner (1982), Star Wars (1977), and Alien (1979).",
+   "links": [
+    {
+     "text": "Metropolis",
+     "title": "Metropolis (1927 film)",
+     "qid": "Q151599",
+     "description": "German silent science-fiction film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1927
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Star Wars",
+     "title": "Star Wars (film)",
+     "qid": "Q17738",
+     "description": "1977 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#8",
+   "section": "Themes and influences",
+   "text": "Andrei Tarkovsky's Mirror (1975) influenced \"elemental things in the story to do with wind and dust and water\", according to Nolan, who also compared Interstellar to The Treasure of the Sierra Madre (1948) as a film about human nature.",
+   "links": [
+    {
+     "text": "Andrei Tarkovsky",
+     "title": "Andrei Tarkovsky",
+     "qid": "Q853",
+     "description": "Soviet filmmaker (1932–1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mirror",
+     "title": "Mirror (1975 film)",
+     "qid": "Q838149",
+     "description": "1975 Soviet experimental drama film by Andrei Tarkovsky",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "The Treasure of the Sierra Madre",
+     "title": "The Treasure of the Sierra Madre (film)",
+     "qid": "Q251559",
+     "description": "1948 film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1948
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#9",
+   "section": "Themes and influences",
+   "text": "He sought to emulate films like Steven Spielberg's Jaws (1975) and Close Encounters of the Third Kind (1977) for being family-friendly but also \"as edgy and incisive and challenging as anything else on the blockbuster spectrum\".",
+   "links": [
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jaws",
+     "title": "Jaws (film)",
+     "qid": "Q189505",
+     "description": "1975 film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Close Encounters of the Third Kind",
+     "title": "Close Encounters of the Third Kind",
+     "qid": "Q320588",
+     "description": "1977 science fiction film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#10",
+   "section": "Themes and influences",
+   "text": "For further inspiration, Nolan invited former astronaut Marsha Ivins to the set.",
+   "links": [
+    {
+     "text": "Marsha Ivins",
+     "title": "Marsha Ivins",
+     "qid": "Q41632",
+     "description": "American astronaut (born 1951)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#11",
+   "section": "Themes and influences",
+   "text": "Nolan and his crew studied the IMAX NASA documentaries of filmmaker Toni Myers for visual reference of spacefaring missions, and strove to imitate their use of IMAX cameras in the enclosed spaces of spacecraft interiors.",
+   "links": [
+    {
+     "text": "Toni Myers",
+     "title": "Toni Myers",
+     "qid": "Q24572362",
+     "description": "Canadian director and filmmaker (1943–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#12",
+   "section": "Themes and influences",
+   "text": "Clark Kent's upbringing in Man of Steel (2013) was the inspiration for the farm setting in the Midwest.",
+   "links": [
+    {
+     "text": "Clark Kent",
+     "title": "Superman",
+     "qid": "Q79015",
+     "description": "DC Comics superhero",
+     "instanceOf": [
+      "Q6439708",
+      "Q1114461",
+      "Q15711870",
+      "Q15773317",
+      "Q15773347",
+      "Q3658341"
+     ],
+     "year": 1938
+    },
+    {
+     "text": "Man of Steel",
+     "title": "Man of Steel (film)",
+     "qid": "Q622769",
+     "description": "2013 film by Zack Snyder",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#13",
+   "section": "Themes and influences",
+   "text": "Apart from the films, Nolan drew inspiration from the architecture of Ludwig Mies van der Rohe.",
+   "links": [
+    {
+     "text": "Ludwig Mies van der Rohe",
+     "title": "Ludwig Mies van der Rohe",
+     "qid": "Q41508",
+     "description": "German-American architect (1886–1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#14",
+   "section": "Scientific accuracy",
+   "text": "Regarding the concepts of wormholes and black holes, Kip Thorne, said he \"worked on the equations that would enable tracing of light rays as they traveled through a wormhole or around a black hole—so what you see is based on Einstein's general relativity equations\".",
+   "links": [
+    {
+     "text": "Einstein",
+     "title": "Albert Einstein",
+     "qid": "Q937",
+     "description": "German-born theoretical physicist (1879–1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "equations",
+     "title": "Einstein field equations",
+     "qid": "Q273711",
+     "description": "Field-equations in general relativity",
+     "instanceOf": [
+      "Q214070",
+      "Q3239681",
+      "Q11345"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#15",
+   "section": "Wormholes and black holes",
+   "text": "To create the visual effects for the wormhole and a rotating, supermassive black hole (possessing an ergosphere, as opposed to a non-rotating black hole), Thorne collaborated with Franklin and a team of 30 people at Double Negative, providing pages of deeply sourced theoretical equations to the engineers, who then wrote new CGI rendering software based on these equations to create accurate simulations of the gravitational lensing caused by these phenomena.",
+   "links": [
+    {
+     "text": "rotating",
+     "title": "Rotating black hole",
+     "qid": "Q1094364",
+     "description": "Black hole which possesses angular momentum",
+     "instanceOf": [
+      "Q3239681",
+      "Q6999"
+     ],
+     "year": null
+    },
+    {
+     "text": "supermassive black hole",
+     "title": "Supermassive black hole",
+     "qid": "Q40392",
+     "description": "Largest type of black hole",
+     "instanceOf": [
+      "Q17444909"
+     ],
+     "year": null
+    },
+    {
+     "text": "ergosphere",
+     "title": "Ergosphere",
+     "qid": "Q656650",
+     "description": "Region outside of a rotating black hole's event horizon",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Double Negative",
+     "title": "DNEG",
+     "qid": "Q2742913",
+     "description": "British visual effects company",
+     "instanceOf": [
+      "Q10689397"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "theoretical equations",
+     "title": "Theoretical physics",
+     "qid": "Q18362",
+     "description": "Branch of physics",
+     "instanceOf": [
+      "Q4162444"
+     ],
+     "year": null
+    },
+    {
+     "text": "CGI",
+     "title": "Computer-generated imagery",
+     "qid": "Q6002306",
+     "description": "Application of computer graphics to create or contribute to images",
+     "instanceOf": [
+      "Q3516833"
+     ],
+     "year": null
+    },
+    {
+     "text": "gravitational lensing",
+     "title": "Gravitational lens",
+     "qid": "Q185243",
+     "description": "Light bending by mass between source and observer",
+     "instanceOf": [
+      "Q17444909"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#16",
+   "section": "Critical response",
+   "text": "Metacritic assigned the film a score of 74 out of 100 based on 46 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "interstellar-film#17",
+   "section": "Critical response",
+   "text": "In 2025, it ranked number 89 on The New York Times' list of \"The 100 Best Movies of the 21st Century\", based on votes from about 500 directors, actors, and others in the film industry.",
+   "links": [
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,300 @@
+{
+ "work": {
+  "title": "Eraserhead",
+  "qid": "Q11618",
+  "description": "1977 film by David Lynch",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1977,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q2071"
+   ],
+   "screenwriter": [
+    "Q2071"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "eraserhead#0",
+   "section": "Pre-production",
+   "text": "Lynch's script for Eraserhead was influenced by his reading as a film student; Franz Kafka's 1915 novella The Metamorphosis and Nikolai Gogol's 1836 short story \"The Nose\" were strong influences on the screenplay.",
+   "links": [
+    {
+     "text": "Franz Kafka",
+     "title": "Franz Kafka",
+     "qid": "Q905",
+     "description": "German-language writer from Prague (1883–1924)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Metamorphosis",
+     "title": "The Metamorphosis",
+     "qid": "Q184222",
+     "description": "1915 novella by Franz Kafka",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1915
+    },
+    {
+     "text": "Nikolai Gogol",
+     "title": "Nikolai Gogol",
+     "qid": "Q43718",
+     "description": "Ukrainian-Russian writer (1809–1852)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Nose",
+     "title": "The Nose (Gogol short story)",
+     "qid": "Q785580",
+     "description": "1836 short story by Nikolai Gogol",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1836
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#1",
+   "section": "Pre-production",
+   "text": "The script is also thought to have been inspired by Lynch's fear of fatherhood; his daughter Jennifer had been born with \"severely clubbed feet\", requiring extensive corrective surgery as a child.",
+   "links": [
+    {
+     "text": "Jennifer",
+     "title": "Jennifer Lynch",
+     "qid": "Q271162",
+     "description": "American film director (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "clubbed feet",
+     "title": "Clubfoot",
+     "qid": "Q1162164",
+     "description": "Bone development disease",
+     "instanceOf": [
+      "Q929833",
+      "Q112193867"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#2",
+   "section": "Themes and analysis",
+   "text": "This fosters a \"threatening\" and \"unnerving\" atmosphere, which has been imitated in works such as David Fincher's 1995 thriller Seven and the Coen brothers' 1991 black comedy Barton Fink.",
+   "links": [
+    {
+     "text": "David Fincher",
+     "title": "David Fincher",
+     "qid": "Q184903",
+     "description": "American filmmaker (born 1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Seven",
+     "title": "Seven (1995 film)",
+     "qid": "Q190908",
+     "description": "1995 film by David Fincher",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Coen brothers",
+     "title": "Coen brothers",
+     "qid": "Q56095",
+     "description": "American filmmakers",
+     "instanceOf": [
+      "Q125258836"
+     ],
+     "year": null
+    },
+    {
+     "text": "Barton Fink",
+     "title": "Barton Fink",
+     "qid": "Q237215",
+     "description": "1991 film by the Coen brothers",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#3",
+   "section": "Themes and analysis",
+   "text": "This passive behavior culminates in his sole act of instigation at the film's climax; his apparent act of infanticide is driven by the domineering and controlling influences that beset him.",
+   "links": [
+    {
+     "text": "infanticide",
+     "title": "Infanticide",
+     "qid": "Q916412",
+     "description": "Intentional killing of human offspring",
+     "instanceOf": [
+      "Q133829011",
+      "Q130583773"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#4",
+   "section": "Reception",
+   "text": "On Rotten Tomatoes, the film holds an approval rating of 87% based on 86 reviews, with an average rating of 8.7/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#5",
+   "section": "Reception",
+   "text": "On Metacritic, the film has a weighted average score of 87 out of 100 based on 15 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#6",
+   "section": "Reception",
+   "text": "In The Daily Telegraph, filmmaker Marc Evans praised both the sound design and Lynch's ability \"to make the ordinary seem so odd\", considering the film an inspiration for his own work.",
+   "links": [
+    {
+     "text": "The Daily Telegraph",
+     "title": "The Daily Telegraph",
+     "qid": "Q192621",
+     "description": "British daily broadsheet newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q1002697"
+     ],
+     "year": 1855
+    },
+    {
+     "text": "Marc Evans",
+     "title": "Marc Evans",
+     "qid": "Q1892607",
+     "description": "Welsh film director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#7",
+   "section": "Legacy",
+   "text": "Eraserhead also served as an influence on Kubrick's 1980 film The Shining; Kubrick reportedly screened the film for the cast and crew to \"put them in the mood\" that he wanted the film to achieve.",
+   "links": [
+    {
+     "text": "The Shining",
+     "title": "The Shining (film)",
+     "qid": "Q186341",
+     "description": "1980 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "eraserhead#8",
+   "section": "Legacy",
+   "text": "Eraserhead is also credited with influencing the 1989 Japanese cyberpunk film Tetsuo: The Iron Man, the experimental 1989 horror film Begotten, and Darren Aronofsky's 1998 directorial debut Pi.",
+   "links": [
+    {
+     "text": "Tetsuo: The Iron Man",
+     "title": "Tetsuo: The Iron Man",
+     "qid": "Q185884",
+     "description": "1989 film by Shinya Tsukamoto",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Begotten",
+     "title": "Begotten (film)",
+     "qid": "Q374207",
+     "description": "1989 film by E. Elias Merhige",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Darren Aronofsky",
+     "title": "Darren Aronofsky",
+     "qid": "Q192762",
+     "description": "American filmmaker (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pi",
+     "title": "Pi (film)",
+     "qid": "Q937762",
+     "description": "1998 thriller film by Darren Aronofsky",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1998
+    }
+   ]
+  }
+ ]
+}

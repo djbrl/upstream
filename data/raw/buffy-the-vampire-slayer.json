@@ -1,0 +1,640 @@
+{
+ "work": {
+  "title": "Buffy the Vampire Slayer",
+  "qid": "Q183513",
+  "description": "American supernatural television series (1997–2003)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 1997,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q534419",
+    "Q1978005",
+    "Q1086291",
+    "Q1613705",
+    "Q450156",
+    "Q2156920",
+    "Q3481610",
+    "Q5301947"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q298025"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "buffy-the-vampire-slayer#0",
+   "section": "Lead",
+   "text": "The show's concept is based on the 1992 film written by Whedon, although they are separate and distinct productions.",
+   "links": [
+    {
+     "text": "the 1992 film",
+     "title": "Buffy the Vampire Slayer (film)",
+     "qid": "Q39970",
+     "description": "1992 film by Fran Rubel Kuzui",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#1",
+   "section": "Lead",
+   "text": "The series has received attention in fandom (including fan films), parody, and academia, and has influenced the direction of other television series.",
+   "links": [
+    {
+     "text": "fandom",
+     "title": "Fandom",
+     "qid": "Q773944",
+     "description": "Subculture composed of fans sharing a common interest",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "fan films",
+     "title": "Unofficial Buffy the Vampire Slayer productions",
+     "qid": "Q3922530",
+     "description": "Parodies and tributes",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "parody",
+     "title": "Buffy the Vampire Slayer in popular culture",
+     "qid": "Q4986003",
+     "description": "Culture influenced by the TV show",
+     "instanceOf": [
+      "Q20742825"
+     ],
+     "year": null
+    },
+    {
+     "text": "academia",
+     "title": "Buffy studies",
+     "qid": "Q2882044",
+     "description": "Academic study of the Buffyverse",
+     "instanceOf": [
+      "Q11862829"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#2",
+   "section": "Setting and filming locations",
+   "text": "Joss Whedon cited the Hellmouth and \"high school as hell\" as one of the primary metaphors in creating the series.",
+   "links": [
+    {
+     "text": "high school",
+     "title": "High school (North America)",
+     "qid": "Q105038092",
+     "description": "Index of articles associated with the same name",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "hell",
+     "title": "Hell",
+     "qid": "Q564",
+     "description": "Abode of the dead, in various cultures",
+     "instanceOf": [
+      "Q23847174",
+      "Q3238337"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#3",
+   "section": "Format",
+   "text": "In the first few seasons, the most prominent monsters in the Buffy bestiary are vampires based on traditional myths, lore, and literary conventions.",
+   "links": [
+    {
+     "text": "Buffy bestiary",
+     "title": "List of Buffyverse villains and supernatural beings",
+     "qid": "Q6565187",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "vampires",
+     "title": "Vampire (Buffy the Vampire Slayer)",
+     "qid": "Q4008465",
+     "description": "Fictional species",
+     "instanceOf": [
+      "Q15831596",
+      "Q55414979"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#4",
+   "section": "Special effects",
+   "text": "McIntosh is credited with creating the iconic vampire face Buffy is known for, inspired by McIntosh's love for shows like the Gothic soap opera Dark Shadows.",
+   "links": [
+    {
+     "text": "Dark Shadows",
+     "title": "Dark Shadows",
+     "qid": "Q1166225",
+     "description": "American Gothic soap opera (1966–1971)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#5",
+   "section": "Inspirations and metaphors",
+   "text": "Alongside these series, Whedon has cited cult film Night of the Comet as a \"big influence\", and credited the X-Men character Kitty Pryde as a significant influence on the character of Buffy.",
+   "links": [
+    {
+     "text": "Night of the Comet",
+     "title": "Night of the Comet",
+     "qid": "Q743872",
+     "description": "1984 film by Thom Eberhardt",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "X-Men",
+     "title": "X-Men",
+     "qid": "Q128452",
+     "description": "Marvel Comics superhero team of mutants",
+     "instanceOf": [
+      "Q15720567",
+      "Q14623646"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "Kitty Pryde",
+     "title": "Kitty Pryde",
+     "qid": "Q547306",
+     "description": "Marvel Comics fictional character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15711870",
+      "Q15773347",
+      "Q1094617"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#6",
+   "section": "Inspirations and metaphors",
+   "text": "The authors of the unofficial guidebook Dusted point out that the series was often a pastiche, borrowing elements from previous horror novels, movies, and short stories and from such common literary stock as folklore and mythology.",
+   "links": [
+    {
+     "text": "Dusted",
+     "title": "List of Buffyverse literature",
+     "qid": "Q6565186",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "pastiche",
+     "title": "Pastiche",
+     "qid": "Q1128018",
+     "description": "Art genre based on imitation",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#7",
+   "section": "Inspirations and metaphors",
+   "text": "Nevitt and Smith describe Buffy's use of pastiche as \"postmodern Gothic\".",
+   "links": [
+    {
+     "text": "Gothic",
+     "title": "Gothic fiction",
+     "qid": "Q20669641",
+     "description": "Romance, horror and death literary genre",
+     "instanceOf": [
+      "Q1406161",
+      "Q20076756"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#8",
+   "section": "Opening sequence",
+   "text": "In the DVD commentary for the first Buffy episode, Whedon said his decision to go with Nerf Herder's theme was influenced by Hannigan, who had urged him to listen to the band's music.",
+   "links": [
+    {
+     "text": "first Buffy episode",
+     "title": "Welcome to the Hellmouth",
+     "qid": "Q2902031",
+     "description": "Pilot episode of Buffy the Vampire Slayer",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#9",
+   "section": "Spin-offs",
+   "text": "The franchise has inspired Buffy action figures and merchandise such as official Buffy/Angel magazines and Buffy companion books.",
+   "links": [
+    {
+     "text": "official Buffy/Angel magazines",
+     "title": "List of Buffyverse literature",
+     "qid": "Q6565186",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Buffy companion books",
+     "title": "List of Buffyverse literature",
+     "qid": "Q6565186",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#10",
+   "section": "Undeveloped spinoffs",
+   "text": "Buffy: The Animated Series was a proposed animated TV show based on Buffy; Whedon and Jeph Loeb were to be executive producers for the show, and most of the cast from Buffy were to return to voice their characters. 20th Century Fox showed an interest in developing and selling the show to another network.",
+   "links": [
+    {
+     "text": "Jeph Loeb",
+     "title": "Jeph Loeb",
+     "qid": "Q1372513",
+     "description": "American writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "20th Century Fox",
+     "title": "20th Television",
+     "qid": "Q2814799",
+     "description": "American television studio company",
+     "instanceOf": [
+      "Q10689397",
+      "Q658255"
+     ],
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#11",
+   "section": "Undeveloped spinoffs",
+   "text": "Ripper was originally a proposed television show based upon the character of Rupert Giles portrayed by Anthony Stewart Head.",
+   "links": [
+    {
+     "text": "Rupert Giles",
+     "title": "Rupert Giles",
+     "qid": "Q2340312",
+     "description": "Character in Buffy the Vampire Slayer",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317",
+      "Q1569167"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Anthony Stewart Head",
+     "title": "Anthony Head",
+     "qid": "Q342962",
+     "description": "English actor (1954–2026)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#12",
+   "section": "Undeveloped spinoffs",
+   "text": "Dushku declined the pitch for a Buffyverse TV series based on Faith and instead agreed to a deal to produce Tru Calling.",
+   "links": [
+    {
+     "text": "TV series based on Faith",
+     "title": "Undeveloped Buffy the Vampire Slayer spinoffs",
+     "qid": "Q3406695",
+     "description": "",
+     "instanceOf": [
+      "Q12139612"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tru Calling",
+     "title": "Tru Calling",
+     "qid": "Q697388",
+     "description": "American supernatural drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#13",
+   "section": "Buffy in popular culture",
+   "text": "The series employed pop culture references as a frequent humorous device, and has itself become a frequent pop culture reference in video games, comics and television shows.",
+   "links": [
+    {
+     "text": "pop culture",
+     "title": "Popular culture",
+     "qid": "Q131265",
+     "description": "Widespread norms in a society",
+     "instanceOf": [
+      "Q151885",
+      "Q2668072"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#14",
+   "section": "Impact on television",
+   "text": "Commentators of the entertainment industry including AllMovie, The Hollywood Reporter, PopMatters, The Village Voice, and The Washington Post cite Buffy as \"influential\", with some describing it as the ascent of television into its golden age.",
+   "links": [
+    {
+     "text": "AllMovie",
+     "title": "AllMovie",
+     "qid": "Q477809",
+     "description": "Online database",
+     "instanceOf": [
+      "Q130735522"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "The Hollywood Reporter",
+     "title": "The Hollywood Reporter",
+     "qid": "Q61503",
+     "description": "American magazine and website",
+     "instanceOf": [
+      "Q41298",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1930
+    },
+    {
+     "text": "PopMatters",
+     "title": "PopMatters",
+     "qid": "Q1322364",
+     "description": "International online pop culture magazine",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "The Village Voice",
+     "title": "The Village Voice",
+     "qid": "Q876158",
+     "description": "American weekly newspaper",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "The Washington Post",
+     "title": "The Washington Post",
+     "qid": "Q166032",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1877
+    },
+    {
+     "text": "television into its golden age",
+     "title": "Golden Age of Television (2000s–2023)",
+     "qid": "Q19571984",
+     "description": "Period in American television history",
+     "instanceOf": [
+      "Q3233738"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#15",
+   "section": "Impact on television",
+   "text": "Stephen Daisley of The Spectator stated that Buffy was a \"generation-defining TV hit\", following this by saying that \"Buffy was steeped in literary allusions and crackled with pop culture references and became the first TV series to attract serious scholarship.\"",
+   "links": [
+    {
+     "text": "The Spectator",
+     "title": "The Spectator",
+     "qid": "Q1790750",
+     "description": "British weekly political and cultural news magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q1002697"
+     ],
+     "year": 1828
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#16",
+   "section": "Impact on television",
+   "text": "In the United Kingdom, the lessons learned from the impact of Buffy influenced the revived Doctor Who series (2005–present), as well as its spinoff series Torchwood.",
+   "links": [
+    {
+     "text": "Doctor Who",
+     "title": "Doctor Who",
+     "qid": "Q34316",
+     "description": "British science fiction TV series (1963–2025)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "Torchwood",
+     "title": "Torchwood",
+     "qid": "Q390120",
+     "description": "British science fiction television series (2006–2011)",
+     "instanceOf": [
+      "Q5398426",
+      "Q3033548",
+      "Q122981"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#17",
+   "section": "Impact on television",
+   "text": "Reviewers noted that shows such as Legacies and Riverdale took inspiration from Buffy involving the \"Dark Willow\" story arc.",
+   "links": [
+    {
+     "text": "Legacies",
+     "title": "Legacies (TV series)",
+     "qid": "Q53375767",
+     "description": "2018 American supernatural drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Riverdale",
+     "title": "Riverdale (American TV series)",
+     "qid": "Q23001951",
+     "description": "American teen drama television series (2017–2023)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#18",
+   "section": "Impact on television",
+   "text": "The series also served as inspiration for television writers such as Shonda Rhimes, Eric Kripke, Rob Thomas and Amy Sherman-Palladino.",
+   "links": [
+    {
+     "text": "Shonda Rhimes",
+     "title": "Shonda Rhimes",
+     "qid": "Q242329",
+     "description": "American television producer and screenwriter (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eric Kripke",
+     "title": "Eric Kripke",
+     "qid": "Q336075",
+     "description": "American writer and television producer (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rob Thomas",
+     "title": "Rob Thomas (writer)",
+     "qid": "Q2154158",
+     "description": "Young adult novel author, television program writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Amy Sherman-Palladino",
+     "title": "Amy Sherman-Palladino",
+     "qid": "Q436780",
+     "description": "American television writer, director, and producer (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "buffy-the-vampire-slayer#19",
+   "section": "Impact on television",
+   "text": "At the 2015 San Diego Comic-Con, the authors Rachel Hawkins, Kiersten White, Rae Carson, Brittany Geragotelis and Valerie Tejeda talked about the Buffy effect on heroines in fiction and how Buffy was a big influence on writing their books.",
+   "links": [
+    {
+     "text": "San Diego Comic-Con",
+     "title": "San Diego Comic-Con",
+     "qid": "Q279385",
+     "description": "Multi-genre entertainment and comic convention in California, US",
+     "instanceOf": [
+      "Q1129398",
+      "Q163740"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Rachel Hawkins",
+     "title": "Rachel Hawkins (writer)",
+     "qid": "Q18155806",
+     "description": "American writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kiersten White",
+     "title": "Kiersten White",
+     "qid": "Q54358296",
+     "description": "American children's author, born 1983",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rae Carson",
+     "title": "Rae Carson",
+     "qid": "Q17986282",
+     "description": "American fantasy writer (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

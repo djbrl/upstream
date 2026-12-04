@@ -1,0 +1,2482 @@
+[
+ {
+  "sentence": "batman-the-animated-series#0",
+  "from": "Q673517",
+  "to": "Q2695156",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on the DC Comics superhero Batman"
+ },
+ {
+  "sentence": "batman-the-animated-series#1",
+  "from": "Q673517",
+  "to": "Q2633138",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "werewolf attacks based on Batman #255"
+ },
+ {
+  "sentence": "batman-the-animated-series#2",
+  "from": "Q673517",
+  "to": "Q116852",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the 1989 Tim Burton film, was particularly inspired by the latter"
+ },
+ {
+  "sentence": "batman-the-animated-series#3",
+  "from": "Q673517",
+  "to": "Q1975401",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "draw inspiration from the 1940 Superman series"
+ },
+ {
+  "sentence": "batman-the-animated-series#4",
+  "from": "Q673517",
+  "to": "Q116852",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "partly inspired by Tim Burton's blockbuster Batman (1989)"
+ },
+ {
+  "sentence": "batman-the-animated-series#5",
+  "from": "Q673517",
+  "to": "Q189054",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "also took influence from Burton's sequel film, Batman Returns (1992)"
+ },
+ {
+  "sentence": "batman-the-animated-series#6",
+  "from": "Q673517",
+  "to": "Q173782",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "incorporating more Art Deco elements inspired by 1940s-era New York"
+ },
+ {
+  "sentence": "batman-the-animated-series#7",
+  "from": "Q673517",
+  "to": "Q1975401",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "partly inspired by the 1940s Superman cartoons"
+ },
+ {
+  "sentence": "batman-the-animated-series#7",
+  "from": "Q673517",
+  "to": "Q185867",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "as well as film noir classics like The Cabinet of Dr."
+ },
+ {
+  "sentence": "batman-the-animated-series#7",
+  "from": "Q673517",
+  "to": "Q153886",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "as well as film noir classics like The Cabinet of Dr."
+ },
+ {
+  "sentence": "batman-the-animated-series#8",
+  "from": "Q673517",
+  "to": "Q436135",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ted Blackman cited Eyvind Earle and Bruce McCall as influences"
+ },
+ {
+  "sentence": "batman-the-animated-series#8",
+  "from": "Q673517",
+  "to": "Q4977974",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ted Blackman cited Eyvind Earle and Bruce McCall as influences"
+ },
+ {
+  "sentence": "batman-the-animated-series#11",
+  "from": "Q673517",
+  "to": "Q189054",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "modeled after his depiction in the film Batman Returns"
+ },
+ {
+  "sentence": "batman-the-animated-series#12",
+  "from": "Q673517",
+  "to": "Q7965512",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Bruce Wayne's design was inspired by Walter M."
+ },
+ {
+  "sentence": "batman-the-animated-series#13",
+  "from": "Q673517",
+  "to": "Q967116",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "largely inspired by the hero The Shadow"
+ },
+ {
+  "sentence": "batman-the-animated-series#16",
+  "from": "Q673517",
+  "to": "Q185059",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "partly based on the one played by Arleen Sorkin, a friend of Paul Dini, during a dream sequence in an episode of Days of Our Lives"
+ },
+ {
+  "sentence": "batman-the-animated-series#17",
+  "from": "Q673517",
+  "to": "Q191890",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the character Harlequin from the commedia dell'arte, whose costume shape she is modeled after"
+ },
+ {
+  "sentence": "batman-the-animated-series#18",
+  "from": "Q673517",
+  "to": "Q131285",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "mirroring the techniques of composers like John Williams and Howard Shore"
+ },
+ {
+  "sentence": "batman-the-animated-series#18",
+  "from": "Q673517",
+  "to": "Q207773",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "mirroring the techniques of composers like John Williams and Howard Shore"
+ },
+ {
+  "sentence": "batman-the-animated-series#20",
+  "from": "Q673517",
+  "to": "Q207676",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Frank Miller's comics"
+ },
+ {
+  "sentence": "batman-the-animated-series#24",
+  "from": "Q125988942",
+  "to": "Q673517",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The series is a key inspiration for the 2024 animated series Batman: Caped Crusader"
+ },
+ {
+  "sentence": "batman-the-animated-series#26",
+  "from": "Q810858",
+  "to": "Q673517",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "Batman: Mask of the Phantasm (1993) – based on The Animated Series"
+ },
+ {
+  "sentence": "batman-the-animated-series#28",
+  "from": "Q890852",
+  "to": "Q673517",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Several video games based on the animated continuity were released"
+ },
+ {
+  "sentence": "batman-the-animated-series#30",
+  "from": "Q54554238",
+  "to": "Q810858",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "a downloadable content level was released, based on the Batman: Mask of the Phantasm film"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#0",
+  "from": "Q11572",
+  "to": "Q3705105",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by Chinese martial arts"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q1107",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a style that combines Japanese anime influences with those of American cartoons"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q1038653",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a style that combines Japanese anime influences with those of American cartoons"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q645917",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q27231",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q11708",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q771405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q27329",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#1",
+  "from": "Q11572",
+  "to": "Q36747",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#2",
+  "from": "Q11572",
+  "to": "Q3705105",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "using gestures based on Chinese martial arts"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#4",
+  "from": "Q11572",
+  "to": "Q101244908",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "primarily influenced by Cowboy Bebop"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#5",
+  "from": "Q11572",
+  "to": "Q55400",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by the works of renowned anime film director Hayao Miyazaki"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#6",
+  "from": "Q11572",
+  "to": "Q1162294",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drew inspiration for what would become the Southern Water Tribe from a documentary on the Imperial Trans-Antarctic Expedition"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#7",
+  "from": "Q11572",
+  "to": "Q11417",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inserting influences from Asian cultures and philosophies, traditional martial arts, yoga, anime, and Hong Kong cinema"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#7",
+  "from": "Q11572",
+  "to": "Q9350",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inserting influences from Asian cultures and philosophies, traditional martial arts, yoga, anime, and Hong Kong cinema"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#7",
+  "from": "Q11572",
+  "to": "Q1198185",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inserting influences from Asian cultures and philosophies, traditional martial arts, yoga, anime, and Hong Kong cinema"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#8",
+  "from": "Q11572",
+  "to": "Q27231",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "extensive influence from East Asian culture, art and mythology for its universe, especially Chinese culture"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#8",
+  "from": "Q11572",
+  "to": "Q149444",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "extensive influence from East Asian culture, art and mythology for its universe, especially Chinese culture"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#8",
+  "from": "Q11572",
+  "to": "Q4817868",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "extensive influence from East Asian culture, art and mythology for its universe, especially Chinese culture"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#8",
+  "from": "Q11572",
+  "to": "Q645917",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "extensive influence from East Asian culture, art and mythology for its universe, especially Chinese culture"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#9",
+  "from": "Q11572",
+  "to": "Q756615",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#9",
+  "from": "Q11572",
+  "to": "Q82972",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#9",
+  "from": "Q11572",
+  "to": "Q9089",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#9",
+  "from": "Q11572",
+  "to": "Q9598",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#9",
+  "from": "Q11572",
+  "to": "Q748",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#9",
+  "from": "Q11572",
+  "to": "Q9350",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#11",
+  "from": "Q11572",
+  "to": "Q80290",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Sites such as the Forbidden City and the Great Wall of China in Beijing were inspirations for the Earth Kingdom city of Ba Sing Se"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#11",
+  "from": "Q11572",
+  "to": "Q12501",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Sites such as the Forbidden City and the Great Wall of China in Beijing were inspirations for the Earth Kingdom city of Ba Sing Se"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#11",
+  "from": "Q11572",
+  "to": "Q189975",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Water Tribe locations were based on Inuit and Sireniki cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#11",
+  "from": "Q11572",
+  "to": "Q4811111",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Water Tribe locations were based on Inuit and Sireniki cultures"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#12",
+  "from": "Q11572",
+  "to": "Q462372",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the Fire Temple was based on the Yellow Crane Tower"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#13",
+  "from": "Q11572",
+  "to": "Q3705105",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "derived from Chinese martial arts"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#14",
+  "from": "Q11572",
+  "to": "Q167987",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "use movements influenced by tai chi"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#15",
+  "from": "Q11572",
+  "to": "Q863141",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Hung Gar was the inspiration for practitioners of \"earthbending\""
+ },
+ {
+  "sentence": "avatar-the-last-airbender#16",
+  "from": "Q11572",
+  "to": "Q1969166",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Asian cinema also influenced the presentation of these martial-art bending moves"
+ },
+ {
+  "sentence": "avatar-the-last-airbender#22",
+  "from": "Q11572",
+  "to": "Q55400",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "elements were influenced by the work of Hayao Miyazaki"
+ },
+ {
+  "sentence": "adventure-time#0",
+  "from": "Q53093",
+  "to": "Q7194327",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Ward's creation is based on his 2007 short film"
+ },
+ {
+  "sentence": "adventure-time#1",
+  "from": "Q53093",
+  "to": "Q1375",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "drew inspiration from a variety of sources, including the fantasy role-playing game Dungeons & Dragons"
+ },
+ {
+  "sentence": "adventure-time#4",
+  "from": "Q53093",
+  "to": "Q2601425",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Jake, on the other hand, is based on Tripper Harrison, Bill Murray's character in Meatballs"
+ },
+ {
+  "sentence": "adventure-time#5",
+  "from": "Q53093",
+  "to": "Q1026827",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the show's style was influenced by his time attending the California Institute of the Arts (CalArts)"
+ },
+ {
+  "sentence": "adventure-time#5",
+  "from": "Q53093",
+  "to": "Q367313",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "his experiences working as a writer and storyboard artist on The Marvelous Misadventures of Flapjack"
+ },
+ {
+  "sentence": "adventure-time#6",
+  "from": "Q53093",
+  "to": "Q39571",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "using Hayao Miyazaki's film My Neighbor Totoro as inspiration for the latter"
+ },
+ {
+  "sentence": "adventure-time#9",
+  "from": "Q53093",
+  "to": "Q1375",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited the fantasy role-playing game Dungeons & Dragons"
+ },
+ {
+  "sentence": "adventure-time#12",
+  "from": "Q53093",
+  "to": "Q5442384",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "compared the show's animation style to that of Felix the Cat and various Max Fleischer cartoons"
+ },
+ {
+  "sentence": "adventure-time#12",
+  "from": "Q53093",
+  "to": "Q93788",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "compared the show's animation style to that of Felix the Cat and various Max Fleischer cartoons"
+ },
+ {
+  "sentence": "adventure-time#14",
+  "from": "Q53093",
+  "to": "Q886",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspired by the title sequences of The Simpsons and Pee-wee's Playhouse"
+ },
+ {
+  "sentence": "adventure-time#14",
+  "from": "Q53093",
+  "to": "Q7160103",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspired by the title sequences of The Simpsons and Pee-wee's Playhouse"
+ },
+ {
+  "sentence": "adventure-time#15",
+  "from": "Q53093",
+  "to": "Q679611",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ward was inspired by the \"simple\" aspects of the introduction to the 2007 comedy film Superbad"
+ },
+ {
+  "sentence": "adventure-time#16",
+  "from": "Q53093",
+  "to": "Q248775",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "post-apocalyptic elements were influenced by the 1979 film Mad Max"
+ },
+ {
+  "sentence": "adventure-time#19",
+  "from": "Q620733",
+  "to": "Q53093",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "The first game based on the series, Adventure Time: Hey Ice King!"
+ },
+ {
+  "sentence": "the-x-files#0",
+  "from": "Q2744",
+  "to": "Q742103",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "drew inspiration from earlier television series that combined elements of suspense, horror, and speculative science fiction, including The Twilight Zone"
+ },
+ {
+  "sentence": "the-x-files#0",
+  "from": "Q2744",
+  "to": "Q639433",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "including The Twilight Zone, Night Gallery, Tales from the Darkside, Twin Peaks and, most notably, Kolchak: The Night Stalker"
+ },
+ {
+  "sentence": "the-x-files#0",
+  "from": "Q2744",
+  "to": "Q1759140",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "including The Twilight Zone, Night Gallery, Tales from the Darkside, Twin Peaks and, most notably, Kolchak: The Night Stalker"
+ },
+ {
+  "sentence": "the-x-files#0",
+  "from": "Q2744",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "including The Twilight Zone, Night Gallery, Tales from the Darkside, Twin Peaks and, most notably, Kolchak: The Night Stalker"
+ },
+ {
+  "sentence": "the-x-files#0",
+  "from": "Q2744",
+  "to": "Q1290328",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "including The Twilight Zone, Night Gallery, Tales from the Darkside, Twin Peaks and, most notably, Kolchak: The Night Stalker"
+ },
+ {
+  "sentence": "the-x-files#1",
+  "from": "Q2744",
+  "to": "Q162997",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drawing stylistic inspiration from the 1988 documentary The Thin Blue Line and the British television series Prime Suspect"
+ },
+ {
+  "sentence": "the-x-files#1",
+  "from": "Q2744",
+  "to": "Q1518758",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drawing stylistic inspiration from the 1988 documentary The Thin Blue Line and the British television series Prime Suspect"
+ },
+ {
+  "sentence": "the-x-files#2",
+  "from": "Q2744",
+  "to": "Q14329491",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspiration also came from Carter's memories of The Twilight Zone"
+ },
+ {
+  "sentence": "the-x-files#2",
+  "from": "Q2744",
+  "to": "Q133654",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "as well as from The Silence of the Lambs, which provided the impetus for framing the series around agents from the FBI"
+ },
+ {
+  "sentence": "the-x-files#3",
+  "from": "Q2744",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was a major influence on the show's dark atmosphere"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q466781",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The producers and writers cited All the President's Men, Three Days of the Condor, Close Encounters of the Third Kind, Raiders of the Lost Ark"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q458033",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The producers and writers cited All the President's Men, Three Days of the Condor, Close Encounters of the Third Kind, Raiders of the Lost Ark"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q320588",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The producers and writers cited All the President's Men, Three Days of the Condor, Close Encounters of the Third Kind, Raiders of the Lost Ark"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The producers and writers cited All the President's Men, Three Days of the Condor, Close Encounters of the Third Kind, Raiders of the Lost Ark"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q135465",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Rashomon, The Thing, The Boys from Brazil, The Silence of the Lambs and JFK as other influences"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q210756",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Rashomon, The Thing, The Boys from Brazil, The Silence of the Lambs and JFK as other influences"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q464111",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Rashomon, The Thing, The Boys from Brazil, The Silence of the Lambs and JFK as other influences"
+ },
+ {
+  "sentence": "the-x-files#4",
+  "from": "Q2744",
+  "to": "Q741823",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Rashomon, The Thing, The Boys from Brazil, The Silence of the Lambs and JFK as other influences"
+ },
+ {
+  "sentence": "the-x-files#7",
+  "from": "Q2744",
+  "to": "Q1302678",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "whistle effect was inspired by the track \"How Soon Is Now?\""
+ },
+ {
+  "sentence": "the-x-files#8",
+  "from": "Q2744",
+  "to": "Q244315",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Snow commented that the fast percussion featured in some tracks was inspired by the track \"Prospectors Quartet\" from the There Will Be Blood soundtrack"
+ },
+ {
+  "sentence": "the-x-files#10",
+  "from": "Q421875",
+  "to": "Q2744",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "The X-Files: I Want to Believe became the second film based on the series"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q3500043",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q1016803",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q475202",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q722086",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q23567",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q1166230",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q2336020",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q3815",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q595889",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q130585",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q550555",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q1116894",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "key aspects carried over to more standard crime dramas, such as Eleventh Hour and Bones"
+ },
+ {
+  "sentence": "the-x-files#15",
+  "from": "Q207803",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "key aspects carried over to more standard crime dramas, such as Eleventh Hour and Bones"
+ },
+ {
+  "sentence": "the-x-files#16",
+  "from": "Q390120",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The X-Files had been an inspiration on his series Torchwood"
+ },
+ {
+  "sentence": "the-x-files#17",
+  "from": "Q183513",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Buffy the Vampire Slayer drew from the mood and coloring of The X-Files"
+ },
+ {
+  "sentence": "the-x-files#17",
+  "from": "Q183513",
+  "to": "Q1161822",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "a cross between The X-Files and My So-Called Life"
+ },
+ {
+  "sentence": "the-x-files#18",
+  "from": "Q644793",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It also inspired themes in video games Deus Ex and Perfect Dark"
+ },
+ {
+  "sentence": "the-x-files#18",
+  "from": "Q1408723",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It also inspired themes in video games Deus Ex and Perfect Dark"
+ },
+ {
+  "sentence": "the-x-files#19",
+  "from": "Q16989188",
+  "to": "Q2744",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "about the actor that heavily references the show"
+ },
+ {
+  "sentence": "disco-elysium#3",
+  "from": "Q71693825",
+  "to": "Q2543744",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "a reference to the Zaum constructed language created by Russian avant-garde poets in the early 1900s"
+ },
+ {
+  "sentence": "disco-elysium#4",
+  "from": "Q71693825",
+  "to": "Q6723736",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "derived from a lyric in the song \"Hail Holy Queen\" from the 2013 album Machineries of Joy"
+ },
+ {
+  "sentence": "disco-elysium#5",
+  "from": "Q71693825",
+  "to": "Q847638",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "One major influence is the 1999 video game Planescape: Torment"
+ },
+ {
+  "sentence": "disco-elysium#6",
+  "from": "Q71693825",
+  "to": "Q478360",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The television show The Wire was also used as an influence for the game's working class setting"
+ },
+ {
+  "sentence": "disco-elysium#6",
+  "from": "Q71693825",
+  "to": "Q504",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Émile Zola's writings shared stories on the misery of human life that narrative writer Helen Hindpere said she felt resonated within the game"
+ },
+ {
+  "sentence": "disco-elysium#7",
+  "from": "Q71693825",
+  "to": "Q6392377",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other works that influenced Disco Elysium included the video game Kentucky Route Zero; television shows True Detective and The Shield"
+ },
+ {
+  "sentence": "disco-elysium#7",
+  "from": "Q71693825",
+  "to": "Q7847400",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other works that influenced Disco Elysium included the video game Kentucky Route Zero; television shows True Detective and The Shield"
+ },
+ {
+  "sentence": "disco-elysium#7",
+  "from": "Q71693825",
+  "to": "Q265152",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other works that influenced Disco Elysium included the video game Kentucky Route Zero; television shows True Detective and The Shield"
+ },
+ {
+  "sentence": "disco-elysium#7",
+  "from": "Q71693825",
+  "to": "Q137869",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "literary references include Émile Zola's Germinal, Dashiell Hammett's The Glass Key"
+ },
+ {
+  "sentence": "disco-elysium#7",
+  "from": "Q71693825",
+  "to": "Q6035197",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "literary references include Émile Zola's Germinal, Dashiell Hammett's The Glass Key"
+ },
+ {
+  "sentence": "disco-elysium#7",
+  "from": "Q71693825",
+  "to": "Q153796",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the Soviet sci-fi authors Arkady and Boris Strugatsky"
+ },
+ {
+  "sentence": "disco-elysium#8",
+  "from": "Q71693825",
+  "to": "Q5598",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "For visual references, the developers mentioned painters Rembrandt, Ilya Repin, Jenny Saville, Alex Kanevsky, and Wassily Kandinsky"
+ },
+ {
+  "sentence": "disco-elysium#8",
+  "from": "Q71693825",
+  "to": "Q172911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "For visual references, the developers mentioned painters Rembrandt, Ilya Repin, Jenny Saville, Alex Kanevsky, and Wassily Kandinsky"
+ },
+ {
+  "sentence": "disco-elysium#8",
+  "from": "Q71693825",
+  "to": "Q441461",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "For visual references, the developers mentioned painters Rembrandt, Ilya Repin, Jenny Saville, Alex Kanevsky, and Wassily Kandinsky"
+ },
+ {
+  "sentence": "disco-elysium#8",
+  "from": "Q71693825",
+  "to": "Q28655128",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "For visual references, the developers mentioned painters Rembrandt, Ilya Repin, Jenny Saville, Alex Kanevsky, and Wassily Kandinsky"
+ },
+ {
+  "sentence": "disco-elysium#8",
+  "from": "Q71693825",
+  "to": "Q61064",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "For visual references, the developers mentioned painters Rembrandt, Ilya Repin, Jenny Saville, Alex Kanevsky, and Wassily Kandinsky"
+ },
+ {
+  "sentence": "disco-elysium#9",
+  "from": "Q71693825",
+  "to": "Q132964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Soviet artists Vladimir Mayakovsky and Viktor Tsoi as well as German philosophers Karl Marx and Friedrich Engels were notable political influences on the developers"
+ },
+ {
+  "sentence": "disco-elysium#9",
+  "from": "Q71693825",
+  "to": "Q487125",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Soviet artists Vladimir Mayakovsky and Viktor Tsoi as well as German philosophers Karl Marx and Friedrich Engels were notable political influences on the developers"
+ },
+ {
+  "sentence": "disco-elysium#9",
+  "from": "Q71693825",
+  "to": "Q9061",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Soviet artists Vladimir Mayakovsky and Viktor Tsoi as well as German philosophers Karl Marx and Friedrich Engels were notable political influences on the developers"
+ },
+ {
+  "sentence": "disco-elysium#9",
+  "from": "Q71693825",
+  "to": "Q34787",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Soviet artists Vladimir Mayakovsky and Viktor Tsoi as well as German philosophers Karl Marx and Friedrich Engels were notable political influences on the developers"
+ },
+ {
+  "sentence": "disco-elysium#10",
+  "from": "Q71693825",
+  "to": "Q504",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Émile Zola is a significant literary influence on Disco Elysium"
+ },
+ {
+  "sentence": "disco-elysium#13",
+  "from": "Q71693825",
+  "to": "Q125507102",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Robert Kurvitz cited Fallout as an influence"
+ },
+ {
+  "sentence": "disco-elysium#16",
+  "from": "Q131438861",
+  "to": "Q71693825",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "has inspired at least one developer to follow a similar path for Esoteric Ebb"
+ },
+ {
+  "sentence": "stranger-things#1",
+  "from": "Q19798734",
+  "to": "Q8877",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H."
+ },
+ {
+  "sentence": "stranger-things#1",
+  "from": "Q19798734",
+  "to": "Q95008",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H."
+ },
+ {
+  "sentence": "stranger-things#1",
+  "from": "Q19798734",
+  "to": "Q2071",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H."
+ },
+ {
+  "sentence": "stranger-things#1",
+  "from": "Q19798734",
+  "to": "Q39829",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H."
+ },
+ {
+  "sentence": "stranger-things#1",
+  "from": "Q19798734",
+  "to": "Q223992",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H."
+ },
+ {
+  "sentence": "stranger-things#1",
+  "from": "Q19798734",
+  "to": "Q169566",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H."
+ },
+ {
+  "sentence": "stranger-things#2",
+  "from": "Q19798734",
+  "to": "Q8683",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "drew inspiration from Cold War-era experiments and conspiracy theories"
+ },
+ {
+  "sentence": "stranger-things#2",
+  "from": "Q19798734",
+  "to": "Q159535",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "drew inspiration from Cold War-era experiments and conspiracy theories"
+ },
+ {
+  "sentence": "stranger-things#5",
+  "from": "Q20649582",
+  "to": "Q51489",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "they emulated the style of M."
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q39829",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Other influences cited by the Duffers include: Stephen King novels"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q8877",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films produced by Steven Spielberg, John Carpenter, David Lynch, Wes Craven, and Guillermo del Toro"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q95008",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films produced by Steven Spielberg, John Carpenter, David Lynch, Wes Craven, and Guillermo del Toro"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q2071",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films produced by Steven Spielberg, John Carpenter, David Lynch, Wes Craven, and Guillermo del Toro"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q223992",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films produced by Steven Spielberg, John Carpenter, David Lynch, Wes Craven, and Guillermo del Toro"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q219124",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films produced by Steven Spielberg, John Carpenter, David Lynch, Wes Craven, and Guillermo del Toro"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q462",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films such as Star Wars, Alien, and Stand by Me"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films such as Star Wars, Alien, and Stand by Me"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q494722",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "films such as Star Wars, Alien, and Stand by Me"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Japanese anime such as Akira and Elfen Lied"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q214771",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Japanese anime such as Akira and Elfen Lied"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q236821",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "several video games including Silent Hill, Dark Souls and The Last of Us"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "several video games including Silent Hill, Dark Souls and The Last of Us"
+ },
+ {
+  "sentence": "stranger-things#6",
+  "from": "Q19798734",
+  "to": "Q1986744",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "several video games including Silent Hill, Dark Souls and The Last of Us"
+ },
+ {
+  "sentence": "stranger-things#7",
+  "from": "Q19798734",
+  "to": "Q4900081",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "brought influences from other works unintentionally, including Beyond the Black Rainbow and D.A.R.Y.L."
+ },
+ {
+  "sentence": "stranger-things#7",
+  "from": "Q19798734",
+  "to": "Q537834",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "brought influences from other works unintentionally, including Beyond the Black Rainbow and D.A.R.Y.L."
+ },
+ {
+  "sentence": "stranger-things#8",
+  "from": "Q114667519",
+  "to": "Q329466",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Vecna, was inspired by the villains that scared the brothers when they watched the movies and miniseries as children: Freddy Krueger, Pinhead, and Pennywise"
+ },
+ {
+  "sentence": "stranger-things#8",
+  "from": "Q114667519",
+  "to": "Q2518973",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Vecna, was inspired by the villains that scared the brothers when they watched the movies and miniseries as children: Freddy Krueger, Pinhead, and Pennywise"
+ },
+ {
+  "sentence": "stranger-things#8",
+  "from": "Q114667519",
+  "to": "Q3899150",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Vecna, was inspired by the villains that scared the brothers when they watched the movies and miniseries as children: Freddy Krueger, Pinhead, and Pennywise"
+ },
+ {
+  "sentence": "stranger-things#9",
+  "from": "Q19798734",
+  "to": "Q1194524",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "They took inspiration from several title sequences of works from the 1980s that were previously designed by Richard Greenberg under R/GA, such as Altered States and The Dead Zone"
+ },
+ {
+  "sentence": "stranger-things#9",
+  "from": "Q19798734",
+  "to": "Q466792",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "They took inspiration from several title sequences of works from the 1980s that were previously designed by Richard Greenberg under R/GA, such as Altered States and The Dead Zone"
+ },
+ {
+  "sentence": "stranger-things#10",
+  "from": "Q19798734",
+  "to": "Q104326",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi"
+ },
+ {
+  "sentence": "stranger-things#10",
+  "from": "Q19798734",
+  "to": "Q153616",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi"
+ },
+ {
+  "sentence": "stranger-things#10",
+  "from": "Q19798734",
+  "to": "Q153172",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi"
+ },
+ {
+  "sentence": "stranger-things#10",
+  "from": "Q19798734",
+  "to": "Q1317474",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi"
+ },
+ {
+  "sentence": "stranger-things#10",
+  "from": "Q19798734",
+  "to": "Q95008",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi"
+ },
+ {
+  "sentence": "stranger-things#10",
+  "from": "Q19798734",
+  "to": "Q312674",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi"
+ },
+ {
+  "sentence": "stranger-things#10",
+  "from": "Q19798734",
+  "to": "Q1390537",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi"
+ },
+ {
+  "sentence": "stranger-things#15",
+  "from": "Q19798734",
+  "to": "Q8877",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "an addictive homage to Spielberg films and vintage 1980s television"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#0",
+  "from": "Q682846",
+  "to": "Q1417221",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The character was inspired by numerous musicians, including Vince Taylor"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#1",
+  "from": "Q682846",
+  "to": "Q287514",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The glam rock and proto-punk musical styles were influenced by Marc Bolan, Iggy Pop and the Velvet Underground"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#1",
+  "from": "Q682846",
+  "to": "Q182665",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The glam rock and proto-punk musical styles were influenced by Marc Bolan, Iggy Pop and the Velvet Underground"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#1",
+  "from": "Q682846",
+  "to": "Q103550",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The glam rock and proto-punk musical styles were influenced by Marc Bolan, Iggy Pop and the Velvet Underground"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#2",
+  "from": "Q1629619",
+  "to": "Q682846",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "ideas were later used for Diamond Dogs"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#4",
+  "from": "Q682846",
+  "to": "Q1417221",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "One of the main inspirations for Ziggy Stardust was the English singer Vince Taylor"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#5",
+  "from": "Q682846",
+  "to": "Q182665",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Iggy Pop, the singer of the proto-punk band the Stooges, provided another main inspiration"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#6",
+  "from": "Q682846",
+  "to": "Q189080",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other influences for the character included Bowie's earlier album The Man Who Sold the World, Lou Reed"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#6",
+  "from": "Q682846",
+  "to": "Q287514",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Marc Bolan, the singer and guitarist of the glam rock band T."
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#7",
+  "from": "Q682846",
+  "to": "Q5928",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Woodmansey also cited the guitarist and singer Jimi Hendrix and the progressive rock band King Crimson as being influences"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#7",
+  "from": "Q682846",
+  "to": "Q189382",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Woodmansey also cited the guitarist and singer Jimi Hendrix and the progressive rock band King Crimson as being influences"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#8",
+  "from": "Q682846",
+  "to": "Q41532",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the Ziggy character may be a neologism influenced by Carl Jung"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#10",
+  "from": "Q682846",
+  "to": "Q2808",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "from singer Elton John and poet Lord Alfred Douglas (\"Lady Stardust\")"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#10",
+  "from": "Q682846",
+  "to": "Q460660",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "from singer Elton John and poet Lord Alfred Douglas (\"Lady Stardust\")"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#10",
+  "from": "Q682846",
+  "to": "Q82222",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "from singer Elton John and poet Lord Alfred Douglas (\"Lady Stardust\"), Little Richard (\"Suffragette City\")"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#10",
+  "from": "Q682846",
+  "to": "Q161402",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "\"Over the Rainbow\" from the 1939 film The Wizard of Oz (\"Starman\")"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#11",
+  "from": "Q682846",
+  "to": "Q5921",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Berry and Eddie Cochran influence the straightforward rock songs"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#11",
+  "from": "Q682846",
+  "to": "Q5969",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Berry and Eddie Cochran influence the straightforward rock songs"
+ },
+ {
+  "sentence": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#14",
+  "from": "Q122955702",
+  "to": "Q682846",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the title of her album The Rise and Fall of a Midwest Princess (2023) was inspired by The Rise and Fall of Ziggy Stardust and the Spiders from Mars"
+ },
+ {
+  "sentence": "super-mario-bros#1",
+  "from": "Q11168",
+  "to": "Q2752616",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Pac-Land, was an influence on Super Mario Bros."
+ },
+ {
+  "sentence": "super-mario-bros#2",
+  "from": "Q845864",
+  "to": "Q2626114",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyamoto initially imagined Bowser as an ox, inspired by the Ox King from the Toei Animation film Alakazam the Great (1960)"
+ },
+ {
+  "sentence": "super-mario-bros#3",
+  "from": "Q11168",
+  "to": "Q2349495",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by Japanese folktales"
+ },
+ {
+  "sentence": "super-mario-bros#6",
+  "from": "Q11168",
+  "to": "Q610968",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "new enemies based on Mario Bros. and Donkey Kong"
+ },
+ {
+  "sentence": "super-mario-bros#6",
+  "from": "Q11168",
+  "to": "Q12384",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "new enemies based on Mario Bros. and Donkey Kong"
+ },
+ {
+  "sentence": "super-mario-bros#11",
+  "from": "Q37123",
+  "to": "Q11168",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yuji Naka has cited Super Mario Bros. as a large inspiration toward the concept for the immensely successful 1991 Genesis game, Sonic the Hedgehog"
+ },
+ {
+  "sentence": "deus-ex-video-game#0",
+  "from": "Q644793",
+  "to": "Q159535",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The story is inspired by popular conspiracy theory motifs"
+ },
+ {
+  "sentence": "deus-ex-video-game#0",
+  "from": "Q644793",
+  "to": "Q2496456",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "incorporating groups including the Illuminati and Majestic 12"
+ },
+ {
+  "sentence": "deus-ex-video-game#0",
+  "from": "Q644793",
+  "to": "Q959796",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "incorporating groups including the Illuminati and Majestic 12"
+ },
+ {
+  "sentence": "deus-ex-video-game#2",
+  "from": "Q644793",
+  "to": "Q279744",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The original design document cited the gameplay inspirations as Half-Life, Fallout, Thief: The Dark Project, and GoldenEye 007"
+ },
+ {
+  "sentence": "deus-ex-video-game#2",
+  "from": "Q644793",
+  "to": "Q60102",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The original design document cited the gameplay inspirations as Half-Life, Fallout, Thief: The Dark Project, and GoldenEye 007"
+ },
+ {
+  "sentence": "deus-ex-video-game#2",
+  "from": "Q644793",
+  "to": "Q369086",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The original design document cited the gameplay inspirations as Half-Life, Fallout, Thief: The Dark Project, and GoldenEye 007"
+ },
+ {
+  "sentence": "deus-ex-video-game#3",
+  "from": "Q644793",
+  "to": "Q3091499",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Spector later cited the limited choices available in the first Suikoden game as an inspiration"
+ },
+ {
+  "sentence": "deus-ex-video-game#4",
+  "from": "Q644793",
+  "to": "Q2744",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The storyline drew from multiple sources, including The X-Files, Colossus: The Forbin Project, The Manchurian Candidate, RoboCop, and Men in Black"
+ },
+ {
+  "sentence": "deus-ex-video-game#4",
+  "from": "Q644793",
+  "to": "Q1111873",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The storyline drew from multiple sources, including The X-Files, Colossus: The Forbin Project, The Manchurian Candidate, RoboCop, and Men in Black"
+ },
+ {
+  "sentence": "deus-ex-video-game#4",
+  "from": "Q644793",
+  "to": "Q3278431",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The storyline drew from multiple sources, including The X-Files, Colossus: The Forbin Project, The Manchurian Candidate, RoboCop, and Men in Black"
+ },
+ {
+  "sentence": "deus-ex-video-game#4",
+  "from": "Q644793",
+  "to": "Q372514",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The storyline drew from multiple sources, including The X-Files, Colossus: The Forbin Project, The Manchurian Candidate, RoboCop, and Men in Black"
+ },
+ {
+  "sentence": "deus-ex-video-game#4",
+  "from": "Q644793",
+  "to": "Q2759785",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The storyline drew from multiple sources, including The X-Files, Colossus: The Forbin Project, The Manchurian Candidate, RoboCop, and Men in Black"
+ },
+ {
+  "sentence": "deus-ex-video-game#5",
+  "from": "Q644793",
+  "to": "Q1375",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by a Dungeons & Dragons session he was part of in 1978"
+ },
+ {
+  "sentence": "deus-ex-video-game#7",
+  "from": "Q644793",
+  "to": "Q218868",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "such as references to the Trilateral Commission and modern protest groups"
+ },
+ {
+  "sentence": "psycho-1960-film#0",
+  "from": "Q163038",
+  "to": "Q1275361",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "is based on the 1959 novel by Robert Bloch"
+ },
+ {
+  "sentence": "psycho-1960-film#1",
+  "from": "Q163038",
+  "to": "Q1275361",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Psycho is based on Robert Bloch's 1959 novel of the same name"
+ },
+ {
+  "sentence": "psycho-1960-film#1",
+  "from": "Q1275361",
+  "to": "Q309643",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "loosely inspired by the case of convicted Wisconsin murderer and grave robber Ed Gein"
+ },
+ {
+  "sentence": "psycho-1960-film#2",
+  "from": "Q163038",
+  "to": "Q15734146",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The look of the Bates house was modeled on Edward Hopper's painting House by the Railroad"
+ },
+ {
+  "sentence": "psycho-1960-film#3",
+  "from": "Q163038",
+  "to": "Q77082",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Hitchcock's psychological points, reminiscent of Krafft-Ebing's studies"
+ },
+ {
+  "sentence": "psycho-1960-film#5",
+  "from": "Q1891905",
+  "to": "Q163038",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired by Psycho, Hammer Film Productions launched a series of mystery thrillers including The Nanny (1965)"
+ },
+ {
+  "sentence": "psycho-1960-film#5",
+  "from": "Q1433745",
+  "to": "Q163038",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired by Psycho, Hammer Film Productions launched a series of mystery thrillers"
+ },
+ {
+  "sentence": "psycho-1960-film#7",
+  "from": "Q768340",
+  "to": "Q163038",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Psycho inspired subsequent horror films that had gender bender reveals, citing Terror Train (1980), Sleepaway Camp (1983), and the Insidious franchise (2011-)"
+ },
+ {
+  "sentence": "psycho-1960-film#7",
+  "from": "Q886669",
+  "to": "Q163038",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Psycho inspired subsequent horror films that had gender bender reveals, citing Terror Train (1980), Sleepaway Camp (1983), and the Insidious franchise (2011-)"
+ },
+ {
+  "sentence": "psycho-1960-film#7",
+  "from": "Q16997013",
+  "to": "Q163038",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Psycho inspired subsequent horror films that had gender bender reveals, citing Terror Train (1980), Sleepaway Camp (1983), and the Insidious franchise (2011-)"
+ },
+ {
+  "sentence": "psycho-1960-film#8",
+  "from": "Q1170086",
+  "to": "Q163038",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Psycho has been referenced in other films numerous times: examples include the 1974 musical comedy horror film Phantom of the Paradise"
+ },
+ {
+  "sentence": "psycho-1960-film#8",
+  "from": "Q221103",
+  "to": "Q163038",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the 1978 horror film Halloween (which starred Jamie Lee Curtis, Janet Leigh's daughter, and which featured a character named Sam Loomis)"
+ },
+ {
+  "sentence": "psycho-1960-film#8",
+  "from": "Q1449248",
+  "to": "Q163038",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the 1977 Mel Brooks tribute to many of Hitchcock's thrillers, High Anxiety"
+ },
+ {
+  "sentence": "psycho-1960-film#8",
+  "from": "Q515251",
+  "to": "Q163038",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the 1980 Fade to Black"
+ },
+ {
+  "sentence": "psycho-1960-film#8",
+  "from": "Q980308",
+  "to": "Q163038",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the 1980 Dressed to Kill"
+ },
+ {
+  "sentence": "psycho-1960-film#8",
+  "from": "Q27411",
+  "to": "Q163038",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Wes Craven's 1996 horror satire Scream"
+ },
+ {
+  "sentence": "psycho-1960-film#9",
+  "from": "Q132863",
+  "to": "Q163038",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "In the 2003 animated film Finding Nemo, the Psycho theme song is played in reference to Dr."
+ },
+ {
+  "sentence": "psycho-1960-film#11",
+  "from": "Q131285",
+  "to": "Q163038",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "had an impact on later composers such as John Williams in Jaws"
+ },
+ {
+  "sentence": "breaking-bad#0",
+  "from": "Q1079",
+  "to": "Q1826885",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Odenkirk drew inspiration for Saul Goodman's vocal delivery from film producer Robert Evans"
+ },
+ {
+  "sentence": "breaking-bad#1",
+  "from": "Q1079",
+  "to": "Q168154",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Gilligan's references to the use of sound in films such as Once Upon a Time in the West"
+ },
+ {
+  "sentence": "breaking-bad#3",
+  "from": "Q1079",
+  "to": "Q164562",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Gilligan cited Sergio Leone's Westerns as a reference for the visual style he wanted for the series"
+ },
+ {
+  "sentence": "breaking-bad#4",
+  "from": "Q1079",
+  "to": "Q81438",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "being a reference to author Walt Whitman"
+ },
+ {
+  "sentence": "breaking-bad#6",
+  "from": "Q15015260",
+  "to": "Q662166",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "references Percy Bysshe Shelley's sonnet of the same name"
+ },
+ {
+  "sentence": "breaking-bad#7",
+  "from": "Q1079",
+  "to": "Q483941",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "an homage to the film Schindler's List"
+ },
+ {
+  "sentence": "breaking-bad#8",
+  "from": "Q1079",
+  "to": "Q81438",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "The name \"Walter White\" is heavily reminiscent of the American poet Walt Whitman"
+ },
+ {
+  "sentence": "breaking-bad#9",
+  "from": "Q1079",
+  "to": "Q3643961",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "in a nod to the final scene from Newhart"
+ },
+ {
+  "sentence": "westworld-tv-series#0",
+  "from": "Q17572811",
+  "to": "Q503343",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "It is based upon the 1973 film written and directed by Michael Crichton"
+ },
+ {
+  "sentence": "westworld-tv-series#0",
+  "from": "Q17572811",
+  "to": "Q1475648",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "loosely upon its 1976 sequel, Futureworld"
+ },
+ {
+  "sentence": "westworld-tv-series#1",
+  "from": "Q17572811",
+  "to": "Q503343",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "The series is based on the 1973 film of the same name"
+ },
+ {
+  "sentence": "westworld-tv-series#1",
+  "from": "Q17572811",
+  "to": "Q1475648",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "to a lesser extent on its 1976 sequel, Futureworld"
+ },
+ {
+  "sentence": "westworld-tv-series#4",
+  "from": "Q17572811",
+  "to": "Q2074746",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan took inspiration from video games like BioShock Infinite, Red Dead Redemption and The Elder Scrolls V: Skyrim"
+ },
+ {
+  "sentence": "westworld-tv-series#4",
+  "from": "Q17572811",
+  "to": "Q548203",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan took inspiration from video games like BioShock Infinite, Red Dead Redemption and The Elder Scrolls V: Skyrim"
+ },
+ {
+  "sentence": "westworld-tv-series#4",
+  "from": "Q17572811",
+  "to": "Q323862",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan took inspiration from video games like BioShock Infinite, Red Dead Redemption and The Elder Scrolls V: Skyrim"
+ },
+ {
+  "sentence": "westworld-tv-series#4",
+  "from": "Q17572811",
+  "to": "Q164562",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the films of Sergio Leone provided the writers with reference points for the characters and visuals"
+ },
+ {
+  "sentence": "westworld-tv-series#4",
+  "from": "Q17572811",
+  "to": "Q171091",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "novels by Philip K."
+ },
+ {
+  "sentence": "westworld-tv-series#6",
+  "from": "Q17572811",
+  "to": "Q51114",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the producers drew inspiration from the work of John Ford"
+ },
+ {
+  "sentence": "westworld-tv-series#8",
+  "from": "Q17572811",
+  "to": "Q649267",
+  "kind": "REFERENCES",
+  "evidence": "creator",
+  "quote": "Nolan also applied the self-playing instrument as a reference to Kurt Vonnegut's first novel, Player Piano"
+ },
+ {
+  "sentence": "get-out#0",
+  "from": "Q25136235",
+  "to": "Q764639",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He cited The Stepford Wives (1975) as an influence on its satirical premise"
+ },
+ {
+  "sentence": "get-out#2",
+  "from": "Q25136235",
+  "to": "Q9759",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Abels incorporated Swahili vocals along with a blues influence"
+ },
+ {
+  "sentence": "nosferatu#1",
+  "from": "Q151895",
+  "to": "Q41542",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "the Bram Stoker novel Dracula, upon which the film was based"
+ },
+ {
+  "sentence": "nosferatu#2",
+  "from": "Q151895",
+  "to": "Q318462",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "is named in reference to English occult novelist Edward Bulwer-Lytton"
+ },
+ {
+  "sentence": "true-detective-season-1#3",
+  "from": "Q16685323",
+  "to": "Q24906608",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "DiGerlando cited voodoo art and the work of Henry Darger and James Charles Castle as strong stylistic influences"
+ },
+ {
+  "sentence": "true-detective-season-1#3",
+  "from": "Q16685323",
+  "to": "Q721013",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "DiGerlando cited voodoo art and the work of Henry Darger and James Charles Castle as strong stylistic influences"
+ },
+ {
+  "sentence": "true-detective-season-1#3",
+  "from": "Q16685323",
+  "to": "Q1680153",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "DiGerlando cited voodoo art and the work of Henry Darger and James Charles Castle as strong stylistic influences"
+ },
+ {
+  "sentence": "true-detective-season-1#4",
+  "from": "Q16685323",
+  "to": "Q732782",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have offered many readings of the influence of weird and horror fiction on True Detective's narrative, often examining the influence of Robert W."
+ },
+ {
+  "sentence": "true-detective-season-1#4",
+  "from": "Q16685323",
+  "to": "Q16575965",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have offered many readings of the influence of weird and horror fiction on True Detective's narrative, often examining the influence of Robert W."
+ },
+ {
+  "sentence": "true-detective-season-1#4",
+  "from": "Q16685323",
+  "to": "Q1349144",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have offered many readings of the influence of weird and horror fiction on True Detective's narrative, often examining the influence of Robert W."
+ },
+ {
+  "sentence": "true-detective-season-1#5",
+  "from": "Q16685323",
+  "to": "Q65045853",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "accusations Pizzolatto denied, while acknowledging Ligotti's influence"
+ },
+ {
+  "sentence": "true-detective-season-1#6",
+  "from": "Q16685323",
+  "to": "Q38193",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker"
+ },
+ {
+  "sentence": "true-detective-season-1#6",
+  "from": "Q16685323",
+  "to": "Q9358",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker"
+ },
+ {
+  "sentence": "true-detective-season-1#6",
+  "from": "Q16685323",
+  "to": "Q184226",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker"
+ },
+ {
+  "sentence": "true-detective-season-1#6",
+  "from": "Q16685323",
+  "to": "Q7297230",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker"
+ },
+ {
+  "sentence": "true-detective-season-1#6",
+  "from": "Q16685323",
+  "to": "Q193405",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker"
+ },
+ {
+  "sentence": "true-detective-season-1#6",
+  "from": "Q16685323",
+  "to": "Q17154156",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker"
+ },
+ {
+  "sentence": "true-detective-season-1#7",
+  "from": "Q16685323",
+  "to": "Q1091891",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "cited Top 10 as the inspiration for the season finale"
+ },
+ {
+  "sentence": "perfect-blue#0",
+  "from": "Q1205051",
+  "to": "Q5610225",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "loosely based on the novel Perfect Blue: Complete Metamorphosis"
+ },
+ {
+  "sentence": "perfect-blue#2",
+  "from": "Q1205051",
+  "to": "Q564403",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "based on the short film Magnetic Rose (from Memories)"
+ },
+ {
+  "sentence": "perfect-blue#3",
+  "from": "Q1205051",
+  "to": "Q7517257",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by the album Sim City by Susumu Hirasawa"
+ },
+ {
+  "sentence": "perfect-blue#6",
+  "from": "Q487181",
+  "to": "Q1205051",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "His 2000 film Requiem for a Dream pays homage to Perfect Blue"
+ },
+ {
+  "sentence": "a-love-supreme#0",
+  "from": "Q5106",
+  "to": "Q6226775",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Coltrane's home in Dix Hills, Long Island, may have inspired the album"
+ },
+ {
+  "sentence": "a-love-supreme#1",
+  "from": "Q5106",
+  "to": "Q171764",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Another influence may have been Ahmadiyya Islam"
+ },
+ {
+  "sentence": "a-love-supreme#2",
+  "from": "Q5106",
+  "to": "Q60797",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "this performance is an homage to the sermons of African-American preachers"
+ },
+ {
+  "sentence": "a-love-supreme#4",
+  "from": "Q361927",
+  "to": "Q5106",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Musicians such as Joshua Redman and U2"
+ },
+ {
+  "sentence": "a-love-supreme#4",
+  "from": "Q396",
+  "to": "Q5106",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Musicians such as Joshua Redman and U2, who mention the album in their song \"Angel of Harlem\", have mentioned the influence of the album on their own work"
+ },
+ {
+  "sentence": "a-love-supreme#4",
+  "from": "Q1822502",
+  "to": "Q5106",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "who mention the album in their song \"Angel of Harlem\""
+ },
+ {
+  "sentence": "a-love-supreme#5",
+  "from": "Q819016",
+  "to": "Q5106",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Guitarists Carlos Santana and John McLaughlin called the album one of their biggest early influences"
+ },
+ {
+  "sentence": "a-love-supreme#5",
+  "from": "Q164757",
+  "to": "Q5106",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Guitarists Carlos Santana and John McLaughlin called the album one of their biggest early influences"
+ },
+ {
+  "sentence": "a-love-supreme#5",
+  "from": "Q1112343",
+  "to": "Q5106",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "they teamed up to record Love Devotion Surrender in 1973 as a tribute"
+ },
+ {
+  "sentence": "a-love-supreme#6",
+  "from": "Q3568284",
+  "to": "Q5106",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "debut single, \"A Love Supreme\", (1988) was inspired by the vocal section at the end of"
+ },
+ {
+  "sentence": "chrono-trigger#0",
+  "from": "Q761815",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ridley Scott's visual work in the film Alien as an inspiration for the game's lighting"
+ },
+ {
+  "sentence": "super-metroid#3",
+  "from": "Q1194825",
+  "to": "Q20707439",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "described it as a mixture of Aliens, Turrican, Exile, and Nodes of Yesod"
+ },
+ {
+  "sentence": "super-metroid#3",
+  "from": "Q1194825",
+  "to": "Q1929662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "described it as a mixture of Aliens, Turrican, Exile, and Nodes of Yesod"
+ },
+ {
+  "sentence": "super-metroid#3",
+  "from": "Q1194825",
+  "to": "Q3061960",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "described it as a mixture of Aliens, Turrican, Exile, and Nodes of Yesod"
+ },
+ {
+  "sentence": "super-metroid#3",
+  "from": "Q1194825",
+  "to": "Q600797",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "described it as a mixture of Aliens, Turrican, Exile, and Nodes of Yesod"
+ },
+ {
+  "sentence": "super-metroid#6",
+  "from": "Q2276233",
+  "to": "Q1194825",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It was cited as an influence on other Metroidvania games, including Shadow Complex and Axiom Verge"
+ },
+ {
+  "sentence": "super-metroid#6",
+  "from": "Q4830546",
+  "to": "Q1194825",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It was cited as an influence on other Metroidvania games, including Shadow Complex and Axiom Verge"
+ },
+ {
+  "sentence": "spelunky#0",
+  "from": "Q2700296",
+  "to": "Q1143132",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "borrow concepts from roguelikes"
+ },
+ {
+  "sentence": "spelunky#3",
+  "from": "Q2700296",
+  "to": "Q3206240",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Spelunky draws from La-Mulana, Rick Dangerous, and Spelunker"
+ },
+ {
+  "sentence": "spelunky#3",
+  "from": "Q2700296",
+  "to": "Q1872394",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Spelunky draws from La-Mulana, Rick Dangerous, and Spelunker"
+ },
+ {
+  "sentence": "spelunky#3",
+  "from": "Q2700296",
+  "to": "Q1184959",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Spelunky draws from La-Mulana, Rick Dangerous, and Spelunker"
+ },
+ {
+  "sentence": "spelunky#4",
+  "from": "Q2700296",
+  "to": "Q4802838",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the Super Mario series of video games was one of the game's biggest inspirations"
+ },
+ {
+  "sentence": "spelunky#5",
+  "from": "Q2700296",
+  "to": "Q4832931",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Aztec, Balding's Quest, Kagirinaki Tatakai, NetHack, Indiana Jones, and Cave Story have also been credited as influences"
+ },
+ {
+  "sentence": "spelunky#5",
+  "from": "Q2700296",
+  "to": "Q126176172",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Aztec, Balding's Quest, Kagirinaki Tatakai, NetHack, Indiana Jones, and Cave Story have also been credited as influences"
+ },
+ {
+  "sentence": "spelunky#5",
+  "from": "Q2700296",
+  "to": "Q856904",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Aztec, Balding's Quest, Kagirinaki Tatakai, NetHack, Indiana Jones, and Cave Story have also been credited as influences"
+ },
+ {
+  "sentence": "spelunky#5",
+  "from": "Q2700296",
+  "to": "Q1051853",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Aztec, Balding's Quest, Kagirinaki Tatakai, NetHack, Indiana Jones, and Cave Story have also been credited as influences"
+ },
+ {
+  "sentence": "funeral-arcade-fire-album#1",
+  "from": "Q526196",
+  "to": "Q1261053",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "as well as the aesthetics of Japanese woodblock prints and Donovan's album Barabajagal"
+ },
+ {
+  "sentence": "funeral-arcade-fire-album#1",
+  "from": "Q526196",
+  "to": "Q2883746",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "as well as the aesthetics of Japanese woodblock prints and Donovan's album Barabajagal"
+ },
+ {
+  "sentence": "quake-video-game#0",
+  "from": "Q217423",
+  "to": "Q1375",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "originally inspired by a Dungeons & Dragons campaign among id Software staff"
+ },
+ {
+  "sentence": "quake-video-game#3",
+  "from": "Q217423",
+  "to": "Q794912",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game's setting is heavily influenced by dark fantasy, including H."
+ },
+ {
+  "sentence": "quake-video-game#3",
+  "from": "Q217423",
+  "to": "Q169566",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game's setting is heavily influenced by dark fantasy, including H."
+ },
+ {
+  "sentence": "baldur-s-gate-3#0",
+  "from": "Q64441774",
+  "to": "Q5338719",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Based on the fifth edition rules of the tabletop game Dungeons & Dragons"
+ },
+ {
+  "sentence": "baldur-s-gate-3#1",
+  "from": "Q64441774",
+  "to": "Q3641550",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by body horror and the films of David Cronenberg"
+ },
+ {
+  "sentence": "baldur-s-gate-3#1",
+  "from": "Q64441774",
+  "to": "Q55422",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by body horror and the films of David Cronenberg"
+ },
+ {
+  "sentence": "return-of-the-obra-dinn#0",
+  "from": "Q48987695",
+  "to": "Q75687",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by games on early Macintosh computers"
+ },
+ {
+  "sentence": "return-of-the-obra-dinn#2",
+  "from": "Q114661375",
+  "to": "Q48987695",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "credited with inspiring a wave of deduction-based games over the following years, such as The Case of the Golden Idol (2022)"
+ },
+ {
+  "sentence": "return-of-the-obra-dinn#2",
+  "from": "Q130731883",
+  "to": "Q48987695",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "credited with inspiring a wave of deduction-based games over the following years, such as The Case of the Golden Idol (2022) and The Roottrees are Dead (2023)"
+ }
+]

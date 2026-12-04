@@ -1,0 +1,135 @@
+{
+ "work": {
+  "title": "Arcane (TV series)",
+  "qid": "Q85518571",
+  "description": "2021 animated action-adventure series",
+  "instanceOf": [
+   "Q117467246"
+  ],
+  "year": 2021,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q109855014",
+    "Q109855261"
+   ],
+   "screenwriter": [
+    "Q732529"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q131288940",
+    "Q131289091"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "arcane-tv-series#0",
+   "section": "Season 1",
+   "text": "On review aggregator website Rotten Tomatoes, Arcane's first season has a 100% approval rating, with an average rating of 9.20/10, based on 30 reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "arcane-tv-series#1",
+   "section": "Season 2",
+   "text": "Review aggregator Metacritic, which uses a weighted average, assigned the second season a score of 86 out of 100 based on seven critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "arcane-tv-series#2",
+   "section": "Accolades",
+   "text": "Arcane became the first streaming television series based on a video game, as well as the first video game adaptation overall to win both Annie Awards and Primetime Emmy Awards, as the former became the first streaming series to both win the most awards from the same nominations in a single year, and to sweep the Annies with nine, while the latter won Outstanding Animated Program, becoming the first Netflix series to do so.",
+   "links": [
+    {
+     "text": "Annie Awards",
+     "title": "Annie Awards",
+     "qid": "Q566905",
+     "description": "Film award",
+     "instanceOf": [
+      "Q107655869",
+      "Q4220917",
+      "Q136086379"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "Primetime Emmy Awards",
+     "title": "Primetime Emmy Awards",
+     "qid": "Q1044427",
+     "description": "American television awards",
+     "instanceOf": [
+      "Q107655869"
+     ],
+     "year": 1949
+    },
+    {
+     "text": "Outstanding Animated Program",
+     "title": "Primetime Emmy Award for Outstanding Animated Program",
+     "qid": "Q337926",
+     "description": "Award for animated programming",
+     "instanceOf": [
+      "Q38033430"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "arcane-tv-series#3",
+   "section": "Accolades",
+   "text": "Arcane also won the inaugural category Best Adaptation (awarded to media based on video games) at The Game Awards 2022.",
+   "links": [
+    {
+     "text": "The Game Awards 2022",
+     "title": "The Game Awards 2022",
+     "qid": "Q110028874",
+     "description": "American video game awards",
+     "instanceOf": [
+      "Q4504495"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

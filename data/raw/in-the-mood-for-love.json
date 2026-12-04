@@ -1,0 +1,230 @@
+{
+ "work": {
+  "title": "In the Mood for Love",
+  "qid": "Q1056853",
+  "description": "2000 film by Wong Kar-wai",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2000,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q55431"
+   ],
+   "screenwriter": [
+    "Q55431"
+   ],
+   "composer": [
+    "Q555542",
+    "Q634280"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "in-the-mood-for-love#0",
+   "section": "Development and pre-production",
+   "text": "In the 1990s, Wong Kar-wai found some commercial success, much critical acclaim, and wide influence on other filmmakers throughout Asia and the world with films such as Chungking Express and Fallen Angels, both set in present-day Hong Kong.",
+   "links": [
+    {
+     "text": "Chungking Express",
+     "title": "Chungking Express",
+     "qid": "Q766263",
+     "description": "1994 Hong Kong film by Wong Kar-wai",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Fallen Angels",
+     "title": "Fallen Angels (1995 film)",
+     "qid": "Q1353408",
+     "description": "1995 Hong Kong film by Wong Kar-wai",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#1",
+   "section": "Post-production",
+   "text": "Wong states he was influenced by Hitchcock's Vertigo while making this film and compares Tony Leung's character to James Stewart's:",
+   "links": [
+    {
+     "text": "Vertigo",
+     "title": "Vertigo (film)",
+     "qid": "Q202548",
+     "description": "1958 film by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "James Stewart",
+     "title": "James Stewart",
+     "qid": "Q102462",
+     "description": "American actor and military officer (1908–1997)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#2",
+   "section": "Soundtrack",
+   "text": "Bryan Ferry: \"I'm in the Mood for Love\" (the inspiration for the English title, found on, e.g., the French two-CD soundtrack, not in the film)",
+   "links": [
+    {
+     "text": "Bryan Ferry",
+     "title": "Bryan Ferry",
+     "qid": "Q216179",
+     "description": "British singer (born 1945)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#3",
+   "section": "Soundtrack",
+   "text": "Zhou Xuan:《花樣的年華》 \"Hua Yang De Nian Hua\" (the inspiration for the original Chinese title)",
+   "links": [
+    {
+     "text": "Zhou Xuan",
+     "title": "Zhou Xuan",
+     "qid": "Q1207860",
+     "description": "Chinese singer and actress (1920–1957)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#4",
+   "section": "Critical response",
+   "text": "On Rotten Tomatoes, the film holds an approval rating of 92% based on 191 reviews.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#5",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has a weighted average score of 87 out of 100 based on 28 critic reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#6",
+   "section": "Influence",
+   "text": "A wide range of filmmakers have taken inspiration from the film, such as Sofia Coppola and Barry Jenkins, crediting it as a great film and a major influence on their own work.",
+   "links": [
+    {
+     "text": "Sofia Coppola",
+     "title": "Sofia Coppola",
+     "qid": "Q193628",
+     "description": "American filmmaker and actress (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Barry Jenkins",
+     "title": "Barry Jenkins",
+     "qid": "Q26821227",
+     "description": "American filmmaker (born 1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#7",
+   "section": "Influence",
+   "text": "The director duo Daniels paid homage to the style of In the Mood for Love in the film Everything Everywhere All at Once.",
+   "links": [
+    {
+     "text": "Daniels",
+     "title": "Daniels (directors)",
+     "qid": "Q30122828",
+     "description": "American filmmaking duo",
+     "instanceOf": [
+      "Q109288825",
+      "Q16017119"
+     ],
+     "year": null
+    },
+    {
+     "text": "Everything Everywhere All at Once",
+     "title": "Everything Everywhere All at Once",
+     "qid": "Q83808444",
+     "description": "2022 film by Daniel Kwan and Daniel Scheinert",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "in-the-mood-for-love#8",
+   "section": "In the Mood for Love 2001",
+   "text": "Wong's 2007 film My Blueberry Nights was partially inspired by the short film.",
+   "links": [
+    {
+     "text": "My Blueberry Nights",
+     "title": "My Blueberry Nights",
+     "qid": "Q737650",
+     "description": "2007 film by Wong Kar-wai",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2007
+    }
+   ]
+  }
+ ]
+}

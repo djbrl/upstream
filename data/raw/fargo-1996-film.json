@@ -1,0 +1,224 @@
+{
+ "work": {
+  "title": "Fargo (1996 film)",
+  "qid": "Q222720",
+  "description": "Film by Joel and Ethan Coen",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1996,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q13595311",
+    "Q13595531"
+   ],
+   "screenwriter": [
+    "Q13595311",
+    "Q13595531"
+   ],
+   "composer": [
+    "Q374754"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "fargo-1996-film#0",
+   "section": "Lead",
+   "text": "An FX television series based on the film, Fargo, premiered in 2014.",
+   "links": [
+    {
+     "text": "FX",
+     "title": "FX (TV channel)",
+     "qid": "Q651228",
+     "description": "American cable television network",
+     "instanceOf": [
+      "Q5009242",
+      "Q10689397"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Fargo",
+     "title": "Fargo (TV series)",
+     "qid": "Q15931555",
+     "description": "American crime anthology series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "fargo-1996-film#1",
+   "section": "Music",
+   "text": "The main motif is based on a Norwegian folk song, \"The Lost Sheep\" (Norwegian: Den bortkomne sauen).",
+   "links": [
+    {
+     "text": "motif",
+     "title": "Motif (music)",
+     "qid": "Q908349",
+     "description": "Short recurring musical phrase",
+     "instanceOf": [
+      "Q116748678"
+     ],
+     "year": null
+    },
+    {
+     "text": "Norwegian",
+     "title": "Norwegian language",
+     "qid": "Q9043",
+     "description": "North Germanic language",
+     "instanceOf": [
+      "Q152559",
+      "Q1288568"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "fargo-1996-film#2",
+   "section": "Claims of factual basis",
+   "text": "Many Minnesotans speculated that the story was inspired by T.",
+   "links": [
+    {
+     "text": "T. Eugene Thompson",
+     "title": "T. Eugene Thompson",
+     "qid": "Q20942799",
+     "description": "American lawyer and criminal",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "fargo-1996-film#3",
+   "section": "Claims of factual basis",
+   "text": "The special edition DVD contains an account that Fargo was inspired by the 1986 murder of Helle Crafts, a Danish–American flight attendant from Connecticut at the hands of her husband, Richard, who disposed of her body through a wood chipper.",
+   "links": [
+    {
+     "text": "murder of Helle Crafts",
+     "title": "Murder of Helle Crafts",
+     "qid": "Q6937874",
+     "description": "Danish flight attendant murdered by her husband, airline pilot Richard Crafts",
+     "instanceOf": [
+      "Q132821"
+     ],
+     "year": null
+    },
+    {
+     "text": "Connecticut",
+     "title": "Connecticut",
+     "qid": "Q779",
+     "description": "U.S. state",
+     "instanceOf": [
+      "Q35657"
+     ],
+     "year": 1788
+    }
+   ]
+  },
+  {
+   "id": "fargo-1996-film#4",
+   "section": "Reception",
+   "text": "On the review aggregator website Rotten Tomatoes, Fargo holds an approval rating of 95% based on 111 reviews, with an average rating of 8.8/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "fargo-1996-film#5",
+   "section": "Reception",
+   "text": "At Metacritic, the film has a weighted average score of 88 out of 100, based on 26 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "fargo-1996-film#6",
+   "section": "Television series",
+   "text": "In 1997, a pilot was filmed for an intended television series based on the film.",
+   "links": [
+    {
+     "text": "pilot",
+     "title": "Television pilot",
+     "qid": "Q653916",
+     "description": "Trial episode made to sell a television series",
+     "instanceOf": [
+      "Q110562117"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "fargo-1996-film#7",
+   "section": "Television series",
+   "text": "A follow-up TV series inspired by the film, with the Coens as executive producers, debuted on FX in April 2014.",
+   "links": [
+    {
+     "text": "TV series",
+     "title": "Fargo (TV series)",
+     "qid": "Q15931555",
+     "description": "American crime anthology series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "FX",
+     "title": "FX (TV channel)",
+     "qid": "Q651228",
+     "description": "American cable television network",
+     "instanceOf": [
+      "Q5009242",
+      "Q10689397"
+     ],
+     "year": 1994
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,235 @@
+{
+ "work": {
+  "title": "Get Out",
+  "qid": "Q25136235",
+  "description": "2017 film by Jordan Peele",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2017,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q3371986"
+   ],
+   "screenwriter": [
+    "Q3371986"
+   ],
+   "composer": [
+    "Q2413003"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "get-out#0",
+   "section": "Development",
+   "text": "He cited The Stepford Wives (1975) as an influence on its satirical premise.",
+   "links": [
+    {
+     "text": "The Stepford Wives",
+     "title": "The Stepford Wives (1975 film)",
+     "qid": "Q764639",
+     "description": "1975 film by Bryan Forbes",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "get-out#1",
+   "section": "Filming",
+   "text": "Lil Rel Howery has said the film's allegory draws on the historical fears and traumas experienced by African Americans, and he cited events such as racial segregation and the murder of Emmett Till as part of that cultural context.",
+   "links": [
+    {
+     "text": "Lil Rel Howery",
+     "title": "Lil Rel Howery",
+     "qid": "Q21067271",
+     "description": "American comedian and actor (born 1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "racial segregation",
+     "title": "Racial segregation in the United States",
+     "qid": "Q2652357",
+     "description": "",
+     "instanceOf": [
+      "Q1639378",
+      "Q546113",
+      "Q12332701",
+      "Q17524420",
+      "Q617800",
+      "Q17164849"
+     ],
+     "year": null
+    },
+    {
+     "text": "Emmett Till",
+     "title": "Emmett Till",
+     "qid": "Q506878",
+     "description": "American lynching victim (1941–1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "get-out#2",
+   "section": "Music",
+   "text": "Peele has said he wanted the music to foreground Black voices and musical traditions, while avoiding genre shorthand such as a \"voodoo\" motif, and Abels incorporated Swahili vocals along with a blues influence.",
+   "links": [
+    {
+     "text": "Swahili",
+     "title": "Swahili",
+     "qid": "Q7838",
+     "description": "Indigenous Bantu language",
+     "instanceOf": [
+      "Q152559",
+      "Q33742",
+      "Q1288568",
+      "Q20162172",
+      "Q1097949"
+     ],
+     "year": null
+    },
+    {
+     "text": "blues",
+     "title": "Blues",
+     "qid": "Q9759",
+     "description": "Music genre originating in 1860s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1890
+    }
+   ]
+  },
+  {
+   "id": "get-out#3",
+   "section": "Themes and interpretations",
+   "text": "Ryan Poll cited the film as an example of Afro-pessimism.",
+   "links": [
+    {
+     "text": "Afro-pessimism",
+     "title": "Afro-pessimism (critical framework)",
+     "qid": "Q40890464",
+     "description": "Theoretical framework that connects Blackness and social death",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "get-out#4",
+   "section": "Box office",
+   "text": "Domestically, Get Out is also the highest-grossing debut film based on an original screenplay in Hollywood history, beating the two-decade-long record of 1999's The Blair Witch Project ($140.5 million).",
+   "links": [
+    {
+     "text": "debut film",
+     "title": "List of directorial debuts",
+     "qid": "Q6616757",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Blair Witch Project",
+     "title": "The Blair Witch Project",
+     "qid": "Q644554",
+     "description": "1999 film by Daniel Myrick and Eduardo Sánchez",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "get-out#5",
+   "section": "Box office",
+   "text": "By the end of March, Los Angeles Times had declared the film's success a \"cultural phenomenon\" noting that in addition to its box office success, \"moviegoers have shared countless 'sunken place' Internet memes and other Get Out-inspired fan art across social media.\"",
+   "links": [
+    {
+     "text": "fan art",
+     "title": "Fan art",
+     "qid": "Q1053619",
+     "description": "Artwork featuring aspects of a work of fiction created by a fan",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "get-out#6",
+   "section": "Critical response",
+   "text": "On review aggregation website Rotten Tomatoes, the film has an approval rating of 98% based on 403 reviews, and an average rating of 8.30/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "get-out#7",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has an average weighted score of 85 out of 100, based on 48 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "get-out#8",
+   "section": "Critical response",
+   "text": "Richard Roeper gave the film 3+1⁄2 stars, saying: \"the real star of the film is writer-director Jordan Peele, who has created a work that addresses the myriad levels of racism, pays homage to some great horror films, carves out its own creative path, has a distinctive visual style—and is flat-out funny as well.\"",
+   "links": [
+    {
+     "text": "Richard Roeper",
+     "title": "Richard Roeper",
+     "qid": "Q201882",
+     "description": "American writer and film critic (born 1959)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,714 @@
+{
+ "work": {
+  "title": "Pulp Fiction",
+  "qid": "Q104123",
+  "description": "1994 film by Quentin Tarantino",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1994,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q3772"
+   ],
+   "screenwriter": [
+    "Q3772",
+    "Q450720"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "pulp-fiction#0",
+   "section": "Lead",
+   "text": "The self-reflexivity, unconventional structure, and extensive homage and pastiche have led critics to describe it as a touchstone of postmodern film.",
+   "links": [
+    {
+     "text": "homage",
+     "title": "Homage (arts)",
+     "qid": "Q16249975",
+     "description": "Art demonstration of respect or dedication to someone or something",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "pastiche",
+     "title": "Pastiche",
+     "qid": "Q1128018",
+     "description": "Art genre based on imitation",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    },
+    {
+     "text": "postmodern film",
+     "title": "Postmodernist film",
+     "qid": "Q7234396",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#1",
+   "section": "Main characters",
+   "text": "Butch's look was modeled on Aldo Ray in Nightfall and his demeanor based on Ralph Meeker's portrayal of Mike Hammer in Robert Aldrich's Kiss Me Deadly.",
+   "links": [
+    {
+     "text": "Aldo Ray",
+     "title": "Aldo Ray",
+     "qid": "Q714010",
+     "description": "American actor (1926–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nightfall",
+     "title": "Nightfall (1956 film)",
+     "qid": "Q1159969",
+     "description": "1956 film by Jacques Tourneur",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    },
+    {
+     "text": "Ralph Meeker",
+     "title": "Ralph Meeker",
+     "qid": "Q1370520",
+     "description": "American actor",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mike Hammer",
+     "title": "Mike Hammer (character)",
+     "qid": "Q2632785",
+     "description": "Fictional character",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317",
+      "Q3658341",
+      "Q15773347",
+      "Q1114461"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robert Aldrich",
+     "title": "Robert Aldrich",
+     "qid": "Q95133",
+     "description": "American film director (1918–1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kiss Me Deadly",
+     "title": "Kiss Me Deadly",
+     "qid": "Q2061752",
+     "description": "1955 film by Robert Aldrich",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#2",
+   "section": "Main characters",
+   "text": "Gary Oldman was the preferred choice among TriStar executives, based on his portrayal of drug-dealing pimp Drexl Spivey in True Romance (1993).",
+   "links": [
+    {
+     "text": "True Romance",
+     "title": "True Romance",
+     "qid": "Q1127709",
+     "description": "1993 American romantic crime film by Tony Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#3",
+   "section": "Secondary characters",
+   "text": "Her casting and character were inspired by her performance in the 1991 short film Curdled, later remade as a 1996 feature film with finance from Tarantino and again starring Jones.",
+   "links": [
+    {
+     "text": "1996 feature film",
+     "title": "Curdled (film)",
+     "qid": "Q961100",
+     "description": "1996 film by Reb Braddock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#4",
+   "section": "Writing",
+   "text": "The initial inspiration was the three-part horror anthology film Black Sabbath (1963), by Italian filmmaker Mario Bava.",
+   "links": [
+    {
+     "text": "anthology film",
+     "title": "Anthology film",
+     "qid": "Q336144",
+     "description": "Feature film consisting of several different short films",
+     "instanceOf": [
+      "Q201658",
+      "Q110900120"
+     ],
+     "year": null
+    },
+    {
+     "text": "Black Sabbath",
+     "title": "Black Sabbath (film)",
+     "qid": "Q2270855",
+     "description": "1963 film by Mario Bava",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "Mario Bava",
+     "title": "Mario Bava",
+     "qid": "Q55438",
+     "description": "Italian filmmaker (1914–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#5",
+   "section": "Writing",
+   "text": "The adrenaline scene was inspired by the Martin Scorsese documentary American Boy: A Profile of Steven Prince about Taxi Driver actor Steven Prince, who played arms dealer Easy Andy in the film.",
+   "links": [
+    {
+     "text": "adrenaline",
+     "title": "Adrenaline",
+     "qid": "Q132621",
+     "description": "Hormone and medication",
+     "instanceOf": [
+      "Q113145171"
+     ],
+     "year": null
+    },
+    {
+     "text": "American Boy: A Profile of Steven Prince",
+     "title": "American Boy: A Profile of Steven Prince",
+     "qid": "Q3284432",
+     "description": "1978 film by Martin Scorsese",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Taxi Driver",
+     "title": "Taxi Driver",
+     "qid": "Q47221",
+     "description": "1976 film by Martin Scorsese",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#6",
+   "section": "Filming",
+   "text": "For the costumes, Tarantino took his inspiration from French director Jean-Pierre Melville, who believed that the clothes his characters wore were their symbolic suits of armor.",
+   "links": [
+    {
+     "text": "Jean-Pierre Melville",
+     "title": "Jean-Pierre Melville",
+     "qid": "Q168693",
+     "description": "French filmmaker and actor (1917–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#7",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has a weighted average score of 95 out of 100, based on 25 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average score",
+     "title": "Arithmetic mean",
+     "qid": "Q19033",
+     "description": "Type of average of a collection of numbers",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#8",
+   "section": "Critical response",
+   "text": "Responding to comparisons between Tarantino's film and the work of French New Wave director Jean-Luc Godard, especially his first, most famous feature, Jonathan Rosenbaum of the Chicago Reader wrote: \"The fact that Pulp Fiction is garnering more extravagant raves than Breathless ever did tells you plenty about which kind of cultural references are regarded as more fruitful – namely, the ones we already have and don't wish to expand\".",
+   "links": [
+    {
+     "text": "French New Wave",
+     "title": "French New Wave",
+     "qid": "Q193541",
+     "description": "Mid-20th century French cinema movement",
+     "instanceOf": [
+      "Q3001152"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Jean-Luc Godard",
+     "title": "Jean-Luc Godard",
+     "qid": "Q53001",
+     "description": "French and Swiss film director (1930–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jonathan Rosenbaum",
+     "title": "Jonathan Rosenbaum",
+     "qid": "Q1343526",
+     "description": "American film critic (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chicago Reader",
+     "title": "Chicago Reader",
+     "qid": "Q2076422",
+     "description": "Alternative weekly newspaper in Chicago",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "Breathless",
+     "title": "Breathless (1960 film)",
+     "qid": "Q86427",
+     "description": "1960 French film by Jean-Luc Godard",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#9",
+   "section": "Legacy and influence",
+   "text": "Ken Dancyger writes that its \"imitative and innovative style\" – like that of its predecessor, Reservoir Dogs – represents",
+   "links": [
+    {
+     "text": "Reservoir Dogs",
+     "title": "Reservoir Dogs",
+     "qid": "Q72962",
+     "description": "1992 American crime film by Quentin Tarantino",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#10",
+   "section": "Legacy and influence",
+   "text": "Dole had not mentioned the film, instead citing two less-celebrated movies based on Tarantino screenplays, Oliver Stone's Natural Born Killers and Tony Scott's True Romance.",
+   "links": [
+    {
+     "text": "Oliver Stone",
+     "title": "Oliver Stone",
+     "qid": "Q179497",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Natural Born Killers",
+     "title": "Natural Born Killers",
+     "qid": "Q748986",
+     "description": "1994 crime film by Oliver Stone",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Tony Scott",
+     "title": "Tony Scott",
+     "qid": "Q193648",
+     "description": "English filmmaker (1944–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "True Romance",
+     "title": "True Romance",
+     "qid": "Q1127709",
+     "description": "1993 American romantic crime film by Tony Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#11",
+   "section": "Legacy and influence",
+   "text": "Among the first Hollywood films cited as its imitators were Destiny Turns on the Radio (1995), in which Tarantino acted, Things to Do in Denver When You're Dead (1995), and 2 Days in the Valley (1996).",
+   "links": [
+    {
+     "text": "Destiny Turns on the Radio",
+     "title": "Destiny Turns on the Radio",
+     "qid": "Q2546056",
+     "description": "1995 American comedy film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Things to Do in Denver When You're Dead",
+     "title": "Things to Do in Denver When You're Dead",
+     "qid": "Q1169589",
+     "description": "1995 film by Gary Fleder",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "2 Days in the Valley",
+     "title": "2 Days in the Valley",
+     "qid": "Q222873",
+     "description": "1996 film by John Herzfeld",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#12",
+   "section": "Legacy and influence",
+   "text": "Internationally, according to David Desser, it \"not only influenced a British brand of noir, but extended the noir vision virtually around the world\".",
+   "links": [
+    {
+     "text": "David Desser",
+     "title": "David Desser",
+     "qid": "Q5232937",
+     "description": "American academic",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#13",
+   "section": "Legacy and influence",
+   "text": "Adding Pulp Fiction to his roster of The Great Movies in 2001, Roger Ebert called it \"the most influential film of the decade\".",
+   "links": [
+    {
+     "text": "The Great Movies",
+     "title": "The Great Movies",
+     "qid": "Q20001903",
+     "description": "Publication",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#14",
+   "section": "Critical analysis",
+   "text": "James Mottram regards crime novelist Elmore Leonard, whose influence Tarantino has acknowledged, as the film's primary literary antecedent.",
+   "links": [
+    {
+     "text": "Elmore Leonard",
+     "title": "Elmore Leonard",
+     "qid": "Q336519",
+     "description": "American novelist and screenwriter (1925–2013)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#15",
+   "section": "Critical analysis",
+   "text": "Film scholar/historian Robert Kolker sees the \"flourishes, the apparent witty banality of the dialogue, the goofy fracturing of temporality [as] a patina over a pastiche.",
+   "links": [
+    {
+     "text": "Robert Kolker",
+     "title": "Robert P. Kolker",
+     "qid": "Q105489698",
+     "description": "Film and media studies historian/theorist/critic",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "pastiche",
+     "title": "Pastiche",
+     "qid": "Q1128018",
+     "description": "Art genre based on imitation",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#16",
+   "section": "Critical analysis",
+   "text": "The pastiche ... is essentially of two films that Tarantino can't seem to get out of his mind: Mean Streets [1973; directed by Martin Scorsese, who loved Pulp Fiction and the way the film was told] and The Killing [1956; directed by Stanley Kubrick]\".",
+   "links": [
+    {
+     "text": "Mean Streets",
+     "title": "Mean Streets",
+     "qid": "Q841335",
+     "description": "1973 film by Martin Scorsese",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Martin Scorsese",
+     "title": "Martin Scorsese",
+     "qid": "Q41148",
+     "description": "American filmmaker (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Killing",
+     "title": "The Killing (film)",
+     "qid": "Q592072",
+     "description": "1956 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    },
+    {
+     "text": "Stanley Kubrick",
+     "title": "Stanley Kubrick",
+     "qid": "Q2001",
+     "description": "American filmmaker and photographer (1928–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#17",
+   "section": "Cinema",
+   "text": "Many have assumed that the dance sequence at Jack Rabbit Slim's was intended as a reference to Travolta's star-making performance as Tony Manero in the epochal Saturday Night Fever (1977); Tarantino, however, credits a scene in the Jean-Luc Godard film Bande à part (1964) with the inspiration.",
+   "links": [
+    {
+     "text": "Saturday Night Fever",
+     "title": "Saturday Night Fever",
+     "qid": "Q47654",
+     "description": "1977 film by John Badham",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Jean-Luc Godard",
+     "title": "Jean-Luc Godard",
+     "qid": "Q53001",
+     "description": "French and Swiss film director (1930–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bande à part",
+     "title": "Bande à part (film)",
+     "qid": "Q1211216",
+     "description": "1964 film by Jean-Luc Godard",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#18",
+   "section": "Cinema",
+   "text": "She also argues that in this passage the film \"briefly shifts from its habitually ironic discourse to one that references the conventions of the classic film musical and in doing so makes it possible for the film to inhabit an affective space that goes beyond stylistic allusion\".",
+   "links": [
+    {
+     "text": "film musical",
+     "title": "Musical film",
+     "qid": "Q842256",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#19",
+   "section": "The mysterious 666 briefcase",
+   "text": "In their review of Alex Cox's 1984 film Repo Man in The Daily Telegraph, Nick Cowen and Hari Patience suggested that Pulp Fiction may also owe \"a debt of inspiration\" to the glowing car trunk in that film.",
+   "links": [
+    {
+     "text": "Alex Cox",
+     "title": "Alex Cox",
+     "qid": "Q778865",
+     "description": "English film director, screenwriter, and actor (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Repo Man",
+     "title": "Repo Man (film)",
+     "qid": "Q1280565",
+     "description": "1984 film by Alex Cox",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#20",
+   "section": "Jules' Bible passage",
+   "text": "Tarantino's primary inspiration for the speech was the work of Japanese martial arts star Sonny Chiba.",
+   "links": [
+    {
+     "text": "martial arts",
+     "title": "Martial arts film",
+     "qid": "Q1033891",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sonny Chiba",
+     "title": "Sonny Chiba",
+     "qid": "Q351732",
+     "description": "Japanese actor and martial artist (1939–2021)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#21",
+   "section": "Jules' Bible passage",
+   "text": "Adele Reinhartz wrote that the \"depth of Jules's transformation\" is indicated by the difference in his two deliveries of the passage: \"In the first, he is a majestic and awe-inspiring figure, proclaiming the prophecy with fury and self-righteousness ...",
+   "links": [
+    {
+     "text": "Adele Reinhartz",
+     "title": "Adele Reinhartz",
+     "qid": "Q4681899",
+     "description": "Canadian academic (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pulp-fiction#22",
+   "section": "NFT dispute",
+   "text": "In November 2021, Miramax filed a lawsuit against Tarantino who released seven NFTs based on uncut and unseen scenes of Pulp Fiction and including the original handwritten script \"revealing secrets about the film and its creator\".",
+   "links": [
+    {
+     "text": "NFTs",
+     "title": "Non-fungible token",
+     "qid": "Q55648452",
+     "description": "Unique digital identifier that is recorded on a blockchain",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

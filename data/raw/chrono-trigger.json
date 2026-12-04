@@ -1,0 +1,183 @@
+{
+ "work": {
+  "title": "Chrono Trigger",
+  "qid": "Q761815",
+  "description": "1995 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1995,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q2657029",
+    "Q551344",
+    "Q2829029"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q369806",
+    "Q312327"
+   ],
+   "developer": [
+    "Q739552"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q312525"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "chrono-trigger#0",
+   "section": "Development",
+   "text": "Yasuhiko Kamata programmed graphics, and cited Ridley Scott's visual work in the film Alien as an inspiration for the game's lighting.",
+   "links": [
+    {
+     "text": "Ridley Scott",
+     "title": "Ridley Scott",
+     "qid": "Q56005",
+     "description": "English filmmaker (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "chrono-trigger#1",
+   "section": "Development",
+   "text": "Sakaguchi later cited the unusual desire of beta testers to play the game a second time or \"travel through time again\" as an affirmation of the New Game Plus feature: \"Wherever we could, we tried to make it so that a slight change in your behavior caused subtle differences in people's reactions, even down to the smallest details [...] I think the second playthrough will hold a whole new interest.\"",
+   "links": [
+    {
+     "text": "New Game Plus",
+     "title": "New Game Plus",
+     "qid": "Q1100847",
+     "description": "Unlockable video game mode in some games",
+     "instanceOf": [
+      "Q55070019",
+      "Q130089023"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "chrono-trigger#2",
+   "section": "Release",
+   "text": "Nintendo of America censored certain dialogue, including references to breastfeeding, consumption of alcohol, and religion.",
+   "links": [
+    {
+     "text": "Nintendo of America",
+     "title": "Nintendo",
+     "qid": "Q8093",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q1058914",
+      "Q1137109",
+      "Q891723",
+      "Q210167"
+     ],
+     "year": 1889
+    }
+   ]
+  },
+  {
+   "id": "chrono-trigger#3",
+   "section": "SNES release",
+   "text": "Both magazines and Super Play cited the visibility of enemies in the overworld map and the use of combos as reasons for their enjoyment.",
+   "links": [
+    {
+     "text": "Super Play",
+     "title": "Super Play",
+     "qid": "Q3504253",
+     "description": "British video game magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "chrono-trigger#4",
+   "section": "Add-ons",
+   "text": "Chrono Trigger inspired several related releases; the first were three games released for the Satellaview on July 31, 1995.",
+   "links": [
+    {
+     "text": "Satellaview",
+     "title": "Satellaview",
+     "qid": "Q1193565",
+     "description": "Video game console peripheral",
+     "instanceOf": [
+      "Q10929058",
+      "Q19967801",
+      "Q4382945"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "chrono-trigger#5",
+   "section": "Add-ons",
+   "text": "They included Chrono Trigger: Jet Bike Special, a racing video game based on a minigame from the original; Chrono Trigger: Character Library, featuring profiles on characters and monsters from the game; and Chrono Trigger: Music Library, a collection of music from the game's soundtrack.",
+   "links": [
+    {
+     "text": "racing video game",
+     "title": "Racing video game",
+     "qid": "Q860750",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "minigame",
+     "title": "Minigame",
+     "qid": "Q1192658",
+     "description": "Game often contained within a video game",
+     "instanceOf": [
+      "Q1971694",
+      "Q1751513"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "chrono-trigger#6",
+   "section": "Sequels",
+   "text": "In Electronic Gaming Monthly's June 2008 \"Retro Issue\", writer Jeremy Parish cited Chrono as the franchise video game fans would be most thrilled to see a sequel to.",
+   "links": [
+    {
+     "text": "Electronic Gaming Monthly",
+     "title": "Electronic Gaming Monthly",
+     "qid": "Q793981",
+     "description": "American video game magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q72398691",
+      "Q43229"
+     ],
+     "year": 1988
+    }
+   ]
+  }
+ ]
+}

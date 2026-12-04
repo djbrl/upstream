@@ -1,0 +1,907 @@
+{
+ "work": {
+  "title": "Raiders of the Lost Ark",
+  "qid": "Q174284",
+  "description": "1981 adventure film by Steven Spielberg",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1981,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q8877"
+   ],
+   "screenwriter": [
+    "Q240872",
+    "Q38222",
+    "Q176126"
+   ],
+   "composer": [
+    "Q131285"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "raiders-of-the-lost-ark#0",
+   "section": "Lead",
+   "text": "Raiders of the Lost Ark is a 1981 American action-adventure film directed by Steven Spielberg and written by Lawrence Kasdan, based on a story by George Lucas and Philip Kaufman.",
+   "links": [
+    {
+     "text": "action-adventure film",
+     "title": "Action film",
+     "qid": "Q188473",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lawrence Kasdan",
+     "title": "Lawrence Kasdan",
+     "qid": "Q240872",
+     "description": "American filmmaker (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "George Lucas",
+     "title": "George Lucas",
+     "qid": "Q38222",
+     "description": "American filmmaker and entrepreneur (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Philip Kaufman",
+     "title": "Philip Kaufman",
+     "qid": "Q176126",
+     "description": "American film director and screenwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#1",
+   "section": "Lead",
+   "text": "Raiders of the Lost Ark is considered by critics to be one of the greatest films ever made and has had a lasting influence on popular culture, spawning a host of imitators across several media and inspiring other filmmakers.",
+   "links": [
+    {
+     "text": "one of the greatest films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "popular culture",
+     "title": "Popular culture",
+     "qid": "Q131265",
+     "description": "Widespread norms in a society",
+     "instanceOf": [
+      "Q151885",
+      "Q2668072"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#2",
+   "section": "Conception",
+   "text": "He wanted to make a B movie modeled on those serials and conceived The Adventures of Indiana Smith, featuring a daring archaeologist named after his Alaskan Malamute dog.",
+   "links": [
+    {
+     "text": "B movie",
+     "title": "B movie",
+     "qid": "Q223770",
+     "description": "Low-budget commercial film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alaskan Malamute",
+     "title": "Alaskan Malamute",
+     "qid": "Q21206",
+     "description": "Dog breed",
+     "instanceOf": [
+      "Q39367"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#3",
+   "section": "Conception",
+   "text": "Lucas imagined his character as a college professor and archaeologist adventurer, based on his own appreciation for archaeology and famous archaeologists like Hiram Bingham III, Roy Chapman Andrews, and Leonard Woolley.",
+   "links": [
+    {
+     "text": "Hiram Bingham III",
+     "title": "Hiram Bingham III",
+     "qid": "Q237220",
+     "description": "American academic, explorer and politician (1875-1956)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Roy Chapman Andrews",
+     "title": "Roy Chapman Andrews",
+     "qid": "Q266266",
+     "description": "American explorer, naturalist, and writer (1884–1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Leonard Woolley",
+     "title": "Leonard Woolley",
+     "qid": "Q356134",
+     "description": "British archaeologist (1880–1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#4",
+   "section": "Conception",
+   "text": "Kaufman removed Lucas's vision of Smith as a nightclub patron and womanizer, and suggested the Ark of the Covenant as the film's central goal, taking inspiration from hematologist Raphael Isaacs's theories on the physics of Biblical miracles.",
+   "links": [
+    {
+     "text": "Ark of the Covenant",
+     "title": "Ark of the Covenant",
+     "qid": "Q131316",
+     "description": "Chest containing the Ten Commandments",
+     "instanceOf": [
+      "Q30149195",
+      "Q15706911"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#5",
+   "section": "Writing",
+   "text": "The Indiana Jones character was based on actors Clint Eastwood and Toshiro Mifune, and the fictional character James Bond.",
+   "links": [
+    {
+     "text": "Clint Eastwood",
+     "title": "Clint Eastwood",
+     "qid": "Q43203",
+     "description": "American actor and filmmaker (born 1930)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Toshiro Mifune",
+     "title": "Toshiro Mifune",
+     "qid": "Q37001",
+     "description": "Japanese actor (1920–1997)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "James Bond",
+     "title": "James Bond (literary character)",
+     "qid": "Q2009573",
+     "description": "Fictional spy",
+     "instanceOf": [
+      "Q15632617",
+      "Q3658341",
+      "Q15773347"
+     ],
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#6",
+   "section": "Writing",
+   "text": "While Spielberg directed 1941 (1979), Kasdan used his office to write Raiders, taking inspiration from early 20th-century serials and adventure films like Red River (1948), Seven Samurai (1954), and The Magnificent Seven (1960).",
+   "links": [
+    {
+     "text": "1941",
+     "title": "1941 (film)",
+     "qid": "Q207482",
+     "description": "1979 film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "Red River",
+     "title": "Red River (1948 film)",
+     "qid": "Q1133647",
+     "description": "Film by Howard Hawks",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1948
+    },
+    {
+     "text": "Seven Samurai",
+     "title": "Seven Samurai",
+     "qid": "Q189540",
+     "description": "1954 Japanese film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "The Magnificent Seven",
+     "title": "The Magnificent Seven",
+     "qid": "Q19069",
+     "description": "1960 film directed by John Sturges",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#7",
+   "section": "Development and pre-production",
+   "text": "Lucas served as a second unit director and the film's executive producer, along with his acquaintance Howard Kazanjian, whom Lucas believed would be a disciplined influence and not indulge the filmmakers' larger ambitions.",
+   "links": [
+    {
+     "text": "second unit",
+     "title": "Second unit",
+     "qid": "Q1754994",
+     "description": "Filmmaking team",
+     "instanceOf": [
+      "Q28640"
+     ],
+     "year": null
+    },
+    {
+     "text": "Howard Kazanjian",
+     "title": "Howard Kazanjian",
+     "qid": "Q1631816",
+     "description": "American film producer (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#8",
+   "section": "Filming",
+   "text": "Watts borrowed a submarine from the war film Das Boot (1981) on condition it not be taken into deep waters.",
+   "links": [
+    {
+     "text": "Das Boot",
+     "title": "Das Boot",
+     "qid": "Q62730",
+     "description": "1981 West German war film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#9",
+   "section": "Filming",
+   "text": "The Paramount logo dissolving into a natural mountain was an improvisation by Spielberg based on his own childhood habit of doing the same while making films; the mountain is Kalalea Mountain on the island of Kauaʻi.",
+   "links": [
+    {
+     "text": "Kauaʻi",
+     "title": "Kauaʻi",
+     "qid": "Q201026",
+     "description": "Fourth-largest island in Hawaii",
+     "instanceOf": [
+      "Q23442",
+      "Q1161185"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#10",
+   "section": "Music",
+   "text": "For the romantic theme, Williams took inspiration from older films like the drama Now, Voyager (1942) to create something more emotionally monumental that he felt would contrast well with the film's humor and lighter moments.",
+   "links": [
+    {
+     "text": "Now, Voyager",
+     "title": "Now, Voyager",
+     "qid": "Q1346566",
+     "description": "1942 American drama film directed by Irving Rapper",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1942
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#11",
+   "section": "Stunts",
+   "text": "Reynolds and production artist Ron Cobb created the BV-38 flying wing based on the Horten Ho 229, the Northrop N-1M and the Vought V-173.",
+   "links": [
+    {
+     "text": "Horten Ho 229",
+     "title": "Horten Ho 229",
+     "qid": "Q734709",
+     "description": "German prototype jet powered flying wing fighter (1944)",
+     "instanceOf": [
+      "Q45296117"
+     ],
+     "year": null
+    },
+    {
+     "text": "Northrop N-1M",
+     "title": "Northrop N-1M",
+     "qid": "Q937048",
+     "description": "American experimental flying wing",
+     "instanceOf": [
+      "Q11436"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vought V-173",
+     "title": "Vought V-173",
+     "qid": "Q15264668",
+     "description": "American experimental aircraft (1942–47)",
+     "instanceOf": [
+      "Q15056995"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#12",
+   "section": "Visuals and sound",
+   "text": "Jones's attire—a leather jacket and khaki pants—was based on Humphrey Bogart's in The Treasure of the Sierra Madre (1948) and Charlton Heston in Secret of the Incas (1954).",
+   "links": [
+    {
+     "text": "Humphrey Bogart",
+     "title": "Humphrey Bogart",
+     "qid": "Q16390",
+     "description": "American actor (1899–1957)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Treasure of the Sierra Madre",
+     "title": "The Treasure of the Sierra Madre (film)",
+     "qid": "Q251559",
+     "description": "1948 film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1948
+    },
+    {
+     "text": "Charlton Heston",
+     "title": "Charlton Heston",
+     "qid": "Q80739",
+     "description": "American actor (1923–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Secret of the Incas",
+     "title": "Secret of the Incas",
+     "qid": "Q7444182",
+     "description": "1954 American adventure film by Jerry Hopper",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#13",
+   "section": "Context",
+   "text": "The superhero film Superman II was expected to dominate the season, and based on industry experts and audience polling, films including History of the World, Part I, the latest James Bond film For Your Eyes Only, and The Great Muppet Caper, were also expected to perform well.",
+   "links": [
+    {
+     "text": "Superman II",
+     "title": "Superman II",
+     "qid": "Q267672",
+     "description": "1980 superhero film by Richard Lester",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "History of the World, Part I",
+     "title": "History of the World, Part I",
+     "qid": "Q1471230",
+     "description": "1981 film by Mel Brooks",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "For Your Eyes Only",
+     "title": "For Your Eyes Only (film)",
+     "qid": "Q332330",
+     "description": "1981 James Bond film directed by John Glen",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "The Great Muppet Caper",
+     "title": "The Great Muppet Caper",
+     "qid": "Q1218526",
+     "description": "1981 film directed by Jim Henson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#14",
+   "section": "Context",
+   "text": "This letter inspired a whistleblower at one theater to alert Paramount of the planned theft of a Raiders print to make pirated copies.",
+   "links": [
+    {
+     "text": "pirated copies",
+     "title": "Copyright infringement",
+     "qid": "Q647578",
+     "description": "Illegal usage of copyrighted works",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#15",
+   "section": "Critical response",
+   "text": "Roger Ebert called it a series of \"breathless and incredible\" adventures inspired by and celebrating childhood stories told in comic books and movies.",
+   "links": [
+    {
+     "text": "Roger Ebert",
+     "title": "Roger Ebert",
+     "qid": "Q212173",
+     "description": "American film critic and author (1942–2013)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#16",
+   "section": "Critical response",
+   "text": "He concluded the film was successful in its singular goal of entertaining, creating an adventure epic in the vein of Star Wars, the James Bond films, and Superman.",
+   "links": [
+    {
+     "text": "James Bond films",
+     "title": "List of James Bond films",
+     "qid": "Q151472",
+     "description": "Films featuring James Bond",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#17",
+   "section": "Home media",
+   "text": "For its 40th anniversary in 2021, the film was released in a remastered 4K resolution Ultra HD Blu-ray based on the original film negative, as part of a boxset including the series' other films.",
+   "links": [
+    {
+     "text": "4K resolution",
+     "title": "4K resolution",
+     "qid": "Q238162",
+     "description": "Video or display resolutions with a width of around 4,000 pixels",
+     "instanceOf": [
+      "Q12538706",
+      "Q133808165"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Ultra HD",
+     "title": "Ultra-high-definition television",
+     "qid": "Q841163",
+     "description": "4K and 8K digital video formats",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#18",
+   "section": "Cinematic homage",
+   "text": "Alongside directly referred inspirations like early 20th-century serials, the film contains references to Citizen Kane (1941), the film noir Kiss Me Deadly (1955), the samurai film Yojimbo (1961), and the epic Lawrence of Arabia (1962), among others.",
+   "links": [
+    {
+     "text": "Citizen Kane",
+     "title": "Citizen Kane",
+     "qid": "Q24815",
+     "description": "1941 drama film by Orson Welles",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1941
+    },
+    {
+     "text": "Kiss Me Deadly",
+     "title": "Kiss Me Deadly",
+     "qid": "Q2061752",
+     "description": "1955 film by Robert Aldrich",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "samurai film",
+     "title": "Samurai cinema",
+     "qid": "Q169672",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yojimbo",
+     "title": "Yojimbo",
+     "qid": "Q20475",
+     "description": "1961 jidaigeki film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "Lawrence of Arabia",
+     "title": "Lawrence of Arabia (film)",
+     "qid": "Q228186",
+     "description": "1962 film directed by David Lean",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1962
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#19",
+   "section": "Cinematic homage",
+   "text": "Raiders also refers to several of Lucas's own films: the translation of the German U-boat announcement is \"1138\", a reference to science fiction film THX 1138 (1971); and numerous nods to Star Wars including the characters of R2-D2 and C-3PO appearing as hieroglyphs inside the Well of Souls.",
+   "links": [
+    {
+     "text": "THX 1138",
+     "title": "THX 1138",
+     "qid": "Q783365",
+     "description": "1971 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "R2-D2",
+     "title": "R2-D2",
+     "qid": "Q51788",
+     "description": "Robot character from Star Wars",
+     "instanceOf": [
+      "Q8770760",
+      "Q33125444",
+      "Q15773347",
+      "Q3658341",
+      "Q15711870",
+      "Q15773317",
+      "Q1569167",
+      "Q1114461"
+     ],
+     "year": null
+    },
+    {
+     "text": "C-3PO",
+     "title": "C-3PO",
+     "qid": "Q51787",
+     "description": "Robot character from Star Wars",
+     "instanceOf": [
+      "Q52383",
+      "Q33125444",
+      "Q15773347",
+      "Q3658341",
+      "Q15711870",
+      "Q15773317",
+      "Q1569167",
+      "Q1114461"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#20",
+   "section": "Sociology",
+   "text": "Raiders offers a counter to the American national embarrassments of the controversial Vietnam War (1955–1975), the Watergate scandal (1972), a recession, and the growing influence of foreign nations.",
+   "links": [
+    {
+     "text": "Vietnam War",
+     "title": "Vietnam War",
+     "qid": "Q8740",
+     "description": "1955–1975 war in Southeast Asia",
+     "instanceOf": [
+      "Q864113",
+      "Q8465"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "Watergate scandal",
+     "title": "Watergate scandal",
+     "qid": "Q42761",
+     "description": "1970s political scandal in the U.S.",
+     "instanceOf": [
+      "Q934744"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "a recession",
+     "title": "Early 1980s recession",
+     "qid": "Q5326569",
+     "description": "Global economic recession",
+     "instanceOf": [
+      "Q290178"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#21",
+   "section": "Legacy",
+   "text": "It is considered a touchstone of modern cinema, creating a film framework still emulated by other films.",
+   "links": [
+    {
+     "text": "touchstone",
+     "title": "Touchstone (metaphor)",
+     "qid": "Q7828729",
+     "description": "Measure to test a metaphorical concept",
+     "instanceOf": [
+      "Q18534"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#22",
+   "section": "Legacy",
+   "text": "Shortly after the film's release, Stanley Rader and Robert Kuhn filed a lawsuit against the filmmakers for $210 million alleging the film was based on Ark, a screenplay and unpublished novel by Kuhn.",
+   "links": [
+    {
+     "text": "Stanley Rader",
+     "title": "Stanley Rader",
+     "qid": "Q7599898",
+     "description": "Attorney and evangelist in United States",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robert Kuhn",
+     "title": "Robert Lawrence Kuhn",
+     "qid": "Q10489406",
+     "description": "American investment banker",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#23",
+   "section": "Cultural influence",
+   "text": "Authors, actors, and filmmakers have spoken of their appreciation for Raiders of the Lost Ark or cited it as an inspiration in their own careers, including Chris Carter, Hugh Jackman, Glen Powell, Simon Kinberg, Jon Turteltaub, Michael Bay, Dan Brown, M.",
+   "links": [
+    {
+     "text": "Chris Carter",
+     "title": "Chris Carter (screenwriter)",
+     "qid": "Q437267",
+     "description": "American television and film producer (born 1956)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hugh Jackman",
+     "title": "Hugh Jackman",
+     "qid": "Q129591",
+     "description": "Australian actor and singer (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Glen Powell",
+     "title": "Glen Powell",
+     "qid": "Q5567967",
+     "description": "American actor (born 1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Simon Kinberg",
+     "title": "Simon Kinberg",
+     "qid": "Q219507",
+     "description": "British and American screenwriter (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jon Turteltaub",
+     "title": "Jon Turteltaub",
+     "qid": "Q470251",
+     "description": "American film director, writer and producer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Michael Bay",
+     "title": "Michael Bay",
+     "qid": "Q59259",
+     "description": "American filmmaker (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dan Brown",
+     "title": "Dan Brown",
+     "qid": "Q7345",
+     "description": "American writer (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "M. Night Shyamalan",
+     "title": "M. Night Shyamalan",
+     "qid": "Q51489",
+     "description": "American filmmaker (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#24",
+   "section": "Cultural influence",
+   "text": "The experience had an explicit influence on Johnston's directorial effort Captain America: The First Avenger (2011), including character designs.",
+   "links": [
+    {
+     "text": "Captain America: The First Avenger",
+     "title": "Captain America: The First Avenger",
+     "qid": "Q275120",
+     "description": "2011 Marvel Studios film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#25",
+   "section": "Critical reassessment",
+   "text": "The film has a score of 86 out of 100 on Metacritic based on 15 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "raiders-of-the-lost-ark#26",
+   "section": "Critical reassessment",
+   "text": "In the 2010s, Empire magazine readers named it the seventh-best film of all time, and it was ranked the sixteenth best film of all time, based on IMDb and Rotten Tomatoes user votes and critical ratings.",
+   "links": [
+    {
+     "text": "IMDb",
+     "title": "IMDb",
+     "qid": "Q37312",
+     "description": "Online media database",
+     "instanceOf": [
+      "Q3491832",
+      "Q55341040",
+      "Q847959",
+      "Q84863712",
+      "Q24579448",
+      "Q130735522",
+      "Q783794"
+     ],
+     "year": 1990
+    }
+   ]
+  }
+ ]
+}

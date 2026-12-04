@@ -1,0 +1,253 @@
+{
+ "work": {
+  "title": "Ghost in the Shell (1995 film)",
+  "qid": "Q1066948",
+  "description": "1995 film by Mamoru Oshii",
+  "instanceOf": [
+   "Q20650540"
+  ],
+  "year": 1995,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q285084"
+   ],
+   "screenwriter": [
+    "Q3814183",
+    "Q442602"
+   ],
+   "composer": [
+    "Q443712"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q630431",
+    "Q11598895"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "ghost-in-the-shell-1995-film#0",
+   "section": "Lead",
+   "text": "Ghost in the Shell is a 1995 Japanese animated thriller film directed by Mamoru Oshii from a screenplay by Kazunori Itō, based on the 1989 manga by Masamune Shirow.",
+   "links": [
+    {
+     "text": "thriller film",
+     "title": "Thriller film",
+     "qid": "Q2484376",
+     "description": "Film genre evoking excitement and suspense",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mamoru Oshii",
+     "title": "Mamoru Oshii",
+     "qid": "Q285084",
+     "description": "Japanese filmmaker, television director, and writer (born 1951)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kazunori Itō",
+     "title": "Kazunori Itō",
+     "qid": "Q3814183",
+     "description": "Japanese anime screenwriter and artist (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "1989 manga",
+     "title": "Ghost in the Shell (manga)",
+     "qid": "Q92582",
+     "description": "Japanese manga series by Masamune Shirow",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Masamune Shirow",
+     "title": "Masamune Shirow",
+     "qid": "Q442602",
+     "description": "Japanese manga artist (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ghost-in-the-shell-1995-film#1",
+   "section": "Lead",
+   "text": "It has inspired filmmakers such as The Wachowskis, creators of The Matrix franchise, and James Cameron, who described it as \"the first truly adult animation film to reach a level of literary and visual excellence.\"",
+   "links": [
+    {
+     "text": "The Wachowskis",
+     "title": "The Wachowskis",
+     "qid": "Q195719",
+     "description": "American filmmakers",
+     "instanceOf": [
+      "Q14073567"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Matrix",
+     "title": "The Matrix (franchise)",
+     "qid": "Q13014087",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "James Cameron",
+     "title": "James Cameron",
+     "qid": "Q42574",
+     "description": "Canadian filmmaker and explorer (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ghost-in-the-shell-1995-film#2",
+   "section": "Design",
+   "text": "The film's mecha designer Takeuchi Atsushi noted that while the film does not have a chosen setting, it is obviously based on Hong Kong because the city represented the theme of the film, which was that the old and new exist in a strange relationship during an age of an information deluge.",
+   "links": [
+    {
+     "text": "mecha",
+     "title": "Mecha",
+     "qid": "Q858784",
+     "description": "Humanoid walking vehicles",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ghost-in-the-shell-1995-film#3",
+   "section": "Audio",
+   "text": "The composition is a mixture of Bulgarian harmony and traditional Japanese notes; the haunting chorals are a wedding song sung to dispel all evil influences.",
+   "links": [
+    {
+     "text": "chorals",
+     "title": "Choir",
+     "qid": "Q131186",
+     "description": "Ensemble of singers",
+     "instanceOf": [
+      "Q105756498"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ghost-in-the-shell-1995-film#4",
+   "section": "Reception",
+   "text": "On review aggregator Rotten Tomatoes, the film has an approval rating of 97% based on 60 reviews, with an average rating of 7.8/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "ghost-in-the-shell-1995-film#5",
+   "section": "Reception",
+   "text": "On Metacritic, the film has a weighted average score of 76 out of 100 based on 14 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "ghost-in-the-shell-1995-film#6",
+   "section": "Reception",
+   "text": "He also questioned its originality within the cyberpunk genre, noting its debt to William Gibson's fiction, but regarded the film as a successful action thriller whose familiar influences made it accessible to Western audiences unfamiliar with anime.",
+   "links": [
+    {
+     "text": "cyberpunk",
+     "title": "Cyberpunk",
+     "qid": "Q174526",
+     "description": "Science fiction subgenre in a futuristic dystopian setting",
+     "instanceOf": [
+      "Q1194240",
+      "Q1406161",
+      "Q11796169"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "William Gibson",
+     "title": "William Gibson",
+     "qid": "Q188987",
+     "description": "American-Canadian speculative fiction novelist (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ghost-in-the-shell-1995-film#7",
+   "section": "Legacy",
+   "text": "The Matrix series took inspiration from several concepts from the film, with the digital rain being inspired by the film's opening credits, and the way characters access the Matrix through holes in the back of their necks, directly paralleling the method of electronic communication in the film.",
+   "links": [
+    {
+     "text": "digital rain",
+     "title": "Digital rain",
+     "qid": "Q3392614",
+     "description": "Computer code used in the Matrix movie series",
+     "instanceOf": [
+      "Q8317"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

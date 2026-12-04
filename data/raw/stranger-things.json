@@ -1,0 +1,807 @@
+{
+ "work": {
+  "title": "Stranger Things",
+  "qid": "Q19798734",
+  "description": "American television series (2016–2025)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2016,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q323076",
+    "Q328723",
+    "Q28830394",
+    "Q28830397",
+    "Q22917876"
+   ],
+   "screenwriter": [
+    "Q28830397",
+    "Q28830394"
+   ],
+   "composer": [
+    "Q43761641",
+    "Q43761849"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q28830394",
+    "Q28830397",
+    "Q26097618"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "stranger-things#0",
+   "section": "Lead",
+   "text": "The Duffer Brothers developed Stranger Things as a blend of investigative drama and supernatural horror, infused with childlike wonder and references to the popular culture of the 1980s.",
+   "links": [
+    {
+     "text": "supernatural horror",
+     "title": "Supernatural horror film",
+     "qid": "Q43911809",
+     "description": "Film genre that combines aspects of horror film and supernatural film",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#1",
+   "section": "Lead",
+   "text": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H.",
+   "links": [
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "John Carpenter",
+     "title": "John Carpenter",
+     "qid": "Q95008",
+     "description": "American filmmaker (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Lynch",
+     "title": "David Lynch",
+     "qid": "Q2071",
+     "description": "American filmmaker (1946–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stephen King",
+     "title": "Stephen King",
+     "qid": "Q39829",
+     "description": "American author (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wes Craven",
+     "title": "Wes Craven",
+     "qid": "Q223992",
+     "description": "American filmmaker (1939–2015)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "H. P. Lovecraft",
+     "title": "H. P. Lovecraft",
+     "qid": "Q169566",
+     "description": "American writer (1890–1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#2",
+   "section": "Lead",
+   "text": "The show also drew inspiration from Cold War-era experiments and conspiracy theories involving secret government programs.",
+   "links": [
+    {
+     "text": "Cold War",
+     "title": "Cold War",
+     "qid": "Q8683",
+     "description": "1947–1991 geopolitical rivalry between US and USSR",
+     "instanceOf": [
+      "Q4176199",
+      "Q1469686",
+      "Q864113",
+      "Q11514315"
+     ],
+     "year": 1945
+    },
+    {
+     "text": "conspiracy theories",
+     "title": "Conspiracy theory",
+     "qid": "Q159535",
+     "description": "Attributing events to an improbable conspiracy",
+     "instanceOf": [
+      "Q545779"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#3",
+   "section": "Lead",
+   "text": "Stranger Things has received positive reviews throughout its run, with praise for its characterization, atmosphere, acting, direction, writing, and homage to 1980s cinema, making it a touchstone of 1980s nostalgia.",
+   "links": [
+    {
+     "text": "1980s nostalgia",
+     "title": "1980s nostalgia",
+     "qid": "Q28456047",
+     "description": "Sentimentality for the 1980s",
+     "instanceOf": [
+      "Q12151852"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#4",
+   "section": "Lead",
+   "text": "It has also inspired several books, comics, tie-in media, a pop-up shop, and a Dungeons & Dragons role-playing starter set game based on the series.",
+   "links": [
+    {
+     "text": "pop-up shop",
+     "title": "Pop-up retail",
+     "qid": "Q1638773",
+     "description": "Retail tactic of opening shops for short periods",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#5",
+   "section": "Development",
+   "text": "They wrote and produced their 2015 film Hidden, in which they emulated the style of M.",
+   "links": [
+    {
+     "text": "Hidden",
+     "title": "Hidden (2015 film)",
+     "qid": "Q20649582",
+     "description": "2015 American film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "M. Night Shyamalan",
+     "title": "M. Night Shyamalan",
+     "qid": "Q51489",
+     "description": "American filmmaker (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#6",
+   "section": "Writing",
+   "text": "Other influences cited by the Duffers include: Stephen King novels; films produced by Steven Spielberg, John Carpenter, David Lynch, Wes Craven, and Guillermo del Toro; films such as Star Wars, Alien, and Stand by Me; Japanese anime such as Akira and Elfen Lied; and several video games including Silent Hill, Dark Souls and The Last of Us.",
+   "links": [
+    {
+     "text": "Stephen King",
+     "title": "Stephen King",
+     "qid": "Q39829",
+     "description": "American author (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "John Carpenter",
+     "title": "John Carpenter",
+     "qid": "Q95008",
+     "description": "American filmmaker (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Lynch",
+     "title": "David Lynch",
+     "qid": "Q2071",
+     "description": "American filmmaker (1946–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wes Craven",
+     "title": "Wes Craven",
+     "qid": "Q223992",
+     "description": "American filmmaker (1939–2015)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Guillermo del Toro",
+     "title": "Guillermo del Toro",
+     "qid": "Q219124",
+     "description": "Mexican filmmaker (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Star Wars",
+     "title": "Star Wars",
+     "qid": "Q462",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q431289",
+      "Q130371093"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "Stand by Me",
+     "title": "Stand by Me (film)",
+     "qid": "Q494722",
+     "description": "1986 American coming-of-age film directed by Rob Reiner",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Akira",
+     "title": "Akira (1988 film)",
+     "qid": "Q1905968",
+     "description": "1988 Japanese animated film by Katsuhiro Otomo",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Elfen Lied",
+     "title": "Elfen Lied",
+     "qid": "Q214771",
+     "description": "Japanese manga series by Lynn Okamoto",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Silent Hill",
+     "title": "Silent Hill",
+     "qid": "Q236821",
+     "description": "Video game franchise",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dark Souls",
+     "title": "Dark Souls (video game)",
+     "qid": "Q1166232",
+     "description": "2011 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "The Last of Us",
+     "title": "The Last of Us (video game)",
+     "qid": "Q1986744",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#7",
+   "section": "Writing",
+   "text": "The Duffers believe that they may have brought influences from other works unintentionally, including Beyond the Black Rainbow and D.A.R.Y.L., discovered by reviewing fan feedback on the series.",
+   "links": [
+    {
+     "text": "Beyond the Black Rainbow",
+     "title": "Beyond the Black Rainbow",
+     "qid": "Q4900081",
+     "description": "2010 film by Panos Cosmatos",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "D.A.R.Y.L.",
+     "title": "D.A.R.Y.L.",
+     "qid": "Q537834",
+     "description": "1985 film by Simon Wincer",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#8",
+   "section": "Writing",
+   "text": "The primary antagonist for the final two seasons, Vecna, was inspired by the villains that scared the brothers when they watched the movies and miniseries as children: Freddy Krueger, Pinhead, and Pennywise.",
+   "links": [
+    {
+     "text": "Vecna",
+     "title": "Vecna (Stranger Things)",
+     "qid": "Q114667519",
+     "description": "Stranger Things antagonist",
+     "instanceOf": [
+      "Q15773317",
+      "Q28020127",
+      "Q15632617",
+      "Q7643449"
+     ],
+     "year": null
+    },
+    {
+     "text": "Freddy Krueger",
+     "title": "Freddy Krueger",
+     "qid": "Q329466",
+     "description": "Character from A Nightmare on Elm Street",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347",
+      "Q30061294"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pinhead",
+     "title": "Pinhead (Hellraiser)",
+     "qid": "Q2518973",
+     "description": "Main antagonist in Hellraiser",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347",
+      "Q2518749"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pennywise",
+     "title": "Pennywise",
+     "qid": "Q3899150",
+     "description": "Antagonist of Stephen King's 1986 novel \"It\"",
+     "instanceOf": [
+      "Q3658341",
+      "Q15773347",
+      "Q34315358",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#9",
+   "section": "Visual effects",
+   "text": "They took inspiration from several title sequences of works from the 1980s that were previously designed by Richard Greenberg under R/GA, such as Altered States and The Dead Zone.",
+   "links": [
+    {
+     "text": "Altered States",
+     "title": "Altered States",
+     "qid": "Q1194524",
+     "description": "1980 film by Ken Russell",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "The Dead Zone",
+     "title": "The Dead Zone (film)",
+     "qid": "Q466792",
+     "description": "1983 film by David Cronenberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#10",
+   "section": "Music",
+   "text": "It makes extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi.",
+   "links": [
+    {
+     "text": "synthesizers",
+     "title": "Synthesizer",
+     "qid": "Q163829",
+     "description": "Electronic musical instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jean-Michel Jarre",
+     "title": "Jean-Michel Jarre",
+     "qid": "Q104326",
+     "description": "French musician (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tangerine Dream",
+     "title": "Tangerine Dream",
+     "qid": "Q153616",
+     "description": "German electronic music group",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Vangelis",
+     "title": "Vangelis",
+     "qid": "Q153172",
+     "description": "Greek composer and musician (1943–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Goblin",
+     "title": "Goblin (band)",
+     "qid": "Q1317474",
+     "description": "Italian progressive rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "John Carpenter",
+     "title": "John Carpenter",
+     "qid": "Q95008",
+     "description": "American filmmaker (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Giorgio Moroder",
+     "title": "Giorgio Moroder",
+     "qid": "Q312674",
+     "description": "Italian composer and music producer (born 1940)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fabio Frizzi",
+     "title": "Fabio Frizzi",
+     "qid": "Q1390537",
+     "description": "Italian musician and composer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#11",
+   "section": "Release",
+   "text": "The Duffers said in an interview that they could rectify the matter by changing its month, which they called \"George Lucas-ing the situation\", in reference to the canon changes that George Lucas had made to the original Star Wars trilogy to match what the prequel trilogy had added.",
+   "links": [
+    {
+     "text": "canon changes",
+     "title": "Changes in Star Wars re-releases",
+     "qid": "Q6609330",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "George Lucas",
+     "title": "George Lucas",
+     "qid": "Q38222",
+     "description": "American filmmaker and entrepreneur (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#12",
+   "section": "Home media",
+   "text": "The first season was released on a Blu-ray/DVD combo pack exclusively to Target retailers on October 17, 2017, and the same for the 4K/Blu-ray combo pack on November 15, 2017, both of which includes vintage CBS-FOX VHS-inspired packaging.",
+   "links": [
+    {
+     "text": "Target",
+     "title": "Target Corporation",
+     "qid": "Q1046951",
+     "description": "American retail corporation and discount department store chain",
+     "instanceOf": [
+      "Q783794",
+      "Q18043413",
+      "Q891723"
+     ],
+     "year": 1902
+    },
+    {
+     "text": "CBS-FOX",
+     "title": "20th Century Home Entertainment",
+     "qid": "Q2084961",
+     "description": "American home video distributor",
+     "instanceOf": [
+      "Q4830453",
+      "Q11396960"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#13",
+   "section": "Audience viewership",
+   "text": "Netflix did not initially reveal subscriber viewership numbers for their original series, and Symphony Technology Group compiled data for the season based on people using software on their phones that measures television viewing by detecting a program's sound.",
+   "links": [
+    {
+     "text": "Symphony Technology Group",
+     "title": "Symphony Technology Group",
+     "qid": "Q17089337",
+     "description": "American private equity firm",
+     "instanceOf": [
+      "Q4830453",
+      "Q5418962"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#14",
+   "section": "Critical response",
+   "text": "Review aggregator Rotten Tomatoes gave the series an overall score of 90% based on 658 critic reviews, while Metacritic, which uses a weighted average, gave an overall score of 74 based on 174 critic reviews.",
+   "links": [
+    {
+     "text": "Review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#15",
+   "section": "Critical response",
+   "text": "The site's critical consensus states, \"Exciting, heartbreaking, and sometimes scary, Stranger Things acts as an addictive homage to Spielberg films and vintage 1980s television.\"",
+   "links": [
+    {
+     "text": "Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "1980s television",
+     "title": "List of years in television",
+     "qid": "Q1088288",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#16",
+   "section": "Critical response",
+   "text": "Metacritic gave the season a normalized score of 74 out of 100 based on 142 critics, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "normalized score",
+     "title": "Standard score",
+     "qid": "Q1050272",
+     "description": "How many standard deviations apart from the mean an observed datum is",
+     "instanceOf": [
+      "Q12202238"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stranger-things#17",
+   "section": "Controversies",
+   "text": "Protesters pointed out the prison's involvement in the Holocaust and its role in the Ponary massacre; denounced Netflix's partnering with local tourism board Go Vilnius to rent out a refurbished Stranger Things-themed prison cell on Airbnb; and criticized Netflix's decision to repost images of fans' Eleven-inspired numerical tattoos on their Instagram, saying it \"desecrates the living memories of Holocaust survivors\".",
+   "links": [
+    {
+     "text": "the Holocaust",
+     "title": "The Holocaust",
+     "qid": "Q2763",
+     "description": "Genocide of European Jews by Nazi Germany",
+     "instanceOf": [
+      "Q41397",
+      "Q13634374",
+      "Q173462",
+      "Q459409",
+      "Q857833",
+      "Q2245405",
+      "Q8461"
+     ],
+     "year": 1933
+    },
+    {
+     "text": "Ponary massacre",
+     "title": "Ponary massacre",
+     "qid": "Q2005090",
+     "description": "1941–1944 Nazi murders in Vilnius, Lithuania",
+     "instanceOf": [
+      "Q750215"
+     ],
+     "year": 1941
+    },
+    {
+     "text": "Airbnb",
+     "title": "Airbnb",
+     "qid": "Q63327",
+     "description": "Online platform for short-term housing rentals",
+     "instanceOf": [
+      "Q4830453",
+      "Q35127",
+      "Q6881511",
+      "Q891723",
+      "Q57590076"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "numerical tattoos",
+     "title": "Identification of inmates in Nazi concentration camps",
+     "qid": "Q169799",
+     "description": "Prisoners' camp identification numbers, cloth emblems, and armbands",
+     "instanceOf": [
+      "Q5962346"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

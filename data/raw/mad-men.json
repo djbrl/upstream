@@ -1,0 +1,394 @@
+{
+ "work": {
+  "title": "Mad Men",
+  "qid": "Q223977",
+  "description": "American period drama television series (2007–2015)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2007,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q4473776"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q924283"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "mad-men#0",
+   "section": "Lead",
+   "text": "The series title is allegedly borrowed from the phrase advertisers working on Madison Avenue used to refer to themselves, although the only documented use of the phrase may derive from the late-1950s work of James Kelly, an advertising executive and writer.",
+   "links": [
+    {
+     "text": "advertisers working on Madison Avenue",
+     "title": "Madison Avenue",
+     "qid": "Q109849",
+     "description": "North–south avenue in Manhattan, New York",
+     "instanceOf": [
+      "Q79007",
+      "Q134530854"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-men#1",
+   "section": "Influences",
+   "text": "Weiner cited Alfred Hitchcock as a major influence on the series' visual style, especially the film North by Northwest.",
+   "links": [
+    {
+     "text": "Alfred Hitchcock",
+     "title": "Alfred Hitchcock",
+     "qid": "Q7374",
+     "description": "English filmmaker (1899–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "North by Northwest",
+     "title": "North by Northwest",
+     "qid": "Q223139",
+     "description": "1959 film by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "mad-men#2",
+   "section": "Influences",
+   "text": "He was also influenced by director Wong Kar-wai in the music, mise en scène, and editorial style.",
+   "links": [
+    {
+     "text": "Wong Kar-wai",
+     "title": "Wong Kar-wai",
+     "qid": "Q55431",
+     "description": "Hong Kong filmmaker (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "mise en scène",
+     "title": "Mise-en-scène",
+     "qid": "Q2607241",
+     "description": "Visual and design aspects of a theatre production",
+     "instanceOf": [
+      "Q12737077"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-men#3",
+   "section": "Filming and production design",
+   "text": "Weiner collaborated with cinematographer Phil Abraham and production designers Robert Shaw (who worked on the pilot only) and Dan Bishop to develop a visual style \"influenced more by cinema than television.\"",
+   "links": [
+    {
+     "text": "Phil Abraham",
+     "title": "Phil Abraham",
+     "qid": "Q7181639",
+     "description": "American cinematographer and television director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-men#4",
+   "section": "Episode credit and title sequences",
+   "text": "The titles, created by production house Imaginary Forces, pay homage to graphic designer Saul Bass's skyscraper-filled opening titles for Alfred Hitchcock's North by Northwest (1959) and falling man movie poster for Vertigo (1958); Weiner has listed Hitchcock as a major influence on the visual style of the series.",
+   "links": [
+    {
+     "text": "homage",
+     "title": "Homage (arts)",
+     "qid": "Q16249975",
+     "description": "Art demonstration of respect or dedication to someone or something",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Saul Bass",
+     "title": "Saul Bass",
+     "qid": "Q536884",
+     "description": "American graphic designer (1920–1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vertigo",
+     "title": "Vertigo (film)",
+     "qid": "Q202548",
+     "description": "1958 film by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1958
+    }
+   ]
+  },
+  {
+   "id": "mad-men#5",
+   "section": "Crew",
+   "text": "We have a predominately [sic] female writing staff—women from their early 20s to their 50s—and plenty of female department heads and directors. [Show creator] Matt Weiner and [executive producer] Scott Hornbacher hire people they believe in, based on their talent and their experience.",
+   "links": [
+    {
+     "text": "sic",
+     "title": "Sic",
+     "qid": "Q192003",
+     "description": "Indicates an intentional reproduction in quotation",
+     "instanceOf": [
+      "Q3062294",
+      "Q8171"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-men#6",
+   "section": "Legacy and influence",
+   "text": "Mad Men's success allowed AMC to greenlight other series, such as Breaking Bad, and it also inspired several other networks to launch their own prestige drama series.",
+   "links": [
+    {
+     "text": "Breaking Bad",
+     "title": "Breaking Bad",
+     "qid": "Q1079",
+     "description": "American crime drama TV series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "mad-men#7",
+   "section": "Legacy and influence",
+   "text": "Two network television series that premiered in 2011, the short-lived The Playboy Club and the one-season Pan Am, both set in 1963, were frequently referred to as imitations of Mad Men.",
+   "links": [
+    {
+     "text": "The Playboy Club",
+     "title": "The Playboy Club",
+     "qid": "Q888831",
+     "description": "American television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Pan Am",
+     "title": "Pan Am (TV series)",
+     "qid": "Q1337217",
+     "description": "American television drama series, 2011–2012",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "mad-men#8",
+   "section": "Legacy and influence",
+   "text": "The British TV drama The Hour, which also premiered in 2011, and is set in 1956, was also described as influenced by Mad Men.",
+   "links": [
+    {
+     "text": "The Hour",
+     "title": "The Hour (2011 TV series)",
+     "qid": "Q1893509",
+     "description": "2011–2012 British drama series that aired on BBC",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "mad-men#9",
+   "section": "Legacy and influence",
+   "text": "Several other shows have been compared to and said to have been influenced by Mad Men as well, including The Americans, Halt and Catch Fire, The Marvelous Mrs.",
+   "links": [
+    {
+     "text": "The Americans",
+     "title": "The Americans",
+     "qid": "Q498438",
+     "description": "2013 American period spy drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Halt and Catch Fire",
+     "title": "Halt and Catch Fire (TV series)",
+     "qid": "Q15072819",
+     "description": "American period drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "The Marvelous Mrs. Maisel",
+     "title": "The Marvelous Mrs. Maisel",
+     "qid": "Q30634329",
+     "description": "American period comedy-drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "mad-men#10",
+   "section": "Home media",
+   "text": "Inspired by the iconic Zippo brand, the DVD box set of the first season of Mad Men was designed like a flip-open Zippo lighter; Zippo subsequently developed two designs of lighters with \"Mad Men\" logos to be sold at the company headquarters and online.",
+   "links": [
+    {
+     "text": "Zippo",
+     "title": "Zippo",
+     "qid": "Q205533",
+     "description": "American manufacturer of lighters",
+     "instanceOf": [
+      "Q1589009"
+     ],
+     "year": 1932
+    }
+   ]
+  },
+  {
+   "id": "mad-men#11",
+   "section": "Licensed merchandise",
+   "text": "The suit is designed by the show's costume designer, Janie Bryant, and is based on an actual style sold by Brooks Brothers in the early 1960s.",
+   "links": [
+    {
+     "text": "costume designer",
+     "title": "Costume designer",
+     "qid": "Q1323191",
+     "description": "Person who designs costumes for a film, stage production or television show",
+     "instanceOf": [
+      "Q4220920",
+      "Q15839299",
+      "Q268378",
+      "Q12737077",
+      "Q28640"
+     ],
+     "year": null
+    },
+    {
+     "text": "Janie Bryant",
+     "title": "Katherine Jane Bryant",
+     "qid": "Q6376427",
+     "description": "American costume designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mad-men#12",
+   "section": "Licensed merchandise",
+   "text": "In spring 2010, Mattel released a series of limited-edition collectible Barbie and Ken dolls based on the characters Don and Betty Draper, Joan Holloway, and Roger Sterling.",
+   "links": [
+    {
+     "text": "Mattel",
+     "title": "Mattel",
+     "qid": "Q596139",
+     "description": "American multinational toy manufacturing and entertainment company",
+     "instanceOf": [
+      "Q4830453",
+      "Q3579158",
+      "Q891723",
+      "Q13235160"
+     ],
+     "year": 1945
+    },
+    {
+     "text": "Barbie",
+     "title": "Barbie",
+     "qid": "Q167447",
+     "description": "Fashion doll franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q431289",
+      "Q57663626"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Ken",
+     "title": "Ken (doll)",
+     "qid": "Q737939",
+     "description": "Male counterpart to Barbie doll, introduced 1961",
+     "instanceOf": [
+      "Q111282474",
+      "Q15632617"
+     ],
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "mad-men#13",
+   "section": "Licensed merchandise",
+   "text": "The four shades are entitled Bourbon Satin, French 75, Deauville and Stinger and are reported to have been inspired by the fabrics used to make cocktail dresses in the 1960s.",
+   "links": [
+    {
+     "text": "French 75",
+     "title": "French 75 (cocktail)",
+     "qid": "Q3753012",
+     "description": "Cocktail made from gin (or cognac), Champagne, lemon juice, and sugar",
+     "instanceOf": [
+      "Q2536409"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stinger",
+     "title": "Stinger (cocktail)",
+     "qid": "Q3499520",
+     "description": "Cocktail made from crème de menthe and brandy",
+     "instanceOf": [
+      "Q2536409"
+     ],
+     "year": null
+    },
+    {
+     "text": "cocktail dresses",
+     "title": "Cocktail dress",
+     "qid": "Q1512004",
+     "description": "Semi-formal dress",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

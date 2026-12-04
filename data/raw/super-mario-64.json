@@ -1,0 +1,581 @@
+{
+ "work": {
+  "title": "Super Mario 64",
+  "qid": "Q216995",
+  "description": "1996 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1996,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q12382"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q356782"
+   ],
+   "developer": [
+    "Q170420"
+   ],
+   "performer": [
+    "Q356782"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "super-mario-64#0",
+   "section": "Lead",
+   "text": "Super Mario 64 is widely considered to be one of the greatest and most influential video games of all time.",
+   "links": [
+    {
+     "text": "one of the greatest and most influential video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#1",
+   "section": "Lead",
+   "text": "Numerous developers have cited it as an influence on 3D platform games, with its camera system and 360-degree analog control establishing a new archetype, much as Super Mario Bros. did for side-scrolling platform games.",
+   "links": [
+    {
+     "text": "3D platform games",
+     "title": "Platformer",
+     "qid": "Q828322",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "analog control",
+     "title": "Analog stick",
+     "qid": "Q2629760",
+     "description": "Input device for a video game controller",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Super Mario Bros.",
+     "title": "Super Mario Bros.",
+     "qid": "Q11168",
+     "description": "1985 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "side-scrolling",
+     "title": "Side-scrolling video game",
+     "qid": "Q1223895",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#2",
+   "section": "Lead",
+   "text": "Its influence can be seen in 3D platformers such as Spyro the Dragon, Banjo-Kazooie, and Psychonauts.",
+   "links": [
+    {
+     "text": "Spyro the Dragon",
+     "title": "Spyro the Dragon",
+     "qid": "Q858391",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Banjo-Kazooie",
+     "title": "Banjo-Kazooie (video game)",
+     "qid": "Q129000",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Psychonauts",
+     "title": "Psychonauts",
+     "qid": "Q1277009",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#3",
+   "section": "Development",
+   "text": "Star Fox used the Super FX graphics chip, which added more processing power; Miyamoto considered using the chip to develop a Super NES game, Super Mario FX, with gameplay based on \"an entire world in miniature, like miniature trains\".",
+   "links": [
+    {
+     "text": "Super FX",
+     "title": "Super FX",
+     "qid": "Q284835",
+     "description": "3D graphics chip used in Super Nintendo games",
+     "instanceOf": [
+      "Q859595"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#4",
+   "section": "Development",
+   "text": "At the January 1993 Consumer Electronics Show (CES), where Star Fox made its debut, Nintendo's booth demonstrated a talking 3D polygon animation of Mario's head; this later inspired the creation of the interactive Mario face in the title screen, which was programmed by Giles Goddard.",
+   "links": [
+    {
+     "text": "Consumer Electronics Show",
+     "title": "Consumer Electronics Show",
+     "qid": "Q646089",
+     "description": "US trade show",
+     "instanceOf": [
+      "Q57305",
+      "Q43229"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Giles Goddard",
+     "title": "Giles Goddard (video game programmer)",
+     "qid": "Q95941159",
+     "description": "English video game programmer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#5",
+   "section": "Development",
+   "text": "Some details were inspired by the developers' personal lives; for example, the Boos are based on assistant director Takashi Tezuka's wife, who, as Miyamoto explained, \"is very quiet normally, but one day she exploded, maddened by all the time Tezuka spent at work\".",
+   "links": [
+    {
+     "text": "Takashi Tezuka",
+     "title": "Takashi Tezuka",
+     "qid": "Q509121",
+     "description": "Japanese video game designer (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#6",
+   "section": "Development",
+   "text": "Super Mario 64 was first run on an SGI Onyx emulator, which only emulated the console's application programming interface and not its hardware.",
+   "links": [
+    {
+     "text": "SGI Onyx",
+     "title": "SGI Onyx",
+     "qid": "Q3459526",
+     "description": "Supercomputer series",
+     "instanceOf": [
+      "Q121117"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "application programming interface",
+     "title": "API",
+     "qid": "Q165194",
+     "description": "Connection between computers or programs",
+     "instanceOf": [
+      "Q66747126",
+      "Q11862829",
+      "Q1047113",
+      "Q2267705"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#7",
+   "section": "Development",
+   "text": "According to Inagaki, the average Nintendo 64 game had about 500 sound effects, and made comparisons to Ocarina of Time, with 1,200, and The Legend of Zelda: Majora's Mask, with 2,000.",
+   "links": [
+    {
+     "text": "The Legend of Zelda: Majora's Mask",
+     "title": "The Legend of Zelda: Majora's Mask",
+     "qid": "Q732943",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#8",
+   "section": "Critical reviews",
+   "text": "Super Mario 64 received critical acclaim, with a score of 94 out of 100 from review aggregator website Metacritic based on thirteen reviews, and a score of 96% from review aggregator GameRankings, which ranked it the eighteenth best video game of all time based on twenty-two reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "GameRankings",
+     "title": "GameRankings",
+     "qid": "Q40160",
+     "description": "American video game review aggregator",
+     "instanceOf": [
+      "Q55341040",
+      "Q3491832"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#9",
+   "section": "Influence",
+   "text": "Its mission-based level design inspired game designers such as GoldenEye 007 (1997) producer and director Martin Hollis and the development team of Tony Hawk's Pro Skater.",
+   "links": [
+    {
+     "text": "GoldenEye 007",
+     "title": "GoldenEye 007",
+     "qid": "Q369086",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Martin Hollis",
+     "title": "Martin Hollis (video game designer)",
+     "qid": "Q3295463",
+     "description": "British video game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tony Hawk's Pro Skater",
+     "title": "Tony Hawk's Pro Skater",
+     "qid": "Q2264782",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#10",
+   "section": "Influence",
+   "text": "Dan Houser, a prominent figure in the development of the Grand Theft Auto series, stated, \"Anyone who makes 3D games who says they've not borrowed something from Mario or Zelda [of the Nintendo 64] is lying\".",
+   "links": [
+    {
+     "text": "Dan Houser",
+     "title": "Dan Houser",
+     "qid": "Q935340",
+     "description": "English video game producer (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Grand Theft Auto series",
+     "title": "Grand Theft Auto",
+     "qid": "Q132730",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#11",
+   "section": "Influence",
+   "text": "Square Enix has stated that a coincidental meeting with Disney employees resulted in the creation of the Kingdom Hearts series, inspired by Super Mario 64's use of 3D environments and exploration.",
+   "links": [
+    {
+     "text": "Square Enix",
+     "title": "Square Enix",
+     "qid": "Q207784",
+     "description": "Japanese entertainment company",
+     "instanceOf": [
+      "Q210167",
+      "Q1320047",
+      "Q1137109",
+      "Q59284933",
+      "Q891723"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Disney",
+     "title": "The Walt Disney Company",
+     "qid": "Q7414",
+     "description": "American media and entertainment conglomerate",
+     "instanceOf": [
+      "Q1762059",
+      "Q21980538",
+      "Q1916382",
+      "Q4830453",
+      "Q891723"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "Kingdom Hearts series",
+     "title": "Kingdom Hearts",
+     "qid": "Q755167",
+     "description": "Video game franchise",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#12",
+   "section": "Influence",
+   "text": "Michael John, designer and producer on Spyro the Dragon, cited Super Mario 64's controls and environmental design as influences.",
+   "links": [
+    {
+     "text": "Spyro the Dragon",
+     "title": "Spyro the Dragon",
+     "qid": "Q858391",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#13",
+   "section": "Influence",
+   "text": "Tim Schafer, founder of Double Fine, cited the game as \"the biggest single influence\" in developing Psychonauts.",
+   "links": [
+    {
+     "text": "Tim Schafer",
+     "title": "Tim Schafer",
+     "qid": "Q523191",
+     "description": "American video game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Double Fine",
+     "title": "Double Fine",
+     "qid": "Q1251435",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Psychonauts",
+     "title": "Psychonauts",
+     "qid": "Q1277009",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#14",
+   "section": "Influence",
+   "text": "Gabe Newell of Valve Corporation cited Super Mario 64 as an inspiration for Half-Life, with aspects such as \"having spaces that can be traversed multiple times and still be fun to a much less punitive method of handling player failure.\"",
+   "links": [
+    {
+     "text": "Gabe Newell",
+     "title": "Gabe Newell",
+     "qid": "Q347418",
+     "description": "American businessman (born 1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Valve Corporation",
+     "title": "Valve Corporation",
+     "qid": "Q193559",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q1058914",
+      "Q1137109",
+      "Q1055701"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Half-Life",
+     "title": "Half-Life (video game)",
+     "qid": "Q279744",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#15",
+   "section": "Successors",
+   "text": "Super Mario 3D Land and Super Mario 3D World are departures from the open-ended design, instead focused on platforming reminiscent of 2D games.",
+   "links": [
+    {
+     "text": "Super Mario 3D Land",
+     "title": "Super Mario 3D Land",
+     "qid": "Q1050298",
+     "description": "2011 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Super Mario 3D World",
+     "title": "Super Mario 3D World",
+     "qid": "Q13426947",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#16",
+   "section": "Successors",
+   "text": "The Nintendo Switch game Super Mario Odyssey returns to Super Mario 64's open design; it includes numerous references to the latter.",
+   "links": [
+    {
+     "text": "Super Mario Odyssey",
+     "title": "Super Mario Odyssey",
+     "qid": "Q28234671",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#17",
+   "section": "Glitches and speedrunning",
+   "text": "The BLJ glitch in particular was patched in the Rumble Pak re-release in 1997, as well as the Japanese Virtual Console and Nintendo Classics re-releases, and the Super Mario 3D All-Stars compilation (due to the latter being based on the Rumble Pak version's codebase).",
+   "links": [
+    {
+     "text": "Virtual Console",
+     "title": "Virtual Console",
+     "qid": "Q821067",
+     "description": "Line of downloadable video games for several Nintendo platforms",
+     "instanceOf": [
+      "Q4382945",
+      "Q81989119"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Nintendo Classics",
+     "title": "Nintendo Classics",
+     "qid": "Q86360005",
+     "description": "Line of classic Nintendo video games",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "compilation",
+     "title": "Video game compilation",
+     "qid": "Q16070115",
+     "description": "Product bundling of video games",
+     "instanceOf": [
+      "Q135450340"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-64#18",
+   "section": "Fan projects",
+   "text": "Super Mario 64 Odyssey, featuring levels based on Super Mario Odyssey and adding its mechanic of possessing enemies by throwing Mario's hat",
+   "links": [
+    {
+     "text": "Super Mario Odyssey",
+     "title": "Super Mario Odyssey",
+     "qid": "Q28234671",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    }
+   ]
+  }
+ ]
+}

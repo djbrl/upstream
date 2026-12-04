@@ -1,0 +1,337 @@
+{
+ "work": {
+  "title": "La La Land",
+  "qid": "Q20856802",
+  "description": "2016 film by Damien Chazelle",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2017,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q18350026"
+   ],
+   "screenwriter": [
+    "Q18350026"
+   ],
+   "composer": [
+    "Q21012756"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "la-la-land#0",
+   "section": "Plot",
+   "text": "In response, she sings about how her aunt, a one-time stage actress who eventually died from alcoholism, inspired her to chase her dreams (\"Audition (The Fools Who Dream)\").",
+   "links": [
+    {
+     "text": "alcoholism",
+     "title": "Alcoholism",
+     "qid": "Q15326",
+     "description": "Problematic excessive alcohol consumption",
+     "instanceOf": [
+      "Q112965645"
+     ],
+     "year": null
+    },
+    {
+     "text": "Audition (The Fools Who Dream)",
+     "title": "Audition (The Fools Who Dream)",
+     "qid": "Q28495923",
+     "description": "2016 song by Emma Stone",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#1",
+   "section": "Pre-production",
+   "text": "Chazelle was moved by the tradition of 1920s \"city symphony\" films, such as Manhatta (1921) and Man with a Movie Camera (1929), that paid tribute to cities.",
+   "links": [
+    {
+     "text": "city symphony",
+     "title": "City symphony",
+     "qid": "Q2096046",
+     "description": "Film genre encompassing documentary, experimental and the avant-garde",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Manhatta",
+     "title": "Manhatta",
+     "qid": "Q2098642",
+     "description": "1922 film",
+     "instanceOf": [
+      "Q24862"
+     ],
+     "year": 1922
+    },
+    {
+     "text": "Man with a Movie Camera",
+     "title": "Man with a Movie Camera",
+     "qid": "Q829250",
+     "description": "1929 Soviet silent documentary film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#2",
+   "section": "Pre-production",
+   "text": "The style and tone of the film were inspired by Jacques Demy's The Umbrellas of Cherbourg and The Young Girls of Rochefort, especially the latter, which was more dance and jazz-oriented.",
+   "links": [
+    {
+     "text": "Jacques Demy",
+     "title": "Jacques Demy",
+     "qid": "Q312258",
+     "description": "French film director (1931–1990)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Umbrellas of Cherbourg",
+     "title": "The Umbrellas of Cherbourg",
+     "qid": "Q163868",
+     "description": "1964 film by Jacques Demy",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "The Young Girls of Rochefort",
+     "title": "The Young Girls of Rochefort",
+     "qid": "Q1214975",
+     "description": "1967 film by Jacques Demy",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#3",
+   "section": "Filming",
+   "text": "He also wanted the film to emulate the widescreen, CinemaScope look of 1950s musicals such as It's Always Fair Weather.",
+   "links": [
+    {
+     "text": "CinemaScope",
+     "title": "CinemaScope",
+     "qid": "Q485544",
+     "description": "Early widescreen filming system",
+     "instanceOf": [
+      "Q1417728",
+      "Q2695280",
+      "Q317623",
+      "Q768575",
+      "Q759853"
+     ],
+     "year": null
+    },
+    {
+     "text": "It's Always Fair Weather",
+     "title": "It's Always Fair Weather",
+     "qid": "Q603651",
+     "description": "1955 film by Gene Kelly and Stanley Donen",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#4",
+   "section": "Critical response",
+   "text": "The review aggregator Rotten Tomatoes gives the film an approval rating of 91% based on 469 reviews, with an average rating of 8.7/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#5",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has a weighted average score of 94 out of 100, based on 54 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#6",
+   "section": "Critical response",
+   "text": "Rex Reed of the New York Observer also took aim at the film's intention to emulate the MGM musical classics, writing that \"the old-fashioned screenplay, by the ambitious writer-director Damien Chazelle, reeks of mothballs\", and that \"the movie sags badly in the middle, like a worn-out mattress that needs new springs\".",
+   "links": [
+    {
+     "text": "Rex Reed",
+     "title": "Rex Reed",
+     "qid": "Q2352005",
+     "description": "American film critic (1938–2026)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "New York Observer",
+     "title": "The New York Observer",
+     "qid": "Q2038698",
+     "description": "American weekly newspaper-turned media site",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#7",
+   "section": "Legacy",
+   "text": "The film ranked number 15 on Collider's list of the \"30 Best Musicals of All Time,\" with Jeremy Urquhart writing, \"It works as a modern update/homage to classic Hollywood musicals that were popular in the 1950s without ever feeling derivative or mocking, and Emma Stone and Ryan Gosling in the lead roles both give great performances that are up there with the best of their respective careers.\"",
+   "links": [
+    {
+     "text": "Collider",
+     "title": "Valnet",
+     "qid": "Q126730672",
+     "description": "Canadian digital media company",
+     "instanceOf": [
+      "Q4830453",
+      "Q2085381",
+      "Q11033"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#8",
+   "section": "Legacy",
+   "text": "In June 2025, actors Simu Liu and Molly Ringwald cited the film as among their favorites of the 21st century.",
+   "links": [
+    {
+     "text": "Simu Liu",
+     "title": "Simu Liu",
+     "qid": "Q24004849",
+     "description": "Canadian actor (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Molly Ringwald",
+     "title": "Molly Ringwald",
+     "qid": "Q231460",
+     "description": "American actress and writer (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#9",
+   "section": "Cultural impact",
+   "text": "The 2018 single \"Love Scenario\" by IKon drew heavy inspiration from the film's epilogue sequence.",
+   "links": [
+    {
+     "text": "Love Scenario",
+     "title": "Love Scenario",
+     "qid": "Q60740712",
+     "description": "2018 single by iKon",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "IKon",
+     "title": "IKon",
+     "qid": "Q18161349",
+     "description": "South Korean boy band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "la-la-land#10",
+   "section": "Cultural impact",
+   "text": "The 2021 Disney animated short film, Us Again, was also said to have been influenced by the film.",
+   "links": [
+    {
+     "text": "Disney",
+     "title": "Walt Disney Animation Studios",
+     "qid": "Q1047410",
+     "description": "American animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1762059"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "Us Again",
+     "title": "Us Again (film)",
+     "qid": "Q105839824",
+     "description": "2021 American animated short film",
+     "instanceOf": [
+      "Q17517379"
+     ],
+     "year": 2021
+    }
+   ]
+  }
+ ]
+}

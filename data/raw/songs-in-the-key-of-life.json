@@ -1,0 +1,305 @@
+{
+ "work": {
+  "title": "Songs in the Key of Life",
+  "qid": "Q845040",
+  "description": "1976 studio album by Stevie Wonder",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1976,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q714"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "songs-in-the-key-of-life#0",
+   "section": "Composition",
+   "text": "\"Sir Duke\" is a tribute to jazz musician Duke Ellington and also pays homage to jazz musicians Count Basie, Louis Armstrong. and Ella Fitzgerald.",
+   "links": [
+    {
+     "text": "Sir Duke",
+     "title": "Sir Duke",
+     "qid": "Q2165252",
+     "description": "1977 single by Stevie Wonder",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Duke Ellington",
+     "title": "Duke Ellington",
+     "qid": "Q4030",
+     "description": "American jazz pianist and composer (1899–1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Count Basie",
+     "title": "Count Basie",
+     "qid": "Q107008",
+     "description": "American jazz musician and composer (1904–1984)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Louis Armstrong",
+     "title": "Louis Armstrong",
+     "qid": "Q1779",
+     "description": "American jazz trumpeter and singer (1901–1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ella Fitzgerald",
+     "title": "Ella Fitzgerald",
+     "qid": "Q1768",
+     "description": "American jazz singer (1917–1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "songs-in-the-key-of-life#1",
+   "section": "Composition",
+   "text": "Wonder references the contributions of people of color in American history, including figures such as Harriet Tubman and Lau Sing Kee.",
+   "links": [
+    {
+     "text": "Harriet Tubman",
+     "title": "Harriet Tubman",
+     "qid": "Q102870",
+     "description": "American abolitionist (1822–1913)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lau Sing Kee",
+     "title": "Lau Sing Kee",
+     "qid": "Q107490615",
+     "description": "American soldier and businessman (1896–1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "songs-in-the-key-of-life#2",
+   "section": "Legacy and influence",
+   "text": "George Michael cited the album as his favorite of all time.",
+   "links": [
+    {
+     "text": "George Michael",
+     "title": "George Michael",
+     "qid": "Q130311",
+     "description": "English singer-songwriter (1963–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "songs-in-the-key-of-life#3",
+   "section": "Legacy and influence",
+   "text": "He released a live recording of \"Love's in Need of Love Today\" as a B-side to \"Father Figure\" in 1987 and performed the song on his Faith tour the next year, performed \"Village Ghetto Land\" at the Nelson Mandela 70th Birthday Tribute in 1988, covered \"Pastime Paradise\" and \"Knocks Me Off My Feet\" on his 1991 Cover to Cover tour, and (with Mary J.",
+   "links": [
+    {
+     "text": "Love's in Need of Love Today",
+     "title": "Love's in Need of Love Today",
+     "qid": "Q122834928",
+     "description": "1976 song by Stevie Wonder",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    },
+    {
+     "text": "Father Figure",
+     "title": "Father Figure (George Michael song)",
+     "qid": "Q1398028",
+     "description": "1987 single by George Michael",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Faith",
+     "title": "Faith (George Michael album)",
+     "qid": "Q568555",
+     "description": "1987 studio album by George Michael",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Nelson Mandela 70th Birthday Tribute",
+     "title": "Nelson Mandela 70th Birthday Tribute",
+     "qid": "Q454858",
+     "description": "1988 popular-music concert in London",
+     "instanceOf": [
+      "Q182832",
+      "Q1261214"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pastime Paradise",
+     "title": "Pastime Paradise",
+     "qid": "Q7143012",
+     "description": "1976 song performed by Stevie Wonder",
+     "instanceOf": [
+      "Q3302947"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Cover to Cover tour",
+     "title": "Cover to Cover tour",
+     "qid": "Q5179209",
+     "description": "1991 concert tour by George Michael",
+     "instanceOf": [
+      "Q1573906"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Mary J. Blige",
+     "title": "Mary J. Blige",
+     "qid": "Q228909",
+     "description": "American singer and actress (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "songs-in-the-key-of-life#4",
+   "section": "Legacy and influence",
+   "text": "Many R&B singers have praised the album: Mariah Carey generally names it as one of her favorites, and Whitney Houston remarked on its influence on her singing (at Houston's request, the album was played throughout the photo sessions for her compilation album Whitney: The Greatest Hits, as can be seen on the home video release that accompanied that album).",
+   "links": [
+    {
+     "text": "Mariah Carey",
+     "title": "Mariah Carey",
+     "qid": "Q41076",
+     "description": "American singer-songwriter (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Whitney Houston",
+     "title": "Whitney Houston",
+     "qid": "Q34389",
+     "description": "American singer and actress (1963–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Whitney: The Greatest Hits",
+     "title": "Whitney: The Greatest Hits",
+     "qid": "Q510933",
+     "description": "2000 compilation album by Whitney Houston",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "home video",
+     "title": "Home video",
+     "qid": "Q2561317",
+     "description": "Physical media for home viewings",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "songs-in-the-key-of-life#5",
+   "section": "Legacy and influence",
+   "text": "Its influence has even been felt by heavy metal musicians.",
+   "links": [
+    {
+     "text": "heavy metal",
+     "title": "Heavy metal music",
+     "qid": "Q38848",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451",
+      "Q14946528"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "songs-in-the-key-of-life#6",
+   "section": "Legacy and influence",
+   "text": "Gene Hoglan, drummer for Dark Angel, has credited Stevie Wonder with creating the blast beat, while Mastodon drummer Brann Dalor has cited Wonder has a major influence on him.",
+   "links": [
+    {
+     "text": "Dark Angel",
+     "title": "Dark Angel (band)",
+     "qid": "Q1362401",
+     "description": "American thrash metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Mastodon",
+     "title": "Mastodon (band)",
+     "qid": "Q548844",
+     "description": "American heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Brann Dalor",
+     "title": "Brann Dailor",
+     "qid": "Q45122",
+     "description": "American drummer and singer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

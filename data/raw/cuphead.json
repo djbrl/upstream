@@ -1,0 +1,304 @@
+{
+ "work": {
+  "title": "Cuphead",
+  "qid": "Q18149495",
+  "description": "2017 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2017,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q92274151"
+   ],
+   "developer": [
+    "Q105450826"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "cuphead#0",
+   "section": "Lead",
+   "text": "The game's creators, brothers Chad and Jared Moldenhauer, took inspiration from the rubber hose animation style from the golden age of American animation and the surrealist qualities of the works of Walt Disney Animation Studios, Fleischer Studios, Warner Bros.",
+   "links": [
+    {
+     "text": "Chad and Jared Moldenhauer",
+     "title": "Chad and Jared Moldenhauer",
+     "qid": "Q137637150",
+     "description": "Canadian video game developers (born 1979 and 1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "rubber hose animation",
+     "title": "Rubber hose animation",
+     "qid": "Q7375832",
+     "description": "Early American animation style",
+     "instanceOf": [
+      "Q122985379"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "golden age of American animation",
+     "title": "Golden age of American animation",
+     "qid": "Q784817",
+     "description": "Period of animation in which theatrical sound cartoons were common and popular",
+     "instanceOf": [
+      "Q11514315"
+     ],
+     "year": null
+    },
+    {
+     "text": "surrealist",
+     "title": "Surrealism",
+     "qid": "Q39427",
+     "description": "International cultural movement (1920s–1950s)",
+     "instanceOf": [
+      "Q968159",
+      "Q2198855",
+      "Q1792644"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "Walt Disney Animation Studios",
+     "title": "Walt Disney Animation Studios",
+     "qid": "Q1047410",
+     "description": "American animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1762059"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "Fleischer Studios",
+     "title": "Fleischer Studios",
+     "qid": "Q1427842",
+     "description": "Defunct American animation studio",
+     "instanceOf": [
+      "Q375336"
+     ],
+     "year": 1921
+    },
+    {
+     "text": "Warner Bros. Cartoons",
+     "title": "Warner Bros. Cartoons",
+     "qid": "Q384930",
+     "description": "American animation studio (1930–1963)",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "cuphead#1",
+   "section": "Lead",
+   "text": "Reminiscent of the aesthetics of the 1930s and the Jazz Age, the game is noted for its animation and soundtrack.",
+   "links": [
+    {
+     "text": "Jazz Age",
+     "title": "Jazz Age",
+     "qid": "Q388483",
+     "description": "American period in the 1920s and 1930s",
+     "instanceOf": [
+      "Q11514315"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cuphead#2",
+   "section": "Development",
+   "text": "It was inspired by cartoons from the early days of the golden age of American animation such as those from Disney and Fleischer Studios, along with cartoonists Ub Iwerks, Grim Natwick and Willard Bowsky.",
+   "links": [
+    {
+     "text": "Ub Iwerks",
+     "title": "Ub Iwerks",
+     "qid": "Q336424",
+     "description": "American animator, producer and special effects technician (1901–1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Grim Natwick",
+     "title": "Grim Natwick",
+     "qid": "Q3116715",
+     "description": "American artist, animator and film director (1890–1990)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Willard Bowsky",
+     "title": "Willard Bowsky",
+     "qid": "Q2617428",
+     "description": "American cartoonist and United States Army officer (1907–44)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cuphead#3",
+   "section": "Reception",
+   "text": "Based on \"exhaustive\" pattern recognition, he said it ultimately relied on muscle memory, rather than reaction.",
+   "links": [
+    {
+     "text": "muscle memory",
+     "title": "Muscle memory",
+     "qid": "Q17164969",
+     "description": "Consolidating a motor task into memory through repetition",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cuphead#4",
+   "section": "Merchandise",
+   "text": "The following year, in 2020, Arby's released limited-edition toys and papercrafts inspired by Cuphead characters in select locations.",
+   "links": [
+    {
+     "text": "Arby's",
+     "title": "Arby's",
+     "qid": "Q630866",
+     "description": "American sandwich chain based in Sandy Springs, Georgia",
+     "instanceOf": [
+      "Q18509232",
+      "Q4830453"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "papercrafts",
+     "title": "Paper model",
+     "qid": "Q929883",
+     "description": "Models constructed from paper",
+     "instanceOf": [
+      "Q47728"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "cuphead#5",
+   "section": "Cultural impact",
+   "text": "In 2021, a 3D-printed zoetrope based on the game was displayed at The Story of the Moving Image exhibition at the Australian Centre for the Moving Image in Melbourne.",
+   "links": [
+    {
+     "text": "Australian Centre for the Moving Image",
+     "title": "Australian Centre for the Moving Image",
+     "qid": "Q4823962",
+     "description": "National museum of screen culture in Melbourne, Australia",
+     "instanceOf": [
+      "Q1352795",
+      "Q1415133",
+      "Q41253",
+      "Q726929"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "cuphead#6",
+   "section": "Cultural impact",
+   "text": "Cuphead has influenced other creative works and is credited with contributing to the revival of rubber hose animation in video games, a loose-limbed, physics-defying style popularized by Fleischer Studios during the Great Depression.",
+   "links": [
+    {
+     "text": "rubber hose animation",
+     "title": "Rubber hose animation",
+     "qid": "Q7375832",
+     "description": "Early American animation style",
+     "instanceOf": [
+      "Q122985379"
+     ],
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "cuphead#7",
+   "section": "Cultural impact",
+   "text": "Clair of Boing Boing further characterized the game as inspiring a “wave of rubber hose–style games”.",
+   "links": [
+    {
+     "text": "Boing Boing",
+     "title": "Boing Boing",
+     "qid": "Q891048",
+     "description": "Blog site",
+     "instanceOf": [
+      "Q21130352"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "cuphead#8",
+   "section": "Cultural impact",
+   "text": "Enchanted Portals (2023), developed by Xixo Games Studio, is a run-and-gun title influenced by Cuphead.",
+   "links": [
+    {
+     "text": "Enchanted Portals",
+     "title": "Enchanted Portals",
+     "qid": "Q122271613",
+     "description": "2023 run and gun video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "cuphead#9",
+   "section": "The Cuphead Show!",
+   "text": "The Cuphead Show!, an animated series based on the game and produced by Netflix Animation, was announced in July 2019.",
+   "links": [
+    {
+     "text": "animated series",
+     "title": "Animated series",
+     "qid": "Q581714",
+     "description": "Set of animated works with a common series title",
+     "instanceOf": [
+      "Q124027012",
+      "Q140354053"
+     ],
+     "year": null
+    },
+    {
+     "text": "Netflix Animation",
+     "title": "Netflix Animation Studios",
+     "qid": "Q104414180",
+     "description": "American animation studio",
+     "instanceOf": [
+      "Q783794"
+     ],
+     "year": 2018
+    }
+   ]
+  }
+ ]
+}

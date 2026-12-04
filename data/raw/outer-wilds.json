@@ -1,0 +1,157 @@
+{
+ "work": {
+  "title": "Outer Wilds",
+  "qid": "Q19631660",
+  "description": "2019 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2019,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q69427151"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "outer-wilds#0",
+   "section": "Development and release",
+   "text": "He was inspired by the \"spirit of space exploration\" in an uncontrollable environment in the films Apollo 13 (1995) and 2001: A Space Odyssey (1968), and took cues from The Legend of Zelda: The Wind Waker's (2002) non-player characters that would tell tales of distant lands to entice the player to explore those areas for themselves, and the sense of impending doom of The Legend of Zelda: Majora's Mask.",
+   "links": [
+    {
+     "text": "Apollo 13",
+     "title": "Apollo 13 (film)",
+     "qid": "Q106428",
+     "description": "1995 film by Ron Howard",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "The Legend of Zelda: The Wind Waker",
+     "title": "The Legend of Zelda: The Wind Waker",
+     "qid": "Q852563",
+     "description": "2002 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "non-player characters",
+     "title": "Non-player character",
+     "qid": "Q466466",
+     "description": "Tabletop and video game character not controlled by a player",
+     "instanceOf": [
+      "Q55070019",
+      "Q109682310"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Legend of Zelda: Majora's Mask",
+     "title": "The Legend of Zelda: Majora's Mask",
+     "qid": "Q732943",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "outer-wilds#1",
+   "section": "Design",
+   "text": "Martin combined this with his childhood in the Santa Cruz mountains to make a visual design for Timber Hearth of a redwood forest, which was expanded to give many of the planets designs based on specific areas.",
+   "links": [
+    {
+     "text": "Santa Cruz",
+     "title": "Santa Cruz County, California",
+     "qid": "Q108122",
+     "description": "County in California, United States",
+     "instanceOf": [
+      "Q13212489"
+     ],
+     "year": 1850
+    },
+    {
+     "text": "redwood",
+     "title": "Sequoioideae",
+     "qid": "Q149335",
+     "description": "Subfamily of coniferous trees (redwoods)",
+     "instanceOf": [
+      "Q16521",
+      "Q55983715"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "outer-wilds#2",
+   "section": "Design",
+   "text": "Timber Hearth is based on Yellowstone National Park, Sequoia National Park, and Mount Rainier; Brittle Hollow is based on Iceland and Greenland; and Giant's Deep is loosely based on Santa Cruz beach cliffs.",
+   "links": [
+    {
+     "text": "Yellowstone National Park",
+     "title": "Yellowstone National Park",
+     "qid": "Q351",
+     "description": "National park in the western United States",
+     "instanceOf": [
+      "Q34918903",
+      "Q158454",
+      "Q46169",
+      "Q17343829"
+     ],
+     "year": 1872
+    },
+    {
+     "text": "Sequoia National Park",
+     "title": "Sequoia National Park",
+     "qid": "Q152660",
+     "description": "National park in California, United States",
+     "instanceOf": [
+      "Q34918903",
+      "Q46169",
+      "Q17343829"
+     ],
+     "year": 1890
+    },
+    {
+     "text": "Mount Rainier",
+     "title": "Mount Rainier",
+     "qid": "Q194057",
+     "description": "Stratovolcano in the U.S. state of Washington",
+     "instanceOf": [
+      "Q8502",
+      "Q1595289",
+      "Q169358"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

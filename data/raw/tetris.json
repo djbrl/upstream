@@ -1,0 +1,297 @@
+{
+ "work": {
+  "title": "Tetris",
+  "qid": "Q71910",
+  "description": "Puzzle video game",
+  "instanceOf": [
+   "Q192851",
+   "Q21055677",
+   "Q112144412",
+   "Q7889",
+   "Q7058673"
+  ],
+  "year": 1985,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q92600",
+    "Q822879",
+    "Q1136981"
+   ],
+   "performer": [],
+   "creator": [
+    "Q92600"
+   ],
+   "author": [],
+   "designer": [
+    "Q92600"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "tetris#0",
+   "section": "Lead",
+   "text": "It is frequently cited as one of the greatest and most influential games, and was among the inaugural class inducted into the World Video Game Hall of Fame in 2015.",
+   "links": [
+    {
+     "text": "greatest and most influential games",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "World Video Game Hall of Fame",
+     "title": "World Video Game Hall of Fame",
+     "qid": "Q20487122",
+     "description": "International hall of fame",
+     "instanceOf": [
+      "Q43229",
+      "Q1046088"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "tetris#1",
+   "section": "Lead",
+   "text": "Its gameplay has been influential in the genre of puzzle video games, being cited as an early example of casual gaming.",
+   "links": [
+    {
+     "text": "casual gaming",
+     "title": "Casual game",
+     "qid": "Q1050023",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "tetris#2",
+   "section": "The Tetris Company and Blue Planet Software (1995–2012)",
+   "text": "Wolfson ruled that the iOS game Mino violated Tetris's copyright by substantially imitating its look and feel, setting a legal precedent for The Tetris Company to continue issuing DMCA takedowns to unauthorized clones.",
+   "links": [
+    {
+     "text": "look and feel",
+     "title": "Look and feel",
+     "qid": "Q1368336",
+     "description": "Aspect of software design related to user interfaces",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "tetris#3",
+   "section": "Maya Rogers' succession and resurgence of popularity (2014–present)",
+   "text": "On September 3, 2026, the second Trump administration of the United States released the website Arcade.gov, consisting of MAGA-themed browser games modeled after pre-existing video games.",
+   "links": [
+    {
+     "text": "second Trump administration",
+     "title": "Second presidency of Donald Trump",
+     "qid": "Q130979044",
+     "description": "U.S. presidential administration since 2025",
+     "instanceOf": [
+      "Q15284636"
+     ],
+     "year": 2025
+    },
+    {
+     "text": "Arcade.gov",
+     "title": "Use of copyrighted works by the second Trump administration",
+     "qid": "Q138010608",
+     "description": "",
+     "instanceOf": [
+      "Q1255828"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "tetris#4",
+   "section": "Versions",
+   "text": "The NES version uses Tchaikovsky's \"Dance of the Sugar Plum Fairy\" from The Nutcracker as Music A, with the Russian-influenced Music B and the mellow Music C having unclear origins.",
+   "links": [
+    {
+     "text": "Dance of the Sugar Plum Fairy",
+     "title": "The Nutcracker",
+     "qid": "Q193705",
+     "description": "1892 ballet by Pyotr Ilyich Tchaikovsky",
+     "instanceOf": [
+      "Q58483088"
+     ],
+     "year": 1892
+    }
+   ]
+  },
+  {
+   "id": "tetris#5",
+   "section": "Accolades",
+   "text": "Tetris has also been ranked as among the best computer games by PC Format (1991) and Computer Gaming World (1996), among the best video game franchises by IGN (2006) and Den of Geek (2024), and among the most influential games by GamePro (2007), IGN (2007), 1Up.com (2010), GamesRadar+ (2013), and The Guardian (2017).",
+   "links": [
+    {
+     "text": "PC Format",
+     "title": "PC Format",
+     "qid": "Q7118699",
+     "description": "Former UK computer magazine (1991–2015)",
+     "instanceOf": [
+      "Q3402519"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Den of Geek",
+     "title": "Den of Geek",
+     "qid": "Q65073063",
+     "description": "Website and magazine",
+     "instanceOf": [
+      "Q35127",
+      "Q4830453"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "GamePro",
+     "title": "GamePro",
+     "qid": "Q315718",
+     "description": "American video game magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "1Up.com",
+     "title": "1Up Network",
+     "qid": "Q4595902",
+     "description": "American entertainment network",
+     "instanceOf": [
+      "Q526877",
+      "Q2668072"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Guardian",
+     "title": "The Guardian",
+     "qid": "Q11148",
+     "description": "British national daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032"
+     ],
+     "year": 1821
+    }
+   ]
+  },
+  {
+   "id": "tetris#6",
+   "section": "Accolades",
+   "text": "Tetris was listed as part of the game canon, announced at the 2007 Game Developers Conference by Henry Lowood of Stanford University as a list of ten games to be considered for preservation by the Library of Congress, modeled after the National Film Preservation Board.",
+   "links": [
+    {
+     "text": "game canon",
+     "title": "Game canon",
+     "qid": "Q5519923",
+     "description": "Video game preservation project",
+     "instanceOf": [
+      "Q170584"
+     ],
+     "year": null
+    },
+    {
+     "text": "Game Developers Conference",
+     "title": "Game Developers Conference",
+     "qid": "Q1154933",
+     "description": "Annual video game developer conference",
+     "instanceOf": [
+      "Q56220509"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Stanford University",
+     "title": "Stanford University",
+     "qid": "Q41506",
+     "description": "Private university in California, US",
+     "instanceOf": [
+      "Q902104",
+      "Q15936437",
+      "Q23002054",
+      "Q45400320"
+     ],
+     "year": 1885
+    },
+    {
+     "text": "Library of Congress",
+     "title": "Library of Congress",
+     "qid": "Q131454",
+     "description": "US Congress research library",
+     "instanceOf": [
+      "Q22806",
+      "Q11422631",
+      "Q53251146",
+      "Q115456878"
+     ],
+     "year": 1800
+    },
+    {
+     "text": "National Film Preservation Board",
+     "title": "National Film Preservation Board",
+     "qid": "Q6972665",
+     "description": "American government board",
+     "instanceOf": [
+      "Q43229"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "tetris#7",
+   "section": "Industry impact",
+   "text": "Tetris is influential in the genre of puzzle video games.",
+   "links": [
+    {
+     "text": "puzzle video games",
+     "title": "Puzzle video game",
+     "qid": "Q54767",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "tetris#8",
+   "section": "Industry impact",
+   "text": "Video games influenced by Tetris include Nintendo's Dr.",
+   "links": [
+    {
+     "text": "Dr. Mario",
+     "title": "Dr. Mario",
+     "qid": "Q1198580",
+     "description": "1990 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1990
+    }
+   ]
+  }
+ ]
+}

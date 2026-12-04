@@ -1,0 +1,188 @@
+{
+ "work": {
+  "title": "Hollow Knight",
+  "qid": "Q29300592",
+  "description": "2017 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2017,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q86921446"
+   ],
+   "developer": [
+    "Q29326164"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "hollow-knight#0",
+   "section": "Lead",
+   "text": "Adelaide-based Team Cherry—founded by artist Ari Gibson and web designer William Pellen—wanted to create a game inspired by older platformers that replicated the explorational aspects of its influences.",
+   "links": [
+    {
+     "text": "Adelaide",
+     "title": "Adelaide",
+     "qid": "Q5112",
+     "description": "Capital city of South Australia",
+     "instanceOf": [
+      "Q5119",
+      "Q515"
+     ],
+     "year": 1836
+    },
+    {
+     "text": "Ari Gibson",
+     "title": "Ari Gibson",
+     "qid": "Q135428356",
+     "description": "Australian artist and game designer (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "William Pellen",
+     "title": "William Pellen",
+     "qid": "Q136048312",
+     "description": "Australian game designer (born 1985 or 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "platformers",
+     "title": "Platformer",
+     "qid": "Q828322",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hollow-knight#1",
+   "section": "Lead",
+   "text": "Inspirations for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X.",
+   "links": [
+    {
+     "text": "Faxanadu",
+     "title": "Faxanadu",
+     "qid": "Q1398972",
+     "description": "1987 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Metroid",
+     "title": "Metroid",
+     "qid": "Q12397",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Zelda II: The Adventure of Link",
+     "title": "Zelda II: The Adventure of Link",
+     "qid": "Q187339",
+     "description": "1987 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Mega Man X",
+     "title": "Mega Man X",
+     "qid": "Q2747942",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hollow-knight#2",
+   "section": "Development",
+   "text": "Influences for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X.",
+   "links": [
+    {
+     "text": "Faxanadu",
+     "title": "Faxanadu",
+     "qid": "Q1398972",
+     "description": "1987 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Metroid",
+     "title": "Metroid",
+     "qid": "Q12397",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Zelda II: The Adventure of Link",
+     "title": "Zelda II: The Adventure of Link",
+     "qid": "Q187339",
+     "description": "1987 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Mega Man X",
+     "title": "Mega Man X",
+     "qid": "Q2747942",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hollow-knight#3",
+   "section": "Reception",
+   "text": "Critics also made comparisons to the Dark Souls series, noting the mechanic of losing currency on death and having to defeat a Shade to regain it.",
+   "links": [
+    {
+     "text": "Dark Souls",
+     "title": "Dark Souls",
+     "qid": "Q99431276",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673",
+      "Q559618"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

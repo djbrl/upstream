@@ -1,0 +1,167 @@
+{
+ "work": {
+  "title": "Braid (video game)",
+  "qid": "Q897376",
+  "description": "2008 puzzle platform video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2008,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q1154944"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q1154944"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "braid-video-game#0",
+   "section": "Development",
+   "text": "Some puzzles pay homage to other video games; one level features a Donkey Kong-inspired puzzle, and the ending of most worlds tells the player that \"the princess is in another castle\", similar to the end of each world in Super Mario Bros.",
+   "links": [
+    {
+     "text": "Donkey Kong",
+     "title": "Donkey Kong (1981 video game)",
+     "qid": "Q12384",
+     "description": "1981 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "braid-video-game#1",
+   "section": "Development",
+   "text": "The game's story was influenced by such works as Italo Calvino's Invisible Cities, Alan Lightman's Einstein's Dreams, Robert A.",
+   "links": [
+    {
+     "text": "Italo Calvino",
+     "title": "Italo Calvino",
+     "qid": "Q154756",
+     "description": "Italian author (1923–1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Invisible Cities",
+     "title": "Invisible Cities",
+     "qid": "Q1219705",
+     "description": "1972 novel by Italo Calvino",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "Alan Lightman",
+     "title": "Alan Lightman",
+     "qid": "Q2664403",
+     "description": "American physicist, writer, and novelist (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Einstein's Dreams",
+     "title": "Einstein's Dreams",
+     "qid": "Q2083508",
+     "description": "1992 novel by Alan Lightman",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Robert A. Heinlein",
+     "title": "Robert A. Heinlein",
+     "qid": "Q123078",
+     "description": "American author and engineer (1907–1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "braid-video-game#2",
+   "section": "Development",
+   "text": "One theory, based on the inclusion of a hidden event and the famous quotation stated by Kenneth Bainbridge after the detonation of the first atomic bomb—\"Now we are all sons of bitches\"—is that the princess represents the atomic bomb and Tim is a scientist involved in its development.",
+   "links": [
+    {
+     "text": "Kenneth Bainbridge",
+     "title": "Kenneth Bainbridge",
+     "qid": "Q1550453",
+     "description": "American physicist (1904–1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the detonation of the first atomic bomb",
+     "title": "Trinity (nuclear test)",
+     "qid": "Q207342",
+     "description": "First detonation of a nuclear weapon",
+     "instanceOf": [
+      "Q2656967",
+      "Q210112"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "braid-video-game#3",
+   "section": "Development",
+   "text": "Others have likened Braid to punk rock, designed (as explicitly stated by Blow) specifically as a statement against the status quo of the industry; it is considered to deconstruct traditional gameplay concepts, such as jumping on enemies or rescuing a princess from a castle as borrowed from Super Mario Bros., and rebuild them in the game to force the player to rethink current game design.",
+   "links": [
+    {
+     "text": "punk rock",
+     "title": "Punk rock",
+     "qid": "Q3071",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "deconstruct",
+     "title": "Deconstruction",
+     "qid": "Q180348",
+     "description": "Approach to understanding the relationship between text and meaning",
+     "instanceOf": [
+      "Q1387659"
+     ],
+     "year": null
+    },
+    {
+     "text": "Super Mario Bros.",
+     "title": "Super Mario Bros.",
+     "qid": "Q11168",
+     "description": "1985 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1985
+    }
+   ]
+  }
+ ]
+}

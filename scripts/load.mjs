@@ -77,7 +77,7 @@ for (const d of raw.values())
 const people = [...new Set(credits.map((c) => c.who))].filter((q) => !entities.has(q));
 for (let i = 0; i < people.length; i += 50) {
   const url = `https://www.wikidata.org/w/api.php?${new URLSearchParams({ action: "wbgetentities", ids: people.slice(i, i + 50).join("|"), props: "labels|descriptions|claims", languages: "en", format: "json" })}`;
-  const r = await (await fetch(url, { headers: { "User-Agent": "upstream-spike/0.1 (hackathon research)" } })).json();
+  const r = await (await fetch(url, { headers: { "User-Agent": "UpstreamBot/0.1 (https://github.com/djbrl/upstream) node-fetch bot" } })).json();
   for (const [id, e] of Object.entries(r.entities ?? {})) {
     const classes = (e.claims?.P31 ?? []).map((x) => x.mainsnak?.datavalue?.value?.id);
     entities.set(id, { qid: id, title: e.labels?.en?.value ?? id, description: e.descriptions?.en?.value ?? "", year: null, kind: kindOf(classes, "company"), seed: false });

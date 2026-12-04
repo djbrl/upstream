@@ -1,0 +1,234 @@
+{
+ "work": {
+  "title": "Discovery (Daft Punk album)",
+  "qid": "Q1901313",
+  "description": "2001 studio album by Daft Punk",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2001,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q185828"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "discovery-daft-punk-album#0",
+   "section": "Lead",
+   "text": "It moved from the Chicago house of their first album, Homework (1997), to a house style inspired by disco, post-disco, garage house, and R&B.",
+   "links": [
+    {
+     "text": "Chicago house",
+     "title": "Chicago house",
+     "qid": "Q1071961",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Homework",
+     "title": "Homework (Daft Punk album)",
+     "qid": "Q920504",
+     "description": "1997 studio album by Daft Punk",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "disco",
+     "title": "Disco",
+     "qid": "Q58339",
+     "description": "Music genre and subculture",
+     "instanceOf": [
+      "Q862597",
+      "Q188451"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "post-disco",
+     "title": "Post-disco",
+     "qid": "Q1190485",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q12020884"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "garage house",
+     "title": "Garage house",
+     "qid": "Q928825",
+     "description": "Subgenre of house music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "R&B",
+     "title": "Contemporary R&B",
+     "qid": "Q850412",
+     "description": "Rhythm and blues music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "discovery-daft-punk-album#1",
+   "section": "Lead",
+   "text": "Inspired by their childhood love for Japanese anime, the duo collaborated with Leiji Matsumoto to produce Interstella 5555: The 5tory of the 5ecret 5tar 5ystem, an anime film with Discovery as the soundtrack.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Leiji Matsumoto",
+     "title": "Leiji Matsumoto",
+     "qid": "Q431443",
+     "description": "Japanese manga artist (1938–2023)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+     "title": "Interstella 5555: The 5tory of the 5ecret 5tar 5ystem",
+     "qid": "Q901145",
+     "description": "2003 animated film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "discovery-daft-punk-album#2",
+   "section": "Theme",
+   "text": "You can like that.'\" He elaborated that Homework had been \"a rough and raw thing\" focused on sound production and texture; in contrast, the goal of Discovery was to explore song structures and new musical forms, which was inspired by Aphex Twin's \"Windowlicker\".",
+   "links": [
+    {
+     "text": "Windowlicker",
+     "title": "Windowlicker",
+     "qid": "Q1970645",
+     "description": "1999 single by Aphex Twin",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "discovery-daft-punk-album#3",
+   "section": "Critical reception",
+   "text": "At Metacritic, which assigns a normalised rating out of 100 to reviews from mainstream publications, Discovery has an average score of 74, based on 19 reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "normalised",
+     "title": "Standard score",
+     "qid": "Q1050272",
+     "description": "How many standard deviations apart from the mean an observed datum is",
+     "instanceOf": [
+      "Q12202238"
+     ],
+     "year": null
+    },
+    {
+     "text": "average score",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "discovery-daft-punk-album#4",
+   "section": "Critical reception",
+   "text": "In The Guardian, Alexis Petridis felt Daft Punk's attempt to \"salvage\" older musical references resembled Homework but was less coherent and successful.",
+   "links": [
+    {
+     "text": "The Guardian",
+     "title": "The Guardian",
+     "qid": "Q11148",
+     "description": "British national daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032"
+     ],
+     "year": 1821
+    },
+    {
+     "text": "Alexis Petridis",
+     "title": "Alexis Petridis",
+     "qid": "Q4721514",
+     "description": "English music journalist (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "discovery-daft-punk-album#5",
+   "section": "Legacy",
+   "text": "Soft rock samples became commonplace in dance music, influenced by Discovery.",
+   "links": [
+    {
+     "text": "Soft rock",
+     "title": "Soft rock",
+     "qid": "Q217191",
+     "description": "Music genre derived from popular and rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    }
+   ]
+  }
+ ]
+}

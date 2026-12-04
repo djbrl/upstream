@@ -1,0 +1,252 @@
+{
+ "work": {
+  "title": "The Fifth Element",
+  "qid": "Q106506",
+  "description": "1997 film by Luc Besson",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1997,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q484779"
+   ],
+   "screenwriter": [
+    "Q1893631",
+    "Q484779"
+   ],
+   "composer": [
+    "Q63987"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-fifth-element#0",
+   "section": "Lead",
+   "text": "He hired comic artists Jean \"Moebius\" Giraud and Jean-Claude Mézières, whose books inspired parts of the film, for production design.",
+   "links": [
+    {
+     "text": "Jean \"Moebius\" Giraud",
+     "title": "Jean Giraud",
+     "qid": "Q309240",
+     "description": "French comics author (1938–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jean-Claude Mézières",
+     "title": "Jean-Claude Mézières",
+     "qid": "Q1375144",
+     "description": "French comics artist and illustrator (1938–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-fifth-element#1",
+   "section": "Development",
+   "text": "The name of the character Diva Plavalaguna was likely derived from the Plava Laguna resort in Poreč, Croatia, where Besson had vacationed several times.",
+   "links": [
+    {
+     "text": "Plava Laguna",
+     "title": "Plava Laguna",
+     "qid": "Q7202888",
+     "description": "Croatian tourist group",
+     "instanceOf": [
+      "Q40080"
+     ],
+     "year": null
+    },
+    {
+     "text": "Poreč",
+     "title": "Poreč",
+     "qid": "Q5323",
+     "description": "Town in Istria, Croatia",
+     "instanceOf": [
+      "Q15105893"
+     ],
+     "year": null
+    },
+    {
+     "text": "Croatia",
+     "title": "Croatia",
+     "qid": "Q224",
+     "description": "Country in Central and Southeastern Europe",
+     "instanceOf": [
+      "Q3624078",
+      "Q179164",
+      "Q51576574",
+      "Q6256"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "the-fifth-element#2",
+   "section": "Filming",
+   "text": "The New York designs were derived from both metabolist-inspired masses of modular apartments from the 1960s and the futuristic designs of architect Antonio Sant'Elia in the 1910s.",
+   "links": [
+    {
+     "text": "metabolist",
+     "title": "Metabolism (architecture)",
+     "qid": "Q1503425",
+     "description": "1960s–1980s Japanese architectural movement",
+     "instanceOf": [
+      "Q32880"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Antonio Sant'Elia",
+     "title": "Antonio Sant'Elia",
+     "qid": "Q382053",
+     "description": "Italian architect (1888–1916)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-fifth-element#3",
+   "section": "Effects",
+   "text": "The windows of the buildings were cited by the team as one of the most time-consuming tasks, along with details behind the windows, such as furniture, blinds, lightboxes, and tiny pieces of flat artwork.",
+   "links": [
+    {
+     "text": "lightboxes",
+     "title": "Lightbox",
+     "qid": "Q1821425",
+     "description": "Translucent surface illuminated from behind",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-fifth-element#4",
+   "section": "Music",
+   "text": "Serra also used many non-French influences, such as the Stalinist fanfare heard before the spaceport sequence, the reggae piece played in preparation for the flight, and the hula music that greets the passengers as they arrive in Fhloston.",
+   "links": [
+    {
+     "text": "Stalinist",
+     "title": "Stalinism",
+     "qid": "Q179121",
+     "description": "Policies of Joseph Stalin",
+     "instanceOf": [
+      "Q12909644"
+     ],
+     "year": null
+    },
+    {
+     "text": "reggae",
+     "title": "Reggae",
+     "qid": "Q9794",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "hula",
+     "title": "Hula",
+     "qid": "Q866636",
+     "description": "Hawaiian traditional dance form",
+     "instanceOf": [
+      "Q107357104"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-fifth-element#5",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 52 out of 100, based on 22 critics, indicating \"mixed or average\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-fifth-element#6",
+   "section": "Adaptations",
+   "text": "A racing game based on the film, New York Race, was released in 2001.",
+   "links": [
+    {
+     "text": "New York Race",
+     "title": "NYR: New York Race",
+     "qid": "Q3334615",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-fifth-element#7",
+   "section": "Legacy",
+   "text": "In 2007 the Visual Effects Society placed The Fifth Element at number 50, tied with Darby O'Gill and the Little People, on their list of the fifty most influential visual effects films of all time.",
+   "links": [
+    {
+     "text": "Visual Effects Society",
+     "title": "Visual Effects Society",
+     "qid": "Q8381",
+     "description": "Organization for visual effects practitioners",
+     "instanceOf": [
+      "Q43229",
+      "Q15911314"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Darby O'Gill and the Little People",
+     "title": "Darby O'Gill and the Little People",
+     "qid": "Q1168073",
+     "description": "1959 film by Robert Stevenson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1959
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,364 @@
+{
+ "work": {
+  "title": "Mr. Robot",
+  "qid": "Q18844729",
+  "description": "American television series (2015–2019)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2015,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q20685410"
+   ],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q20685410"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "mr-robot#0",
+   "section": "Premise",
+   "text": "Constantly struggling with social anxiety, dissociative identity disorder, clinical depression and drug abuse, Elliot's thought process seems heavily influenced by paranoia and delusion.",
+   "links": [
+    {
+     "text": "social anxiety",
+     "title": "Social anxiety",
+     "qid": "Q3557657",
+     "description": "Discomfort or fear in social settings",
+     "instanceOf": [
+      "Q1441305",
+      "Q9415"
+     ],
+     "year": null
+    },
+    {
+     "text": "dissociative identity disorder",
+     "title": "Dissociative identity disorder",
+     "qid": "Q18657",
+     "description": "Mental illness with multiple personality states",
+     "instanceOf": [
+      "Q112193867"
+     ],
+     "year": null
+    },
+    {
+     "text": "clinical depression",
+     "title": "Major depressive disorder",
+     "qid": "Q42844",
+     "description": "Mood disorder",
+     "instanceOf": [
+      "Q112193867"
+     ],
+     "year": null
+    },
+    {
+     "text": "drug abuse",
+     "title": "Substance abuse",
+     "qid": "Q3184856",
+     "description": "Medical condition",
+     "instanceOf": [
+      "Q112193867",
+      "Q2057971"
+     ],
+     "year": null
+    },
+    {
+     "text": "paranoia",
+     "title": "Paranoia",
+     "qid": "Q1229994",
+     "description": "Psychotic disorder",
+     "instanceOf": [
+      "Q60227865"
+     ],
+     "year": null
+    },
+    {
+     "text": "delusion",
+     "title": "Delusion",
+     "qid": "Q189643",
+     "description": "Fixation of holding false beliefs",
+     "instanceOf": [
+      "Q30897648",
+      "Q112965645"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mr-robot#1",
+   "section": "Conception and development",
+   "text": "Another inspiration for Esmail, who is of Egyptian descent, was the 2011 Arab Spring, mainly the Egyptian Revolution, where young people who were angry at society used social media to bring about a change.",
+   "links": [
+    {
+     "text": "2011 Arab Spring",
+     "title": "Arab Spring",
+     "qid": "Q33761",
+     "description": "2010s protests and revolutions in the Arab world",
+     "instanceOf": [
+      "Q273120",
+      "Q124734",
+      "Q8465",
+      "Q10931"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Egyptian Revolution",
+     "title": "2011 Egyptian revolution",
+     "qid": "Q29198",
+     "description": "Political upheaval in Egypt",
+     "instanceOf": [
+      "Q273120"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "social media",
+     "title": "Social media",
+     "qid": "Q202833",
+     "description": "Virtual online communities",
+     "instanceOf": [
+      "Q8187769",
+      "Q268592",
+      "Q340169",
+      "Q483394",
+      "Q1047113",
+      "Q2267705",
+      "Q121132955"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mr-robot#2",
+   "section": "Influences",
+   "text": "Sam Esmail has acknowledged several major influences on the show, such as American Psycho, Taxi Driver, A Clockwork Orange, and The Matrix.",
+   "links": [
+    {
+     "text": "American Psycho",
+     "title": "American Psycho (film)",
+     "qid": "Q1405126",
+     "description": "2000 film by Mary Harron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Taxi Driver",
+     "title": "Taxi Driver",
+     "qid": "Q47221",
+     "description": "1976 film by Martin Scorsese",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "A Clockwork Orange",
+     "title": "A Clockwork Orange (film)",
+     "qid": "Q181086",
+     "description": "1971 film directed by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "The Matrix",
+     "title": "The Matrix",
+     "qid": "Q83495",
+     "description": "1999 film by the Wachowskis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "mr-robot#3",
+   "section": "Influences",
+   "text": "In particular, Esmail credited Fight Club as the inspiration for a main character who has dissociative identity disorder creating a new manifestation of his deceased father in the form of a hacker, as well as for the anti-consumerist, anti-establishment, and anti-capitalist spirit of its characters.",
+   "links": [
+    {
+     "text": "Fight Club",
+     "title": "Fight Club",
+     "qid": "Q190050",
+     "description": "1999 American film by David Fincher",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "dissociative identity disorder",
+     "title": "Dissociative identity disorder",
+     "qid": "Q18657",
+     "description": "Mental illness with multiple personality states",
+     "instanceOf": [
+      "Q112193867"
+     ],
+     "year": null
+    },
+    {
+     "text": "anti-consumerist",
+     "title": "Anti-consumerism",
+     "qid": "Q1783091",
+     "description": "Sociopolitical ideology",
+     "instanceOf": [
+      "Q7257",
+      "Q49773"
+     ],
+     "year": null
+    },
+    {
+     "text": "anti-establishment",
+     "title": "Anti-establishment",
+     "qid": "Q1558113",
+     "description": "Opposition to the conventional social, political, and economic principles of a society",
+     "instanceOf": [
+      "Q179805"
+     ],
+     "year": null
+    },
+    {
+     "text": "anti-capitalist",
+     "title": "Anti-capitalism",
+     "qid": "Q389647",
+     "description": "Political ideology and movement opposed to capitalism",
+     "instanceOf": [
+      "Q12909644",
+      "Q1914636",
+      "Q2738074"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mr-robot#4",
+   "section": "Influences",
+   "text": "In an interview, Esmail explains how playing the song that David Fincher used to underscore the climax of Fight Club (\"Where Is My Mind?\") when Elliot initiates the hack in episode nine is intended as a message to the audience that he is aware of the inspiration they took from the film.",
+   "links": [
+    {
+     "text": "David Fincher",
+     "title": "David Fincher",
+     "qid": "Q184903",
+     "description": "American filmmaker (born 1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Where Is My Mind?",
+     "title": "Where Is My Mind?",
+     "qid": "Q2475144",
+     "description": "1988 song by Pixies",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "mr-robot#5",
+   "section": "Influences",
+   "text": "The narration by the protagonist was influenced by Taxi Driver, and other influences mentioned included Risky Business for its music score, Blade Runner for the character development, and the television series Breaking Bad for the story arc.",
+   "links": [
+    {
+     "text": "Risky Business",
+     "title": "Risky Business",
+     "qid": "Q1325589",
+     "description": "1983 film by Paul Brickman",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Breaking Bad",
+     "title": "Breaking Bad",
+     "qid": "Q1079",
+     "description": "American crime drama TV series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "story arc",
+     "title": "Story arc",
+     "qid": "Q2620972",
+     "description": "Extended or continuing storyline in episodic storytelling media",
+     "instanceOf": [
+      "Q10428845"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mr-robot#6",
+   "section": "Season 1",
+   "text": "On Rotten Tomatoes, it has a rating of 98%, based on 146 reviews, with an average rating of 8.35/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "mr-robot#7",
+   "section": "Season 1",
+   "text": "On Metacritic, the first season scored 79 out of 100, based on 24 critics, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

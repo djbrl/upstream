@@ -1,0 +1,195 @@
+{
+ "work": {
+  "title": "Firewatch",
+  "qid": "Q19627426",
+  "description": "2016 adventure video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2016,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q7088404",
+    "Q7441507"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q14831283"
+   ],
+   "developer": [
+    "Q26822168"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [
+    "Q14831283",
+    "Q6124946",
+    "Q7088404",
+    "Q7441507"
+   ],
+   "designer": [
+    "Q14831283",
+    "Q6124946",
+    "Q27923763",
+    "Q27923747"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "firewatch#0",
+   "section": "Lead",
+   "text": "The design draws inspiration from New Deal advertisements by the National Park Service and field research conducted in Yosemite National Park.",
+   "links": [
+    {
+     "text": "New Deal",
+     "title": "New Deal",
+     "qid": "Q186356",
+     "description": "1930s programs of U.S. president Franklin D. Roosevelt",
+     "instanceOf": [
+      "Q546113"
+     ],
+     "year": 1933
+    },
+    {
+     "text": "National Park Service",
+     "title": "National Park Service",
+     "qid": "Q308439",
+     "description": "United States federal agency",
+     "instanceOf": [
+      "Q20857065",
+      "Q1899015",
+      "Q163740",
+      "Q11028"
+     ],
+     "year": 1916
+    },
+    {
+     "text": "Yosemite National Park",
+     "title": "Yosemite National Park",
+     "qid": "Q180402",
+     "description": "National park in California, United States",
+     "instanceOf": [
+      "Q34918903",
+      "Q46169",
+      "Q17343829"
+     ],
+     "year": 1890
+    }
+   ]
+  },
+  {
+   "id": "firewatch#1",
+   "section": "Development",
+   "text": "In creating the painting, Moss emulated National Park Service posters from the New Deal era in art direction and bold colors.",
+   "links": [
+    {
+     "text": "National Park Service",
+     "title": "National Park Service",
+     "qid": "Q308439",
+     "description": "United States federal agency",
+     "instanceOf": [
+      "Q20857065",
+      "Q1899015",
+      "Q163740",
+      "Q11028"
+     ],
+     "year": 1916
+    },
+    {
+     "text": "New Deal",
+     "title": "New Deal",
+     "qid": "Q186356",
+     "description": "1930s programs of U.S. president Franklin D. Roosevelt",
+     "instanceOf": [
+      "Q546113"
+     ],
+     "year": 1933
+    }
+   ]
+  },
+  {
+   "id": "firewatch#2",
+   "section": "Development",
+   "text": "The development team went on a camping trip to Yosemite National Park to find inspiration for the game, where they visited a lookout tower built with the same design as its video game counterpart.",
+   "links": [
+    {
+     "text": "Yosemite National Park",
+     "title": "Yosemite National Park",
+     "qid": "Q180402",
+     "description": "National park in California, United States",
+     "instanceOf": [
+      "Q34918903",
+      "Q46169",
+      "Q17343829"
+     ],
+     "year": 1890
+    },
+    {
+     "text": "lookout tower",
+     "title": "Fire lookout tower",
+     "qid": "Q748998",
+     "description": "Building to house a person who watches for wildfires",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "firewatch#3",
+   "section": "Development",
+   "text": "The walkie-talkie interaction in Firewatch is inspired by the relationship in BioShock between the player character and Atlas, as well as the dialogue system from The Walking Dead.At one point in the development, it was intended that the protagonist would be able to communicate with multiple characters, such as hikers, but the idea was discarded due to its expense and the schedule requirements with which the team were working.",
+   "links": [
+    {
+     "text": "walkie-talkie",
+     "title": "Walkie-talkie",
+     "qid": "Q938319",
+     "description": "Hand-held portable two-way communications device",
+     "instanceOf": [],
+     "year": 1940
+    },
+    {
+     "text": "BioShock",
+     "title": "BioShock",
+     "qid": "Q57270",
+     "description": "2007 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "player character",
+     "title": "Player character",
+     "qid": "Q1062345",
+     "description": "Character controlled by a game player",
+     "instanceOf": [
+      "Q109682310"
+     ],
+     "year": null
+    },
+    {
+     "text": "Atlas",
+     "title": "List of BioShock characters",
+     "qid": "Q3375754",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "hikers",
+     "title": "Hiking",
+     "qid": "Q12014035",
+     "description": "Walking as a hobby, sport, or leisure activity",
+     "instanceOf": [
+      "Q125542526"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

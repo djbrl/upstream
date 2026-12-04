@@ -1,0 +1,77 @@
+{
+ "work": {
+  "title": "The Twilight Zone",
+  "qid": "Q742103",
+  "description": "American TV anthology series (1959–1964)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 1959,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q296804",
+    "Q235077",
+    "Q1346580",
+    "Q213611"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q435920"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-twilight-zone-1959-tv-series#0",
+   "section": "Season 5 (1963–1964)",
+   "text": "It was based on the short story of the same name by Ambrose Bierce; Serling introduces it as \"a haunting study of the incredible from the past master of the incredible.\"",
+   "links": [
+    {
+     "text": "short story of the same name",
+     "title": "An Occurrence at Owl Creek Bridge",
+     "qid": "Q2943621",
+     "description": "1890 short story by Ambrose Bierce",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1890
+    },
+    {
+     "text": "Ambrose Bierce",
+     "title": "Ambrose Bierce",
+     "qid": "Q191050",
+     "description": "American writer (1842 – c. 1914)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-twilight-zone-1959-tv-series#1",
+   "section": "Legacy",
+   "text": "In 2024, Boston Globe television critic Matthew Gilbert stated that the show \"is still TV’s most influential series six decades after it ended\".",
+   "links": [
+    {
+     "text": "Boston Globe",
+     "title": "The Boston Globe",
+     "qid": "Q824451",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1872
+    }
+   ]
+  }
+ ]
+}

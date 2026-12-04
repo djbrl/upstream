@@ -1,0 +1,685 @@
+{
+ "work": {
+  "title": "Metropolis (1927 film)",
+  "qid": "Q151599",
+  "description": "German silent science-fiction film",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1927,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q19504"
+   ],
+   "screenwriter": [
+    "Q19504",
+    "Q58866"
+   ],
+   "composer": [
+    "Q96065"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [
+    "Q19504"
+   ],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "metropolis-1927-film#0",
+   "section": "Lead",
+   "text": "Metropolis is a 1927 German expressionist science-fiction, silent film directed by Fritz Lang and written by Thea von Harbou in collaboration with Lang, based on von Harbou's 1925 novel of the same name (which was written as a treatment).",
+   "links": [
+    {
+     "text": "German expressionist",
+     "title": "German expressionist cinema",
+     "qid": "Q160476",
+     "description": "German art movement during the 1910s–1930s",
+     "instanceOf": [
+      "Q3001152"
+     ],
+     "year": 1910
+    },
+    {
+     "text": "science-fiction",
+     "title": "Science fiction film",
+     "qid": "Q471839",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "silent film",
+     "title": "Silent film",
+     "qid": "Q226730",
+     "description": "Motion pictures without synchronized recorded sound",
+     "instanceOf": [
+      "Q110900120",
+      "Q1001378",
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fritz Lang",
+     "title": "Fritz Lang",
+     "qid": "Q19504",
+     "description": "Austrian filmmaker (1890–1976)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Thea von Harbou",
+     "title": "Thea von Harbou",
+     "qid": "Q58866",
+     "description": "German author, film director, & actress (1888–1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "1925 novel of the same name",
+     "title": "Metropolis (novel)",
+     "qid": "Q3307458",
+     "description": "1926 German-language book by Thea von Harbou",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1926
+    },
+    {
+     "text": "treatment",
+     "title": "Film treatment",
+     "qid": "Q2345947",
+     "description": "Prose summary of a planned screenplay or script",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#1",
+   "section": "Lead",
+   "text": "Critics found it visually beautiful and powerful – the film's art direction by Otto Hunte, Erich Kettelhut, and Karl Vollbrecht draws influence from opera, Bauhaus, Cubist, and Futurist design, along with touches of the Gothic in the scenes in the catacombs, the cathedral and Rotwang's house – and lauded its complex special effects, but accused its story of being naïve.",
+   "links": [
+    {
+     "text": "Otto Hunte",
+     "title": "Otto Hunte",
+     "qid": "Q2039252",
+     "description": "German production designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Erich Kettelhut",
+     "title": "Erich Kettelhut",
+     "qid": "Q1352557",
+     "description": "German production designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bauhaus",
+     "title": "Bauhaus",
+     "qid": "Q124354",
+     "description": "German art school and art movement",
+     "instanceOf": [
+      "Q32880",
+      "Q968159",
+      "Q1792623",
+      "Q178706"
+     ],
+     "year": 1919
+    },
+    {
+     "text": "Cubist",
+     "title": "Cubism",
+     "qid": "Q42934",
+     "description": "20th-century avant-garde art movement",
+     "instanceOf": [
+      "Q968159",
+      "Q32880",
+      "Q3326867",
+      "Q1792644"
+     ],
+     "year": 1907
+    },
+    {
+     "text": "Futurist",
+     "title": "Futurism",
+     "qid": "Q131221",
+     "description": "Artistic and social movement",
+     "instanceOf": [
+      "Q968159"
+     ],
+     "year": 1909
+    },
+    {
+     "text": "Gothic",
+     "title": "Gothic art",
+     "qid": "Q46825",
+     "description": "Style of medieval art",
+     "instanceOf": [
+      "Q968159"
+     ],
+     "year": 1140
+    },
+    {
+     "text": "catacombs",
+     "title": "Catacombs",
+     "qid": "Q172896",
+     "description": "Subterranean passageways used as burial place",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#2",
+   "section": "Lead",
+   "text": "Metropolis is now widely regarded as being one of the greatest and most influential films ever made, ranking 67th in Sight and Sound's 2022 critics' poll, and receiving general critical acclaim.",
+   "links": [
+    {
+     "text": "greatest and most influential films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sight and Sound",
+     "title": "Sight and Sound",
+     "qid": "Q1546271",
+     "description": "British film magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1932
+    },
+    {
+     "text": "2022 critics' poll",
+     "title": "The Sight and Sound Greatest Films of All Time 2022",
+     "qid": "Q115577992",
+     "description": "Opinion poll by the British Film Institute",
+     "instanceOf": [
+      "Q43290228",
+      "Q49958"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#3",
+   "section": "Influences",
+   "text": "The New Babel Tower, for instance, has been inspired by Upper Silesian Tower in Poznań fairgrounds, which was recognized in Germany as a masterpiece of architecture.",
+   "links": [
+    {
+     "text": "Poznań",
+     "title": "Poznań",
+     "qid": "Q268",
+     "description": "City in Greater Poland Voivodeship, Poland",
+     "instanceOf": [
+      "Q2616791",
+      "Q925381",
+      "Q707813",
+      "Q1549591"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#4",
+   "section": "Pre-production",
+   "text": "The novel in turn drew inspiration from H.G.",
+   "links": [
+    {
+     "text": "H.G. Wells",
+     "title": "H. G. Wells",
+     "qid": "Q42511",
+     "description": "English writer (1866–1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#5",
+   "section": "Original score",
+   "text": "He drew inspiration from Richard Wagner and Richard Strauss, and combined a classical orchestral style with mild modernist touches to portray the film's massive industrial city of workers.",
+   "links": [
+    {
+     "text": "Richard Wagner",
+     "title": "Richard Wagner",
+     "qid": "Q1511",
+     "description": "German composer (1813–1883)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Richard Strauss",
+     "title": "Richard Strauss",
+     "qid": "Q13894",
+     "description": "German composer and conductor (1864–1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#6",
+   "section": "Release and reception",
+   "text": "Pollock shortened the film dramatically, altered its intertitles and removed all references to the character of Hel, because the name sounded too similar to the English word Hell, thereby removing Rotwang's original motivation for creating his robot.",
+   "links": [
+    {
+     "text": "Hell",
+     "title": "Hell",
+     "qid": "Q564",
+     "description": "Abode of the dead, in various cultures",
+     "instanceOf": [
+      "Q23847174",
+      "Q3238337"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#7",
+   "section": "Later acclaim",
+   "text": "The film has an approval rating of 97% on Rotten Tomatoes based on 126 reviews, with an average rating of 9.1/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#8",
+   "section": "Later acclaim",
+   "text": "Peter Bradshaw noted that the Maschinenmensch based on Maria is \"a brilliant eroticisation and fetishisation of modern technology\".",
+   "links": [
+    {
+     "text": "Peter Bradshaw",
+     "title": "Peter Bradshaw",
+     "qid": "Q3376474",
+     "description": "British writer and film critic",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#9",
+   "section": "In popular culture",
+   "text": "David Bowie's 1974 album Diamond Dogs and its following tour were inspired by the film, with Amanda Lear recalling \"He rented the film and ran it over and over again in his house.",
+   "links": [
+    {
+     "text": "David Bowie",
+     "title": "David Bowie",
+     "qid": "Q5383",
+     "description": "English musician and actor (1947–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Diamond Dogs",
+     "title": "Diamond Dogs",
+     "qid": "Q1629619",
+     "description": "1974 studio album by David Bowie",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1974
+    },
+    {
+     "text": "following tour",
+     "title": "Diamond Dogs Tour",
+     "qid": "Q4037297",
+     "description": "1974 concert tour by David Bowie",
+     "instanceOf": [
+      "Q1573906"
+     ],
+     "year": 1974
+    },
+    {
+     "text": "Amanda Lear",
+     "title": "Amanda Lear",
+     "qid": "Q454010",
+     "description": "French singer, actress, television presenter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#10",
+   "section": "In popular culture",
+   "text": "When designing the character of C-3PO for Star Wars, Ralph McQuarrie was inspired by the aesthetic of the Maschinenmensch, the two bearing a striking resemblance to one another.",
+   "links": [
+    {
+     "text": "C-3PO",
+     "title": "C-3PO",
+     "qid": "Q51787",
+     "description": "Robot character from Star Wars",
+     "instanceOf": [
+      "Q52383",
+      "Q33125444",
+      "Q15773347",
+      "Q3658341",
+      "Q15711870",
+      "Q15773317",
+      "Q1569167",
+      "Q1114461"
+     ],
+     "year": null
+    },
+    {
+     "text": "Star Wars",
+     "title": "Star Wars",
+     "qid": "Q462",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q431289",
+      "Q130371093"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Ralph McQuarrie",
+     "title": "Ralph McQuarrie",
+     "qid": "Q508242",
+     "description": "American concept artist and illustrator (1929–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Maschinenmensch",
+     "title": "Maschinenmensch",
+     "qid": "Q10327120",
+     "description": "Fictional character in Metropolis",
+     "instanceOf": [
+      "Q102408544",
+      "Q15773347",
+      "Q3658341"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#11",
+   "section": "In popular culture",
+   "text": "Madonna's 1989 music video \"Express Yourself\" pays homage to the film.",
+   "links": [
+    {
+     "text": "Madonna",
+     "title": "Madonna",
+     "qid": "Q1744",
+     "description": "American singer and songwriter (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Express Yourself",
+     "title": "Express Yourself (Madonna song)",
+     "qid": "Q582091",
+     "description": "1989 single by Madonna",
+     "instanceOf": [
+      "Q134556",
+      "Q7366"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#12",
+   "section": "In popular culture",
+   "text": "Haddaway's 1993 music video \"Life\" was inspired by the film.",
+   "links": [
+    {
+     "text": "Haddaway",
+     "title": "Haddaway",
+     "qid": "Q156783",
+     "description": "Trinidadian-German singer (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Life",
+     "title": "Life (Haddaway song)",
+     "qid": "Q6544664",
+     "description": "1993 single by Haddaway",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#13",
+   "section": "In popular culture",
+   "text": "Whitney Houston's 1994 music video \"Queen of the Night\" also pays homage to Lang's film, with Houston wearing a metallic costume inspired by the Maschinenmensch.",
+   "links": [
+    {
+     "text": "Whitney Houston",
+     "title": "Whitney Houston",
+     "qid": "Q34389",
+     "description": "American singer and actress (1963–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Queen of the Night",
+     "title": "Queen of the Night (song)",
+     "qid": "Q1407945",
+     "description": "1993 single by Whitney Houston",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#14",
+   "section": "In popular culture",
+   "text": "Lady Gaga has made a series of references to Lang's film in some videos for her songs.",
+   "links": [
+    {
+     "text": "Lady Gaga",
+     "title": "Lady Gaga",
+     "qid": "Q19848",
+     "description": "American singer, songwriter and actress (born 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#15",
+   "section": "In popular culture",
+   "text": "Beyoncé has also made a series of references to Lang's film, wearing costumes inspired by Maschinenmensch.",
+   "links": [
+    {
+     "text": "Beyoncé",
+     "title": "Beyoncé",
+     "qid": "Q36153",
+     "description": "American singer and songwriter (born 1981)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Maschinenmensch",
+     "title": "Maschinenmensch",
+     "qid": "Q10327120",
+     "description": "Fictional character in Metropolis",
+     "instanceOf": [
+      "Q102408544",
+      "Q15773347",
+      "Q3658341"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#16",
+   "section": "In popular culture",
+   "text": "The 2012 EP Metropolis Part I by the electronic music trio The M Machine is a conceptual work inspired by the film.",
+   "links": [
+    {
+     "text": "Metropolis Part I",
+     "title": "Metropolis Part I",
+     "qid": "Q20013456",
+     "description": "2012 EP by The M Machine",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "The M Machine",
+     "title": "The M Machine",
+     "qid": "Q7749260",
+     "description": "American electronic music duo",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#17",
+   "section": "In popular culture",
+   "text": "In the video game Layers of Fear 2, parts of the chapter \"Living Mannequins\" take direct inspiration from the movie.",
+   "links": [
+    {
+     "text": "Layers of Fear 2",
+     "title": "Layers of Fear 2",
+     "qid": "Q110680823",
+     "description": "2019 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "metropolis-1927-film#18",
+   "section": "In popular culture",
+   "text": "\"Monsters in Metropolis,\" a 2021 Doctor Who audio play released by Big Finish Productions, features the Ninth Doctor battling a Cyberman on the set of the film and includes many references both to the film itself and its legacy.",
+   "links": [
+    {
+     "text": "Doctor Who",
+     "title": "Doctor Who",
+     "qid": "Q34316",
+     "description": "British science fiction TV series (1963–2025)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "audio play",
+     "title": "List of Doctor Who: The Classic Series audio plays by Big Finish",
+     "qid": "Q6569120",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Big Finish Productions",
+     "title": "Big Finish Productions",
+     "qid": "Q4905688",
+     "description": "British company producing books and audio dramas",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Ninth Doctor",
+     "title": "Ninth Doctor",
+     "qid": "Q2662867",
+     "description": "Fictional character from Doctor Who",
+     "instanceOf": [
+      "Q47543030",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Cyberman",
+     "title": "Cyberman",
+     "qid": "Q3008212",
+     "description": "Fictional race of cyborgs from Doctor Who",
+     "instanceOf": [
+      "Q15838659",
+      "Q14514600"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

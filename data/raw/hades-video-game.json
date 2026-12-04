@@ -1,0 +1,132 @@
+{
+ "work": {
+  "title": "Hades (video game)",
+  "qid": "Q59756366",
+  "description": "2020 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2018,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q5605808"
+   ],
+   "composer": [
+    "Q13423548"
+   ],
+   "developer": [
+    "Q7643396"
+   ],
+   "performer": [],
+   "creator": [
+    "Q7643396"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "hades-video-game#0",
+   "section": "Lead",
+   "text": "Hades has been cited among the greatest video games of all time, with critics praising its narrative, gameplay, art style, music, and voice acting.",
+   "links": [
+    {
+     "text": "greatest video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hades-video-game#1",
+   "section": "Gameplay",
+   "text": "The Boons are themed based on the Olympian; for example, Zeus's Boons provide lightning damage effects and Poseidon's provide push-back wave effects.",
+   "links": [
+    {
+     "text": "Zeus",
+     "title": "Zeus",
+     "qid": "Q34201",
+     "description": "Greek god of the sky and king of the gods",
+     "instanceOf": [
+      "Q842697",
+      "Q22989102",
+      "Q1589492",
+      "Q113103481"
+     ],
+     "year": null
+    },
+    {
+     "text": "Poseidon",
+     "title": "Poseidon",
+     "qid": "Q41127",
+     "description": "Ancient Greek god of the sea, earthquakes, and horses",
+     "instanceOf": [
+      "Q1916821",
+      "Q22989102",
+      "Q113103481"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hades-video-game#2",
+   "section": "Development",
+   "text": "The game's art, primarily by in-house artist Jen Zee, show all of the Olympians as attractive with tasteful homage to the \"heroic nudity\" of ancient Greek art, according to Kasavin.",
+   "links": [
+    {
+     "text": "Jen Zee",
+     "title": "Jen Zee",
+     "qid": "Q117188298",
+     "description": "American artist and game developer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "hades-video-game#3",
+   "section": "Development",
+   "text": "While making Hades, due to the technical limitations and difficulties of hardware porting and other performance aspects, Supergiant decided to rewrite their engine using C++ based on the framework The Forge to benefit from the increased performance that native code provides.",
+   "links": [
+    {
+     "text": "C++",
+     "title": "C++",
+     "qid": "Q2407",
+     "description": "General-purpose programming language",
+     "instanceOf": [
+      "Q9143",
+      "Q899523",
+      "Q12772052",
+      "Q28922885",
+      "Q3839507",
+      "Q28923026",
+      "Q5499621",
+      "Q651794"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "native code",
+     "title": "Low-level programming language",
+     "qid": "Q558937",
+     "description": "Programming language close to hardware",
+     "instanceOf": [
+      "Q116481801"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

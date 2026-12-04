@@ -1,0 +1,737 @@
+{
+ "work": {
+  "title": "Jaws (film)",
+  "qid": "Q189505",
+  "description": "1975 film by Steven Spielberg",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1975,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q8877"
+   ],
+   "screenwriter": [
+    "Q333251",
+    "Q1038375"
+   ],
+   "composer": [
+    "Q131285"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "jaws-film#0",
+   "section": "Lead",
+   "text": "Jaws is a 1975 American thriller film directed by Steven Spielberg, based on the 1974 novel by Peter Benchley.",
+   "links": [
+    {
+     "text": "thriller film",
+     "title": "Thriller film",
+     "qid": "Q2484376",
+     "description": "Film genre evoking excitement and suspense",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the 1974 novel",
+     "title": "Jaws (novel)",
+     "qid": "Q1322449",
+     "description": "1974 novel by Peter Benchley",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1974
+    },
+    {
+     "text": "Peter Benchley",
+     "title": "Peter Benchley",
+     "qid": "Q333251",
+     "description": "American author (1940–2006)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#1",
+   "section": "Lead",
+   "text": "Jaws was followed by three sequels, none of which involved Spielberg or Benchley, as well as many imitative thrillers.",
+   "links": [
+    {
+     "text": "three sequels",
+     "title": "Jaws (franchise)",
+     "qid": "Q6166233",
+     "description": "American film franchise",
+     "instanceOf": [
+      "Q24856"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#2",
+   "section": "Influences",
+   "text": "A direct reference to these similarities may be found in Spielberg's draft of the screenplay, which introduces Quint watching the film version of Moby-Dick; his continuous laughter prompts other audience members to get up and leave the theater.",
+   "links": [
+    {
+     "text": "film version of Moby-Dick",
+     "title": "Moby Dick (1956 film)",
+     "qid": "Q1423235",
+     "description": "Adventure film by John Huston",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#3",
+   "section": "Influences",
+   "text": "Screenwriter Carl Gottlieb also drew comparisons to Ernest Hemingway's The Old Man and the Sea: \"Jaws is ... a titanic struggle, like Melville or Hemingway.\"",
+   "links": [
+    {
+     "text": "Ernest Hemingway",
+     "title": "Ernest Hemingway",
+     "qid": "Q23434",
+     "description": "American author and journalist (1899–1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Old Man and the Sea",
+     "title": "The Old Man and the Sea",
+     "qid": "Q26505",
+     "description": "1952 novella by Ernest Hemingway",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#4",
+   "section": "Influences",
+   "text": "Gottlieb named two science fiction productions from the same era as influences on how the shark was depicted, or not: The Thing from Another World, which Gottlieb described as \"a great horror film where you only see the monster in the last reel\"; and It Came From Outer Space, where \"the suspense was built up because the creature was always off-camera\".",
+   "links": [
+    {
+     "text": "The Thing from Another World",
+     "title": "The Thing from Another World",
+     "qid": "Q1138425",
+     "description": "1951 science fiction film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1951
+    },
+    {
+     "text": "It Came From Outer Space",
+     "title": "It Came from Outer Space",
+     "qid": "Q781980",
+     "description": "1953 US science fiction film directed by Jack Arnold",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#5",
+   "section": "Influences",
+   "text": "Ian Freer describes Jaws as an aquatic monster movie, citing the influence of earlier monster films such as King Kong and Godzilla.",
+   "links": [
+    {
+     "text": "Ian Freer",
+     "title": "Ian Freer",
+     "qid": "Q5981579",
+     "description": "British non-fiction author, film magazine editor and newspaper writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "King Kong",
+     "title": "King Kong (1933 film)",
+     "qid": "Q309048",
+     "description": "American adventure horror monster film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1933
+    },
+    {
+     "text": "Godzilla",
+     "title": "Godzilla (franchise)",
+     "qid": "Q28859760",
+     "description": "Japanese media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#6",
+   "section": "Influences",
+   "text": "Charles Derry, in 1977, also compared Jaws to Godzilla; and Spielberg cited Godzilla, King of the Monsters!",
+   "links": [
+    {
+     "text": "Godzilla, King of the Monsters!",
+     "title": "Godzilla, King of the Monsters!",
+     "qid": "Q3179062",
+     "description": "1956 monster film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#7",
+   "section": "Marketing",
+   "text": "The poster was based on the paperback's cover, and had the same artist, Bantam employee Roger Kastel.",
+   "links": [
+    {
+     "text": "Roger Kastel",
+     "title": "Roger Kastel",
+     "qid": "Q60774006",
+     "description": "American artist (1931–2023)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#8",
+   "section": "Impact on the film industry",
+   "text": "Many films based on man-eating animals, usually aquatic, were released through the 1970s and 1980s, such as Orca, Grizzly, Mako: The Jaws of Death, Barracuda, Alligator, Day of the Animals, Tintorera, and Eaten Alive.",
+   "links": [
+    {
+     "text": "Orca",
+     "title": "Orca (1977 film)",
+     "qid": "Q647316",
+     "description": "1977 thriller film by Michael Anderson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Grizzly",
+     "title": "Grizzly (film)",
+     "qid": "Q2019449",
+     "description": "1976 film by William Girdler",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Mako: The Jaws of Death",
+     "title": "Mako: The Jaws of Death",
+     "qid": "Q6739826",
+     "description": "1976 film by William Grefe",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Barracuda",
+     "title": "Barracuda (1977 film)",
+     "qid": "Q4078471",
+     "description": "1977 American film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Alligator",
+     "title": "Alligator (film)",
+     "qid": "Q259937",
+     "description": "1980 film directed by Lewis Teague",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Day of the Animals",
+     "title": "Day of the Animals",
+     "qid": "Q4014551",
+     "description": "1977 film by William Girdler",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Tintorera",
+     "title": "Tintorera",
+     "qid": "Q7808538",
+     "description": "1977 Mexican film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Eaten Alive",
+     "title": "Eaten Alive",
+     "qid": "Q586589",
+     "description": "1976 film by Tobe Hooper",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#9",
+   "section": "Impact on the film industry",
+   "text": "Among the various foreign mockbusters based on Jaws, three came from Italy: Great White, which inspired a plagiarism lawsuit by Universal and was even marketed in some countries as a part of the Jaws franchise; Monster Shark, featured in Mystery Science Theater 3000 under the title Devil Fish; and Deep Blood, which blends in a supernatural element.",
+   "links": [
+    {
+     "text": "mockbusters",
+     "title": "Mockbuster",
+     "qid": "Q1941707",
+     "description": "Film made to exploit another's publicity",
+     "instanceOf": [
+      "Q201658",
+      "Q15961987"
+     ],
+     "year": null
+    },
+    {
+     "text": "Great White",
+     "title": "Great White (1981 film)",
+     "qid": "Q1620043",
+     "description": "1981 Italian film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Monster Shark",
+     "title": "Monster Shark",
+     "qid": "Q2267587",
+     "description": "1984 film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Mystery Science Theater 3000",
+     "title": "Mystery Science Theater 3000",
+     "qid": "Q1894972",
+     "description": "American science fiction comedy television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Deep Blood",
+     "title": "Deep Blood",
+     "qid": "Q5250084",
+     "description": "1989 Italian film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#10",
+   "section": "Impact on the film industry",
+   "text": "Filmmaker Takashi Yamazaki cited Jaws and Spielberg as an influence for his 2023 Japanese kaiju film Godzilla Minus One.",
+   "links": [
+    {
+     "text": "Takashi Yamazaki",
+     "title": "Takashi Yamazaki",
+     "qid": "Q1052320",
+     "description": "Japanese filmmaker (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "kaiju",
+     "title": "Kaiju",
+     "qid": "Q1065444",
+     "description": "Japanese media genre",
+     "instanceOf": [
+      "Q201658",
+      "Q15961987"
+     ],
+     "year": null
+    },
+    {
+     "text": "Godzilla Minus One",
+     "title": "Godzilla Minus One",
+     "qid": "Q115053037",
+     "description": "2023 film by Takashi Yamazaki",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#11",
+   "section": "Impact on the film industry",
+   "text": "That same year, filmmaker Denis Villeneuve named it one of his favorite films of all time, citing it as among his influences for his 2021 adaptation of Dune.",
+   "links": [
+    {
+     "text": "Denis Villeneuve",
+     "title": "Denis Villeneuve",
+     "qid": "Q548823",
+     "description": "Canadian filmmaker (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dune",
+     "title": "Dune (2021 film)",
+     "qid": "Q60834962",
+     "description": "Film by Denis Villeneuve",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#12",
+   "section": "Rankings",
+   "text": "The film has been cited in many other lists of 50 and 100 greatest films, including ones compiled by Leonard Maltin, Entertainment Weekly, Film4, Rolling Stone, Total Film, TV Guide, Vanity Fair and Variety.",
+   "links": [
+    {
+     "text": "Leonard Maltin",
+     "title": "Leonard Maltin",
+     "qid": "Q731195",
+     "description": "American film critic and film historian (born 1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Entertainment Weekly",
+     "title": "Entertainment Weekly",
+     "qid": "Q275033",
+     "description": "American digital magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Film4",
+     "title": "Film4",
+     "qid": "Q1108255",
+     "description": "British free-to-air network devoted to broadcasting films",
+     "instanceOf": [
+      "Q1616075",
+      "Q561068",
+      "Q2001305"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Rolling Stone",
+     "title": "Rolling Stone",
+     "qid": "Q33511",
+     "description": "American monthly music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Total Film",
+     "title": "Total Film",
+     "qid": "Q2270191",
+     "description": "British film magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "TV Guide",
+     "title": "TV Guide",
+     "qid": "Q7672340",
+     "description": "American digital media company",
+     "instanceOf": [
+      "Q1331793"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vanity Fair",
+     "title": "Vanity Fair (magazine)",
+     "qid": "Q158283",
+     "description": "American monthly periodical",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1913
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#13",
+   "section": "Rankings",
+   "text": "In 2012, the Motion Picture Editors Guild listed the film as the eighth best-edited film of all time based on a survey of its membership.",
+   "links": [
+    {
+     "text": "Motion Picture Editors Guild",
+     "title": "Motion Picture Editors Guild",
+     "qid": "Q6917753",
+     "description": "American guild for film editors and others",
+     "instanceOf": [
+      "Q178790",
+      "Q829080",
+      "Q104649845"
+     ],
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#14",
+   "section": "Adaptations",
+   "text": "The film has inspired two theme park rides: one at Universal Studios Florida, which closed in January 2012, and one at Universal Studios Japan.",
+   "links": [
+    {
+     "text": "theme park rides",
+     "title": "Jaws (ride)",
+     "qid": "Q6166234",
+     "description": "Ride at Universal Studios Hollywood and Universal Studios Japan",
+     "instanceOf": [
+      "Q1144661"
+     ],
+     "year": null
+    },
+    {
+     "text": "Universal Studios Florida",
+     "title": "Universal Studios Florida",
+     "qid": "Q1880820",
+     "description": "Theme park at Universal Orlando",
+     "instanceOf": [
+      "Q2416723"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Universal Studios Japan",
+     "title": "Universal Studios Japan",
+     "qid": "Q1375103",
+     "description": "Theme park in Osaka, Japan",
+     "instanceOf": [
+      "Q2416723"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#15",
+   "section": "Adaptations",
+   "text": "Several video games have been based on the film: 1987's Jaws, developed by LJN for the Nintendo Entertainment System; 2006's Jaws Unleashed by Majesco for the Xbox, PlayStation 2, and PC; and 2011's Jaws: Ultimate Predator, also by Majesco, for the Nintendo 3DS and Wii.",
+   "links": [
+    {
+     "text": "Jaws",
+     "title": "Jaws (video game)",
+     "qid": "Q333477",
+     "description": "1987 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "LJN",
+     "title": "List of Acclaim Entertainment subsidiaries",
+     "qid": "Q56278089",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nintendo Entertainment System",
+     "title": "Nintendo Entertainment System",
+     "qid": "Q172742",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Jaws Unleashed",
+     "title": "Jaws Unleashed",
+     "qid": "Q2328562",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Majesco",
+     "title": "Majesco",
+     "qid": "Q403714",
+     "description": "American video game publisher and distributor",
+     "instanceOf": [
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Xbox",
+     "title": "Xbox (console)",
+     "qid": "Q132020",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q56682555"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "PlayStation 2",
+     "title": "PlayStation 2",
+     "qid": "Q10680",
+     "description": "Home video game console by Sony",
+     "instanceOf": [
+      "Q10929058",
+      "Q56682555"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "PC",
+     "title": "PC game",
+     "qid": "Q4485157",
+     "description": "Video game for a personal computer",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Nintendo 3DS",
+     "title": "Nintendo 3DS",
+     "qid": "Q203597",
+     "description": "Handheld game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Wii",
+     "title": "Wii",
+     "qid": "Q8079",
+     "description": "Home video game console by Nintendo",
+     "instanceOf": [
+      "Q115187350"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#16",
+   "section": "Adaptations",
+   "text": "Lego released a set based on the scene where Bruce attacks the Orca with Chief Martin Brody, Matt Hooper, and Sam Quint.",
+   "links": [
+    {
+     "text": "Lego",
+     "title": "Lego",
+     "qid": "Q170484",
+     "description": "Plastic construction toy",
+     "instanceOf": [
+      "Q431289",
+      "Q65643703"
+     ],
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "jaws-film#17",
+   "section": "Tributes",
+   "text": "The musical Bruce, based on Carl Gottlieb's book The Jaws Log, had its world premiere at the Seattle Rep theatre from May 27 to July 3, 2022.",
+   "links": [
+    {
+     "text": "Carl Gottlieb",
+     "title": "Carl Gottlieb",
+     "qid": "Q1038375",
+     "description": "American actor (born 1938)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Seattle Rep",
+     "title": "Seattle Repertory Theatre",
+     "qid": "Q7442163",
+     "description": "Theatre company in Seattle, Washington",
+     "instanceOf": [
+      "Q11812394",
+      "Q163740"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,394 @@
+{
+ "work": {
+  "title": "The Good, the Bad and the Ugly",
+  "qid": "Q41483",
+  "description": "1966 film directed by Sergio Leone",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1966,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q164562"
+   ],
+   "screenwriter": [
+    "Q1054377",
+    "Q743375",
+    "Q984596",
+    "Q392644",
+    "Q179982",
+    "Q164562",
+    "Q6838682"
+   ],
+   "composer": [
+    "Q23848"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-good-the-bad-and-the-ugly#0",
+   "section": "Lead",
+   "text": "Its screenplay was written by Age & Scarpelli, Luciano Vincenzoni, and Leone, based on a story by Vincenzoni and Leone.",
+   "links": [
+    {
+     "text": "Age & Scarpelli",
+     "title": "Age & Scarpelli",
+     "qid": "Q1054377",
+     "description": "Italian screenwriting duo",
+     "instanceOf": [
+      "Q16017119",
+      "Q109288825"
+     ],
+     "year": null
+    },
+    {
+     "text": "Luciano Vincenzoni",
+     "title": "Luciano Vincenzoni",
+     "qid": "Q743375",
+     "description": "Italian screenwriter (1926–2013)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#1",
+   "section": "Lead",
+   "text": "Frequently cited as one of the greatest and most influential Western films of all time, it has had a lasting impact on filmmakers and has been referenced and parodied across popular culture, including in films, television, comic books, and video games.",
+   "links": [
+    {
+     "text": "greatest and most influential Western films of all time",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "popular culture",
+     "title": "Popular culture",
+     "qid": "Q131265",
+     "description": "Widespread norms in a society",
+     "instanceOf": [
+      "Q151885",
+      "Q2668072"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#2",
+   "section": "Pre-production",
+   "text": "Many shots in the film were influenced by archival Civil War photographs taken by Mathew Brady and Alexander Gardner.",
+   "links": [
+    {
+     "text": "Mathew Brady",
+     "title": "Mathew Brady",
+     "qid": "Q187850",
+     "description": "American photographer (1822–1896)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alexander Gardner",
+     "title": "Alexander Gardner (photographer)",
+     "qid": "Q661176",
+     "description": "Scottish-American photographer (1821–1882)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#3",
+   "section": "Pre-production",
+   "text": "Film director Alex Cox suggested that the cemetery-buried gold hunted by the protagonists may have been inspired by rumors surrounding the anti-Communist Gladio organization, who hid many of their 138 weapons caches in cemeteries.",
+   "links": [
+    {
+     "text": "Alex Cox",
+     "title": "Alex Cox",
+     "qid": "Q778865",
+     "description": "English film director, screenwriter, and actor (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "anti-Communist",
+     "title": "Anti-communism",
+     "qid": "Q182121",
+     "description": "Opposition to communism",
+     "instanceOf": [
+      "Q12909644",
+      "Q2738074"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gladio",
+     "title": "Operation Gladio",
+     "qid": "Q157678",
+     "description": "Clandestine Western military operations during the Cold War",
+     "instanceOf": [
+      "Q102100590",
+      "Q234497",
+      "Q623179",
+      "Q1850638"
+     ],
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#4",
+   "section": "Filming",
+   "text": "As Eastwood played hard-to-get in accepting the role (inflating his earnings up to $250,000, two Ferraris, and 10% of the profits in the United States when eventually released there), he was again encountering publicist disputes between Ruth Marsh, who urged him to accept the third film of the trilogy, and the William Morris Agency and Irving Leonard, who were unhappy with Marsh's influence on the actor.",
+   "links": [
+    {
+     "text": "Ferraris",
+     "title": "Ferrari",
+     "qid": "Q27586",
+     "description": "Italian luxury sports car manufacturer",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q786820"
+     ],
+     "year": 1947
+    },
+    {
+     "text": "William Morris Agency",
+     "title": "William Morris Agency",
+     "qid": "Q17091483",
+     "description": "American talent agency (1898–2009)",
+     "instanceOf": [
+      "Q4830453",
+      "Q5354754"
+     ],
+     "year": 1898
+    },
+    {
+     "text": "Irving Leonard",
+     "title": "Irving Leonard (financial adviser)",
+     "qid": "Q3154612",
+     "description": "American film producer and financial adviser",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#5",
+   "section": "Filming",
+   "text": "Leone said that this scene was, in part, inspired by Buster Keaton's film The General (1926).",
+   "links": [
+    {
+     "text": "Buster Keaton",
+     "title": "Buster Keaton",
+     "qid": "Q103949",
+     "description": "American actor and filmmaker (1895–1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The General",
+     "title": "The General (1926 film)",
+     "qid": "Q850159",
+     "description": "1926 silent film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1926
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#6",
+   "section": "In popular culture",
+   "text": "Since 1985, American heavy metal band Metallica has used the piece as introductory music for its concerts and recorded a version for a tribute album to Morricone.",
+   "links": [
+    {
+     "text": "Metallica",
+     "title": "Metallica",
+     "qid": "Q15920",
+     "description": "American heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#7",
+   "section": "In popular culture",
+   "text": "The score's influence extends to contemporary popular music; the opening vocal motif is referenced in the video for the Gorillaz song \"Clint Eastwood\".",
+   "links": [
+    {
+     "text": "Gorillaz",
+     "title": "Gorillaz",
+     "qid": "Q189991",
+     "description": "British virtual band",
+     "instanceOf": [
+      "Q215380",
+      "Q3736859"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Clint Eastwood",
+     "title": "Clint Eastwood (song)",
+     "qid": "Q770786",
+     "description": "2001 single by Gorillaz",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#8",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 90 out of 100, based on 7 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#9",
+   "section": "In popular culture",
+   "text": "Quentin Tarantino paid homage to the film's climactic stand-off scene in his 1992 film Reservoir Dogs.",
+   "links": [
+    {
+     "text": "Quentin Tarantino",
+     "title": "Quentin Tarantino",
+     "qid": "Q3772",
+     "description": "American filmmaker (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "stand-off scene",
+     "title": "Mexican standoff",
+     "qid": "Q41086",
+     "description": "Type of confrontation",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Reservoir Dogs",
+     "title": "Reservoir Dogs",
+     "qid": "Q72962",
+     "description": "1992 American crime film by Quentin Tarantino",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#10",
+   "section": "In popular culture",
+   "text": "The South Korean western movie The Good, the Bad, the Weird (2008) is inspired by the film, with much of its plot and character elements borrowed from Leone's film.",
+   "links": [
+    {
+     "text": "The Good, the Bad, the Weird",
+     "title": "The Good, the Bad, the Weird",
+     "qid": "Q488947",
+     "description": "2008 South Korean film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "the-good-the-bad-and-the-ugly#11",
+   "section": "In popular culture",
+   "text": "In his introduction to the 2003 revised edition of his novel The Dark Tower: The Gunslinger, Stephen King said the film was a primary influence for the Dark Tower series, with Eastwood's character inspiring the creation of King's protagonist, Roland Deschain.",
+   "links": [
+    {
+     "text": "The Dark Tower: The Gunslinger",
+     "title": "The Dark Tower: The Gunslinger",
+     "qid": "Q1422318",
+     "description": "Fantasy novel by Stephen King",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Stephen King",
+     "title": "Stephen King",
+     "qid": "Q39829",
+     "description": "American author (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Roland Deschain",
+     "title": "Roland Deschain",
+     "qid": "Q2264282",
+     "description": "Fictional character and the protagonist of Stephen King's The Dark Tower series",
+     "instanceOf": [
+      "Q15632617",
+      "Q3658341",
+      "Q15773347",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

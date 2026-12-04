@@ -1,0 +1,263 @@
+{
+ "work": {
+  "title": "Wish You Were Here (Pink Floyd album)",
+  "qid": "Q200872",
+  "description": "1975 studio album by Pink Floyd",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1975,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q2306"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "wish-you-were-here-pink-floyd-album#0",
+   "section": "Lead",
+   "text": "Based on material composed while performing in Europe, Wish You Were Here was recorded over numerous sessions throughout 1975 at EMI Studios in London.",
+   "links": [
+    {
+     "text": "EMI Studios",
+     "title": "Abbey Road Studios",
+     "qid": "Q209651",
+     "description": "Recording studio in London, England",
+     "instanceOf": [
+      "Q746369",
+      "Q67605749",
+      "Q67604973"
+     ],
+     "year": 1931
+    },
+    {
+     "text": "London",
+     "title": "London",
+     "qid": "Q84",
+     "description": "Capital of England and the United Kingdom",
+     "instanceOf": [
+      "Q200250",
+      "Q1066984",
+      "Q515",
+      "Q208511",
+      "Q174844",
+      "Q51929311",
+      "Q108178728",
+      "Q1048835"
+     ],
+     "year": 47
+    }
+   ]
+  },
+  {
+   "id": "wish-you-were-here-pink-floyd-album#1",
+   "section": "Lead",
+   "text": "The bulk of the album is taken up by \"Shine On You Crazy Diamond\", a nine-part tribute to Syd Barrett, a Pink Floyd co-founder who had left seven years earlier due to his deteriorating mental health; Barrett coincidentally visited the studio during recording.",
+   "links": [
+    {
+     "text": "Shine On You Crazy Diamond",
+     "title": "Shine On You Crazy Diamond",
+     "qid": "Q1122893",
+     "description": "1975 composition by Pink Floyd",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Syd Barrett",
+     "title": "Syd Barrett",
+     "qid": "Q173061",
+     "description": "English musician (1946–2006)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wish-you-were-here-pink-floyd-album#2",
+   "section": "Lead",
+   "text": "Keyboardist Richard Wright, drummer Nick Mason, and guitarist David Gilmour have cited it as their favourite Pink Floyd album, while bassist Roger Waters called it their \"most complete\" album.",
+   "links": [
+    {
+     "text": "Richard Wright",
+     "title": "Richard Wright (musician)",
+     "qid": "Q190251",
+     "description": "English keyboardist and musician (1943–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nick Mason",
+     "title": "Nick Mason",
+     "qid": "Q192936",
+     "description": "English drummer (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Gilmour",
+     "title": "David Gilmour",
+     "qid": "Q178517",
+     "description": "English musician (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Roger Waters",
+     "title": "Roger Waters",
+     "qid": "Q180861",
+     "description": "English musician and songwriter (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wish-you-were-here-pink-floyd-album#3",
+   "section": "Background",
+   "text": "Nick Mason said later that a critical NME review by Nick Kent, who Mason felt preferred the band's earlier music, may have influenced the band to return to the studio during the first week of 1975.",
+   "links": [
+    {
+     "text": "Nick Mason",
+     "title": "Nick Mason",
+     "qid": "Q192936",
+     "description": "English drummer (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "NME",
+     "title": "NME",
+     "qid": "Q192632",
+     "description": "British music, film, gaming and culture website",
+     "instanceOf": [
+      "Q62470341",
+      "Q847906"
+     ],
+     "year": 1952
+    },
+    {
+     "text": "Nick Kent",
+     "title": "Nick Kent",
+     "qid": "Q517464",
+     "description": "British music journalist (born 1951)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wish-you-were-here-pink-floyd-album#4",
+   "section": "Concept",
+   "text": "The album begins with a long instrumental introduction shifting from ambient music to the main refrain of \"Shine On You Crazy Diamond\", the lyrics of which were penned as a tribute to Syd Barrett, whose mental breakdown had forced him to leave the group seven years earlier.",
+   "links": [
+    {
+     "text": "ambient music",
+     "title": "Ambient music",
+     "qid": "Q193207",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Syd Barrett",
+     "title": "Syd Barrett",
+     "qid": "Q173061",
+     "description": "English musician (1946–2006)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wish-you-were-here-pink-floyd-album#5",
+   "section": "Concept",
+   "text": "Similarly, \"Have a Cigar\" scorns record industry \"fat-cats\" with the lyrics repeating a stream of clichés heard by rising newcomers in the industry, and including the question \"by the way, which one's Pink?\"; this was derived from an actual interaction with an agent who asked this of the band.",
+   "links": [
+    {
+     "text": "Have a Cigar",
+     "title": "Have a Cigar",
+     "qid": "Q838317",
+     "description": "1975 single by Pink Floyd featuring Roy Harper",
+     "instanceOf": [
+      "Q134556",
+      "Q7366"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "wish-you-were-here-pink-floyd-album#6",
+   "section": "Recording",
+   "text": "A subtle refrain performed by Wright, lifted from \"See Emily Play\", is also audible towards the end.",
+   "links": [
+    {
+     "text": "See Emily Play",
+     "title": "See Emily Play",
+     "qid": "Q753488",
+     "description": "1967 song by Pink Floyd",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "wish-you-were-here-pink-floyd-album#7",
+   "section": "Packaging and album cover art",
+   "text": "The cover images were photographed by Aubrey Powell, Thorgerson's partner at the design studio Hipgnosis, and inspired by the idea that people tend to conceal their true feelings, for fear of \"getting burned\", and thus two businessmen were pictured shaking hands, one man on fire.",
+   "links": [
+    {
+     "text": "Aubrey Powell",
+     "title": "Aubrey Powell (designer)",
+     "qid": "Q4819178",
+     "description": "English album cover designer and film director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hipgnosis",
+     "title": "Hipgnosis",
+     "qid": "Q846392",
+     "description": "English art design group",
+     "instanceOf": [
+      "Q1200676"
+     ],
+     "year": 1968
+    }
+   ]
+  }
+ ]
+}

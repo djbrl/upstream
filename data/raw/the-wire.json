@@ -1,0 +1,310 @@
+{
+ "work": {
+  "title": "The Wire",
+  "qid": "Q478360",
+  "description": "American crime drama television series (2002–2008)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2002,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q720435"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-wire#0",
+   "section": "Lead",
+   "text": "The idea for the show started out as a police drama loosely based on the experiences of Simon's writing partner Ed Burns, a former homicide detective and public school teacher.",
+   "links": [
+    {
+     "text": "Ed Burns",
+     "title": "Ed Burns",
+     "qid": "Q3047160",
+     "description": "American screenwriter (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "homicide detective",
+     "title": "Homicide investigator",
+     "qid": "Q131412178",
+     "description": "Detective investigating suspicious deaths",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-wire#1",
+   "section": "Conception",
+   "text": "Simon has stated that he originally set out to create a police drama loosely based on the experiences of his writing partner Ed Burns, a former homicide detective and public school teacher who had worked with Simon on projects including The Corner (2000).",
+   "links": [
+    {
+     "text": "Ed Burns",
+     "title": "Ed Burns",
+     "qid": "Q3047160",
+     "description": "American screenwriter (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "homicide",
+     "title": "Homicide",
+     "qid": "Q149086",
+     "description": "Killing of a human by another human",
+     "instanceOf": [
+      "Q2438541",
+      "Q130583773"
+     ],
+     "year": null
+    },
+    {
+     "text": "detective",
+     "title": "Detective",
+     "qid": "Q842782",
+     "description": "Investigator in law enforcement",
+     "instanceOf": [
+      "Q28640"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Corner",
+     "title": "The Corner",
+     "qid": "Q1634701",
+     "description": "American television series",
+     "instanceOf": [
+      "Q5398426",
+      "Q1259759"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "the-wire#2",
+   "section": "Conception",
+   "text": "During his time as a writer and producer for the NBC program Homicide: Life on the Street, based on his book Homicide: A Year on the Killing Streets (1991), also set in Baltimore, Simon had come into conflict with NBC network executives who were displeased by the show's pessimism.",
+   "links": [
+    {
+     "text": "NBC",
+     "title": "NBC",
+     "qid": "Q13974",
+     "description": "American broadcast television network",
+     "instanceOf": [
+      "Q1254874",
+      "Q1061197",
+      "Q11396960"
+     ],
+     "year": 1926
+    },
+    {
+     "text": "Homicide: Life on the Street",
+     "title": "Homicide: Life on the Street",
+     "qid": "Q1247158",
+     "description": "American police drama series (1993–1999)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Homicide: A Year on the Killing Streets",
+     "title": "Homicide: A Year on the Killing Streets",
+     "qid": "Q1387845",
+     "description": "1991 book by David Simon",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "the-wire#3",
+   "section": "Music",
+   "text": "The opening theme is \"Way Down in the Hole,\" a gospel-and-blues-inspired song, written by Tom Waits for his 1987 album Franks Wild Years.",
+   "links": [
+    {
+     "text": "Way Down in the Hole",
+     "title": "Way Down in the Hole",
+     "qid": "Q3566786",
+     "description": "Song by Tom Waits",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "gospel",
+     "title": "Gospel music",
+     "qid": "Q180268",
+     "description": "Genre of music emphasizing Christian lyrics",
+     "instanceOf": [
+      "Q188451",
+      "Q589183"
+     ],
+     "year": 1600
+    },
+    {
+     "text": "blues",
+     "title": "Blues",
+     "qid": "Q9759",
+     "description": "Music genre originating in 1860s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1890
+    },
+    {
+     "text": "Tom Waits",
+     "title": "Tom Waits",
+     "qid": "Q184805",
+     "description": "American musician and actor (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Franks Wild Years",
+     "title": "Franks Wild Years",
+     "qid": "Q1711253",
+     "description": "1987 studio album by Tom Waits",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "the-wire#4",
+   "section": "Realism",
+   "text": "For instance, Donnie Andrews served as the main inspiration of Omar Little.",
+   "links": [
+    {
+     "text": "Donnie Andrews",
+     "title": "Donnie Andrews",
+     "qid": "Q5296634",
+     "description": "Former criminal, turned anti-crime advocate (1954–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Omar Little",
+     "title": "Omar Little",
+     "qid": "Q7089745",
+     "description": "Character from The Wire",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-wire#5",
+   "section": "Realism",
+   "text": "Martin O'Malley served as \"one of the inspirations\" for Tommy Carcetti.",
+   "links": [
+    {
+     "text": "Martin O'Malley",
+     "title": "Martin O'Malley",
+     "qid": "Q120260",
+     "description": "American politician (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tommy Carcetti",
+     "title": "Tommy Carcetti",
+     "qid": "Q16385218",
+     "description": "Character from The Wire",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-wire#6",
+   "section": "Critical response",
+   "text": "On the review aggregator Metacritic, the first season scored 79 out of 100 based on 22 reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-wire#7",
+   "section": "Awards",
+   "text": "According to a report by Variety, anonymous Emmy voters cited reasons such as the series' dense and multilayered plot, the grim subject matter, and the series' lack of connection with California, as it is set and filmed in Baltimore.",
+   "links": [
+    {
+     "text": "Variety",
+     "title": "Variety (magazine)",
+     "qid": "Q471728",
+     "description": "American entertainment trade magazine",
+     "instanceOf": [
+      "Q2305295",
+      "Q106652786",
+      "Q35127"
+     ],
+     "year": 1905
+    },
+    {
+     "text": "California",
+     "title": "California",
+     "qid": "Q99",
+     "description": "U.S. state",
+     "instanceOf": [
+      "Q35657"
+     ],
+     "year": 1850
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "work": {
+  "title": "The Bear (TV series)",
+  "qid": "Q112761982",
+  "description": "American television series",
+  "instanceOf": [
+   "Q526877"
+  ],
+  "year": 2022,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q6107706",
+    "Q99671512"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q26906864"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-bear-tv-series#0",
+   "section": "Writing",
+   "text": "The Bear of the title refers to an actual bear that appears in a dream sequence in the pilot episode, Carmy's nickname \"Bear\" (derived from his surname), the Chicago Bears and the Chicago Cubs, maybe the whole city metonymically, the name of the new restaurant, Carmy's girlfriend's nickname, the collective noun for the extended family, and can be interpreted as a metaphor for trauma.",
+   "links": [
+    {
+     "text": "bear",
+     "title": "Bear",
+     "qid": "Q11788",
+     "description": "Family of carnivoran mammals",
+     "instanceOf": [
+      "Q16521"
+     ],
+     "year": 3800
+    },
+    {
+     "text": "dream sequence",
+     "title": "Dream sequence",
+     "qid": "Q998854",
+     "description": "Storytelling technique",
+     "instanceOf": [
+      "Q10428845"
+     ],
+     "year": null
+    },
+    {
+     "text": "pilot episode",
+     "title": "Television pilot",
+     "qid": "Q653916",
+     "description": "Trial episode made to sell a television series",
+     "instanceOf": [
+      "Q110562117"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chicago Bears",
+     "title": "Chicago Bears",
+     "qid": "Q205033",
+     "description": "NFL team in Chicago, Illinois",
+     "instanceOf": [
+      "Q17156793"
+     ],
+     "year": 1919
+    },
+    {
+     "text": "Chicago Cubs",
+     "title": "Chicago Cubs",
+     "qid": "Q246782",
+     "description": "Major League Baseball franchise",
+     "instanceOf": [
+      "Q13027888"
+     ],
+     "year": 1870
+    },
+    {
+     "text": "metonymically",
+     "title": "Metonymy",
+     "qid": "Q41966",
+     "description": "Figure of speech",
+     "instanceOf": [
+      "Q182545"
+     ],
+     "year": null
+    },
+    {
+     "text": "collective noun",
+     "title": "Collective noun",
+     "qid": "Q504952",
+     "description": "Type of noun referring to collections as a unit",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

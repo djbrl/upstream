@@ -1,0 +1,573 @@
+{
+ "work": {
+  "title": "Taxi Driver",
+  "qid": "Q47221",
+  "description": "1976 film by Martin Scorsese",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1976,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q41148"
+   ],
+   "screenwriter": [
+    "Q363989"
+   ],
+   "composer": [
+    "Q296804"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "taxi-driver#0",
+   "section": "Lead",
+   "text": "Although Taxi Driver generated further controversy for inspiring John Hinckley Jr.'s attempted assassination of President Ronald Reagan in 1981, the film has remained popular.",
+   "links": [
+    {
+     "text": "John Hinckley Jr.",
+     "title": "John Hinckley Jr.",
+     "qid": "Q343960",
+     "description": "Attempted assassin of Ronald Reagan (born 1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "attempted assassination",
+     "title": "Attempted assassination of Ronald Reagan",
+     "qid": "Q757979",
+     "description": "1981 shooting in Washington, D.C., U.S.",
+     "instanceOf": [
+      "Q88178910",
+      "Q132821"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ronald Reagan",
+     "title": "Ronald Reagan",
+     "qid": "Q9960",
+     "description": "President of the United States from 1981 to 1989",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#1",
+   "section": "Lead",
+   "text": "It is considered one of the greatest films ever made, and one of the most culturally significant and inspirational of its time.",
+   "links": [
+    {
+     "text": "greatest films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "culturally significant",
+     "title": "Cult film",
+     "qid": "Q219557",
+     "description": "Films with a devoted fanbase",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#2",
+   "section": "Development",
+   "text": "Scorsese cites Alfred Hitchcock's The Wrong Man (1956) and Jack Hazan's A Bigger Splash (1973) as inspirations for his camerawork in the movie.",
+   "links": [
+    {
+     "text": "Alfred Hitchcock",
+     "title": "Alfred Hitchcock",
+     "qid": "Q7374",
+     "description": "English filmmaker (1899–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Wrong Man",
+     "title": "The Wrong Man",
+     "qid": "Q472390",
+     "description": "1956 film by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    },
+    {
+     "text": "A Bigger Splash",
+     "title": "A Bigger Splash (1973 film)",
+     "qid": "Q2819650",
+     "description": "1973 British film about David Hockney by Jack Hazan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#3",
+   "section": "Development",
+   "text": "Scorsese also noted that Jef Costello (a solitary hitman), portrayed by Alain Delon in Le Samouraï, inspired the creation of Travis Bickle.",
+   "links": [
+    {
+     "text": "Alain Delon",
+     "title": "Alain Delon",
+     "qid": "Q106529",
+     "description": "French actor (1935–2024)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Le Samouraï",
+     "title": "Le Samouraï",
+     "qid": "Q618499",
+     "description": "1967 neo-noir crime film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#4",
+   "section": "Development",
+   "text": "When writing the script, Schrader drew inspiration from the diaries of Arthur Bremer (who shot presidential candidate George Wallace in 1972), as well as the Harry Chapin song \"Taxi\", which is about an old girlfriend getting into a taxi.",
+   "links": [
+    {
+     "text": "Arthur Bremer",
+     "title": "Arthur Bremer",
+     "qid": "Q2865153",
+     "description": "Attempted assassin of George Wallace (born 1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "George Wallace",
+     "title": "George Wallace",
+     "qid": "Q313776",
+     "description": "American politician and lawyer (1919–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Harry Chapin",
+     "title": "Harry Chapin",
+     "qid": "Q1586454",
+     "description": "American singer-songwriter and activist (1942–1981)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Taxi",
+     "title": "Taxi (Harry Chapin song)",
+     "qid": "Q7689608",
+     "description": "Song by Harry Chapin",
+     "instanceOf": [
+      "Q134556",
+      "Q7366"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#5",
+   "section": "Development",
+   "text": "For the ending of the story, in which Bickle becomes a media hero, Schrader was inspired by Sara Jane Moore's attempted assassination of President Gerald Ford, which resulted in her being on the cover of Newsweek.",
+   "links": [
+    {
+     "text": "Sara Jane Moore",
+     "title": "Sara Jane Moore",
+     "qid": "Q535779",
+     "description": "American convicted of presidential assassination attempt (1930–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "attempted assassination",
+     "title": "Attempted assassination of Gerald Ford in San Francisco",
+     "qid": "Q65089977",
+     "description": "1975 assassination attempt in California, U.S.",
+     "instanceOf": [
+      "Q88178910"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gerald Ford",
+     "title": "Gerald Ford",
+     "qid": "Q9582",
+     "description": "President of the United States from 1974 to 1977",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Newsweek",
+     "title": "Newsweek",
+     "qid": "Q188413",
+     "description": "Weekly news magazine, based in New York City",
+     "instanceOf": [
+      "Q1684600",
+      "Q1153191",
+      "Q12340140"
+     ],
+     "year": 1933
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#6",
+   "section": "Development",
+   "text": "Pickpocket, a film by the French director Robert Bresson, was also cited as an influence.",
+   "links": [
+    {
+     "text": "Pickpocket",
+     "title": "Pickpocket (film)",
+     "qid": "Q664726",
+     "description": "1959 French film by Robert Bresson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Robert Bresson",
+     "title": "Robert Bresson",
+     "qid": "Q55391",
+     "description": "French filmmaker (1901–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#7",
+   "section": "Development",
+   "text": "Bickle attempts to kill himself near the end of the movie as a tribute to the samurai's \"death with honor\" principle.",
+   "links": [
+    {
+     "text": "samurai",
+     "title": "Samurai",
+     "qid": "Q38142",
+     "description": "Professional warrior class in Japan",
+     "instanceOf": [
+      "Q28640"
+     ],
+     "year": null
+    },
+    {
+     "text": "death with honor",
+     "title": "Seppuku",
+     "qid": "Q133462",
+     "description": "Ritualistic suicide by disembowelment",
+     "instanceOf": [
+      "Q2485083"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#8",
+   "section": "Filming",
+   "text": "Chapman admitted that the filming style was heavily influenced by New Wave filmmaker Jean-Luc Godard and his cinematographer Raoul Coutard, as the crew did not have the time nor money to do \"traditional things\".",
+   "links": [
+    {
+     "text": "New Wave",
+     "title": "French New Wave",
+     "qid": "Q193541",
+     "description": "Mid-20th century French cinema movement",
+     "instanceOf": [
+      "Q3001152"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Jean-Luc Godard",
+     "title": "Jean-Luc Godard",
+     "qid": "Q53001",
+     "description": "French and Swiss film director (1930–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Raoul Coutard",
+     "title": "Raoul Coutard",
+     "qid": "Q387323",
+     "description": "French cinematographer (1924–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#9",
+   "section": "Themes and interpretations",
+   "text": "The film can be seen as a spiritual successor to The Searchers, according to Roger Ebert.",
+   "links": [
+    {
+     "text": "The Searchers",
+     "title": "The Searchers",
+     "qid": "Q276769",
+     "description": "1956 film by John Ford",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#10",
+   "section": "Critical response",
+   "text": "On the review aggregator Rotten Tomatoes, the film holds an approval rating of 89% based on 163 reviews and an average rating of 9.5/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#11",
+   "section": "Critical response",
+   "text": "Metacritic gives the film a score of 94 out of 100, based on reviews from 23 critics, indicating \"universal\" acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#12",
+   "section": "Critical response",
+   "text": "The Village Voice ranked Taxi Driver at number 33 in its Top 250 \"Best Films of the Century\" list in 1999, based on a poll of critics.",
+   "links": [
+    {
+     "text": "The Village Voice",
+     "title": "The Village Voice",
+     "qid": "Q876158",
+     "description": "American weekly newspaper",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#13",
+   "section": "Legacy",
+   "text": "The film also influenced the Charles Winkler film You Talkin' to Me?",
+   "links": [
+    {
+     "text": "Charles Winkler",
+     "title": "Charles Winkler",
+     "qid": "Q2960460",
+     "description": "American director, producer (active 1979– )",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "You Talkin' to Me?",
+     "title": "You Talkin' to Me? (film)",
+     "qid": "Q11837573",
+     "description": "1987 film by Charles Winkler",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#14",
+   "section": "Legacy",
+   "text": "The 1994 portrayal of psychopath Albie Kinsella by Robert Carlyle in the British television series Cracker was in part inspired by Travis Bickle, and Carlyle's performance has frequently been compared to De Niro's as a result.",
+   "links": [
+    {
+     "text": "Robert Carlyle",
+     "title": "Robert Carlyle",
+     "qid": "Q207307",
+     "description": "Scottish actor (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Cracker",
+     "title": "Cracker (British TV series)",
+     "qid": "Q1482392",
+     "description": "British television crime drama series (1993–2006)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#15",
+   "section": "Legacy",
+   "text": "The vigilante ending inspired Jacques Audiard for his 2015 Palme d'Or-winning film Dheepan.",
+   "links": [
+    {
+     "text": "Jacques Audiard",
+     "title": "Jacques Audiard",
+     "qid": "Q382389",
+     "description": "French filmmaker (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Palme d'Or",
+     "title": "Palme d'Or",
+     "qid": "Q179808",
+     "description": "Highest prize awarded at the Cannes Film Festival",
+     "instanceOf": [
+      "Q28444913"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "Dheepan",
+     "title": "Dheepan",
+     "qid": "Q19816574",
+     "description": "2015 film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#16",
+   "section": "Legacy",
+   "text": "The 2019 film Joker, directed by Todd Phillips, also draws inspiration from Taxi Driver.",
+   "links": [
+    {
+     "text": "Joker",
+     "title": "Joker (2019 film)",
+     "qid": "Q42759035",
+     "description": "2019 film by Todd Phillips",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2019
+    },
+    {
+     "text": "Todd Phillips",
+     "title": "Todd Phillips",
+     "qid": "Q362824",
+     "description": "American filmmaker (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "taxi-driver#17",
+   "section": "\"You talkin' to me?\"",
+   "text": "While Scorsese said that he drew inspiration from John Huston's 1967 film Reflections in a Golden Eye, from a scene in which Marlon Brando's character is facing the mirror, screenwriter Paul Schrader said that De Niro improvised the dialogue, and that his performance was inspired by \"an underground New York comedian\" whom he had once seen, possibly including his signature line.",
+   "links": [
+    {
+     "text": "John Huston",
+     "title": "John Huston",
+     "qid": "Q51575",
+     "description": "American-Irish filmmaker and actor (1906–1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Reflections in a Golden Eye",
+     "title": "Reflections in a Golden Eye (film)",
+     "qid": "Q1423551",
+     "description": "1967 film by John Huston",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Marlon Brando",
+     "title": "Marlon Brando",
+     "qid": "Q34012",
+     "description": "American actor (1924–2004)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "work": {
+  "title": "Andor",
+  "qid": "Q60462338",
+  "description": "2022–2025 Star Wars television series",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2022,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q5321636",
+    "Q7648702",
+    "Q22958724"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q15429514",
+    "Q63940544"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q353117"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "andor-tv-series#0",
+   "section": "Writing",
+   "text": "The season shows the destruction of Andor's homeworld when he was a boy and is then based on Andor's adopted planet, which becomes radicalized against the Empire.",
+   "links": [
+    {
+     "text": "Empire",
+     "title": "Galactic Empire",
+     "qid": "Q52347",
+     "description": "Fictional state in the Star Wars franchise",
+     "instanceOf": [
+      "Q653007",
+      "Q55586013"
+     ],
+     "year": 19
+    }
+   ]
+  },
+  {
+   "id": "andor-tv-series#1",
+   "section": "Writing",
+   "text": "Gilroy expressed that after gaining confidence in Dulau's acting abilities from director feedback during the production of the first season, he did not want to leave the relationship between Kleya and Luthen ambiguous or explained by other creators, leading to the creation of the flashback scenes in \"Make It Stop\", depicting their relationship, which was inspired by the road movie Paper Moon (1973).",
+   "links": [
+    {
+     "text": "flashback",
+     "title": "Flashback (narrative)",
+     "qid": "Q473432",
+     "description": "Interjected scene that takes a narrative back in time",
+     "instanceOf": [
+      "Q10428845",
+      "Q1001378"
+     ],
+     "year": null
+    },
+    {
+     "text": "Make It Stop",
+     "title": "Make It Stop (Andor)",
+     "qid": "Q134612873",
+     "description": "10th episode of the 2nd season of Andor",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2025
+    },
+    {
+     "text": "road movie",
+     "title": "Road movie",
+     "qid": "Q628165",
+     "description": "Film genre in which the main characters embark on a road trip",
+     "instanceOf": [
+      "Q201658",
+      "Q59825918"
+     ],
+     "year": null
+    },
+    {
+     "text": "Paper Moon",
+     "title": "Paper Moon (film)",
+     "qid": "Q603162",
+     "description": "1973 film by Peter Bogdanovich",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "andor-tv-series#2",
+   "section": "Season 1",
+   "text": "The review aggregator website Rotten Tomatoes reported an approval rating of 96% with an average rating of 8.45/10 based on 606 critic reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "andor-tv-series#3",
+   "section": "Season 1",
+   "text": "Metacritic, which uses a weighted average, assigned a score of 74 out of 100 based on 31 critics, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

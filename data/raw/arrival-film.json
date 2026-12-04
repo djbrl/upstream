@@ -1,0 +1,333 @@
+{
+ "work": {
+  "title": "Arrival (film)",
+  "qid": "Q20382729",
+  "description": "2016 American science fiction drama film",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2016,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q548823"
+   ],
+   "screenwriter": [
+    "Q5386707",
+    "Q503095"
+   ],
+   "composer": [
+    "Q428347"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "arrival-film#0",
+   "section": "Lead",
+   "text": "Arrival is a 2016 American science fiction drama film directed by Denis Villeneuve and written by Eric Heisserer, based on the 1998 novella \"Story of Your Life\" by Ted Chiang.",
+   "links": [
+    {
+     "text": "science fiction drama",
+     "title": "Drama (film and television)",
+     "qid": "Q130232",
+     "description": "Genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Denis Villeneuve",
+     "title": "Denis Villeneuve",
+     "qid": "Q548823",
+     "description": "Canadian filmmaker (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eric Heisserer",
+     "title": "Eric Heisserer",
+     "qid": "Q5386707",
+     "description": "American screenwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Story of Your Life",
+     "title": "Story of Your Life",
+     "qid": "Q7620415",
+     "description": "1998 science fiction novella by Ted Chiang",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Ted Chiang",
+     "title": "Ted Chiang",
+     "qid": "Q503095",
+     "description": "American science fiction writer (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#1",
+   "section": "Development and pre-production",
+   "text": "Arrival is based on the Nebula-winning 1998 science fiction novella \"Story of Your Life\" by Ted Chiang.",
+   "links": [
+    {
+     "text": "Nebula-winning",
+     "title": "Nebula Award for Best Novella",
+     "qid": "Q1086189",
+     "description": "Science fiction and fantasy literary award",
+     "instanceOf": [
+      "Q378427",
+      "Q38033430"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "science fiction",
+     "title": "Science fiction",
+     "qid": "Q24925",
+     "description": "Literary genre",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "novella",
+     "title": "Novella",
+     "qid": "Q149537",
+     "description": "Fictional prose narrative form",
+     "instanceOf": [
+      "Q4263830",
+      "Q19610271"
+     ],
+     "year": null
+    },
+    {
+     "text": "Story of Your Life",
+     "title": "Story of Your Life",
+     "qid": "Q7620415",
+     "description": "1998 science fiction novella by Ted Chiang",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Ted Chiang",
+     "title": "Ted Chiang",
+     "qid": "Q503095",
+     "description": "American science fiction writer (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#2",
+   "section": "Visual effects",
+   "text": "Production designer Patrice Vermette discussed the film in a February 2017 interview with Popular Mechanics, saying that a big influence on the film's look was the works of James Turrell, particularly the design of the meeting room aboard the alien craft.",
+   "links": [
+    {
+     "text": "Patrice Vermette",
+     "title": "Patrice Vermette",
+     "qid": "Q2057150",
+     "description": "Canadian art director (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Popular Mechanics",
+     "title": "Popular Mechanics",
+     "qid": "Q1274577",
+     "description": "American science magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1902
+    },
+    {
+     "text": "James Turrell",
+     "title": "James Turrell",
+     "qid": "Q740966",
+     "description": "American artist known for work with light",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#3",
+   "section": "Visual effects",
+   "text": "The asteroid 15 Eunomia is the inspiration for the look of the heptapod ships.",
+   "links": [
+    {
+     "text": "asteroid",
+     "title": "Asteroid",
+     "qid": "Q3863",
+     "description": "Minor planet found within the inner Solar System",
+     "instanceOf": [
+      "Q17444909"
+     ],
+     "year": null
+    },
+    {
+     "text": "15 Eunomia",
+     "title": "15 Eunomia",
+     "qid": "Q107528",
+     "description": "Stony main-belt asteroid",
+     "instanceOf": [
+      "Q3863"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#4",
+   "section": "Linguistics",
+   "text": "The film uses a script designed by the artist Martine Bertrand, based on scriptwriter Heisserer's original concept.",
+   "links": [
+    {
+     "text": "script",
+     "title": "Writing system",
+     "qid": "Q8192",
+     "description": "Convention of symbols representing language",
+     "instanceOf": [
+      "Q96116695"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#5",
+   "section": "Music and soundtrack",
+   "text": "Jóhann Jóhannsson began writing the score as the shooting started, drawing on the screenplay and concept art for inspiration.",
+   "links": [
+    {
+     "text": "Jóhann Jóhannsson",
+     "title": "Jóhann Jóhannsson",
+     "qid": "Q428347",
+     "description": "Icelandic musician and composer (1969–2018)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#6",
+   "section": "Music and soundtrack",
+   "text": "Due to the prominent use of Richter's music, which had also featured in Martin Scorsese's film Shutter Island, Jóhann's score was deemed ineligible for the Academy Award for Best Original Score, the rationale being that voters would be influenced by the use of preexisting music when judging its merits.",
+   "links": [
+    {
+     "text": "Martin Scorsese",
+     "title": "Martin Scorsese",
+     "qid": "Q41148",
+     "description": "American filmmaker (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Shutter Island",
+     "title": "Shutter Island (film)",
+     "qid": "Q210364",
+     "description": "2010 American film by Martin Scorsese",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Academy Award for Best Original Score",
+     "title": "Academy Award for Best Original Score",
+     "qid": "Q488651",
+     "description": "Motion picture award for music",
+     "instanceOf": [
+      "Q19020",
+      "Q96474685"
+     ],
+     "year": 1935
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#7",
+   "section": "Critical response",
+   "text": "On Rotten Tomatoes, the film has an approval rating of 94% based on 439 reviews, with an average rating of 8.40/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "average rating",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "arrival-film#8",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has a score of 81 out of 100, based on 52 reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,123 @@
+{
+ "work": {
+  "title": "Paranoid (album)",
+  "qid": "Q271787",
+  "description": "1970 studio album by Black Sabbath",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1970,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q47670"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "paranoid-album#0",
+   "section": "Lead",
+   "text": "Paranoid is widely regarded as one of the greatest and most influential heavy metal albums of all time, often cited as a key influence for the development of the genre, as well as one of its earliest albums.",
+   "links": [
+    {
+     "text": "heavy metal",
+     "title": "Heavy metal music",
+     "qid": "Q38848",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451",
+      "Q14946528"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "paranoid-album#1",
+   "section": "Composition",
+   "text": "Geezer also liked to put a lot of topical stuff, like Vietnam references, into our songs.",
+   "links": [
+    {
+     "text": "Vietnam",
+     "title": "Vietnam War",
+     "qid": "Q8740",
+     "description": "1955–1975 war in Southeast Asia",
+     "instanceOf": [
+      "Q864113",
+      "Q8465"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "paranoid-album#2",
+   "section": "Composition",
+   "text": "Bob Dylan had long since faded from the present memory and there was nobody talkin' about the things that I wanted to talk about – political stuff – so that's what inspired me.\"",
+   "links": [
+    {
+     "text": "Bob Dylan",
+     "title": "Bob Dylan",
+     "qid": "Q392",
+     "description": "American singer-songwriter (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "paranoid-album#3",
+   "section": "Composition",
+   "text": "Django Reinhardt's jazz influence is apparent on Iommi's guitar playing.",
+   "links": [
+    {
+     "text": "Django Reinhardt",
+     "title": "Django Reinhardt",
+     "qid": "Q44122",
+     "description": "French jazz musician (1910–1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "paranoid-album#4",
+   "section": "Release and reception",
+   "text": "From contemporary reviews, an uncredited writer in Disc praised the album, declaring the group's music as \"tight, loud, simple and exciting\" with material based on \"simple, catchy riffs [...] with lyrics that don't put them in the Dylan class\".",
+   "links": [
+    {
+     "text": "Disc",
+     "title": "Disc (magazine)",
+     "qid": "Q3282454",
+     "description": "British popular music magazine",
+     "instanceOf": [
+      "Q1002697"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Dylan",
+     "title": "Bob Dylan",
+     "qid": "Q392",
+     "description": "American singer-songwriter (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

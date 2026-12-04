@@ -1,0 +1,952 @@
+{
+ "work": {
+  "title": "Batman: The Animated Series",
+  "qid": "Q673517",
+  "description": "American animated television series",
+  "instanceOf": [
+   "Q117467246"
+  ],
+  "year": 1992,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q193338"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q369717",
+    "Q313048"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "batman-the-animated-series#0",
+   "section": "Lead",
+   "text": "Batman: The Animated Series (often shortened as Batman TAS or BTAS) is an American animated superhero television series based on the DC Comics superhero Batman.",
+   "links": [
+    {
+     "text": "animated",
+     "title": "Animated series",
+     "qid": "Q581714",
+     "description": "Set of animated works with a common series title",
+     "instanceOf": [
+      "Q124027012",
+      "Q140354053"
+     ],
+     "year": null
+    },
+    {
+     "text": "superhero",
+     "title": "Superhero fiction",
+     "qid": "Q7643432",
+     "description": "Subgenre of speculative fiction",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "DC Comics",
+     "title": "DC Comics",
+     "qid": "Q2924461",
+     "description": "American comic book publisher",
+     "instanceOf": [
+      "Q1114515",
+      "Q1320047"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Batman",
+     "title": "Batman",
+     "qid": "Q2695156",
+     "description": "DC Comics superhero",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15773347",
+      "Q15773317",
+      "Q15711870",
+      "Q80447738",
+      "Q76450109",
+      "Q117089018"
+     ],
+     "year": 1939
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#1",
+   "section": "Series overview",
+   "text": "\"Moon of the Wolf\" sees Batman investigating werewolf attacks based on Batman #255.",
+   "links": [
+    {
+     "text": "Batman",
+     "title": "Batman (comic book)",
+     "qid": "Q2633138",
+     "description": "American comic book series",
+     "instanceOf": [
+      "Q14406742"
+     ],
+     "year": 1940
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#2",
+   "section": "Development",
+   "text": "Radomski, who knew Batman primarily from the 1966 series and the 1989 Tim Burton film, was particularly inspired by the latter.",
+   "links": [
+    {
+     "text": "1966 series",
+     "title": "Batman (TV series)",
+     "qid": "Q1247201",
+     "description": "1966 American superhero comedy television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "1989 Tim Burton",
+     "title": "Batman (1989 film)",
+     "qid": "Q116852",
+     "description": "1989 superhero film by Tim Burton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#3",
+   "section": "Development",
+   "text": "They decided to draw inspiration from the 1940 Superman series and received assistance from the studio Lightbox Animation.",
+   "links": [
+    {
+     "text": "Superman",
+     "title": "Superman (1940s animated film series)",
+     "qid": "Q1975401",
+     "description": "Series of animated short films",
+     "instanceOf": [
+      "Q113791292"
+     ],
+     "year": 1941
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#4",
+   "section": "Visual style and themes",
+   "text": "Originally, the series was partly inspired by Tim Burton's blockbuster Batman (1989), which portrayed Batman's universe as darker than in previous adaptations.",
+   "links": [
+    {
+     "text": "Tim Burton",
+     "title": "Tim Burton",
+     "qid": "Q56008",
+     "description": "American filmmaker (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Batman",
+     "title": "Batman (1989 film)",
+     "qid": "Q116852",
+     "description": "1989 superhero film by Tim Burton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#5",
+   "section": "Visual style and themes",
+   "text": "The series also took influence from Burton's sequel film, Batman Returns (1992).",
+   "links": [
+    {
+     "text": "Batman Returns",
+     "title": "Batman Returns",
+     "qid": "Q189054",
+     "description": "1992 superhero film directed by Tim Burton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#6",
+   "section": "Visual style and themes",
+   "text": "The creators abandoned some of the gothic aspects of the film, instead incorporating more Art Deco elements inspired by 1940s-era New York, coining this unique aesthetic \"Dark Deco.\"",
+   "links": [
+    {
+     "text": "gothic",
+     "title": "Gothic fiction",
+     "qid": "Q20669641",
+     "description": "Romance, horror and death literary genre",
+     "instanceOf": [
+      "Q1406161",
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "Art Deco",
+     "title": "Art Deco",
+     "qid": "Q173782",
+     "description": "20th-century architectural and art style",
+     "instanceOf": [
+      "Q1792644",
+      "Q968159"
+     ],
+     "year": 1910
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#7",
+   "section": "Visual style and themes",
+   "text": "The series employs \"vintage\" colors, partly inspired by the 1940s Superman cartoons, as well as film noir classics like The Cabinet of Dr.",
+   "links": [
+    {
+     "text": "vintage",
+     "title": "Vintage design",
+     "qid": "Q48997611",
+     "description": "Valued object from an earlier era",
+     "instanceOf": [
+      "Q1292119"
+     ],
+     "year": null
+    },
+    {
+     "text": "Superman",
+     "title": "Superman (1940s animated film series)",
+     "qid": "Q1975401",
+     "description": "Series of animated short films",
+     "instanceOf": [
+      "Q113791292"
+     ],
+     "year": 1941
+    },
+    {
+     "text": "film noir",
+     "title": "Film noir",
+     "qid": "Q185867",
+     "description": "Crime films with cynical atmosphere",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Cabinet of Dr. Caligari",
+     "title": "The Cabinet of Dr. Caligari",
+     "qid": "Q153886",
+     "description": "1920 film by Robert Wiene",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#8",
+   "section": "Visual style and themes",
+   "text": "Background designer Ted Blackman cited Eyvind Earle and Bruce McCall as influences, particularly for their ability to depict \"cartoonish settings.\"",
+   "links": [
+    {
+     "text": "Eyvind Earle",
+     "title": "Eyvind Earle",
+     "qid": "Q436135",
+     "description": "American artist and author (1916–2000)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bruce McCall",
+     "title": "Bruce McCall",
+     "qid": "Q4977974",
+     "description": "Canadian author and illustrator (1935–2023)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#9",
+   "section": "Animation and character design",
+   "text": "He also mentioned that real people served as inspirations, such as Rhea Perlman for Jesse and George Will for The Ventriloquist.",
+   "links": [
+    {
+     "text": "Rhea Perlman",
+     "title": "Rhea Perlman",
+     "qid": "Q234058",
+     "description": "American actress (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Ventriloquist",
+     "title": "Ventriloquist (character)",
+     "qid": "Q2624426",
+     "description": "Comics character",
+     "instanceOf": [
+      "Q15632617",
+      "Q1114461"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#10",
+   "section": "Animation and character design",
+   "text": "Initially, Nowlan designed The Penguin and The Riddler based on the 1966 Batman series, but his designs were ultimately rejected.",
+   "links": [
+    {
+     "text": "The Penguin",
+     "title": "Penguin (character)",
+     "qid": "Q384193",
+     "description": "DC Comics supervillain",
+     "instanceOf": [
+      "Q15632617",
+      "Q1114461",
+      "Q15711870",
+      "Q15773317",
+      "Q15773347",
+      "Q1569167",
+      "Q76450109"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Riddler",
+     "title": "Riddler",
+     "qid": "Q836789",
+     "description": "Comic book supervillain",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15711870",
+      "Q15773347",
+      "Q15773317",
+      "Q1569167"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#11",
+   "section": "Animation and character design",
+   "text": "Instead, The Penguin's appearance was modeled after his depiction in the film Batman Returns, featuring deformities and slicked-back black hair.",
+   "links": [
+    {
+     "text": "Batman Returns",
+     "title": "Batman Returns",
+     "qid": "Q189054",
+     "description": "1992 superhero film directed by Tim Burton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#12",
+   "section": "Animation and character design",
+   "text": "Bruce Wayne's design was inspired by Walter M.",
+   "links": [
+    {
+     "text": "Walter M. Baumhofer",
+     "title": "Walter M. Baumhofer",
+     "qid": "Q7965512",
+     "description": "American illustrator (1904–1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#13",
+   "section": "Animation and character design",
+   "text": "The appearance of the Gray Ghost was largely inspired by the hero The Shadow.",
+   "links": [
+    {
+     "text": "The Shadow",
+     "title": "The Shadow",
+     "qid": "Q967116",
+     "description": "Fictional character",
+     "instanceOf": [
+      "Q3658341",
+      "Q15773347",
+      "Q15632617",
+      "Q108065012",
+      "Q1114461"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#14",
+   "section": "Animation and character design",
+   "text": "Other character inspirations include the Mad Bomber, who was based on Timm, while Charlie Collins was based on Burnett.",
+   "links": [
+    {
+     "text": "Mad Bomber",
+     "title": "George Metesky",
+     "qid": "Q3101761",
+     "description": "American electrician, mechanic, and bomber (1903–1994)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#15",
+   "section": "Animation and character design",
+   "text": "Harvey Bullock's appearance was inspired by one of the criminals Batman fights in the short film The Dark Knight's First Night.",
+   "links": [
+    {
+     "text": "The Dark Knight's First Night",
+     "title": "DC Animated Universe",
+     "qid": "Q900829",
+     "description": "Shared fictional universe",
+     "instanceOf": [
+      "Q92343145",
+      "Q196600",
+      "Q3275581"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#16",
+   "section": "Writing and voice recording",
+   "text": "The character is partly based on the one played by Arleen Sorkin, a friend of Paul Dini, during a dream sequence in an episode of Days of Our Lives.",
+   "links": [
+    {
+     "text": "Days of Our Lives",
+     "title": "Days of Our Lives",
+     "qid": "Q185059",
+     "description": "American daytime television soap opera (since 1965)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#17",
+   "section": "Writing and voice recording",
+   "text": "Her real name is Harleen Quinzel, and she is named Harley Quinn in reference to the character Harlequin from the commedia dell'arte, whose costume shape she is modeled after.",
+   "links": [
+    {
+     "text": "commedia dell'arte",
+     "title": "Commedia dell'arte",
+     "qid": "Q191890",
+     "description": "Form of theatre originating in Italy",
+     "instanceOf": [
+      "Q7777573",
+      "Q17489659"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#18",
+   "section": "Soundtrack",
+   "text": "She crafted character-specific themes based on traits, voice acting, and design, mirroring the techniques of composers like John Williams and Howard Shore.",
+   "links": [
+    {
+     "text": "John Williams",
+     "title": "John Williams",
+     "qid": "Q131285",
+     "description": "American composer and conductor (born 1932)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Howard Shore",
+     "title": "Howard Shore",
+     "qid": "Q207773",
+     "description": "Canadian film score composer (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#19",
+   "section": "Television broadcasts",
+   "text": "This shift also influenced planned storylines, including a scrapped episode featuring Catwoman and Black Canary due to Robin's absence.",
+   "links": [
+    {
+     "text": "Catwoman",
+     "title": "Catwoman",
+     "qid": "Q158952",
+     "description": "Comic book character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15773317",
+      "Q15711870",
+      "Q15773347",
+      "Q1569167",
+      "Q80447738"
+     ],
+     "year": null
+    },
+    {
+     "text": "Black Canary",
+     "title": "Black Canary",
+     "qid": "Q599124",
+     "description": "DC comics superheroine",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q65967030"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#20",
+   "section": "Critical reception",
+   "text": "Maya Phillips' of The New York Times highlighted the series' impact on how Batman was portrayed in future media; much like the 1989 film Batman, the series departed from previous campy versions, embracing a darker, more mature narrative influenced by Frank Miller's comics while balancing serious themes with humor.",
+   "links": [
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    },
+    {
+     "text": "Batman",
+     "title": "Batman (1989 film)",
+     "qid": "Q116852",
+     "description": "1989 superhero film by Tim Burton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "campy",
+     "title": "Camp (style)",
+     "qid": "Q857784",
+     "description": "Ostentatious style and sensibility",
+     "instanceOf": [
+      "Q59342802"
+     ],
+     "year": null
+    },
+    {
+     "text": "Frank Miller",
+     "title": "Frank Miller",
+     "qid": "Q207676",
+     "description": "American writer, artist, and director (born 1957)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#21",
+   "section": "Critical reception",
+   "text": "The review applauded the series for revitalizing classic villains and introducing memorable characters like Harley Quinn, cementing its influence on subsequent Batman adaptations, and foreseeing the franchise's enduring popularity across different media platforms.",
+   "links": [
+    {
+     "text": "Harley Quinn",
+     "title": "Harley Quinn",
+     "qid": "Q849477",
+     "description": "DC Comics character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15711870",
+      "Q15773317",
+      "Q15773347",
+      "Q1569167",
+      "Q76450109",
+      "Q99771237",
+      "Q80447738"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#22",
+   "section": "Legacy",
+   "text": "There are also Animated-inspired alternate skins for Catwoman, Nightwing, and Robin.",
+   "links": [
+    {
+     "text": "Catwoman",
+     "title": "Catwoman",
+     "qid": "Q158952",
+     "description": "Comic book character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15773317",
+      "Q15711870",
+      "Q15773347",
+      "Q1569167",
+      "Q80447738"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nightwing",
+     "title": "Nightwing",
+     "qid": "Q686623",
+     "description": "DC Comics superhero",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robin",
+     "title": "Robin (character)",
+     "qid": "Q59996",
+     "description": "DC Comics superhero",
+     "instanceOf": [
+      "Q65048168",
+      "Q1114461",
+      "Q15711870",
+      "Q15773347",
+      "Q15773317",
+      "Q65967030"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#23",
+   "section": "Legacy",
+   "text": "Actor Robert Pattinson, who portrays Batman in The Batman (2022), has cited Batman: Mask of the Phantasm as an example of Batman media that effectively captured the character's psyche in a fashion he hoped his interpretation would emulate.",
+   "links": [
+    {
+     "text": "Robert Pattinson",
+     "title": "Robert Pattinson",
+     "qid": "Q36767",
+     "description": "English actor (born 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Batman",
+     "title": "The Batman (film)",
+     "qid": "Q61117344",
+     "description": "2022 superhero film by Matt Reeves",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#24",
+   "section": "Legacy",
+   "text": "The series is a key inspiration for the 2024 animated series Batman: Caped Crusader, again developed by Bruce Timm.",
+   "links": [
+    {
+     "text": "Batman: Caped Crusader",
+     "title": "Batman: Caped Crusader",
+     "qid": "Q125988942",
+     "description": "American animated superhero series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#25",
+   "section": "Canceled projects",
+   "text": "A Catwoman spin-off series based on Batman: The Animated Series was briefly considered by the Fox network in the early 1990s.",
+   "links": [
+    {
+     "text": "spin-off",
+     "title": "Spin-off (media)",
+     "qid": "Q1186399",
+     "description": "Narrative work derived from existing works",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#26",
+   "section": "Feature films",
+   "text": "Batman: Mask of the Phantasm (1993) – based on The Animated Series; the film started production as a direct-to-video release, but was ultimately changed into a theatrical release.",
+   "links": [
+    {
+     "text": "Batman: Mask of the Phantasm",
+     "title": "Batman: Mask of the Phantasm",
+     "qid": "Q810858",
+     "description": "1993 film by Eric Radomski and Bruce Timm",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#27",
+   "section": "Comic adaptations",
+   "text": "This new series is based on the animated series and follows shortly after its conclusion, featuring Tim Drake as he adjusts to his role as the new Robin alongside Batman.",
+   "links": [
+    {
+     "text": "Tim Drake",
+     "title": "Tim Drake",
+     "qid": "Q1076696",
+     "description": "DC Comics character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15711870",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robin",
+     "title": "Robin (character)",
+     "qid": "Q59996",
+     "description": "DC Comics superhero",
+     "instanceOf": [
+      "Q65048168",
+      "Q1114461",
+      "Q15711870",
+      "Q15773347",
+      "Q15773317",
+      "Q65967030"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#28",
+   "section": "Video games",
+   "text": "Several video games based on the animated continuity were released during the 16-bit game-machine era, using The Adventures of Batman & Robin second season branding.",
+   "links": [
+    {
+     "text": "16-bit game-machine era",
+     "title": "Fourth generation of video game consoles",
+     "qid": "Q129585",
+     "description": "Gaming generation from 1987 to 2004",
+     "instanceOf": [
+      "Q61697632"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "The Adventures of Batman & Robin",
+     "title": "The Adventures of Batman & Robin (video game)",
+     "qid": "Q890852",
+     "description": "1994 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#29",
+   "section": "Video games",
+   "text": "There was also a game made for the Game Boy based on the series and created around the same time.",
+   "links": [
+    {
+     "text": "Game Boy",
+     "title": "Game Boy",
+     "qid": "Q186437",
+     "description": "Handheld Nintendo game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "batman-the-animated-series#30",
+   "section": "Video games",
+   "text": "In Lego DC Super-Villains, a downloadable content level was released, based on the Batman: Mask of the Phantasm film, and contained some characters from the show, including the Batman: The Animated Series version of Batman, The Joker, Harley Quinn, Two-Face, Andrea Beaumont as The Phantasm, The Mad Hatter, Man-Bat, and Captain Clown.",
+   "links": [
+    {
+     "text": "Lego DC Super-Villains",
+     "title": "Lego DC Super-Villains",
+     "qid": "Q54554238",
+     "description": "2018 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "downloadable content",
+     "title": "Downloadable content",
+     "qid": "Q1066707",
+     "description": "Additional content for a video game",
+     "instanceOf": [
+      "Q81941037"
+     ],
+     "year": null
+    },
+    {
+     "text": "Batman: Mask of the Phantasm",
+     "title": "Batman: Mask of the Phantasm",
+     "qid": "Q810858",
+     "description": "1993 film by Eric Radomski and Bruce Timm",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "The Joker",
+     "title": "Joker (character)",
+     "qid": "Q217533",
+     "description": "Supervillain appearing in DC Comics",
+     "instanceOf": [
+      "Q15632617",
+      "Q1114461",
+      "Q15773347",
+      "Q15773317",
+      "Q15711870",
+      "Q1569167",
+      "Q80447738"
+     ],
+     "year": 1940
+    },
+    {
+     "text": "Harley Quinn",
+     "title": "Harley Quinn",
+     "qid": "Q849477",
+     "description": "DC Comics character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15711870",
+      "Q15773317",
+      "Q15773347",
+      "Q1569167",
+      "Q76450109",
+      "Q99771237",
+      "Q80447738"
+     ],
+     "year": null
+    },
+    {
+     "text": "Two-Face",
+     "title": "Two-Face",
+     "qid": "Q295599",
+     "description": "DC Comics supervillain",
+     "instanceOf": [
+      "Q1114461",
+      "Q15773347",
+      "Q15773317",
+      "Q15711870",
+      "Q15632617",
+      "Q1569167"
+     ],
+     "year": null
+    },
+    {
+     "text": "Andrea Beaumont",
+     "title": "Andrea Beaumont",
+     "qid": "Q3547709",
+     "description": "Comics character",
+     "instanceOf": [
+      "Q15632617",
+      "Q15711870",
+      "Q1114461"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Mad Hatter",
+     "title": "Mad Hatter (DC Comics)",
+     "qid": "Q83629",
+     "description": "Fictional DC Comics character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15711870",
+      "Q1569167",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Man-Bat",
+     "title": "Man-Bat",
+     "qid": "Q1471053",
+     "description": "DC Comics character",
+     "instanceOf": [
+      "Q15632617",
+      "Q100657007",
+      "Q1114461",
+      "Q15711870",
+      "Q3855553",
+      "Q1569167"
+     ],
+     "year": 1970
+    }
+   ]
+  }
+ ]
+}

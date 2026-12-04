@@ -1,0 +1,419 @@
+{
+ "work": {
+  "title": "Grand Theft Auto V",
+  "qid": "Q17452",
+  "description": "2013 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2013,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q935340"
+   ],
+   "composer": [
+    "Q704757",
+    "Q522680",
+    "Q153616",
+    "Q55637894"
+   ],
+   "developer": [
+    "Q94893",
+    "Q959329",
+    "Q1750959",
+    "Q1989672",
+    "Q1542578",
+    "Q2083043"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q6530643",
+    "Q96082112"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "grand-theft-auto-v#0",
+   "section": "Lead",
+   "text": "Set within the fictional state of San Andreas, based on Southern California, the single-player story follows three protagonists—retired bank robber Michael De Santa (Ned Luke), street gangster Franklin Clinton (Shawn Fonteno), and drug dealer and gunrunner Trevor Philips (Steven Ogg)—and their attempts to commit heists while under pressure from a corrupt government agency and powerful criminals.",
+   "links": [
+    {
+     "text": "San Andreas",
+     "title": "Grand Theft Auto",
+     "qid": "Q132730",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Southern California",
+     "title": "Southern California",
+     "qid": "Q844837",
+     "description": "Geographic and cultural region of the US",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "single-player",
+     "title": "Single-player video game",
+     "qid": "Q208850",
+     "description": "Video game that permits only one player",
+     "instanceOf": [
+      "Q1971694"
+     ],
+     "year": null
+    },
+    {
+     "text": "protagonists",
+     "title": "Protagonist",
+     "qid": "Q215972",
+     "description": "Main character of a creative work",
+     "instanceOf": [
+      "Q109682310"
+     ],
+     "year": null
+    },
+    {
+     "text": "bank robber",
+     "title": "Bank robbery",
+     "qid": "Q806824",
+     "description": "Crime of stealing from a bank using violence or threat thereof",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Ned Luke",
+     "title": "Ned Luke",
+     "qid": "Q18361225",
+     "description": "American actor (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "gangster",
+     "title": "Gangster",
+     "qid": "Q46961",
+     "description": "Member of a criminal gang",
+     "instanceOf": [
+      "Q12737077"
+     ],
+     "year": null
+    },
+    {
+     "text": "Shawn Fonteno",
+     "title": "Shawn Fonteno",
+     "qid": "Q17351932",
+     "description": "American actor and rapper (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "gunrunner",
+     "title": "Arms trafficking",
+     "qid": "Q2431020",
+     "description": "Illegal trafficking or smuggling of contraband weapons or ammunition",
+     "instanceOf": [
+      "Q130583773"
+     ],
+     "year": null
+    },
+    {
+     "text": "Trevor Philips",
+     "title": "Trevor Philips",
+     "qid": "Q15622224",
+     "description": "Fictional character in Grand Theft Auto V",
+     "instanceOf": [
+      "Q1569167",
+      "Q15632617"
+     ],
+     "year": null
+    },
+    {
+     "text": "Steven Ogg",
+     "title": "Steven Ogg",
+     "qid": "Q15737531",
+     "description": "Canadian actor (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#1",
+   "section": "Lead",
+   "text": "Players freely roam San Andreas's open-world countryside and fictional city of Los Santos, based on Los Angeles.",
+   "links": [
+    {
+     "text": "freely roam",
+     "title": "Nonlinear gameplay",
+     "qid": "Q2044250",
+     "description": "Gameplay involving unordered sequences",
+     "instanceOf": [
+      "Q55070019"
+     ],
+     "year": null
+    },
+    {
+     "text": "open-world",
+     "title": "Open world",
+     "qid": "Q867123",
+     "description": "Type of video game design",
+     "instanceOf": [
+      "Q107647829"
+     ],
+     "year": null
+    },
+    {
+     "text": "Los Santos",
+     "title": "Los Santos (Grand Theft Auto)",
+     "qid": "Q2734764",
+     "description": "Fictional city based on Los Angeles",
+     "instanceOf": [
+      "Q1964689"
+     ],
+     "year": null
+    },
+    {
+     "text": "Los Angeles",
+     "title": "Los Angeles",
+     "qid": "Q65",
+     "description": "Most populous city in California, US",
+     "instanceOf": [
+      "Q13218391",
+      "Q515",
+      "Q200250",
+      "Q131338872",
+      "Q1093829"
+     ],
+     "year": 1781
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#2",
+   "section": "Lead",
+   "text": "The developers drew influence from many of their previous projects (such as Red Dead Redemption and Max Payne 3) and designed the game around three lead protagonists to innovate on the core structure of its predecessors.",
+   "links": [
+    {
+     "text": "Red Dead Redemption",
+     "title": "Red Dead Redemption",
+     "qid": "Q548203",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Max Payne 3",
+     "title": "Max Payne 3",
+     "qid": "Q736040",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#3",
+   "section": "Development",
+   "text": "The open world was modelled on Southern California and Los Angeles, and its design and in-game render constituted much of the game's early work.",
+   "links": [
+    {
+     "text": "Southern California",
+     "title": "Southern California",
+     "qid": "Q844837",
+     "description": "Geographic and cultural region of the US",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "Los Angeles",
+     "title": "Los Angeles",
+     "qid": "Q65",
+     "description": "Most populous city in California, US",
+     "instanceOf": [
+      "Q13218391",
+      "Q515",
+      "Q200250",
+      "Q131338872",
+      "Q1093829"
+     ],
+     "year": 1781
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#4",
+   "section": "Development",
+   "text": "The team viewed it as a spiritual successor to many of their previous games (such as Grand Theft Auto IV, Red Dead Redemption and Max Payne 3), and designed it to improve upon their gameplay mechanics.",
+   "links": [
+    {
+     "text": "Red Dead Redemption",
+     "title": "Red Dead Redemption",
+     "qid": "Q548203",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Max Payne 3",
+     "title": "Max Payne 3",
+     "qid": "Q736040",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#5",
+   "section": "Initial release",
+   "text": "Grand Theft Auto V received \"universal acclaim\" from critics, according to review aggregator Metacritic, based on 50 reviews for the PlayStation 3 version and 58 reviews for the Xbox 360 version.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#6",
+   "section": "Initial release",
+   "text": "Eurogamer likened them to \"blockbuster set-pieces\", and GameSpot cited the 1995 film Heat as a stylistic influence on their design.",
+   "links": [
+    {
+     "text": "GameSpot",
+     "title": "GameSpot",
+     "qid": "Q45836",
+     "description": "American video game website",
+     "instanceOf": [
+      "Q72398691",
+      "Q43229"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Heat",
+     "title": "Heat (1995 film)",
+     "qid": "Q42198",
+     "description": "Crime drama film by Michael Mann",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#7",
+   "section": "Initial release",
+   "text": "GameTrailers considered the Los Angeles emulation authentic and the open world \"full of voice and personality\".",
+   "links": [
+    {
+     "text": "GameTrailers",
+     "title": "GameTrailers",
+     "qid": "Q677385",
+     "description": "Video game news website",
+     "instanceOf": [
+      "Q72398691"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#8",
+   "section": "Re-release",
+   "text": "Game Informer considered the addition of first-person \"another significant breakthrough for the series\" in the vein of Grand Theft Auto III's shift to third-person from Grand Theft Auto's bird's-eye view.",
+   "links": [
+    {
+     "text": "Grand Theft Auto III",
+     "title": "Grand Theft Auto III",
+     "qid": "Q149106",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Grand Theft Auto",
+     "title": "Grand Theft Auto (video game)",
+     "qid": "Q94501",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#9",
+   "section": "Controversies",
+   "text": "In February 2014, television personality Karen Gravano of the reality television programme Mob Wives filed suit against Rockstar Games in allegation that a character in the game is based on her likeness and story and was depicted without her consent.",
+   "links": [
+    {
+     "text": "Mob Wives",
+     "title": "Mob Wives",
+     "qid": "Q3317572",
+     "description": "2011 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "grand-theft-auto-v#10",
+   "section": "Controversies",
+   "text": "In July, actress Lindsay Lohan filed a lawsuit, claiming elements in the game, including the Lacey Jonas character, were influenced by her image, voice and clothing line without permission.",
+   "links": [
+    {
+     "text": "Lindsay Lohan",
+     "title": "Lindsay Lohan",
+     "qid": "Q44903",
+     "description": "American actress and singer (born 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

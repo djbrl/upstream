@@ -1,0 +1,442 @@
+{
+ "work": {
+  "title": "Nevermind",
+  "qid": "Q17444",
+  "description": "1991 studio album by Nirvana",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1991,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q11649"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "nevermind#0",
+   "section": "Lead",
+   "text": "Musically rooted in grunge and alternative rock, the album also features acoustic ballads and punk-inspired hard rock.",
+   "links": [
+    {
+     "text": "grunge",
+     "title": "Grunge",
+     "qid": "Q11365",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "alternative rock",
+     "title": "Alternative rock",
+     "qid": "Q11366",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q589183"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "acoustic",
+     "title": "Acoustic music",
+     "qid": "Q286080",
+     "description": "Non-electric music created through acoustics",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "punk",
+     "title": "Punk rock",
+     "qid": "Q3071",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "hard rock",
+     "title": "Hard rock",
+     "qid": "Q83270",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "nevermind#1",
+   "section": "Background and early sessions",
+   "text": "Ultimately, eight were recorded, some of which were later rerecorded for Nevermind: \"Imodium\" (later renamed \"Breed\"), \"Dive\" (later released as the B-side to \"Sliver\"), \"In Bloom\", \"Pay to Play\" (later renamed \"Stay Away\"), \"Sappy\", \"Lithium\", \"Here She Comes Now\" (released on Heaven & Hell: A Tribute to the Velvet Underground), and \"Polly\".",
+   "links": [
+    {
+     "text": "Breed",
+     "title": "Breed (song)",
+     "qid": "Q765421",
+     "description": "1991 song by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Dive",
+     "title": "Dive (Nirvana song)",
+     "qid": "Q3032215",
+     "description": "1990 song by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "B-side",
+     "title": "A-side and B-side",
+     "qid": "Q215233",
+     "description": "Two sides of phonograph records and cassettes",
+     "instanceOf": [
+      "Q59913930"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sliver",
+     "title": "Sliver (song)",
+     "qid": "Q1706908",
+     "description": "1990 single by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "In Bloom",
+     "title": "In Bloom",
+     "qid": "Q1129976",
+     "description": "1992 single by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Sappy",
+     "title": "Sappy",
+     "qid": "Q3068429",
+     "description": "1993 song by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Lithium",
+     "title": "Lithium (Nirvana song)",
+     "qid": "Q1130059",
+     "description": "1992 single by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Here She Comes Now",
+     "title": "Here She Comes Now / Venus in Furs",
+     "qid": "Q2491037",
+     "description": "1991 single by Nirvana and Melvins",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Heaven & Hell: A Tribute to the Velvet Underground",
+     "title": "Heaven & Hell: A Tribute to the Velvet Underground",
+     "qid": "Q5694566",
+     "description": "1990 compilation album series by various artists",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Polly",
+     "title": "Polly (Nirvana song)",
+     "qid": "Q1575153",
+     "description": "1991 song by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nevermind#2",
+   "section": "Background and early sessions",
+   "text": "A number of labels courted them; Nirvana signed with Geffen Records imprint DGC Records based on recommendations from Kim Gordon of Sonic Youth and their management company.",
+   "links": [
+    {
+     "text": "Geffen Records",
+     "title": "Geffen Records",
+     "qid": "Q212699",
+     "description": "American record label",
+     "instanceOf": [
+      "Q18127"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "DGC Records",
+     "title": "DGC Records",
+     "qid": "Q2311775",
+     "description": "American record label",
+     "instanceOf": [
+      "Q18127"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Kim Gordon",
+     "title": "Kim Gordon",
+     "qid": "Q240570",
+     "description": "American musician and artist (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sonic Youth",
+     "title": "Sonic Youth",
+     "qid": "Q188626",
+     "description": "American rock band (1981–2011)",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "nevermind#3",
+   "section": "Recording",
+   "text": "These included several Stratocasters fitted with humbucker pickups in the bridge positions, as well as a 1965 Jaguar with DiMarzio pickups and a 1969 Mustang, the latter of which Cobain cited as his favorite due to its design flaws.",
+   "links": [
+    {
+     "text": "Stratocasters",
+     "title": "Fender Stratocaster",
+     "qid": "Q208173",
+     "description": "Solid-body electric guitar",
+     "instanceOf": [
+      "Q29982117"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "humbucker",
+     "title": "Humbucker",
+     "qid": "Q516104",
+     "description": "Electric guitar pickup",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Jaguar",
+     "title": "Fender Jaguar",
+     "qid": "Q775605",
+     "description": "Electric guitar",
+     "instanceOf": [
+      "Q6607"
+     ],
+     "year": 1962
+    },
+    {
+     "text": "DiMarzio",
+     "title": "DiMarzio",
+     "qid": "Q1207857",
+     "description": "American manufacturer of guitar pickups",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Mustang",
+     "title": "Fender Mustang",
+     "qid": "Q384486",
+     "description": "US solid body electric guitar",
+     "instanceOf": [
+      "Q29982117"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nevermind#4",
+   "section": "Music",
+   "text": "Though the album is considered a cornerstone of the grunge genre, it is noted for its musical diversity, which includes acoustic ballads (\"Polly\" and \"Something in the Way\") and punk-influenced hard rock (\"Territorial Pissings\" and \"Stay Away\").",
+   "links": [
+    {
+     "text": "grunge",
+     "title": "Grunge",
+     "qid": "Q11365",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "musical diversity",
+     "title": "Eclecticism in music",
+     "qid": "Q5332963",
+     "description": "Use of diverse music genres",
+     "instanceOf": [
+      "Q6942574",
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "Polly",
+     "title": "Polly (Nirvana song)",
+     "qid": "Q1575153",
+     "description": "1991 song by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    },
+    {
+     "text": "Something in the Way",
+     "title": "Something in the Way",
+     "qid": "Q2716700",
+     "description": "1991 song by Nirvana",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "punk",
+     "title": "Punk rock",
+     "qid": "Q3071",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "hard rock",
+     "title": "Hard rock",
+     "qid": "Q83270",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "nevermind#5",
+   "section": "Title",
+   "text": "Novoselic said the inspiration for the title was the band's cynicism about the public's reaction to Operation Desert Storm.",
+   "links": [
+    {
+     "text": "Operation Desert Storm",
+     "title": "Gulf War",
+     "qid": "Q37643",
+     "description": "1990–1991 conflict in the Middle East",
+     "instanceOf": [
+      "Q198"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "nevermind#6",
+   "section": "Spencer Elden lawsuits",
+   "text": "On September 2, 2022, a judge ruled against Elden, saying he had waited too long to file the suit and cited a 10-year statute of limitations from the date the plaintiff becomes a legal adult at age 18, meaning Elden needed to file before he turned 28 (around 2019).",
+   "links": [
+    {
+     "text": "statute of limitations",
+     "title": "Statute of limitations",
+     "qid": "Q1899048",
+     "description": "Time limit for starting legal proceedings",
+     "instanceOf": [
+      "Q2135465"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nevermind#7",
+   "section": "Cultural impact",
+   "text": "Journalist Chuck Eddy cited Nevermind's release as roughly the end of the \"high album era\".",
+   "links": [
+    {
+     "text": "Chuck Eddy",
+     "title": "Chuck Eddy",
+     "qid": "Q867101",
+     "description": "American music journalist (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "album era",
+     "title": "Album era",
+     "qid": "Q16960681",
+     "description": "1960s–2000s period in the music industry",
+     "instanceOf": [
+      "Q17524420"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nevermind#8",
+   "section": "Cultural impact",
+   "text": "Billboard writer William Goodman lauds the album, particularly in comparison to the music and image of hair metal acts: \"Instead of the chest-beating, coke-blowing, women-objectifying macho rock star of the '80s, Cobain popularized (or re-invigorated) the image of the sensitive artist, the pro-feminism, anti-authoritarian smart alec punk with a sweet smile and gentle soul.\"",
+   "links": [
+    {
+     "text": "Billboard",
+     "title": "Billboard (magazine)",
+     "qid": "Q485240",
+     "description": "American weekly music magazine",
+     "instanceOf": [
+      "Q1002697",
+      "Q12340140",
+      "Q2085381",
+      "Q35127"
+     ],
+     "year": 1894
+    }
+   ]
+  }
+ ]
+}

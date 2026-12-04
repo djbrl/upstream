@@ -1,0 +1,767 @@
+{
+ "work": {
+  "title": "WALL-E",
+  "qid": "Q104905",
+  "description": "2008 film by Andrew Stanton",
+  "instanceOf": [
+   "Q202866"
+  ],
+  "year": 2008,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q328723"
+   ],
+   "screenwriter": [
+    "Q1689199",
+    "Q328723",
+    "Q357627"
+   ],
+   "composer": [
+    "Q319996",
+    "Q175195"
+   ],
+   "developer": [],
+   "performer": [
+    "Q319996"
+   ],
+   "creator": [
+    "Q328723"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "wall-e#0",
+   "section": "Lead",
+   "text": "WALL-E (stylized with an interpunct as WALL·E) is a 2008 American animated science fiction film directed by Andrew Stanton, who co-wrote the screenplay with Jim Reardon, based on a story by Stanton and Pete Docter.",
+   "links": [
+    {
+     "text": "interpunct",
+     "title": "Middle dot",
+     "qid": "Q1067693",
+     "description": "Typographical symbol",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "science fiction film",
+     "title": "Science fiction film",
+     "qid": "Q471839",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "Andrew Stanton",
+     "title": "Andrew Stanton",
+     "qid": "Q328723",
+     "description": "American filmmaker and animator (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jim Reardon",
+     "title": "Jim Reardon",
+     "qid": "Q1689199",
+     "description": "American animation director and screenwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pete Docter",
+     "title": "Pete Docter",
+     "qid": "Q357627",
+     "description": "American filmmaker (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#1",
+   "section": "Voice cast",
+   "text": "Loyal only to directive A113, he and GO-4 are the only computers not influenced by WALL-E.",
+   "links": [
+    {
+     "text": "A113",
+     "title": "A113",
+     "qid": "Q2818936",
+     "description": "Easter egg used in media",
+     "instanceOf": [
+      "Q1394016",
+      "Q330574"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#2",
+   "section": "Writing",
+   "text": "Stanton formatted his script in a manner reminiscent of Dan O'Bannon's Alien.",
+   "links": [
+    {
+     "text": "Dan O'Bannon",
+     "title": "Dan O'Bannon",
+     "qid": "Q498430",
+     "description": "American screenwriter, director and visual effects supervisor (1946–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "wall-e#3",
+   "section": "Writing",
+   "text": "Therefore, this was the inspiration of the humans degenerating into the alien Gels, and their ancestry would have been revealed in a Planet of the Apes-style ending.",
+   "links": [
+    {
+     "text": "Planet of the Apes",
+     "title": "Planet of the Apes (1968 film)",
+     "qid": "Q59534",
+     "description": "1968 film directed by Franklin J. Schaffner",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "wall-e#4",
+   "section": "Writing",
+   "text": "Stanton developed the metaphorical theme of the humans learning to stand again and \"grow[ing] up\", wanting WALL-E and EVE's relationship to inspire humanity because he felt few films explore how utopian societies come to exist.",
+   "links": [
+    {
+     "text": "utopian",
+     "title": "Utopia",
+     "qid": "Q131156",
+     "description": "Imaginary community with desirable qualities",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#5",
+   "section": "Writing",
+   "text": "As an homage to Get Smart, AUTO takes the plant and goes into the bowels of the ship into a room resembling a brain where he watches videos of Buy n Large's scheme to clean up the Earth falling apart through the years.",
+   "links": [
+    {
+     "text": "Get Smart",
+     "title": "Get Smart",
+     "qid": "Q1247268",
+     "description": "American comedy television series (1965–1970)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "wall-e#6",
+   "section": "Design",
+   "text": "Stanton cited the shallow lens work of Gus Van Sant's films as an influence, as it created intimacy in each close-up.",
+   "links": [
+    {
+     "text": "Gus Van Sant",
+     "title": "Gus Van Sant",
+     "qid": "Q25186",
+     "description": "American filmmaker (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#7",
+   "section": "Design",
+   "text": "In keeping with the artificial Axiom, camera movements were modeled after those of the steadicam.",
+   "links": [
+    {
+     "text": "steadicam",
+     "title": "Steadicam",
+     "qid": "Q744618",
+     "description": "Motion picture camera stabilizer mounts",
+     "instanceOf": [
+      "Q431289"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "wall-e#8",
+   "section": "Animation",
+   "text": "The animators visited recycling stations to study machinery, and also met robot designers, visited NASA's Jet Propulsion Laboratory to study robots, watched a recording of a Mars rover, and borrowed a bomb detecting robot from the San Francisco Police Department.",
+   "links": [
+    {
+     "text": "NASA",
+     "title": "NASA",
+     "qid": "Q23548",
+     "description": "American space and aeronautics agency",
+     "instanceOf": [
+      "Q17505024",
+      "Q1752939"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Jet Propulsion Laboratory",
+     "title": "Jet Propulsion Laboratory",
+     "qid": "Q189325",
+     "description": "NASA federally funded research and development center",
+     "instanceOf": [
+      "Q16986465",
+      "Q1192221",
+      "Q22338329"
+     ],
+     "year": 1936
+    },
+    {
+     "text": "Mars rover",
+     "title": "Mars rover",
+     "qid": "Q389459",
+     "description": "Robotic vehicle for Mars surface exploration",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "bomb detecting robot",
+     "title": "Remote-control vehicle",
+     "qid": "Q17078059",
+     "description": "Type of vehicle",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "San Francisco Police Department",
+     "title": "San Francisco Police Department",
+     "qid": "Q1320247",
+     "description": "Municipal police department in San Francisco, California",
+     "instanceOf": [
+      "Q1758690",
+      "Q732717"
+     ],
+     "year": 1849
+    }
+   ]
+  },
+  {
+   "id": "wall-e#9",
+   "section": "Animation",
+   "text": "WALL-E's eyes were inspired by a pair of binoculars Stanton was given when watching the Oakland Athletics play against the Boston Red Sox.",
+   "links": [
+    {
+     "text": "binoculars",
+     "title": "Binoculars",
+     "qid": "Q102626",
+     "description": "Pair of telescopes mounted side-by-side",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Oakland Athletics",
+     "title": "Oakland Athletics",
+     "qid": "Q131926583",
+     "description": "Professional baseball team in Oakland, California (1968–2024)",
+     "instanceOf": [
+      "Q13027888"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Boston Red Sox",
+     "title": "Boston Red Sox",
+     "qid": "Q213959",
+     "description": "Major League Baseball franchise",
+     "instanceOf": [
+      "Q13027888"
+     ],
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "wall-e#10",
+   "section": "Animation",
+   "text": "Pixar's studies of trash compactors during their visits to recycling stations inspired his body.",
+   "links": [
+    {
+     "text": "compactors",
+     "title": "Compactor",
+     "qid": "Q1131760",
+     "description": "Machine",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#11",
+   "section": "Animation",
+   "text": "Animation director Angus MacLane suggested they attach his arms to a track on the sides of his body to move them around, based on the inkjet printers his father designed.",
+   "links": [
+    {
+     "text": "inkjet printers",
+     "title": "Inkjet printing",
+     "qid": "Q95474715",
+     "description": "Type of computer printing",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#12",
+   "section": "Animation",
+   "text": "Her eyes are modelled on Lite-Brite toys, but Pixar chose not to make them overly expressive as it would be too easy to have her eyes turn into hearts to express love or something similar.",
+   "links": [
+    {
+     "text": "Lite-Brite",
+     "title": "Lite-Brite",
+     "qid": "Q6647504",
+     "description": "Toy comprising a lightbox and pegs",
+     "instanceOf": [
+      "Q11422"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "wall-e#13",
+   "section": "Animation",
+   "text": "Auto was a conscious homage to HAL 9000 from 2001: A Space Odyssey, and the usage of The Blue Danube when Captain McCrea observes his daily tasks, also Also sprach Zarathustra for the showdown between Captain McCrea and Auto furthers that.",
+   "links": [
+    {
+     "text": "HAL 9000",
+     "title": "HAL 9000",
+     "qid": "Q833933",
+     "description": "Space Odyssey character",
+     "instanceOf": [
+      "Q20962530",
+      "Q3658341",
+      "Q15773347",
+      "Q18327510",
+      "Q66481339",
+      "Q1114461"
+     ],
+     "year": null
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "The Blue Danube",
+     "title": "The Blue Danube",
+     "qid": "Q482621",
+     "description": "1866 waltz by Johann Strauss II",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1866
+    },
+    {
+     "text": "Also sprach Zarathustra",
+     "title": "Also sprach Zarathustra",
+     "qid": "Q35720",
+     "description": "1896 symphonic poem by Richard Strauss",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1896
+    }
+   ]
+  },
+  {
+   "id": "wall-e#14",
+   "section": "Animation",
+   "text": "The humans were modelled on sea lions due to their blubbery bodies, as well as babies.",
+   "links": [
+    {
+     "text": "blubbery",
+     "title": "Blubber",
+     "qid": "Q885539",
+     "description": "Thick layer of animal body fat",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#15",
+   "section": "Animation",
+   "text": "The filmmakers dubbed the cockroach WALL-E keeps as a pet \"Hal\", in reference to silent film producer Hal Roach (as well as being an additional reference to HAL 9000).",
+   "links": [
+    {
+     "text": "Hal Roach",
+     "title": "Hal Roach",
+     "qid": "Q72792",
+     "description": "American filmmaker (1892–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#16",
+   "section": "Animation",
+   "text": "Stanton acknowledged Silent Running as an influence because its silent robots were a forerunner to the likes of R2-D2, and that the \"hopeless romantic\" Woody Allen also inspired WALL-E.",
+   "links": [
+    {
+     "text": "Silent Running",
+     "title": "Silent Running",
+     "qid": "Q770904",
+     "description": "1972 American science fiction film by Douglas Trumbull",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "Woody Allen",
+     "title": "Woody Allen",
+     "qid": "Q25089",
+     "description": "American filmmaker and actor (born 1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#17",
+   "section": "Religion",
+   "text": "During writing, a Pixar employee noted to Jim Reardon that EVE was reminiscent of the dove with the olive branch from the story of Noah's Ark, and the story was reworked with EVE finding a plant to return humanity from its voyage.",
+   "links": [
+    {
+     "text": "Jim Reardon",
+     "title": "Jim Reardon",
+     "qid": "Q1689199",
+     "description": "American animation director and screenwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "dove",
+     "title": "Columbidae",
+     "qid": "Q10856",
+     "description": "Family of birds",
+     "instanceOf": [
+      "Q16521"
+     ],
+     "year": null
+    },
+    {
+     "text": "olive branch",
+     "title": "Olive branch",
+     "qid": "Q138550",
+     "description": "Symbol of peace or victory",
+     "instanceOf": [
+      "Q80071",
+      "Q2923673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Noah's Ark",
+     "title": "Noah's Ark",
+     "qid": "Q126553",
+     "description": "Vessel in the Genesis flood narrative",
+     "instanceOf": [
+      "Q34760007"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#18",
+   "section": "Video game",
+   "text": "A platform game based on the movie was published by THQ and developed by Heavy Iron Studios for the PlayStation 3, Xbox 360, Wii version, Asobo Studio for the PlayStation 2 and PC version, Savage Entertainment for the PlayStation Portable version as well as a Nintendo DS game developed by Helixe.",
+   "links": [
+    {
+     "text": "platform game",
+     "title": "Platformer",
+     "qid": "Q828322",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "THQ",
+     "title": "THQ",
+     "qid": "Q580866",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q891723",
+      "Q1137109"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Heavy Iron Studios",
+     "title": "Heavy Iron Studios",
+     "qid": "Q655656",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "PlayStation 3",
+     "title": "PlayStation 3",
+     "qid": "Q10683",
+     "description": "Home video game console by Sony",
+     "instanceOf": [
+      "Q10929058"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Xbox 360",
+     "title": "Xbox 360",
+     "qid": "Q48263",
+     "description": "Microsoft video game console",
+     "instanceOf": [
+      "Q811701",
+      "Q56682555"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Wii",
+     "title": "Wii",
+     "qid": "Q8079",
+     "description": "Home video game console by Nintendo",
+     "instanceOf": [
+      "Q115187350"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Asobo Studio",
+     "title": "Asobo Studio",
+     "qid": "Q2866735",
+     "description": "French video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "PlayStation 2",
+     "title": "PlayStation 2",
+     "qid": "Q10680",
+     "description": "Home video game console by Sony",
+     "instanceOf": [
+      "Q10929058",
+      "Q56682555"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "PC",
+     "title": "Personal computer",
+     "qid": "Q16338",
+     "description": "Computer intended for use by an individual person",
+     "instanceOf": [
+      "Q716676"
+     ],
+     "year": null
+    },
+    {
+     "text": "Savage Entertainment",
+     "title": "Savage Entertainment",
+     "qid": "Q7427715",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "PlayStation Portable",
+     "title": "PlayStation Portable",
+     "qid": "Q170325",
+     "description": "Handheld video game console by Sony",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Nintendo DS",
+     "title": "Nintendo DS",
+     "qid": "Q170323",
+     "description": "Handheld game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Helixe",
+     "title": "THQ",
+     "qid": "Q580866",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q891723",
+      "Q1137109"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "wall-e#19",
+   "section": "Critical response",
+   "text": "At Metacritic, which assigns a normalized rating to reviews from mainstream critics, the film has an average score of 95 out of 100 based on 39 reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "wall-e#20",
+   "section": "Critical response",
+   "text": "IndieWire named WALL-E the third-best film of the year based on their annual survey of 100 film critics, while Movie City News shows that WALL-E appeared in 162 different top 10 lists, out of 286 different critics lists surveyed, the most mentions on a top 10 list of any film released in 2008.",
+   "links": [
+    {
+     "text": "IndieWire",
+     "title": "IndieWire",
+     "qid": "Q6024460",
+     "description": "Film industry and review website",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "wall-e#21",
+   "section": "Accolades",
+   "text": "In June 2025, actors Alden Ehrenreich, David Krumholtz and Nathan Lane, and comedians Paula Poundstone and Phoebe Robinson, all cited the film as among their favorites of the 21st century.",
+   "links": [
+    {
+     "text": "Alden Ehrenreich",
+     "title": "Alden Ehrenreich",
+     "qid": "Q1189113",
+     "description": "American actor (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Krumholtz",
+     "title": "David Krumholtz",
+     "qid": "Q356086",
+     "description": "American actor",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nathan Lane",
+     "title": "Nathan Lane",
+     "qid": "Q491264",
+     "description": "American actor (born 1956)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Paula Poundstone",
+     "title": "Paula Poundstone",
+     "qid": "Q3372564",
+     "description": "American comedian and commentator (born 1959)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Phoebe Robinson",
+     "title": "Phoebe Robinson",
+     "qid": "Q24572439",
+     "description": "American comedian (born 1984)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

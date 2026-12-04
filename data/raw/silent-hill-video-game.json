@@ -1,0 +1,379 @@
+{
+ "work": {
+  "title": "Silent Hill (video game)",
+  "qid": "Q753164",
+  "description": "1999 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1999,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q3194686"
+   ],
+   "screenwriter": [
+    "Q3194686"
+   ],
+   "composer": [
+    "Q315850"
+   ],
+   "developer": [
+    "Q45700",
+    "Q598181"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "silent-hill-video-game#0",
+   "section": "Design",
+   "text": "Toyama, who did not have much experience with horror movies, was influenced by UFOs, the occult, and the works of David Lynch, which affected the game's development.",
+   "links": [
+    {
+     "text": "David Lynch",
+     "title": "David Lynch",
+     "qid": "Q2071",
+     "description": "American filmmaker (1946–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#1",
+   "section": "Design",
+   "text": "The town of Silent Hill is an interpretation of a small American community as imagined by the Japanese team, drawing inspiration from Western literature, films, and depictions of American towns in European and Russian culture.",
+   "links": [
+    {
+     "text": "European",
+     "title": "Culture of Europe",
+     "qid": "Q1377906",
+     "description": "",
+     "instanceOf": [
+      "Q19958368"
+     ],
+     "year": null
+    },
+    {
+     "text": "Russian culture",
+     "title": "Culture of Russia",
+     "qid": "Q1976715",
+     "description": "",
+     "instanceOf": [
+      "Q19958368"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#2",
+   "section": "Design",
+   "text": "The game's joke ending was inspired by a suggestion box created to find alternative explanations for the events in Silent Hill.",
+   "links": [
+    {
+     "text": "suggestion box",
+     "title": "Suggestion box",
+     "qid": "Q2923114",
+     "description": "Feedback collection method",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#3",
+   "section": "Design",
+   "text": "The names and designs of some Silent Hill creatures and puzzles are based on books enjoyed by the character Alessa, including The Lost World by Arthur Conan Doyle and Lewis Carroll's Alice's Adventures in Wonderland.",
+   "links": [
+    {
+     "text": "The Lost World",
+     "title": "The Lost World (Doyle novel)",
+     "qid": "Q785255",
+     "description": "1912 novel by Arthur Conan Doyle",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1912
+    },
+    {
+     "text": "Arthur Conan Doyle",
+     "title": "Arthur Conan Doyle",
+     "qid": "Q35610",
+     "description": "British writer and physician (1859–1930)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lewis Carroll",
+     "title": "Lewis Carroll",
+     "qid": "Q38082",
+     "description": "British author and scholar (1832–1898)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alice's Adventures in Wonderland",
+     "title": "Alice's Adventures in Wonderland",
+     "qid": "Q92640",
+     "description": "1865 children's novel by Lewis Carroll",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1865
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#4",
+   "section": "Design",
+   "text": "Cheryl Mason's first name is based on actress Sheryl Lee, and Lisa Garland's surname is taken from actress Judy Garland.",
+   "links": [
+    {
+     "text": "Sheryl Lee",
+     "title": "Sheryl Lee",
+     "qid": "Q233593",
+     "description": "American actress (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Judy Garland",
+     "title": "Judy Garland",
+     "qid": "Q11637",
+     "description": "American actress and singer (1922–1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#5",
+   "section": "Design",
+   "text": "Fictitious religious items in the game drew inspiration from various religions: the spirit-dispelling substance Aglaophotis is based on a similarly named herb in the Kabbalah (Jewish mysticism); the \"Seal of Metatron\" (also referred to by Dahlia as the \"Mark of Samael\") references the angels Metatron and Samael; and the name \"Flauros\" was taken from a demon in the Lemegeton, a book of magic attributed to Solomon.",
+   "links": [
+    {
+     "text": "similarly named herb",
+     "title": "Aglaophotis",
+     "qid": "Q4692858",
+     "description": "Purported magical herb",
+     "instanceOf": [
+      "Q207123"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kabbalah",
+     "title": "Kabbalah",
+     "qid": "Q123006",
+     "description": "Type of Jewish mysticism",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Jewish",
+     "title": "Judaism",
+     "qid": "Q9268",
+     "description": "Religion of the Jewish people",
+     "instanceOf": [
+      "Q9174",
+      "Q1189816",
+      "Q32090",
+      "Q19842652"
+     ],
+     "year": 500
+    },
+    {
+     "text": "mysticism",
+     "title": "Mysticism",
+     "qid": "Q45996",
+     "description": "Traditions of human transformation aided by religious experiences",
+     "instanceOf": [
+      "Q24034076"
+     ],
+     "year": null
+    },
+    {
+     "text": "Metatron",
+     "title": "Metatron",
+     "qid": "Q651204",
+     "description": "Angel in Jewish and Islamic mythology",
+     "instanceOf": [
+      "Q178342",
+      "Q4762337",
+      "Q10822464"
+     ],
+     "year": null
+    },
+    {
+     "text": "Samael",
+     "title": "Samael",
+     "qid": "Q779725",
+     "description": "Jewish archangel",
+     "instanceOf": [
+      "Q690175",
+      "Q178342"
+     ],
+     "year": null
+    },
+    {
+     "text": "demon",
+     "title": "List of demons in the Ars Goetia",
+     "qid": "Q835902",
+     "description": "",
+     "instanceOf": [
+      "Q80096233"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lemegeton",
+     "title": "The Lesser Key of Solomon",
+     "qid": "Q1992642",
+     "description": "Anonymous 17th-century spellbook",
+     "instanceOf": [
+      "Q7725634",
+      "Q913554"
+     ],
+     "year": null
+    },
+    {
+     "text": "Solomon",
+     "title": "Solomon",
+     "qid": "Q37085",
+     "description": "Biblical monarch of ancient Israel",
+     "instanceOf": [
+      "Q20643955"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#6",
+   "section": "Music",
+   "text": "His compositions were influenced by Angelo Badalamenti, the composer for Twin Peaks.",
+   "links": [
+    {
+     "text": "Angelo Badalamenti",
+     "title": "Angelo Badalamenti",
+     "qid": "Q357014",
+     "description": "American composer (1937–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Twin Peaks",
+     "title": "Twin Peaks",
+     "qid": "Q2085",
+     "description": "American drama television series (1990–91, 2017)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#7",
+   "section": "Adaptations",
+   "text": "Directed by Christophe Gans, the film was loosely based on the game, incorporating elements from Silent Hill 2, Silent Hill 3, and Silent Hill 4: The Room.",
+   "links": [
+    {
+     "text": "Christophe Gans",
+     "title": "Christophe Gans",
+     "qid": "Q950697",
+     "description": "French film director (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Silent Hill 2",
+     "title": "Silent Hill 2",
+     "qid": "Q752835",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Silent Hill 3",
+     "title": "Silent Hill 3",
+     "qid": "Q837338",
+     "description": "2003 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Silent Hill 4: The Room",
+     "title": "Silent Hill 4: The Room",
+     "qid": "Q613124",
+     "description": "2004 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "silent-hill-video-game#8",
+   "section": "Adaptations",
+   "text": "When designing the film's visual elements, Gans was influenced by directors Michael Mann, David Lynch, and David Cronenberg.",
+   "links": [
+    {
+     "text": "Michael Mann",
+     "title": "Michael Mann",
+     "qid": "Q270097",
+     "description": "American filmmaker (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Lynch",
+     "title": "David Lynch",
+     "qid": "Q2071",
+     "description": "American filmmaker (1946–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Cronenberg",
+     "title": "David Cronenberg",
+     "qid": "Q55422",
+     "description": "Canadian filmmaker (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

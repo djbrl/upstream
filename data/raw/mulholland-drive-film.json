@@ -1,0 +1,260 @@
+{
+ "work": {
+  "title": "Mulholland Drive (film)",
+  "qid": "Q272608",
+  "description": "2001 film by David Lynch",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2001,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q2071"
+   ],
+   "screenwriter": [
+    "Q2071"
+   ],
+   "composer": [
+    "Q357014"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "mulholland-drive-film#0",
+   "section": "Lead",
+   "text": "It is frequently cited as one of the greatest films of the 2000s, the 21st century, and of all time.",
+   "links": [
+    {
+     "text": "of all time.",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mulholland-drive-film#1",
+   "section": "A \"poisonous valentine to Hollywood\"",
+   "text": "As much as Lynch makes a statement about the deceit, manipulation and false pretenses in Hollywood culture, he also infuses nostalgia throughout the film and recognizes that real art comes from classic filmmaking, as Lynch cast and thereby paid tribute to veteran actors Ann Miller, Lee Grant and Chad Everett.",
+   "links": [
+    {
+     "text": "nostalgia",
+     "title": "Nostalgia",
+     "qid": "Q12151852",
+     "description": "Sentimental longing for the past",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Ann Miller",
+     "title": "Ann Miller",
+     "qid": "Q241701",
+     "description": "American actress and dancer (1923–2004)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lee Grant",
+     "title": "Lee Grant",
+     "qid": "Q230184",
+     "description": "American actress and director (born mid-1920s)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chad Everett",
+     "title": "Chad Everett",
+     "qid": "Q969844",
+     "description": "American actor (1937–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mulholland-drive-film#2",
+   "section": "Characters",
+   "text": "Her perkiness and intrepid approach to helping Rita because it is the right thing to do is reminiscent of Nancy Drew for reviewers.",
+   "links": [
+    {
+     "text": "Nancy Drew",
+     "title": "Nancy Drew",
+     "qid": "Q1076932",
+     "description": "Fictional character in a juvenile mystery series",
+     "instanceOf": [
+      "Q15632617",
+      "Q3658341",
+      "Q15773347",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mulholland-drive-film#3",
+   "section": "Characters",
+   "text": "One analysis of Diane suggests her devotion to Camilla is based on a manifestation of narcissism, as Camilla embodies everything Diane wants and wants to be.",
+   "links": [
+    {
+     "text": "narcissism",
+     "title": "Narcissism",
+     "qid": "Q186529",
+     "description": "Self-centered personality style",
+     "instanceOf": [
+      "Q786753",
+      "Q2393196",
+      "Q169872"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "mulholland-drive-film#4",
+   "section": "Reception and legacy",
+   "text": "On review aggregator website Rotten Tomatoes, the film has an approval rating of 84% based on 264 reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "mulholland-drive-film#5",
+   "section": "Reception and legacy",
+   "text": "On Metacritic, which assigns a normalized rating to reviews, the film has a weighted average score of 87 out of 100 based on 37 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "mulholland-drive-film#6",
+   "section": "Reception and legacy",
+   "text": "Later, Mulholland Drive was named the best film of the decade by the Los Angeles Film Critics Association, Cahiers du cinéma, IndieWire, Slant Magazine, Reverse Shot, The Village Voice and Time Out New York, who asked rhetorically in a reference to the September 11 attacks, \"Can there be another movie that speaks as resonantly—if unwittingly—to the awful moment that marked our decade? ...",
+   "links": [
+    {
+     "text": "Los Angeles Film Critics Association",
+     "title": "Los Angeles Film Critics Association",
+     "qid": "Q1638418",
+     "description": "American organization",
+     "instanceOf": [
+      "Q101007233"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Cahiers du cinéma",
+     "title": "Cahiers du Cinéma",
+     "qid": "Q909176",
+     "description": "French film journal",
+     "instanceOf": [
+      "Q49850",
+      "Q1791899"
+     ],
+     "year": 1951
+    },
+    {
+     "text": "IndieWire",
+     "title": "IndieWire",
+     "qid": "Q6024460",
+     "description": "Film industry and review website",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Slant Magazine",
+     "title": "Slant Magazine",
+     "qid": "Q2086297",
+     "description": "American online entertainment magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "The Village Voice",
+     "title": "The Village Voice",
+     "qid": "Q876158",
+     "description": "American weekly newspaper",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "Time Out New York",
+     "title": "Time Out (magazine)",
+     "qid": "Q2657609",
+     "description": "Global magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q1791899",
+      "Q2352616"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "September 11 attacks",
+     "title": "September 11 attacks",
+     "qid": "Q10806",
+     "description": "2001 terror attacks in the United States",
+     "instanceOf": [
+      "Q898712",
+      "Q750215",
+      "Q217327"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

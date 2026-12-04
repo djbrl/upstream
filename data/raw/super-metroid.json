@@ -1,0 +1,216 @@
+{
+ "work": {
+  "title": "Super Metroid",
+  "qid": "Q1194825",
+  "description": "1994 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1994,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q3098670"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q2425726"
+   ],
+   "developer": [
+    "Q2633052"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "super-metroid#0",
+   "section": "Lead",
+   "text": "It is often cited as one of the greatest video games of all time.",
+   "links": [
+    {
+     "text": "greatest video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-metroid#1",
+   "section": "Lead",
+   "text": "Alongside Castlevania: Symphony of the Night, Super Metroid is credited for establishing the Metroidvania genre, inspiring numerous indie games and developers.",
+   "links": [
+    {
+     "text": "Castlevania: Symphony of the Night",
+     "title": "Castlevania: Symphony of the Night",
+     "qid": "Q2007022",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Metroidvania",
+     "title": "Metroidvania",
+     "qid": "Q19643088",
+     "description": "Video game sub-genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "indie games",
+     "title": "Indie game",
+     "qid": "Q2762504",
+     "description": "Class of video game, generally independently published",
+     "instanceOf": [
+      "Q77080538"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-metroid#2",
+   "section": "Reception",
+   "text": "GamePro criticized the controls as often awkward or difficult and said that many of the power-ups are either lifted from other Super NES games or simple upgrades of other power-ups in the game, but praised the game's massive size along with the auto-mapping feature.",
+   "links": [
+    {
+     "text": "GamePro",
+     "title": "GamePro",
+     "qid": "Q315718",
+     "description": "American video game magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "super-metroid#3",
+   "section": "Reception",
+   "text": "Super Play critic Tony Mott cited the atmosphere as its best aspect, and described it as a mixture of Aliens, Turrican, Exile, and Nodes of Yesod.",
+   "links": [
+    {
+     "text": "Aliens",
+     "title": "Aliens (1990 video game)",
+     "qid": "Q20707439",
+     "description": "1990 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Turrican",
+     "title": "Turrican",
+     "qid": "Q1929662",
+     "description": "1990 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Exile",
+     "title": "Exile (1988 video game series)",
+     "qid": "Q3061960",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Nodes of Yesod",
+     "title": "Nodes of Yesod",
+     "qid": "Q600797",
+     "description": "1985 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "super-metroid#4",
+   "section": "Reception",
+   "text": "In his review for GameSpot, Frank Provo found it \"absolutely astonishing that Nintendo let 13 years go by before making Super Metroid readily available again\", but considered the most important thing was that the player \"can now play this masterpiece without having to track down the original Super Nintendo Entertainment System cartridge or fumble with legally questionable emulators\".",
+   "links": [
+    {
+     "text": "GameSpot",
+     "title": "GameSpot",
+     "qid": "Q45836",
+     "description": "American video game website",
+     "instanceOf": [
+      "Q72398691",
+      "Q43229"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "super-metroid#5",
+   "section": "Legacy",
+   "text": "As Super Metroid gives the player awards based on how long it took them to complete the game, and because its open-ended structure lends well to sequence breaking, it has become a popular choice for speedrunning, a style of play in which the player intends to complete the game as quickly as possible.",
+   "links": [
+    {
+     "text": "sequence breaking",
+     "title": "Sequence breaking",
+     "qid": "Q7452460",
+     "description": "Act of performing actions in a video game out of order",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "speedrunning",
+     "title": "Speedrunning",
+     "qid": "Q1500337",
+     "description": "Act of playing a video game as quickly as possible",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-metroid#6",
+   "section": "Legacy",
+   "text": "It was cited as an influence on other Metroidvania games, including Shadow Complex and Axiom Verge.",
+   "links": [
+    {
+     "text": "Shadow Complex",
+     "title": "Shadow Complex",
+     "qid": "Q2276233",
+     "description": "2009 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Axiom Verge",
+     "title": "Axiom Verge",
+     "qid": "Q4830546",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    }
+   ]
+  }
+ ]
+}

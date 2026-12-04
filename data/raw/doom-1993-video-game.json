@@ -1,0 +1,443 @@
+{
+ "work": {
+  "title": "Doom (1993 video game)",
+  "qid": "Q189784",
+  "description": "First-person shooter game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1993,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q1353861"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q1386483",
+    "Q16196508"
+   ],
+   "developer": [
+    "Q204474",
+    "Q1058704"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "doom-1993-video-game#0",
+   "section": "Lead",
+   "text": "Doom was a critical and commercial success, earning a reputation as one of the best and most influential video games of all time.",
+   "links": [
+    {
+     "text": "one of the best",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#1",
+   "section": "Lead",
+   "text": "It led to an array of imitators and clones, as well as a robust modding scene and the birth of speedrunning as a community.",
+   "links": [
+    {
+     "text": "clones",
+     "title": "Video game clone",
+     "qid": "Q3288281",
+     "description": "Video game that resembles another video game",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "a robust modding scene",
+     "title": "Doom modding",
+     "qid": "Q105973513",
+     "description": "Modding in the Doom video game series",
+     "instanceOf": [
+      "Q7397"
+     ],
+     "year": null
+    },
+    {
+     "text": "speedrunning",
+     "title": "Speedrunning",
+     "qid": "Q1500337",
+     "description": "Act of playing a video game as quickly as possible",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#2",
+   "section": "Concept",
+   "text": "John Carmack conceived a game about using technology to fight demons, inspired by a Dungeons & Dragons campaign the team played.",
+   "links": [
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#3",
+   "section": "Concept",
+   "text": "This campaign would also influence the design of Quake (1996) and Daikatana (2000).",
+   "links": [
+    {
+     "text": "Quake",
+     "title": "Quake (video game)",
+     "qid": "Q217423",
+     "description": "1996 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Daikatana",
+     "title": "Daikatana",
+     "qid": "Q596596",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#4",
+   "section": "Concept",
+   "text": "The working title was Green and Pissed, but Carmack renamed it Doom based on a line from the 1986 film The Color of Money: \"'What you got in there?' / 'In here?",
+   "links": [
+    {
+     "text": "The Color of Money",
+     "title": "The Color of Money",
+     "qid": "Q470916",
+     "description": "1986 drama film by Martin Scorsese",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#5",
+   "section": "Design",
+   "text": "According to Romero, the deathmatch mode was inspired by fighting games such as Street Fighter II, Fatal Fury, and Art of Fighting.",
+   "links": [
+    {
+     "text": "fighting games",
+     "title": "Fighting game",
+     "qid": "Q846224",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Street Fighter II",
+     "title": "Street Fighter II",
+     "qid": "Q1133204",
+     "description": "1991 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Fatal Fury",
+     "title": "Fatal Fury",
+     "qid": "Q257233",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Art of Fighting",
+     "title": "Art of Fighting",
+     "qid": "Q705837",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#6",
+   "section": "Engine",
+   "text": "Rather than calculating how light traveled from light sources to surfaces using ray tracing, the game calculates the \"light level\" of a small area based on the predetermined brightness of said area.",
+   "links": [
+    {
+     "text": "ray tracing",
+     "title": "Ray tracing (graphics)",
+     "qid": "Q619942",
+     "description": "Rendering method",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#7",
+   "section": "Art direction",
+   "text": "The cover art was created by Don Ivan Punchatz, Gregor Punchatz's father, who worked from a short description of the game rather than detailed references.",
+   "links": [
+    {
+     "text": "Don Ivan Punchatz",
+     "title": "Don Ivan Punchatz",
+     "qid": "Q2458849",
+     "description": "American science fiction and fantasy artist (1936–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#8",
+   "section": "Art direction",
+   "text": "Many tracks were directly inspired by songs by metal bands such as Alice in Chains and Pantera.",
+   "links": [
+    {
+     "text": "Alice in Chains",
+     "title": "Alice in Chains",
+     "qid": "Q484255",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069",
+      "Q215380"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Pantera",
+     "title": "Pantera",
+     "qid": "Q180880",
+     "description": "American heavy metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#9",
+   "section": "Legacy",
+   "text": "Dan Pinchbeck in Doom: Scarydarkfast (2013) noted the direct influence of Doom's design choices on those of first-person and third-person shooter games two decades later, as influenced by the games released in the intervening years.",
+   "links": [
+    {
+     "text": "third-person shooter",
+     "title": "Third-person shooter",
+     "qid": "Q380266",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#10",
+   "section": "Legacy",
+   "text": "PC Gamer proclaimed Doom the most influential game of all time in 2004, and in 2023 said its development was one of the most well-documented in the history of video games.",
+   "links": [
+    {
+     "text": "PC Gamer",
+     "title": "PC Gamer",
+     "qid": "Q2283786",
+     "description": "British-American video game magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q72398691"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#11",
+   "section": "Clones",
+   "text": "Other games were inspired by Doom, if not rumored to be built by reverse engineering the game's engine, including LucasArts's Star Wars: Dark Forces (1995).",
+   "links": [
+    {
+     "text": "reverse engineering",
+     "title": "Reverse engineering",
+     "qid": "Q269608",
+     "description": "Process of extracting design information from anything artificial",
+     "instanceOf": [
+      "Q1582085",
+      "Q131744452",
+      "Q137430548"
+     ],
+     "year": null
+    },
+    {
+     "text": "LucasArts",
+     "title": "Lucasfilm Games",
+     "qid": "Q216611",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Star Wars: Dark Forces",
+     "title": "Star Wars: Dark Forces",
+     "qid": "Q55287",
+     "description": "1995 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#12",
+   "section": "Clones",
+   "text": "Several other games termed Doom clones, such as PowerSlave (1996) and Duke Nukem 3D (1996), used the 1995 Build engine, a 2.5D engine inspired by Doom created by Ken Silverman with some consultation with John Carmack.",
+   "links": [
+    {
+     "text": "PowerSlave",
+     "title": "PowerSlave",
+     "qid": "Q1383776",
+     "description": "1996 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Duke Nukem 3D",
+     "title": "Duke Nukem 3D",
+     "qid": "Q728061",
+     "description": "1996 first-person shooter video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Build engine",
+     "title": "Build (game engine)",
+     "qid": "Q1003003",
+     "description": "First-person shooter engine",
+     "instanceOf": [
+      "Q193564"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ken Silverman",
+     "title": "Ken Silverman",
+     "qid": "Q2278380",
+     "description": "American programmer (born 1975)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#13",
+   "section": "Controversies",
+   "text": "Although Harris did design several custom Doom levels, which later became known as the \"Harris levels\", none were based on the school.",
+   "links": [
+    {
+     "text": "Harris levels",
+     "title": "Doom modding",
+     "qid": "Q105973513",
+     "description": "Modding in the Doom video game series",
+     "instanceOf": [
+      "Q7397"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#14",
+   "section": "Controversies",
+   "text": "In the earliest release versions, the level E1M4: Command Control contains a swastika-shaped structure, which was put in as a homage to Wolfenstein 3D.",
+   "links": [
+    {
+     "text": "swastika",
+     "title": "Swastika",
+     "qid": "Q45513",
+     "description": "Ancient Eurasian icon and Nazi symbol",
+     "instanceOf": [
+      "Q40843"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doom-1993-video-game#15",
+   "section": "Community",
+   "text": "It was followed by \"countless\" others, including many based on other franchises like Aliens and Star Wars total conversion mods, as well as DeHackEd, a patch editor first released in 1994 by Greg Lewis that allowed editing of the game engine.",
+   "links": [
+    {
+     "text": "Aliens",
+     "title": "Alien (franchise)",
+     "qid": "Q1990792",
+     "description": "Science fiction horror and action franchise",
+     "instanceOf": [
+      "Q130371093"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "Star Wars",
+     "title": "Star Wars (film)",
+     "qid": "Q17738",
+     "description": "1977 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "total conversion mods",
+     "title": "Video game modding",
+     "qid": "Q865493",
+     "description": "Modification of video games by fans",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

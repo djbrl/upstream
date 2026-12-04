@@ -1,0 +1,423 @@
+{
+ "work": {
+  "title": "Back to the Future",
+  "qid": "Q91540",
+  "description": "1985 film by Robert Zemeckis",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1985,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q187364"
+   ],
+   "screenwriter": [
+    "Q187364",
+    "Q725773"
+   ],
+   "composer": [
+    "Q313537"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "back-to-the-future#0",
+   "section": "Conception and writing",
+   "text": "Inspired by the documentary The Atomic Cafe, the drained time machine was written to be powered by Marty driving it into a nuclear explosion, combined with an additional ingredient: Coca-Cola.",
+   "links": [
+    {
+     "text": "The Atomic Cafe",
+     "title": "The Atomic Cafe",
+     "qid": "Q1425534",
+     "description": "1982 documentary film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Coca-Cola",
+     "title": "Coca-Cola",
+     "qid": "Q2813",
+     "description": "Cola soft drink",
+     "instanceOf": [
+      "Q114392939",
+      "Q167270",
+      "Q1485500"
+     ],
+     "year": 1886
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#1",
+   "section": "Conception and writing",
+   "text": "They were inspired by the All-American aesthetic of films by Frank Capra featuring white picket fences and exaggerated characters similar to Biff, The Twilight Zone, science fiction films, and books by Robert Silverberg and Robert Heinlein.",
+   "links": [
+    {
+     "text": "All-American",
+     "title": "All-America",
+     "qid": "Q762853",
+     "description": "American amateur athletic award",
+     "instanceOf": [
+      "Q15229207"
+     ],
+     "year": null
+    },
+    {
+     "text": "Frank Capra",
+     "title": "Frank Capra",
+     "qid": "Q51492",
+     "description": "Italian-born American film director (1897–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "white picket fences",
+     "title": "Picket fence",
+     "qid": "Q3487546",
+     "description": "Decorative fence often designating domestic property lines",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "The Twilight Zone",
+     "title": "The Twilight Zone",
+     "qid": "Q742103",
+     "description": "American TV anthology series (1959–1964)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Robert Silverberg",
+     "title": "Robert Silverberg",
+     "qid": "Q314553",
+     "description": "American science fiction writer and editor (born 1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robert Heinlein",
+     "title": "Robert A. Heinlein",
+     "qid": "Q123078",
+     "description": "American author and engineer (1907–1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#2",
+   "section": "Development",
+   "text": "Sheinberg also wanted to change the name of Marty's mother from Meg to Lorraine (a tribute to his wife Lorraine Gary), and rename Professor Brown to Doc Brown because he considered it more accessible.",
+   "links": [
+    {
+     "text": "Lorraine Gary",
+     "title": "Lorraine Gary",
+     "qid": "Q266942",
+     "description": "American actress (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#3",
+   "section": "Special effects",
+   "text": "He used a rheostat to rapidly change the lights' intensity to imitate lightning.",
+   "links": [
+    {
+     "text": "rheostat",
+     "title": "Potentiometer",
+     "qid": "Q187868",
+     "description": "Type of resistor, usually with three terminals",
+     "instanceOf": [],
+     "year": 1887
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#4",
+   "section": "Critical response",
+   "text": "Dave Kehr remarked that Gale and Zemeckis were among the first generation of filmmakers openly influenced by growing up on televised entertainment, and their inspirations are evident throughout.",
+   "links": [
+    {
+     "text": "Dave Kehr",
+     "title": "Dave Kehr",
+     "qid": "Q4219471",
+     "description": "American film critic (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#5",
+   "section": "Critical response",
+   "text": "Kehr and Attanasio considered his uncontrolled performance and unique \"intensity\" a tribute to mad scientist characters, portrayed by the likes of Sid Caesar and John Belushi, while creating the definitive scientist archetype for modern audiences.",
+   "links": [
+    {
+     "text": "Sid Caesar",
+     "title": "Sid Caesar",
+     "qid": "Q555226",
+     "description": "American comic actor and writer (1922–2014)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "John Belushi",
+     "title": "John Belushi",
+     "qid": "Q23858",
+     "description": "American comedian and actor (1949–1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#6",
+   "section": "Other media",
+   "text": "An area in Lego Dimensions is based on Back to the Future and features voice work by Lloyd.",
+   "links": [
+    {
+     "text": "Lego Dimensions",
+     "title": "Lego Dimensions",
+     "qid": "Q19789277",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#7",
+   "section": "Reaganism and American anxieties",
+   "text": "NPR argued that while Berry's resistance may have been a matter of money, there are underlying racial issues involved in Marty, a white male, seemingly rewriting history to invent the rock and roll music genre, which was heavily influenced by African-American music.",
+   "links": [
+    {
+     "text": "NPR",
+     "title": "NPR",
+     "qid": "Q671510",
+     "description": "American nonprofit media organization",
+     "instanceOf": [
+      "Q1061197",
+      "Q17084016",
+      "Q1126006",
+      "Q163740",
+      "Q141255352"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "white male",
+     "title": "White Americans",
+     "qid": "Q49078",
+     "description": "Demographic in the United States",
+     "instanceOf": [
+      "Q41710"
+     ],
+     "year": null
+    },
+    {
+     "text": "rock and roll",
+     "title": "Rock and roll",
+     "qid": "Q7749",
+     "description": "Genre of popular music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#8",
+   "section": "Influences",
+   "text": "There are references to The Wizard of Oz (1939), The Shaggy Dog (1959), Dr.",
+   "links": [
+    {
+     "text": "The Wizard of Oz",
+     "title": "The Wizard of Oz",
+     "qid": "Q193695",
+     "description": "1939 film based on L. Frank Baum's book",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "The Shaggy Dog",
+     "title": "The Shaggy Dog (1959 film)",
+     "qid": "Q1608728",
+     "description": "American film directed by Charles Barton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Dr. Strangelove",
+     "title": "Dr. Strangelove",
+     "qid": "Q105702",
+     "description": "1964 film directed by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#9",
+   "section": "Influences",
+   "text": "There are also allusions to 1960's The Time Machine (based on H.",
+   "links": [
+    {
+     "text": "The Time Machine",
+     "title": "The Time Machine (1960 film)",
+     "qid": "Q1217787",
+     "description": "1960 film by George Pal",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "H. G. Wells",
+     "title": "H. G. Wells",
+     "qid": "Q42511",
+     "description": "English writer (1866–1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#10",
+   "section": "Cultural influence",
+   "text": "Doc and Marty, respectively, inspired the eponymous characters of the 2013 animated television show Rick and Morty.",
+   "links": [
+    {
+     "text": "Rick and Morty",
+     "title": "Rick and Morty",
+     "qid": "Q15659308",
+     "description": "American adult animated science fiction sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#11",
+   "section": "Modern reception",
+   "text": "Throughout the rest of the 2000s, it appeared on Film4's 50 Films to See Before You Die (number 10), Empire's 500 Greatest Movies of All Time (number 23), behind the 1977 space opera Star Wars, and the American Film Institute listed it as the number 10 best science fiction film, based on a poll of fifteen hundred people from the creative community.",
+   "links": [
+    {
+     "text": "Film4",
+     "title": "Film4",
+     "qid": "Q1108255",
+     "description": "British free-to-air network devoted to broadcasting films",
+     "instanceOf": [
+      "Q1616075",
+      "Q561068",
+      "Q2001305"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "50 Films to See Before You Die",
+     "title": "50 Films to See Before You Die",
+     "qid": "Q3919247",
+     "description": "2006 British television programme",
+     "instanceOf": [
+      "Q15416"
+     ],
+     "year": null
+    },
+    {
+     "text": "Empire",
+     "title": "Empire (magazine)",
+     "qid": "Q1122760",
+     "description": "British monthly film magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Star Wars",
+     "title": "Star Wars (film)",
+     "qid": "Q17738",
+     "description": "1977 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "American Film Institute",
+     "title": "American Film Institute",
+     "qid": "Q207460",
+     "description": "Nonprofit educational arts organization",
+     "instanceOf": [
+      "Q380093",
+      "Q23002054",
+      "Q104649845",
+      "Q5341295",
+      "Q163740"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "back-to-the-future#12",
+   "section": "Modern reception",
+   "text": "The film has a score of 88 out of 100 on Metacritic based on 27 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

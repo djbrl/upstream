@@ -1,0 +1,572 @@
+{
+ "work": {
+  "title": "Persona 5",
+  "qid": "Q15225985",
+  "description": "2016 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2016,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q1082896"
+   ],
+   "developer": [
+    "Q780528"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "persona-5#0",
+   "section": "Lead",
+   "text": "Its themes revolve around attaining freedom from the limitations of modern society; the story was strongly inspired by picaresque fiction, and the party's Personas were based on literary outlaws and rebels.",
+   "links": [
+    {
+     "text": "picaresque fiction",
+     "title": "Picaresque novel",
+     "qid": "Q44563",
+     "description": "Genre of prose fiction with a roguish hero",
+     "instanceOf": [
+      "Q108317211"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "persona-5#1",
+   "section": "Lead",
+   "text": "As with prior series entries, related media based on the game have been produced, including four spin-off games, manga and anime adaptations, and the cast's appearances in other games—most notably Joker's appearance in Super Smash Bros.",
+   "links": [
+    {
+     "text": "manga",
+     "title": "Persona 5 (manga)",
+     "qid": "Q131465684",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "anime",
+     "title": "Persona 5: The Animation",
+     "qid": "Q48569833",
+     "description": "2018 anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Super Smash Bros. Ultimate",
+     "title": "Super Smash Bros. Ultimate",
+     "qid": "Q54093632",
+     "description": "2018 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "persona-5#2",
+   "section": "Story and themes",
+   "text": "He wanted to make the game more \"thematically approachable\" for newcomers to the series, and to be an emotional experience that left its audience with a strong sense of catharsis and the inspiration to take on problems in their lives.",
+   "links": [
+    {
+     "text": "catharsis",
+     "title": "Catharsis",
+     "qid": "Q156296",
+     "description": "Psychological event that purges emotions",
+     "instanceOf": [
+      "Q19610271"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "persona-5#3",
+   "section": "Story and themes",
+   "text": "The development team has cited three main stories as inspiration, the Chinese novel Water Margin, the Japanese crime movie Hakuchuu no Shikaku, and the Spanish novel Lazarillo de Tormes.",
+   "links": [
+    {
+     "text": "Water Margin",
+     "title": "Water Margin",
+     "qid": "Q70827",
+     "description": "One of the Chinese Classic Novels",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1400
+    },
+    {
+     "text": "Lazarillo de Tormes",
+     "title": "Lazarillo de Tormes",
+     "qid": "Q770895",
+     "description": "16th-century Spanish picaresque novella",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1554
+    }
+   ]
+  },
+  {
+   "id": "persona-5#4",
+   "section": "Story and themes",
+   "text": "The cast's ultimate Personas (Satanael, Seiten Taisei, Hecate, Mercurius, Kamu Susano-o, Anat, Prometheus, Astarte, Loki and Vanadis) were based on mythical beings who act as tricksters or rebels.",
+   "links": [
+    {
+     "text": "Satanael",
+     "title": "Satan",
+     "qid": "Q35230",
+     "description": "Figure in Abrahamic religions",
+     "instanceOf": [
+      "Q581450",
+      "Q28855038",
+      "Q6674",
+      "Q3465"
+     ],
+     "year": null
+    },
+    {
+     "text": "Seiten Taisei",
+     "title": "Sun Wukong",
+     "qid": "Q11773777",
+     "description": "Character in Chinese mythology",
+     "instanceOf": [
+      "Q43371397",
+      "Q21009831",
+      "Q28020127",
+      "Q3658341",
+      "Q15773347",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hecate",
+     "title": "Hecate",
+     "qid": "Q131575",
+     "description": "Greek goddess of magic and transitions",
+     "instanceOf": [
+      "Q205985",
+      "Q22989102",
+      "Q1569856"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mercurius",
+     "title": "Mercury (mythology)",
+     "qid": "Q1150",
+     "description": "Roman god of trade, merchants and travel",
+     "instanceOf": [
+      "Q11688446",
+      "Q106748215"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kamu Susano-o",
+     "title": "Susanoo-no-Mikoto",
+     "qid": "Q272993",
+     "description": "Shinto god",
+     "instanceOf": [
+      "Q60995523",
+      "Q524158"
+     ],
+     "year": null
+    },
+    {
+     "text": "Anat",
+     "title": "Anat",
+     "qid": "Q487290",
+     "description": "Ancient Mesopotamian, Ugaritic and Egyptian war goddess",
+     "instanceOf": [
+      "Q205985",
+      "Q41863069",
+      "Q146083",
+      "Q1470705"
+     ],
+     "year": null
+    },
+    {
+     "text": "Prometheus",
+     "title": "Prometheus",
+     "qid": "Q83160",
+     "description": "Greek mythological figure",
+     "instanceOf": [
+      "Q45713"
+     ],
+     "year": null
+    },
+    {
+     "text": "Astarte",
+     "title": "Astarte",
+     "qid": "Q130274",
+     "description": "Middle Eastern goddess, worshipped from the Bronze Age through classical antiquity",
+     "instanceOf": [
+      "Q1470705",
+      "Q41863069",
+      "Q22989102"
+     ],
+     "year": null
+    },
+    {
+     "text": "Loki",
+     "title": "Loki",
+     "qid": "Q133147",
+     "description": "Norse deity",
+     "instanceOf": [
+      "Q16513881",
+      "Q1133563",
+      "Q131743524"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vanadis",
+     "title": "Freyja",
+     "qid": "Q1647325",
+     "description": "Norse goddess",
+     "instanceOf": [
+      "Q16513881",
+      "Q1470705",
+      "Q41863069",
+      "Q205985",
+      "Q1670614"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "persona-5#5",
+   "section": "Story and themes",
+   "text": "The three main inspirations behind Joker's alter ego were Arsène Lupin, The Fiend with Twenty Faces, and Japanese outlaw hero Ishikawa Goemon.",
+   "links": [
+    {
+     "text": "Arsène Lupin",
+     "title": "Arsène Lupin",
+     "qid": "Q461606",
+     "description": "Fictional gentleman thief created by Maurice Leblanc",
+     "instanceOf": [
+      "Q15632617",
+      "Q3658341",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Fiend with Twenty Faces",
+     "title": "The Fiend with Twenty Faces",
+     "qid": "Q7034607",
+     "description": "Fictional character created by Edogawa Ranpo",
+     "instanceOf": [
+      "Q15632617"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "persona-5#6",
+   "section": "Release",
+   "text": "Along with the standard edition, a 20th Anniversary Edition was released, which features all downloadable content (DLC) based on Persona 3 and Persona 4, a five-CD best-of album set featuring music from all six main games in the series, and the official artbook for the game by Soejima.",
+   "links": [
+    {
+     "text": "downloadable content",
+     "title": "Downloadable content",
+     "qid": "Q1066707",
+     "description": "Additional content for a video game",
+     "instanceOf": [
+      "Q81941037"
+     ],
+     "year": null
+    },
+    {
+     "text": "best-of",
+     "title": "Greatest hits album",
+     "qid": "Q723849",
+     "description": "Type of compilation album",
+     "instanceOf": [
+      "Q81947509",
+      "Q108040195",
+      "Q59913930"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "persona-5#7",
+   "section": "Release",
+   "text": "To promote the game in Japan, Atlus partnered with AKG Acoustics to release limited edition wireless headphones based on Futaba's in December 2016.",
+   "links": [
+    {
+     "text": "AKG Acoustics",
+     "title": "AKG (company)",
+     "qid": "Q294205",
+     "description": "Austrian microphone and headphone manufacturing company",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "persona-5#8",
+   "section": "Release",
+   "text": "The costumes include those incorporated into the 20th Anniversary Edition based on Persona 3 and Persona 4, in addition to new costumes based on Revelations: Persona, the Persona 2 duology (Innocent Sin and Eternal Punishment), Shin Megami Tensei If..., Catherine, Shin Megami Tensei IV, Devil Summoner: Raidou Kuzunoha vs. the Soulless Army, Persona 4 Arena, and Dancing All Night.",
+   "links": [
+    {
+     "text": "Revelations: Persona",
+     "title": "Revelations: Persona",
+     "qid": "Q947420",
+     "description": "1996 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Innocent Sin",
+     "title": "Persona 2: Innocent Sin",
+     "qid": "Q767086",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Eternal Punishment",
+     "title": "Persona 2: Eternal Punishment",
+     "qid": "Q19997467",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Shin Megami Tensei If...",
+     "title": "Shin Megami Tensei If...",
+     "qid": "Q840431",
+     "description": "1994 role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Shin Megami Tensei IV",
+     "title": "Shin Megami Tensei IV",
+     "qid": "Q3959542",
+     "description": "2013 role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Devil Summoner: Raidou Kuzunoha vs. the Soulless Army",
+     "title": "Devil Summoner: Raidou Kuzunoha vs. the Soulless Army",
+     "qid": "Q840505",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Persona 4 Arena",
+     "title": "Persona 4 Arena",
+     "qid": "Q3375698",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "persona-5#9",
+   "section": "Persona 5 Royal",
+   "text": "Costumes include those based on Persona 5: Dancing in Starlight and Persona Q2: New Cinema Labyrinth.",
+   "links": [
+    {
+     "text": "Persona 5: Dancing in Starlight",
+     "title": "Persona 3: Dancing in Moonlight and Persona 5: Dancing in Starlight",
+     "qid": "Q47473998",
+     "description": "2018 video games",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Persona Q2: New Cinema Labyrinth",
+     "title": "Persona Q2: New Cinema Labyrinth",
+     "qid": "Q56276308",
+     "description": "2018 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "persona-5#10",
+   "section": "Critical retrospectives and accolades",
+   "text": "Journalists noted its influence on games such as Atlus' own Metaphor: ReFantazio (2024) and Sandfall Interactive's Clair Obscur: Expedition 33 (2025).",
+   "links": [
+    {
+     "text": "Metaphor: ReFantazio",
+     "title": "Metaphor: ReFantazio",
+     "qid": "Q119362054",
+     "description": "2024 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2024
+    },
+    {
+     "text": "Sandfall Interactive",
+     "title": "Sandfall Interactive",
+     "qid": "Q131986115",
+     "description": "French video game developer",
+     "instanceOf": [
+      "Q210167",
+      "Q43229"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "Clair Obscur: Expedition 33",
+     "title": "Clair Obscur: Expedition 33",
+     "qid": "Q126462072",
+     "description": "2025 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "persona-5#11",
+   "section": "Adaptations and media appearances",
+   "text": "Persona 5: The Animation, an anime television series based on the game's events, was produced by CloverWorks and began broadcast in April 2018.",
+   "links": [
+    {
+     "text": "Persona 5: The Animation",
+     "title": "Persona 5: The Animation",
+     "qid": "Q48569833",
+     "description": "2018 anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "CloverWorks",
+     "title": "CloverWorks",
+     "qid": "Q52700115",
+     "description": "Japanese animation studio",
+     "instanceOf": [
+      "Q1107679"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "persona-5#12",
+   "section": "Adaptations and media appearances",
+   "text": "Persona 5 Strikers, an action role-playing sequel to Persona 5 co-developed with Omega Force and featuring gameplay based on their Dynasty Warriors series, was released in Japan in 2020 and worldwide in 2021 for the Nintendo Switch, PlayStation 4, and Windows.",
+   "links": [
+    {
+     "text": "Persona 5 Strikers",
+     "title": "Persona 5 Strikers",
+     "qid": "Q74109258",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "action role-playing",
+     "title": "Action role-playing game",
+     "qid": "Q1422746",
+     "description": "Subgenre of role-playing and action video games",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Omega Force",
+     "title": "Omega Force",
+     "qid": "Q3052263",
+     "description": "Japanese video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Dynasty Warriors",
+     "title": "Dynasty Warriors",
+     "qid": "Q4467592",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nintendo Switch",
+     "title": "Nintendo Switch",
+     "qid": "Q19610114",
+     "description": "Hybrid video game console",
+     "instanceOf": [
+      "Q10929058"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "Windows",
+     "title": "Microsoft Windows",
+     "qid": "Q1406",
+     "description": "Computer operating system",
+     "instanceOf": [
+      "Q137396449",
+      "Q241317",
+      "Q431289",
+      "Q131406845"
+     ],
+     "year": 1985
+    }
+   ]
+  }
+ ]
+}

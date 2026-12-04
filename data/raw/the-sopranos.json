@@ -1,0 +1,333 @@
+{
+ "work": {
+  "title": "The Sopranos",
+  "qid": "Q23628",
+  "description": "American crime drama television series by David Chase",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 1999,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q713066"
+   ],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q381982"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-sopranos#0",
+   "section": "Lead",
+   "text": "Widely regarded as one of the greatest and most influential television series of all time, it has been credited by media commentators with ushering in the Second Golden Age of Television, marked by high-quality serialized dramas.",
+   "links": [
+    {
+     "text": "the greatest and most influential television series of all time",
+     "title": "List of television shows listed among the best",
+     "qid": "Q134478885",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Second Golden Age of Television",
+     "title": "Golden Age of Television (2000s–2023)",
+     "qid": "Q19571984",
+     "description": "Period in American television history",
+     "instanceOf": [
+      "Q3233738"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#1",
+   "section": "Conception",
+   "text": "For instance, the tumultuous relationship between series protagonist Tony Soprano and his mother Livia is partially based on Chase's relationship with his own mother.",
+   "links": [
+    {
+     "text": "Tony Soprano",
+     "title": "Tony Soprano",
+     "qid": "Q1049580",
+     "description": "Fictional character on television series The Sopranos",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Livia",
+     "title": "Livia Soprano",
+     "qid": "Q2567137",
+     "description": "Fictional character from The Sopranos",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#2",
+   "section": "Conception",
+   "text": "The Sopranos is partly inspired by the Richard Boiardo family, a prominent New Jersey organized crime family when Chase was growing up, and partly on New Jersey's DeCavalcante family.",
+   "links": [
+    {
+     "text": "Richard Boiardo",
+     "title": "Richard Boiardo",
+     "qid": "Q7324238",
+     "description": "American mobster (1890–1984)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "DeCavalcante family",
+     "title": "DeCavalcante crime family",
+     "qid": "Q2112082",
+     "description": "Italian-American organized crime family",
+     "instanceOf": [
+      "Q4335775"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#3",
+   "section": "Conception",
+   "text": "He has mentioned American playwrights Arthur Miller and Tennessee Williams as influences on the show's writing, and Italian director Federico Fellini as an important influence on the show's cinematic style.",
+   "links": [
+    {
+     "text": "Arthur Miller",
+     "title": "Arthur Miller",
+     "qid": "Q80596",
+     "description": "American playwright and essayist (1915–2005)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tennessee Williams",
+     "title": "Tennessee Williams",
+     "qid": "Q134262",
+     "description": "American playwright (1911–1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Federico Fellini",
+     "title": "Federico Fellini",
+     "qid": "Q7371",
+     "description": "Italian filmmaker (1920–1993)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#4",
+   "section": "Season 1 (1999)",
+   "text": "Details of Tony's upbringing—with his father's influence looming large on his development as a gangster, but more so that of Tony's mother, Livia, who is vengeful, narcissistic, and possibly psychopathic—are revealed.",
+   "links": [
+    {
+     "text": "Livia",
+     "title": "Livia Soprano",
+     "qid": "Q2567137",
+     "description": "Fictional character from The Sopranos",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "psychopathic",
+     "title": "Psychopathy",
+     "qid": "Q366886",
+     "description": "Personality construct",
+     "instanceOf": [
+      "Q2393196",
+      "Q270673",
+      "Q786753"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#5",
+   "section": "Season 3 (2001)",
+   "text": "Inspired by a story from Ralph about how Tony, Jackie Sr., and Silvio Dante got made, Jackie and his friends Dino Zerilli and Carlo Renzi make a similar move and attempt to rob Eugene Pontecorvo's Saturday night card game so they can gain recognition from the family.",
+   "links": [
+    {
+     "text": "Silvio Dante",
+     "title": "Silvio Dante",
+     "qid": "Q2326089",
+     "description": "Fictional character on the television series The Sopranos",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dino Zerilli",
+     "title": "List of The Sopranos characters",
+     "qid": "Q13443156",
+     "description": "Cast of American crime drama TV series",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Carlo Renzi",
+     "title": "List of The Sopranos characters",
+     "qid": "Q13443156",
+     "description": "Cast of American crime drama TV series",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eugene Pontecorvo",
+     "title": "List of The Sopranos characters",
+     "qid": "Q13443156",
+     "description": "Cast of American crime drama TV series",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#6",
+   "section": "Influence on television industry",
+   "text": "Time editor James Poniewozik wrote in 2007, \"This mafia saga showed just how complex and involving TV storytelling could be, inspiring an explosion of ambitious dramas on cable and off.\"",
+   "links": [
+    {
+     "text": "Time",
+     "title": "Time (magazine)",
+     "qid": "Q43297",
+     "description": "American news magazine and website",
+     "instanceOf": [
+      "Q41298",
+      "Q1684600",
+      "Q847906",
+      "Q35127"
+     ],
+     "year": 1923
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#7",
+   "section": "Influence on television industry",
+   "text": "Maureen Ryan of PopMatters described The Sopranos as the most influential television drama ever.",
+   "links": [
+    {
+     "text": "PopMatters",
+     "title": "PopMatters",
+     "qid": "Q1322364",
+     "description": "International online pop culture magazine",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#8",
+   "section": "Parodies and commercials",
+   "text": "Sirico also appeared in a series of commercials for Denny's in-character as Paulie Gualtieri, a nod to the restaurant chain's mention in \"Pine Barrens\".",
+   "links": [
+    {
+     "text": "Denny's",
+     "title": "Denny's",
+     "qid": "Q1189695",
+     "description": "Restaurant chain established in the United States",
+     "instanceOf": [
+      "Q18534542",
+      "Q891723",
+      "Q7130198"
+     ],
+     "year": 1953
+    },
+    {
+     "text": "Paulie Gualtieri",
+     "title": "Paulie Gualtieri",
+     "qid": "Q2326044",
+     "description": "Fictional character from The Sopranos",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pine Barrens",
+     "title": "Pine Barrens (The Sopranos)",
+     "qid": "Q3503872",
+     "description": "11th episode of the 3rd season of The Sopranos",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-sopranos#9",
+   "section": "Video game and pinball",
+   "text": "A video game based on the series, titled The Sopranos: Road to Respect, was developed by 7 Studios and released by THQ for the PlayStation 2 in November 2006.",
+   "links": [
+    {
+     "text": "THQ",
+     "title": "THQ",
+     "qid": "Q580866",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q891723",
+      "Q1137109"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "PlayStation 2",
+     "title": "PlayStation 2",
+     "qid": "Q10680",
+     "description": "Home video game console by Sony",
+     "instanceOf": [
+      "Q10929058",
+      "Q56682555"
+     ],
+     "year": 2000
+    }
+   ]
+  }
+ ]
+}

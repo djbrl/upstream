@@ -1,0 +1,579 @@
+{
+ "work": {
+  "title": "2001: A Space Odyssey",
+  "qid": "Q103474",
+  "description": "1968 film by Stanley Kubrick",
+  "instanceOf": [
+   "Q11424",
+   "Q196600"
+  ],
+  "year": 1968,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q2001"
+   ],
+   "screenwriter": [
+    "Q47087",
+    "Q2001"
+   ],
+   "composer": [
+    "Q13894",
+    "Q152293",
+    "Q154331",
+    "Q83309"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "2001-a-space-odyssey-film#0",
+   "section": "Lead",
+   "text": "Its plot was inspired by several short stories optioned from Clarke, primarily \"The Sentinel\" (1951) and \"Encounter in the Dawn\" (1953).",
+   "links": [
+    {
+     "text": "optioned",
+     "title": "Option (filmmaking)",
+     "qid": "Q3884265",
+     "description": "Filmmaking contract",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "The Sentinel",
+     "title": "The Sentinel (short story)",
+     "qid": "Q2688051",
+     "description": "1951 short story by Arthur C. Clarke",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1951
+    },
+    {
+     "text": "Encounter in the Dawn",
+     "title": "Encounter in the Dawn",
+     "qid": "Q5375577",
+     "description": "Short story by Arthur C. Clarke",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#1",
+   "section": "Lead",
+   "text": "The film is widely regarded as one of the greatest and most influential films ever made.",
+   "links": [
+    {
+     "text": "greatest and most influential films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#2",
+   "section": "Plot",
+   "text": "The next day the tribe finds an alien monolith, which influences them into using bones of dead animals as weapons.",
+   "links": [
+    {
+     "text": "alien monolith",
+     "title": "Monolith (Space Odyssey)",
+     "qid": "Q852068",
+     "description": "Fictional artefacts from Arthur C. Clarke's ''Space Odyssey'' novels",
+     "instanceOf": [
+      "Q15706911"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#3",
+   "section": "Development",
+   "text": "Biographer John Baxter notes possible inspirations in the late 1950s, including British productions featuring dramas on satellites and aliens modifying early humans, Metro-Goldwyn-Mayer (MGM)'s big budget CinemaScope production Forbidden Planet, and the slick widescreen cinematography and set design of Japanese kaiju (monster film) productions (such as Ishirō Honda and Eiji Tsuburaya's Godzilla films and Koji Shima's Warning from Space).",
+   "links": [
+    {
+     "text": "John Baxter",
+     "title": "John Baxter (author)",
+     "qid": "Q15485269",
+     "description": "Australian writer, born 1939",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Metro-Goldwyn-Mayer",
+     "title": "Metro-Goldwyn-Mayer",
+     "qid": "Q179200",
+     "description": "American film and distribution company",
+     "instanceOf": [
+      "Q4830453",
+      "Q1762059"
+     ],
+     "year": 1924
+    },
+    {
+     "text": "CinemaScope",
+     "title": "CinemaScope",
+     "qid": "Q485544",
+     "description": "Early widescreen filming system",
+     "instanceOf": [
+      "Q1417728",
+      "Q2695280",
+      "Q317623",
+      "Q768575",
+      "Q759853"
+     ],
+     "year": null
+    },
+    {
+     "text": "Forbidden Planet",
+     "title": "Forbidden Planet",
+     "qid": "Q1331230",
+     "description": "1956 science fiction film by Fred M. Wilcox",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    },
+    {
+     "text": "kaiju",
+     "title": "Kaiju",
+     "qid": "Q1065444",
+     "description": "Japanese media genre",
+     "instanceOf": [
+      "Q201658",
+      "Q15961987"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ishirō Honda",
+     "title": "Ishirō Honda",
+     "qid": "Q150840",
+     "description": "Japanese filmmaker (1911–1993)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eiji Tsuburaya",
+     "title": "Eiji Tsuburaya",
+     "qid": "Q2466933",
+     "description": "Japanese special effects director (1901–1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Godzilla",
+     "title": "Godzilla (franchise)",
+     "qid": "Q28859760",
+     "description": "Japanese media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "Koji Shima",
+     "title": "Koji Shima",
+     "qid": "Q6426459",
+     "description": "Japanese film director (1901–1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Warning from Space",
+     "title": "Warning from Space",
+     "qid": "Q7969831",
+     "description": "1956 Japanese science fiction tokusatsu film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#4",
+   "section": "Pre-production",
+   "text": "Two educational films, the National Film Board of Canada's 1960 animated short documentary Universe and the 1964 New York World's Fair film To the Moon and Beyond, were major influences.",
+   "links": [
+    {
+     "text": "National Film Board of Canada",
+     "title": "National Film Board of Canada",
+     "qid": "Q1530721",
+     "description": "Public film and digital media producer and distributor",
+     "instanceOf": [
+      "Q27865755",
+      "Q1107679",
+      "Q375336",
+      "Q1762059",
+      "Q368290"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "Universe",
+     "title": "Universe (1960 film)",
+     "qid": "Q7894196",
+     "description": "1960 Canadian film",
+     "instanceOf": [
+      "Q24862"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "1964 New York World's Fair",
+     "title": "1964 New York World's Fair",
+     "qid": "Q1189910",
+     "description": "World's fair held in New York City",
+     "instanceOf": [
+      "Q172754"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "To the Moon and Beyond",
+     "title": "To the Moon and Beyond",
+     "qid": "Q7811290",
+     "description": "Film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#5",
+   "section": "Writing",
+   "text": "Clarke said that his 1953 story \"Encounter in the Dawn\" inspired the film's \"Dawn of Man\" sequence.",
+   "links": [
+    {
+     "text": "Encounter in the Dawn",
+     "title": "Encounter in the Dawn",
+     "qid": "Q5375577",
+     "description": "Short story by Arthur C. Clarke",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#6",
+   "section": "Writing",
+   "text": "Intending to set the film apart from the \"monsters-and-sex\" type of science-fiction films of the time, Kubrick used Homer's The Odyssey as both a model of literary merit and a source of inspiration for the title.",
+   "links": [
+    {
+     "text": "Homer",
+     "title": "Homer",
+     "qid": "Q6691",
+     "description": "Ancient Greek poet",
+     "instanceOf": [
+      "Q21070568",
+      "Q5",
+      "Q3375719"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Odyssey",
+     "title": "Odyssey",
+     "qid": "Q35160",
+     "description": "Epic poem attributed to Homer",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 800
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#7",
+   "section": "\"Star Gate\" sequence",
+   "text": "Kubrick was in part inspired to make the scene by seeing abstract effects in experimental films, such as the 1963 short film Sublimated Birth, whose creators would later work on the Star Gate sequence.",
+   "links": [
+    {
+     "text": "experimental films",
+     "title": "Experimental film",
+     "qid": "Q790192",
+     "description": "Cinematic works that are experimental form or content",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#8",
+   "section": "Critical response",
+   "text": "(Sarris changed his opinion upon a second viewing, done under the influence of drugs, and declared, \"2001 is indeed a major work by a major artist.\") John Simon felt it was \"a regrettable failure, although not a total one.",
+   "links": [
+    {
+     "text": "John Simon",
+     "title": "John Simon (critic)",
+     "qid": "Q6257894",
+     "description": "American theater critic (1925–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#9",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, the film has a rating of 91% based on 169 reviews, with an average rating of 9.6/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#10",
+   "section": "Critical response",
+   "text": "Review aggregator Metacritic, which uses a weighted average, has assigned the film a score of 84 out of 100, based on 25 critics’ reviews. 2001 was the only science fiction film to make Sight & Sound's 2012 list of the ten best films, and tops the Online Film Critics Society list of greatest science fiction films of all time.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "2012 list of the ten best films",
+     "title": "The Sight & Sound Greatest Films of All Time 2012",
+     "qid": "Q4835528",
+     "description": "Critics' and directors' lists of greatest films per British Film Institute's opinion poll",
+     "instanceOf": [
+      "Q13406463",
+      "Q43290228",
+      "Q49958"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Online Film Critics Society",
+     "title": "Online Film Critics Society",
+     "qid": "Q2024454",
+     "description": "International professional association of online film journalists",
+     "instanceOf": [
+      "Q484652",
+      "Q101007233"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#11",
+   "section": "Critical response",
+   "text": "In 2012, the Motion Picture Editors Guild listed it as the 19th best-edited film of all time based on a survey of its membership.",
+   "links": [
+    {
+     "text": "Motion Picture Editors Guild",
+     "title": "Motion Picture Editors Guild",
+     "qid": "Q6917753",
+     "description": "American guild for film editors and others",
+     "instanceOf": [
+      "Q178790",
+      "Q829080",
+      "Q104649845"
+     ],
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#12",
+   "section": "Awards and honours",
+   "text": "The film was voted the 47th most inspiring film on the 100 Years... 100 Cheers list, and was the no. 1 science fiction film on AFI's 10 Top 10.",
+   "links": [
+    {
+     "text": "100 Years... 100 Cheers",
+     "title": "AFI's 100 Years...100 Cheers",
+     "qid": "Q2463328",
+     "description": "'Most inspiring movies' list by American Film Institute",
+     "instanceOf": [
+      "Q80096233"
+     ],
+     "year": null
+    },
+    {
+     "text": "10 Top 10",
+     "title": "AFI's 10 Top 10",
+     "qid": "Q599107",
+     "description": "",
+     "instanceOf": [
+      "Q13406463",
+      "Q2643280"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#13",
+   "section": "\"Star Child\" symbolism",
+   "text": "The symbolism of life and death can be seen through the final moments of the film, which are defined by the image of the \"Star Child\", an in utero foetus that draws on the work of Lennart Nilsson.",
+   "links": [
+    {
+     "text": "in utero",
+     "title": "Uterus",
+     "qid": "Q9612",
+     "description": "Female sex organ in mammals",
+     "instanceOf": [
+      "Q103812529",
+      "Q112826905"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lennart Nilsson",
+     "title": "Lennart Nilsson",
+     "qid": "Q568506",
+     "description": "Swedish photographer (1922–2017)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#14",
+   "section": "Influence",
+   "text": "2001: A Space Odyssey is widely regarded as among the greatest and most influential films.",
+   "links": [
+    {
+     "text": "greatest and most influential films",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#15",
+   "section": "Influence",
+   "text": "The Village Voice ranked the film at number 11 in its Top 250 \"Best Films of the Century\" list in 1999, based on a poll of critics.",
+   "links": [
+    {
+     "text": "The Village Voice",
+     "title": "The Village Voice",
+     "qid": "Q876158",
+     "description": "American weekly newspaper",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#16",
+   "section": "Home media",
+   "text": "Home Entertainment re-released it on Blu-ray and Ultra HD Blu-ray, based on a 8K scan of the original camera negative and audio remixed and remastered in DTS-HD MA 5.1 along with the original 70mm 6-track theatrical audio.",
+   "links": [
+    {
+     "text": "Ultra HD Blu-ray",
+     "title": "Ultra HD Blu-ray",
+     "qid": "Q19953724",
+     "description": "Optical disc storage medium",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "8K",
+     "title": "8K resolution",
+     "qid": "Q3456907",
+     "description": "Resolutions with approximate width of 8,000 pixels",
+     "instanceOf": [
+      "Q133808165"
+     ],
+     "year": null
+    },
+    {
+     "text": "DTS-HD MA 5.1",
+     "title": "DTS-HD Master Audio",
+     "qid": "Q998420",
+     "description": "Lossless audio codec for home theater",
+     "instanceOf": [
+      "Q2441645"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "2001-a-space-odyssey-film#17",
+   "section": "Re-releases",
+   "text": "This was done under the supervision of film director Christopher Nolan, who has spoken of 2001's influence on his career.",
+   "links": [
+    {
+     "text": "Christopher Nolan",
+     "title": "Christopher Nolan",
+     "qid": "Q25191",
+     "description": "British and American filmmaker (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

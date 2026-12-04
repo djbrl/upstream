@@ -1,0 +1,695 @@
+{
+ "work": {
+  "title": "Spider-Man: Into the Spider-Verse",
+  "qid": "Q29588607",
+  "description": "2018 animated superhero film",
+  "instanceOf": [
+   "Q202866"
+  ],
+  "year": 2018,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q7176523",
+    "Q7357051",
+    "Q60784779"
+   ],
+   "screenwriter": [
+    "Q7182133"
+   ],
+   "composer": [
+    "Q5218424"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "spider-man-into-the-spider-verse#0",
+   "section": "Lead",
+   "text": "Spider-Man: Into the Spider-Verse is a 2018 American animated superhero film based on the Marvel Comics character Spider-Man.",
+   "links": [
+    {
+     "text": "superhero film",
+     "title": "Superhero film",
+     "qid": "Q1535153",
+     "description": "Film genre revolving around superheroes",
+     "instanceOf": [
+      "Q201658",
+      "Q59825918"
+     ],
+     "year": null
+    },
+    {
+     "text": "Marvel Comics",
+     "title": "Marvel Comics",
+     "qid": "Q173496",
+     "description": "American comic book publisher",
+     "instanceOf": [
+      "Q1114515",
+      "Q2085381"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "Spider-Man",
+     "title": "Miles Morales",
+     "qid": "Q59826",
+     "description": "Marvel Comics superhero",
+     "instanceOf": [
+      "Q15632617",
+      "Q14831768"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#1",
+   "section": "Lead",
+   "text": "Lord and Miller wanted the film to have a unique style, combining computer animation with hand-drawn comic techniques inspired by the work of Miles Morales co-creator Sara Pichelli.",
+   "links": [
+    {
+     "text": "Sara Pichelli",
+     "title": "Sara Pichelli",
+     "qid": "Q6392527",
+     "description": "Italian comics artist (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#2",
+   "section": "Plot",
+   "text": "They visit Spider-Man's aunt, May, who is sheltering more Spider-People from other dimensions who slipped into Miles' universe due to the collider's influence – Spider-Man Noir, Peni Parker and Spider-Ham – who are also deteriorating.",
+   "links": [
+    {
+     "text": "May",
+     "title": "Aunt May",
+     "qid": "Q2453332",
+     "description": "Marvel Comics fictional character",
+     "instanceOf": [
+      "Q15632617",
+      "Q1114461",
+      "Q15711870",
+      "Q15773347"
+     ],
+     "year": null
+    },
+    {
+     "text": "Spider-Man Noir",
+     "title": "Spider-Man Noir",
+     "qid": "Q3966701",
+     "description": "Marvel Comics superhero",
+     "instanceOf": [
+      "Q1114461",
+      "Q14831768",
+      "Q15711870",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Peni Parker",
+     "title": "Peni Parker",
+     "qid": "Q59483750",
+     "description": "Marvel Comics superhero",
+     "instanceOf": [
+      "Q14831768",
+      "Q1114461"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Spider-Ham",
+     "title": "Spider-Ham",
+     "qid": "Q3966700",
+     "description": "Fictional comic book character, porcine parody of Spider-Man",
+     "instanceOf": [
+      "Q88556816",
+      "Q1114461",
+      "Q15711870"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#3",
+   "section": "Voice cast",
+   "text": "This scene, a reference to an unsuccessful Twitter campaign suggesting Glover be cast in the lead role of The Amazing Spider-Man (2012), was cited by Miles Morales's creator, Brian Michael Bendis, as influencing the design and portrayal of the character.",
+   "links": [
+    {
+     "text": "The Amazing Spider-Man",
+     "title": "The Amazing Spider-Man (film)",
+     "qid": "Q229808",
+     "description": "2012 film by Marc Webb",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Brian Michael Bendis",
+     "title": "Brian Michael Bendis",
+     "qid": "Q720012",
+     "description": "American comic book writer and artist (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#4",
+   "section": "Development",
+   "text": "Bob Persichetti was chosen to direct that month, following engagement with Sony about a failed film based on Playmobil toys.",
+   "links": [
+    {
+     "text": "Bob Persichetti",
+     "title": "Bob Persichetti",
+     "qid": "Q60784779",
+     "description": "American filmmaker and animator",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Playmobil",
+     "title": "Playmobil",
+     "qid": "Q160719",
+     "description": "Toy line by Brandstätter Group",
+     "instanceOf": [
+      "Q431289"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#5",
+   "section": "Music",
+   "text": "On December 20, Sony Pictures Animation announced an extended play album, A Very Spidey Christmas, based on a throwaway joke at the beginning of the film and consisting of five Christmas songs performed by cast members Shameik Moore, Jake Johnson, and Chris Pine.",
+   "links": [
+    {
+     "text": "extended play",
+     "title": "Extended play",
+     "qid": "Q169930",
+     "description": "Musical recording shorter than a full album",
+     "instanceOf": [
+      "Q106043376"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#6",
+   "section": "Animation and design",
+   "text": "The film's tone and visual style also drew influence from Japanese anime and manga works such as Hayao Miyazaki films and Akira (1988).",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "manga",
+     "title": "Manga",
+     "qid": "Q8274",
+     "description": "Japanese comics or graphic novels",
+     "instanceOf": [
+      "Q26971562",
+      "Q20087698",
+      "Q627436"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hayao Miyazaki",
+     "title": "Hayao Miyazaki",
+     "qid": "Q55400",
+     "description": "Japanese animator and artist (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Akira",
+     "title": "Akira (1988 film)",
+     "qid": "Q1905968",
+     "description": "1988 Japanese animated film by Katsuhiro Otomo",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#7",
+   "section": "Animation and design",
+   "text": "Different comic styles were emulated throughout the film for the different characters, with Gwen's animation based on the designs in her comics, Spider-Man Noir having a black-and-white color scheme, Spider-Ham being designed as \"cartoony\" as possible, and Peni Parker being based on Japanese anime and manga such as Sailor Moon.",
+   "links": [
+    {
+     "text": "Sailor Moon",
+     "title": "Sailor Moon",
+     "qid": "Q1643098",
+     "description": "Japanese manga series by Naoko Takeuchi",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#8",
+   "section": "Animation and design",
+   "text": "One scene in Aaron Davis's apartment includes an image of Donald Glover in the background, which references Glover's part in fan campaigns to see a non-white version of Spider-Man, as well as a scene from the Community episode \"Anthropology 101\" where Glover's character of Troy Barnes wakes up in Spider-Man pajamas.",
+   "links": [
+    {
+     "text": "Donald Glover",
+     "title": "Donald Glover",
+     "qid": "Q1239933",
+     "description": "American actor and musician (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Community",
+     "title": "Community (TV series)",
+     "qid": "Q728553",
+     "description": "American television sitcom (2009–2015)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Anthropology 101",
+     "title": "Anthropology 101",
+     "qid": "Q4773906",
+     "description": "1st episode of the 2nd season of Community",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Troy Barnes",
+     "title": "List of Community characters",
+     "qid": "Q3375763",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#9",
+   "section": "Marketing",
+   "text": "On December 21, 2018, an unlockable costume based on the Spider-Man suit worn by the Peter Parker of Miles's universe was added to the PlayStation 4 video game Marvel's Spider-Man to promote the film.",
+   "links": [
+    {
+     "text": "PlayStation 4",
+     "title": "PlayStation 4",
+     "qid": "Q5014725",
+     "description": "Home video game console by Sony",
+     "instanceOf": [
+      "Q10929058"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Marvel's Spider-Man",
+     "title": "Marvel's Spider-Man (video game)",
+     "qid": "Q25340029",
+     "description": "2018 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#10",
+   "section": "Critical response",
+   "text": "On Rotten Tomatoes, the film has an approval rating of 97% based on 399 reviews, with an average rating of 8.8/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#11",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has a weighted average score of 87 out of 100 based on reviews from 50 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#12",
+   "section": "Industry response and legacy",
+   "text": "Rian Johnson, writer and director of Star Wars: The Last Jedi (2017), described the film as \"the Velvet Underground of superhero movies\", believing it will be an influential film.",
+   "links": [
+    {
+     "text": "Rian Johnson",
+     "title": "Rian Johnson",
+     "qid": "Q621818",
+     "description": "American filmmaker (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Star Wars: The Last Jedi",
+     "title": "Star Wars: The Last Jedi",
+     "qid": "Q18486021",
+     "description": "2017 film by Rian Johnson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "Velvet Underground",
+     "title": "The Velvet Underground",
+     "qid": "Q103550",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#13",
+   "section": "Industry response and legacy",
+   "text": "The animation techniques created for Into the Spider-Verse were notably reused for The Mitchells vs. the Machines (2021), another Sony Pictures Animation film that Lord and Miller co-produced, and similarly influenced the animation style for DreamWorks Animation's The Bad Guys franchise (2022–present) and Puss in Boots: The Last Wish (2022).",
+   "links": [
+    {
+     "text": "The Mitchells vs. the Machines",
+     "title": "The Mitchells vs. the Machines",
+     "qid": "Q54021143",
+     "description": "2021 animated film by Mike Rianda",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2021
+    },
+    {
+     "text": "DreamWorks Animation",
+     "title": "DreamWorks Animation",
+     "qid": "Q500088",
+     "description": "American animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1762059",
+      "Q375336",
+      "Q891723"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "The Bad Guys",
+     "title": "The Bad Guys (franchise)",
+     "qid": "Q124707250",
+     "description": "Media franchise by DreamWorks Animation",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    },
+    {
+     "text": "Puss in Boots: The Last Wish",
+     "title": "Puss in Boots: The Last Wish",
+     "qid": "Q31271384",
+     "description": "2022 DreamWorks Animation film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#14",
+   "section": "Industry response and legacy",
+   "text": "Directors Adil El Arbi and Bilall Fallah said Spider-Verse inspired them to create the hand-drawn style of visual effects for the live-action MCU series Ms.",
+   "links": [
+    {
+     "text": "Adil El Arbi and Bilall Fallah",
+     "title": "Adil El Arbi and Bilall Fallah",
+     "qid": "Q60544833",
+     "description": "Moroccan-Belgian film and television directors",
+     "instanceOf": [
+      "Q109288825"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ms. Marvel",
+     "title": "Ms. Marvel (miniseries)",
+     "qid": "Q84712813",
+     "description": "2022 Marvel Studios television miniseries",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#15",
+   "section": "Industry response and legacy",
+   "text": "Mitchells co-director Jeff Rowe also cited the film as a major influence for his directorial debut Teenage Mutant Ninja Turtles: Mutant Mayhem (2023), claiming that it \"showed that a movie can look like the concept artwork and can be critically and financially successful.",
+   "links": [
+    {
+     "text": "Jeff Rowe",
+     "title": "Jeff Rowe (filmmaker)",
+     "qid": "Q110943659",
+     "description": "American screenwriter (born 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+     "title": "Teenage Mutant Ninja Turtles: Mutant Mayhem",
+     "qid": "Q110271518",
+     "description": "2023 American animated superhero film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#16",
+   "section": "Industry response and legacy",
+   "text": "That opened a lot of doors and I think we tried to take that football and run with it on 'Mitchells,' and then on 'Turtles.'\" The film was similarly cited as an inspiration for the animation of the Marvel/Disney series Moon Girl and Devil Dinosaur and Netflix Special Entergalactic (2022).",
+   "links": [
+    {
+     "text": "Marvel",
+     "title": "Marvel Animation",
+     "qid": "Q2425877",
+     "description": "American animation production company",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Disney",
+     "title": "Disney Television Animation",
+     "qid": "Q1392453",
+     "description": "American animation studio",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Moon Girl and Devil Dinosaur",
+     "title": "Moon Girl and Devil Dinosaur",
+     "qid": "Q105562871",
+     "description": "American animated superhero comedy television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2023
+    },
+    {
+     "text": "Netflix",
+     "title": "Netflix",
+     "qid": "Q907311",
+     "description": "American video streaming service",
+     "instanceOf": [
+      "Q620615",
+      "Q59152282",
+      "Q723685",
+      "Q35127",
+      "Q7397"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Entergalactic",
+     "title": "Entergalactic (TV special)",
+     "qid": "Q109524352",
+     "description": "2022 animated feature film",
+     "instanceOf": [
+      "Q123126551",
+      "Q202866"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#17",
+   "section": "Industry response and legacy",
+   "text": "Ben Travis of Empire listed the film as the greatest animated feature on its \"50 Best Animated Movies\" list; the site's review lauded the film's reinvention of animation and comparing the film's influence to Pixar's Toy Story (1995).",
+   "links": [
+    {
+     "text": "Empire",
+     "title": "Empire (magazine)",
+     "qid": "Q1122760",
+     "description": "British monthly film magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Toy Story",
+     "title": "Toy Story",
+     "qid": "Q171048",
+     "description": "1995 film by John Lasseter",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#18",
+   "section": "Spin-offs",
+   "text": "In 2018, Sony announced a spin-off animated film based on the Spider-Women comics, focusing on three generations of female Spider-related characters, including Spider-Gwen, Jessica Drew / Spider-Woman, and Cindy Moon / Silk.",
+   "links": [
+    {
+     "text": "Spider-Gwen",
+     "title": "Gwen Stacy (Spider-Verse)",
+     "qid": "Q119806001",
+     "description": "Character in the Spider-Verse franchise",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347",
+      "Q15711870"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jessica Drew / Spider-Woman",
+     "title": "Spider-Woman (Jessica Drew)",
+     "qid": "Q1188309",
+     "description": "Marvel Comics superhero",
+     "instanceOf": [
+      "Q15632617",
+      "Q14831768",
+      "Q15711870"
+     ],
+     "year": null
+    },
+    {
+     "text": "Cindy Moon / Silk",
+     "title": "Silk (character)",
+     "qid": "Q18754954",
+     "description": "Marvel Comics superhero",
+     "instanceOf": [
+      "Q1114461",
+      "Q14831768"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spider-man-into-the-spider-verse#19",
+   "section": "Possible television series",
+   "text": "By April 2019, Lord and Miller signed a five-year deal with Sony Pictures Television to create animated Marvel television series alongside Sony Pictures Animation, including a possible TV series based on Into the Spider-Verse.",
+   "links": [
+    {
+     "text": "Sony Pictures Television",
+     "title": "Sony Pictures Television",
+     "qid": "Q652390",
+     "description": "American television production and distribution studio",
+     "instanceOf": [
+      "Q10689397",
+      "Q334453"
+     ],
+     "year": 2002
+    }
+   ]
+  }
+ ]
+}

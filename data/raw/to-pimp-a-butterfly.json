@@ -1,0 +1,318 @@
+{
+ "work": {
+  "title": "To Pimp a Butterfly",
+  "qid": "Q19602856",
+  "description": "2015 studio album by Kendrick Lamar",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2015,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q130798"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "to-pimp-a-butterfly#0",
+   "section": "Lead",
+   "text": "This thematic direction was inspired by Lamar's tour of historic sites during his visit to South Africa, such as Nelson Mandela's jail cell on Robben Island.",
+   "links": [
+    {
+     "text": "Nelson Mandela",
+     "title": "Nelson Mandela",
+     "qid": "Q8023",
+     "description": "President of South Africa from 1994 to 1999",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robben Island",
+     "title": "Robben Island",
+     "qid": "Q192493",
+     "description": "Island in Table Bay, South Africa",
+     "instanceOf": [
+      "Q1498174",
+      "Q23442"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#1",
+   "section": "Background",
+   "text": "Touring the country and visiting historic sites such as Nelson Mandela's jail cell on Robben Island heavily influenced the direction of the record and led to Lamar scrapping \"two or three albums worth of material\".",
+   "links": [
+    {
+     "text": "Nelson Mandela",
+     "title": "Nelson Mandela",
+     "qid": "Q8023",
+     "description": "President of South Africa from 1994 to 1999",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robben Island",
+     "title": "Robben Island",
+     "qid": "Q192493",
+     "description": "Island in Table Bay, South Africa",
+     "instanceOf": [
+      "Q1498174",
+      "Q23442"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#2",
+   "section": "Musical style",
+   "text": "Lamar described the album as an \"honest, fearful and unapologetic\" work that draws on funk, hard bop, spoken word and soul while critics also noted elements of West Coast hip-hop and avant-garde.",
+   "links": [
+    {
+     "text": "funk",
+     "title": "Funk",
+     "qid": "Q164444",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "hard bop",
+     "title": "Hard bop",
+     "qid": "Q181010",
+     "description": "Subgenre of jazz music",
+     "instanceOf": [
+      "Q188451",
+      "Q28820001"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "spoken word",
+     "title": "Spoken word",
+     "qid": "Q1428637",
+     "description": "Type of performance art",
+     "instanceOf": [
+      "Q223393"
+     ],
+     "year": null
+    },
+    {
+     "text": "soul",
+     "title": "Soul music",
+     "qid": "Q131272",
+     "description": "Genre of music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "West Coast hip-hop",
+     "title": "West Coast hip-hop",
+     "qid": "Q429264",
+     "description": "American regional musical subgenre",
+     "instanceOf": [
+      "Q188451",
+      "Q28820001"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "avant-garde",
+     "title": "Avant-garde",
+     "qid": "Q102932",
+     "description": "Works that are experimental or innovative",
+     "instanceOf": [
+      "Q968159",
+      "Q3326717"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#3",
+   "section": "Musical style",
+   "text": "The Atlantic noted the influence of collaborator Flying Lotus, writing that \"his signature sound—jazz instrumentation and hip-hop layered into chaotic collages—is all over the album.\"",
+   "links": [
+    {
+     "text": "The Atlantic",
+     "title": "The Atlantic",
+     "qid": "Q1542536",
+     "description": "American magazine and publisher",
+     "instanceOf": [
+      "Q41298",
+      "Q4830453",
+      "Q17232649",
+      "Q35127"
+     ],
+     "year": 1857
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#4",
+   "section": "Lyrics and themes",
+   "text": "The album's 1970s funk-inspired opening track \"Wesley's Theory\" is a reference to Wesley Snipes and how the actor was jailed for tax evasion; according to Lamar, \"no one teaches poor black males how to manage money or celebrity, so if they do achieve success, the powers that be can take it from right under them\".",
+   "links": [
+    {
+     "text": "Wesley Snipes",
+     "title": "Wesley Snipes",
+     "qid": "Q189694",
+     "description": "American actor (born 1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "tax evasion",
+     "title": "Tax evasion",
+     "qid": "Q6502151",
+     "description": "Financial crime",
+     "instanceOf": [
+      "Q130583773"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#5",
+   "section": "Lyrics and themes",
+   "text": "Lamar revealed that \"U\" was inspired by his own experience of depression and suicidal thoughts.",
+   "links": [
+    {
+     "text": "suicidal",
+     "title": "Suicide crisis",
+     "qid": "Q7635372",
+     "description": "Feelings of or ideation with suicide",
+     "instanceOf": [
+      "Q127606978"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#6",
+   "section": "Lyrics and themes",
+   "text": "He also mentioned feelings of survivor's guilt as inspirations for the album.",
+   "links": [
+    {
+     "text": "survivor's guilt",
+     "title": "Survivor guilt",
+     "qid": "Q332768",
+     "description": "Mental condition",
+     "instanceOf": [
+      "Q112193867",
+      "Q3968640"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#7",
+   "section": "Critical reception",
+   "text": "At Metacritic, which assigns a normalized rating out of 100 to reviews from professional publications, the album received an average score of 96, based on 44 reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "normalized",
+     "title": "Standard score",
+     "qid": "Q1050272",
+     "description": "How many standard deviations apart from the mean an observed datum is",
+     "instanceOf": [
+      "Q12202238"
+     ],
+     "year": null
+    },
+    {
+     "text": "average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#8",
+   "section": "Accolades",
+   "text": "In September 2020, Rolling Stone released an updated version of their \"500 Greatest Albums of All Time\" list, based on the opinions of over 300 artists, music journalists, and industry insiders, which ranked To Pimp a Butterfly as the 19th-best album of all time.",
+   "links": [
+    {
+     "text": "500 Greatest Albums of All Time",
+     "title": "Rolling Stone's 500 Greatest Albums of All Time",
+     "qid": "Q240550",
+     "description": "Recurring music ranking",
+     "instanceOf": [
+      "Q98645843"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "to-pimp-a-butterfly#9",
+   "section": "Legacy and impact",
+   "text": "To Pimp a Butterfly was an influence on David Bowie's 2016 album Blackstar.",
+   "links": [
+    {
+     "text": "David Bowie",
+     "title": "David Bowie",
+     "qid": "Q5383",
+     "description": "English musician and actor (1947–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Blackstar",
+     "title": "Blackstar (album)",
+     "qid": "Q21450442",
+     "description": "2016 studio album by David Bowie",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2016
+    }
+   ]
+  }
+ ]
+}

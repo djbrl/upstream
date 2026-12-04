@@ -1,0 +1,586 @@
+{
+ "work": {
+  "title": "Low (David Bowie album)",
+  "qid": "Q837214",
+  "description": "1977 studio album by David Bowie",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1977,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q5383"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "low-david-bowie-album#0",
+   "section": "Lead",
+   "text": "An art rock record influenced by German bands such as Tangerine Dream, Neu!, Harmonia and Kraftwerk, Low features Bowie's first explorations in electronic and ambient styles.",
+   "links": [
+    {
+     "text": "art rock",
+     "title": "Art rock",
+     "qid": "Q217467",
+     "description": "Subgenre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "German bands",
+     "title": "Krautrock",
+     "qid": "Q320592",
+     "description": "Music genre that originated in Germany in the late 1960s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Tangerine Dream",
+     "title": "Tangerine Dream",
+     "qid": "Q153616",
+     "description": "German electronic music group",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Neu!",
+     "title": "Neu!",
+     "qid": "Q181874",
+     "description": "German rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "Harmonia",
+     "title": "Harmonia (band)",
+     "qid": "Q568238",
+     "description": "German band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Kraftwerk",
+     "title": "Kraftwerk",
+     "qid": "Q44892",
+     "description": "German electronic band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "electronic",
+     "title": "Electronic music",
+     "qid": "Q9778",
+     "description": "Music genre that uses electronic instruments",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "ambient",
+     "title": "Ambient music",
+     "qid": "Q193207",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#1",
+   "section": "Lead",
+   "text": "It influenced numerous post-punk bands and its drum sound has been widely imitated.",
+   "links": [
+    {
+     "text": "post-punk",
+     "title": "Post-punk",
+     "qid": "Q598929",
+     "description": "Subgenre and period of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#2",
+   "section": "Background and inspiration",
+   "text": "He recorded Young Americans (1975) and Station to Station (1976), and filmed The Man Who Fell to Earth (1976), while under the drug's influence.",
+   "links": [
+    {
+     "text": "Young Americans",
+     "title": "Young Americans",
+     "qid": "Q765031",
+     "description": "1975 studio album by David Bowie",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Station to Station",
+     "title": "Station to Station",
+     "qid": "Q831890",
+     "description": "1976 studio album by David Bowie",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "The Man Who Fell to Earth",
+     "title": "The Man Who Fell to Earth",
+     "qid": "Q1195431",
+     "description": "1976 British film by Nicolas Roeg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#3",
+   "section": "Background and inspiration",
+   "text": "The biographers Marc Spitz and Hugo Wilcken later recognised Another Green World in particular as a major influence on the sound Bowie aimed to create for Low.",
+   "links": [
+    {
+     "text": "Marc Spitz",
+     "title": "Marc Spitz",
+     "qid": "Q2776623",
+     "description": "American music journalist (1969–2017)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#4",
+   "section": "Background and inspiration",
+   "text": "Eno had worked with Harmonia in the studio and on stage, and Bowie exhibited a krautrock influence on Station to Station, particularly its title track.",
+   "links": [
+    {
+     "text": "title track",
+     "title": "Station to Station (song)",
+     "qid": "Q6977321",
+     "description": "1976 song by David Bowie",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#5",
+   "section": "Drum sound",
+   "text": "On its release, ZigZag's Kris Needs called the drum sound one of the best sounds he had ever heard, while Rolling Stone's Rob Sheffield later described it as \"one of rock's all-time most imitated drum sounds\".",
+   "links": [
+    {
+     "text": "ZigZag",
+     "title": "ZigZag (magazine)",
+     "qid": "Q8071745",
+     "description": "UK rock music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Kris Needs",
+     "title": "Kris Needs",
+     "qid": "Q6437256",
+     "description": "British journalist and author (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rolling Stone",
+     "title": "Rolling Stone",
+     "qid": "Q33511",
+     "description": "American monthly music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Rob Sheffield",
+     "title": "Rob Sheffield",
+     "qid": "Q3486861",
+     "description": "American music journalist (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#6",
+   "section": "Songs",
+   "text": "Seabrook considers Neu! the biggest influence on Bowie's new musical direction; he explained that their 1975 album Neu! '75 is, like Low and \"Heroes\", characterised by a song/instrumental split and contains a song titled \"Hero\".",
+   "links": [
+    {
+     "text": "Neu! '75",
+     "title": "Neu! '75",
+     "qid": "Q1065671",
+     "description": "1975 studio album by Neu!",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#7",
+   "section": "Songs",
+   "text": "Ron Hart of Observer recognised Kraftwerk's Radio-Activity (1975) as an influence, noting that album's harmony of \"experimentalism and repetition\" as providing the template for Low.",
+   "links": [
+    {
+     "text": "Observer",
+     "title": "The New York Observer",
+     "qid": "Q2038698",
+     "description": "American weekly newspaper-turned media site",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Radio-Activity",
+     "title": "Radio-Activity",
+     "qid": "Q1139716",
+     "description": "1975 studio album by Kraftwerk",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#8",
+   "section": "Side one",
+   "text": "Doggett and O'Leary describe the solo as reminiscent of blues music.",
+   "links": [
+    {
+     "text": "blues",
+     "title": "Blues",
+     "qid": "Q9759",
+     "description": "Music genre originating in 1860s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1890
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#9",
+   "section": "Side two",
+   "text": "Influenced by the minimalist composer Steve Reich, the main melody is an adaptation of the tune \"Scarborough Fair\".",
+   "links": [
+    {
+     "text": "Steve Reich",
+     "title": "Steve Reich",
+     "qid": "Q262791",
+     "description": "American composer (born 1936)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Scarborough Fair",
+     "title": "Scarborough Fair (ballad)",
+     "qid": "Q1053575",
+     "description": "Traditional English song",
+     "instanceOf": [
+      "Q105543609",
+      "Q114586269"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#10",
+   "section": "Influence and legacy",
+   "text": "In the decades since its release, Low has been acclaimed for its originality and cited as an influence on the post-punk genre.",
+   "links": [
+    {
+     "text": "post-punk",
+     "title": "Post-punk",
+     "qid": "Q598929",
+     "description": "Subgenre and period of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#11",
+   "section": "Influence and legacy",
+   "text": "Spitz also acknowledges the influence of the album on post-punk, naming Joy Division, Magazine, Gang of Four and Wire as bands influenced by Low's \"odd anti-aggression and unapologetic, almost metaphorical use of synthesised music\".",
+   "links": [
+    {
+     "text": "Magazine",
+     "title": "Magazine (band)",
+     "qid": "Q1475584",
+     "description": "British post-punk band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Gang of Four",
+     "title": "Gang of Four (band)",
+     "qid": "Q1130624",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380",
+      "Q215380",
+      "Q215380"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Wire",
+     "title": "Wire (band)",
+     "qid": "Q1135620",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#12",
+   "section": "Influence and legacy",
+   "text": "In the second edition of his book All Time Top 1000 Albums (1998), Colin Larkin cites Gary Numan, Ultravox and Orchestral Manoeuvres in the Dark as artists influenced by Low.",
+   "links": [
+    {
+     "text": "All Time Top 1000 Albums",
+     "title": "All Time Top 1000 Albums",
+     "qid": "Q4729825",
+     "description": "Book by Colin Larkin",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Colin Larkin",
+     "title": "Colin Larkin",
+     "qid": "Q5145275",
+     "description": "British music writer (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gary Numan",
+     "title": "Gary Numan",
+     "qid": "Q331731",
+     "description": "British musician (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ultravox",
+     "title": "Ultravox",
+     "qid": "Q316485",
+     "description": "British new wave band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Orchestral Manoeuvres in the Dark",
+     "title": "Orchestral Manoeuvres in the Dark",
+     "qid": "Q956500",
+     "description": "English band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#13",
+   "section": "Influence and legacy",
+   "text": "Wilcken finds Radiohead's album Kid A (2000), particularly the track \"Treefingers\", to reflect a similar influence.",
+   "links": [
+    {
+     "text": "Radiohead",
+     "title": "Radiohead",
+     "qid": "Q44190",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#14",
+   "section": "Influence and legacy",
+   "text": "Bjorn Randolph of Stylus Magazine felt the album had a crucial influence on the post-rock genre that came to prominence among underground musicians nearly two decades after Low's release.",
+   "links": [
+    {
+     "text": "Stylus Magazine",
+     "title": "Stylus Magazine",
+     "qid": "Q1039873",
+     "description": "Defunct online music and film magazine",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "post-rock",
+     "title": "Post-rock",
+     "qid": "Q209137",
+     "description": "Rock music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#15",
+   "section": "Influence and legacy",
+   "text": "Wilcken says that Joy Division imitate the \"split mentality\" of Low on their final album Closer (1980), a record which contains progressively darker track sequencing.",
+   "links": [
+    {
+     "text": "Closer",
+     "title": "Closer (Joy Division album)",
+     "qid": "Q756930",
+     "description": "1980 studio album by Joy Division",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#16",
+   "section": "Influence and legacy",
+   "text": "In 1994, Trent Reznor of the American rock band Nine Inch Nails cited Low as a key inspiration for The Downward Spiral (1994), crediting its \"song-writing\", \"mood\" and \"structure[s]\" as influences.",
+   "links": [
+    {
+     "text": "Trent Reznor",
+     "title": "Trent Reznor",
+     "qid": "Q282722",
+     "description": "American musician (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nine Inch Nails",
+     "title": "Nine Inch Nails",
+     "qid": "Q11647",
+     "description": "American industrial rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "The Downward Spiral",
+     "title": "The Downward Spiral",
+     "qid": "Q784933",
+     "description": "1994 studio album by Nine Inch Nails",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "low-david-bowie-album#17",
+   "section": "Influence and legacy",
+   "text": "In 1992, the American composer and pianist Philip Glass produced a classical suite based on the album entitled \"Low\" Symphony, his first symphony.",
+   "links": [
+    {
+     "text": "Philip Glass",
+     "title": "Philip Glass",
+     "qid": "Q189729",
+     "description": "American composer (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "classical",
+     "title": "Classical music",
+     "qid": "Q9730",
+     "description": "Broad tradition of Western art music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 500
+    },
+    {
+     "text": "\"Low\" Symphony",
+     "title": "Symphony No. 1 (Glass)",
+     "qid": "Q3507645",
+     "description": "1992 symphony composed by Philip Glass",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1993
+    }
+   ]
+  }
+ ]
+}

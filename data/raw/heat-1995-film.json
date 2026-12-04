@@ -1,0 +1,338 @@
+{
+ "work": {
+  "title": "Heat (1995 film)",
+  "qid": "Q42198",
+  "description": "Crime drama film by Michael Mann",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1995,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q270097"
+   ],
+   "screenwriter": [
+    "Q270097"
+   ],
+   "composer": [
+    "Q264565"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "heat-1995-film#0",
+   "section": "Lead",
+   "text": "Heat is considered to be one of the best and most influential crime films of all time, inspiring several other works.",
+   "links": [
+    {
+     "text": "one of the best and most influential crime films of all time",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#1",
+   "section": "Development",
+   "text": "Michael Mann, for Heat (just like for Collateral and Thief), created the character of Neil McCauley, played by Robert De Niro, drawing inspiration from the minimalist and detached style of Alain Delon in Le Samouraï.",
+   "links": [
+    {
+     "text": "Michael Mann",
+     "title": "Michael Mann",
+     "qid": "Q270097",
+     "description": "American filmmaker (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Collateral",
+     "title": "Collateral (film)",
+     "qid": "Q110203",
+     "description": "2004 American film by Michael Mann",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Thief",
+     "title": "Thief (film)",
+     "qid": "Q1193098",
+     "description": "1981 film by Michael Mann",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Robert De Niro",
+     "title": "Robert De Niro",
+     "qid": "Q36949",
+     "description": "American actor (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alain Delon",
+     "title": "Alain Delon",
+     "qid": "Q106529",
+     "description": "French actor (1935–2024)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Le Samouraï",
+     "title": "Le Samouraï",
+     "qid": "Q618499",
+     "description": "1967 neo-noir crime film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#2",
+   "section": "Factual basis",
+   "text": "Heat is based on the true story of Neil McCauley, a calculating criminal and ex-Alcatraz inmate who was tracked down by Detective Chuck Adamson in 1964.",
+   "links": [
+    {
+     "text": "Alcatraz",
+     "title": "Alcatraz Federal Penitentiary",
+     "qid": "Q1142661",
+     "description": "Former island prison in San Francisco Bay",
+     "instanceOf": [
+      "Q124375810",
+      "Q33506"
+     ],
+     "year": 1934
+    },
+    {
+     "text": "Chuck Adamson",
+     "title": "Chuck Adamson",
+     "qid": "Q5115323",
+     "description": "American police officer and filmmaker (1936–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#3",
+   "section": "Factual basis",
+   "text": "The character of Nate, played by Jon Voight, is based on criminal-turned-author Edward Bunker, who served as a consultant to Mann on the film.",
+   "links": [
+    {
+     "text": "Jon Voight",
+     "title": "Jon Voight",
+     "qid": "Q167520",
+     "description": "American actor (born 1938)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Edward Bunker",
+     "title": "Edward Bunker",
+     "qid": "Q250539",
+     "description": "American novelist, screenwriter, and actor",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#4",
+   "section": "Reception",
+   "text": "On Rotten Tomatoes, Heat holds an approval rating of 84%, based on 157 reviews and an average rating of 8/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#5",
+   "section": "Reception",
+   "text": "On Metacritic, the film has a weighted average score of 76 out of 100, based on 22 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#6",
+   "section": "Reception",
+   "text": "Rolling Stone ranked Heat #28 on its list of \"The 100 Greatest Movies of the '90s\", and The Guardian ranked it #22 on its list of \"The Greatest Crime Films of All Time\", while other publications have noted its influence on numerous subsequent films.",
+   "links": [
+    {
+     "text": "Rolling Stone",
+     "title": "Rolling Stone",
+     "qid": "Q33511",
+     "description": "American monthly music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "The Guardian",
+     "title": "The Guardian",
+     "qid": "Q11148",
+     "description": "British national daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032"
+     ],
+     "year": 1821
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#7",
+   "section": "Impact",
+   "text": "For The Dark Knight (2008), director Christopher Nolan drew inspiration in his portrayal of Gotham City from Heat to tell \"the story of a city\".",
+   "links": [
+    {
+     "text": "The Dark Knight",
+     "title": "The Dark Knight",
+     "qid": "Q163872",
+     "description": "2008 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Christopher Nolan",
+     "title": "Christopher Nolan",
+     "qid": "Q25191",
+     "description": "British and American filmmaker (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gotham City",
+     "title": "Gotham City",
+     "qid": "Q732858",
+     "description": "Fictional city, home of Batman",
+     "instanceOf": [
+      "Q1964689"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#8",
+   "section": "Impact",
+   "text": "Heat inspired the crime video game series Grand Theft Auto, influencing Grand Theft Auto III (2001), Grand Theft Auto IV (2008), and Grand Theft Auto V (2013).",
+   "links": [
+    {
+     "text": "Grand Theft Auto",
+     "title": "Grand Theft Auto",
+     "qid": "Q132730",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Grand Theft Auto III",
+     "title": "Grand Theft Auto III",
+     "qid": "Q149106",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Grand Theft Auto IV",
+     "title": "Grand Theft Auto IV",
+     "qid": "Q94797",
+     "description": "2008 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Grand Theft Auto V",
+     "title": "Grand Theft Auto V",
+     "qid": "Q17452",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "heat-1995-film#9",
+   "section": "Impact",
+   "text": "The video game Payday: The Heist takes heavy inspiration from Heat.",
+   "links": [
+    {
+     "text": "Payday: The Heist",
+     "title": "Payday: The Heist",
+     "qid": "Q618266",
+     "description": "2011 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2011
+    }
+   ]
+  }
+ ]
+}

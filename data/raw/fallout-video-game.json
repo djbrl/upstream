@@ -1,0 +1,519 @@
+{
+ "work": {
+  "title": "Fallout (video game)",
+  "qid": "Q60102",
+  "description": "1997 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1997,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q4069109"
+   ],
+   "developer": [
+    "Q743712"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "fallout-video-game#0",
+   "section": "Lead",
+   "text": "It began and was conceptualized as based on the role-playing game GURPS, but after Steve Jackson Games objected to Fallout's violence, Cain and designer Christopher Taylor created a new character customization scheme, SPECIAL.",
+   "links": [
+    {
+     "text": "GURPS",
+     "title": "GURPS",
+     "qid": "Q1047814",
+     "description": "1986 Rules for the GURPS role-playing game",
+     "instanceOf": [
+      "Q2164067",
+      "Q1643932"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Steve Jackson Games",
+     "title": "Steve Jackson Games",
+     "qid": "Q762392",
+     "description": "American game publishing company",
+     "instanceOf": [
+      "Q3579158",
+      "Q100271038"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Christopher Taylor",
+     "title": "Christopher Taylor (game designer)",
+     "qid": "Q5113321",
+     "description": "American computer, board and card game developer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#1",
+   "section": "Lead",
+   "text": "Interplay considered Fallout the spiritual successor to its 1988 role-playing game Wasteland and drew artistic inspiration from 1950s literature and media emblematic of the Atomic Age as well as the films Mad Max and A Boy and His Dog.",
+   "links": [
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Wasteland",
+     "title": "Wasteland (video game)",
+     "qid": "Q737653",
+     "description": "1988 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Atomic Age",
+     "title": "Atomic Age",
+     "qid": "Q757669",
+     "description": "Period of history since 1945",
+     "instanceOf": [
+      "Q11514315"
+     ],
+     "year": 1945
+    },
+    {
+     "text": "Mad Max",
+     "title": "Mad Max",
+     "qid": "Q3275141",
+     "description": "Australian media franchise",
+     "instanceOf": [
+      "Q24856",
+      "Q196600"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "A Boy and His Dog",
+     "title": "A Boy and His Dog (1975 film)",
+     "qid": "Q1194657",
+     "description": "1975 American film by L.Q. Jones",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#2",
+   "section": "Exploration and combat",
+   "text": "Based on how they completed quests, the player can earn or lose reputation points, which determine how others treat them.",
+   "links": [
+    {
+     "text": "reputation",
+     "title": "Karma",
+     "qid": "Q132196",
+     "description": "Concept about individuals' intent and actions influencing those individuals' future",
+     "instanceOf": [
+      "Q23847174",
+      "Q29430681"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#3",
+   "section": "Characters",
+   "text": "The Vault Dweller can be customized or based on one of three pre-generated characters: Albert Cole, a negotiator and charismatic leader with a legal background; Natalia Dubrovhsky, a talented acrobat and the intelligent and resourceful granddaughter of a Russian diplomat in the pre-War Soviet consulate in Los Angeles; and Max Stone, the largest person in the Vault who is known for his strength, stamina, and lack of intelligence.",
+   "links": [
+    {
+     "text": "Soviet",
+     "title": "Soviet Union",
+     "qid": "Q15180",
+     "description": "Country in Eurasia from 1922 to 1991",
+     "instanceOf": [
+      "Q512187",
+      "Q842112",
+      "Q3024240",
+      "Q3624078",
+      "Q849866",
+      "Q1323642",
+      "Q1335818",
+      "Q160016",
+      "Q6688521",
+      "Q113393649",
+      "Q7275",
+      "Q17007978",
+      "Q6256"
+     ],
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#4",
+   "section": "Engine and design",
+   "text": "Fallout started as a game engine that Cain was developing during his spare time, based on the tabletop role-playing game Generic Universal RolePlaying System (GURPS).",
+   "links": [
+    {
+     "text": "game engine",
+     "title": "Game engine",
+     "qid": "Q193564",
+     "description": "Game development and framework for computer science research platform",
+     "instanceOf": [
+      "Q17155032"
+     ],
+     "year": null
+    },
+    {
+     "text": "tabletop role-playing game",
+     "title": "Tabletop role-playing game",
+     "qid": "Q1643932",
+     "description": "Form of role-playing game for leisure",
+     "instanceOf": [
+      "Q66152509"
+     ],
+     "year": null
+    },
+    {
+     "text": "Generic Universal RolePlaying System",
+     "title": "GURPS",
+     "qid": "Q1047814",
+     "description": "1986 Rules for the GURPS role-playing game",
+     "instanceOf": [
+      "Q2164067",
+      "Q1643932"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#5",
+   "section": "Concept and influences",
+   "text": "Fallout was a spiritual successor to Interplay's role-playing video game Wasteland (1988), published by Electronic Arts.",
+   "links": [
+    {
+     "text": "Wasteland",
+     "title": "Wasteland (video game)",
+     "qid": "Q737653",
+     "description": "1988 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Electronic Arts",
+     "title": "Electronic Arts",
+     "qid": "Q173941",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q1137109",
+      "Q210167",
+      "Q891723"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#6",
+   "section": "Concept and influences",
+   "text": "The team drew inspiration for Fallout's retro-futuristic art style from 1950s literature and media related to the Atomic Age.",
+   "links": [
+    {
+     "text": "retro-futuristic",
+     "title": "Retrofuturism",
+     "qid": "Q919036",
+     "description": "Creative arts movement inspired by historic depictions of the future",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    },
+    {
+     "text": "Atomic Age",
+     "title": "Atomic Age",
+     "qid": "Q757669",
+     "description": "Period of history since 1945",
+     "instanceOf": [
+      "Q11514315"
+     ],
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#7",
+   "section": "Concept and influences",
+   "text": "Influence was also drawn from the optimistic Cold War posters, which Boyarsky reportedly loved.",
+   "links": [
+    {
+     "text": "Cold War",
+     "title": "Cold War",
+     "qid": "Q8683",
+     "description": "1947–1991 geopolitical rivalry between US and USSR",
+     "instanceOf": [
+      "Q4176199",
+      "Q1469686",
+      "Q864113",
+      "Q11514315"
+     ],
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#8",
+   "section": "Concept and influences",
+   "text": "Cain admired Star Control II (1992) and said it influenced Fallout's open-ended design.",
+   "links": [
+    {
+     "text": "Star Control II",
+     "title": "Star Control II",
+     "qid": "Q3968290",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#9",
+   "section": "Concept and influences",
+   "text": "For example, the Slayer perk's name references the television series Buffy the Vampire Slayer while generically matching its effect (turning all attacks to critical hits).",
+   "links": [
+    {
+     "text": "Buffy the Vampire Slayer",
+     "title": "Buffy the Vampire Slayer",
+     "qid": "Q183513",
+     "description": "American supernatural television series (1997–2003)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#10",
+   "section": "Influence",
+   "text": "Fallout's post-apocalyptic setting was novel, as contemporary role-playing games often featured Tolkien-inspired fantasy settings.",
+   "links": [
+    {
+     "text": "Tolkien",
+     "title": "J. R. R. Tolkien",
+     "qid": "Q892",
+     "description": "English writer and philologist (1892–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#11",
+   "section": "Influence",
+   "text": "Matthew Byrd of Den of Geek wrote that Fallout's departure from gameplay inspired by the tabletop role-playing game Dungeons & Dragons, prevalent in role-playing games at the time, made it influential.",
+   "links": [
+    {
+     "text": "Den of Geek",
+     "title": "Den of Geek",
+     "qid": "Q65073063",
+     "description": "Website and magazine",
+     "instanceOf": [
+      "Q35127",
+      "Q4830453"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#12",
+   "section": "Influence",
+   "text": "Polygon described Fallout as \"one of the most influential games of its time.\"",
+   "links": [
+    {
+     "text": "Polygon",
+     "title": "Polygon (website)",
+     "qid": "Q7226423",
+     "description": "Video game website",
+     "instanceOf": [
+      "Q72398691",
+      "Q4830453"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#13",
+   "section": "Influence",
+   "text": "Years later, working for Obsidian Entertainment, Cain and Boyarsky created The Outer Worlds (2019), a role-playing video game influenced by Fallout.",
+   "links": [
+    {
+     "text": "Obsidian Entertainment",
+     "title": "Obsidian Entertainment",
+     "qid": "Q629821",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q4830453",
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "The Outer Worlds",
+     "title": "The Outer Worlds",
+     "qid": "Q59535090",
+     "description": "2019 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#14",
+   "section": "Influence",
+   "text": "Other personnel from the Fallout development team have worked on games that were influenced by Fallout such as Neverwinter Nights 2 (2006) and Alpha Protocol (2008).",
+   "links": [
+    {
+     "text": "Neverwinter Nights 2",
+     "title": "Neverwinter Nights 2",
+     "qid": "Q629577",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Alpha Protocol",
+     "title": "Alpha Protocol",
+     "qid": "Q266079",
+     "description": "2010 action role-playing game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#15",
+   "section": "Influence",
+   "text": "Both Metro 2033 (2010) and Atom RPG (2018) are post-apocalyptic games that were influenced by Fallout.",
+   "links": [
+    {
+     "text": "Metro 2033",
+     "title": "Metro 2033 (video game)",
+     "qid": "Q162751",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Atom RPG",
+     "title": "Atom RPG",
+     "qid": "Q61959684",
+     "description": "2018 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#16",
+   "section": "Influence",
+   "text": "Other games influenced by Fallout include Deus Ex (2000), Dark Angel: Vampire Apocalypse (2001), and Weird West (2022).",
+   "links": [
+    {
+     "text": "Deus Ex",
+     "title": "Deus Ex (video game)",
+     "qid": "Q644793",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Dark Angel: Vampire Apocalypse",
+     "title": "Dark Angel: Vampire Apocalypse",
+     "qid": "Q5223128",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Weird West",
+     "title": "Weird West (video game)",
+     "qid": "Q106913661",
+     "description": "2022 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2022
+    }
+   ]
+  },
+  {
+   "id": "fallout-video-game#17",
+   "section": "Series",
+   "text": "The series has been acclaimed, influential among developers, and among the most popular in the video game industry.",
+   "links": [
+    {
+     "text": "video game industry",
+     "title": "Video game industry",
+     "qid": "Q941594",
+     "description": "Economic sector of video games",
+     "instanceOf": [
+      "Q136653105"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

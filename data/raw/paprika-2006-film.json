@@ -1,0 +1,188 @@
+{
+ "work": {
+  "title": "Paprika (2006 film)",
+  "qid": "Q578595",
+  "description": "2006 Japanese anime film",
+  "instanceOf": [
+   "Q20650540"
+  ],
+  "year": 2006,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q333643"
+   ],
+   "screenwriter": [
+    "Q333643",
+    "Q11129443"
+   ],
+   "composer": [
+    "Q930143"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "paprika-2006-film#0",
+   "section": "Lead",
+   "text": "It is based on the 1993 novel by Yasutaka Tsutsui.",
+   "links": [
+    {
+     "text": "the 1993 novel",
+     "title": "Paprika (novel)",
+     "qid": "Q7133130",
+     "description": "1993 novel by Yasutaka Tsutsui",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Yasutaka Tsutsui",
+     "title": "Yasutaka Tsutsui",
+     "qid": "Q719250",
+     "description": "Japanese writer (born 1934)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "paprika-2006-film#1",
+   "section": "Critical reception",
+   "text": "Metacritic assigned the film a weighted average score of 81 out of 100 based on 26 critic reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "paprika-2006-film#2",
+   "section": "Inception",
+   "text": "Several critics and scholars have noted many striking similarities that later appeared in the 2010 Christopher Nolan's film Inception, including plot similarities, similar scenes and similar characters, arguing that Inception was influenced by Paprika, or in extreme cases, some accuse Nolan of stealing the idea from Satoshi Kon.",
+   "links": [
+    {
+     "text": "Christopher Nolan",
+     "title": "Christopher Nolan",
+     "qid": "Q25191",
+     "description": "British and American filmmaker (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Inception",
+     "title": "Inception",
+     "qid": "Q25188",
+     "description": "2010 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "paprika-2006-film#3",
+   "section": "Inception",
+   "text": "Ciara Wardlow of Film School Rejects argues that Inception was influenced by Paprika based on similarities too numerous to be coincidence, from \"the focus on dream sharing technology to Ariadne's wardrobe to references to Greek mythology, physics-defying hallways, significant dream-elevators, and the choice of having a Japanese businessman (Saito) be the one to hire Cobb and the dream team, among other things\".",
+   "links": [
+    {
+     "text": "Film School Rejects",
+     "title": "Film School Rejects",
+     "qid": "Q5448965",
+     "description": "American film blog",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "paprika-2006-film#4",
+   "section": "Inception",
+   "text": "Julian Rizzo-Smith of IGN claims that \"Nolan drew upon famous scenery of Paprika\", noting striking similarities such as \"the ever-stretching long hallway where Toshimi witnesses a murder, and the visual effect of the dream world shattering like glass.\"",
+   "links": [
+    {
+     "text": "IGN",
+     "title": "IGN",
+     "qid": "Q207708",
+     "description": "American entertainment website",
+     "instanceOf": [
+      "Q72398691",
+      "Q4830453",
+      "Q1153191",
+      "Q130735522"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "paprika-2006-film#5",
+   "section": "Inception",
+   "text": "French film site Excessif claimed in 2010 that Nolan cited Paprika as an influence on Elliot Page's character Ariadne in Inception, a claim repeated by Phil de Semlyen of Empire, but Film School Rejects and Anime News Network note that no direct quote from Nolan was given to support this claim.",
+   "links": [
+    {
+     "text": "Elliot Page",
+     "title": "Elliot Page",
+     "qid": "Q173399",
+     "description": "Canadian actor and producer (born 1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Empire",
+     "title": "Empire (magazine)",
+     "qid": "Q1122760",
+     "description": "British monthly film magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Anime News Network",
+     "title": "Anime News Network",
+     "qid": "Q220509",
+     "description": "Anime news website",
+     "instanceOf": [
+      "Q86470233",
+      "Q17232649"
+     ],
+     "year": 1998
+    }
+   ]
+  }
+ ]
+}

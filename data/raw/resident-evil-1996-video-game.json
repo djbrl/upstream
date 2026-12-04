@@ -1,0 +1,414 @@
+{
+ "work": {
+  "title": "Resident Evil (1996 video game)",
+  "qid": "Q1248594",
+  "description": "Survival horror game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1996,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q741631"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q15711659"
+   ],
+   "developer": [
+    "Q14428"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "resident-evil-1996-video-game#0",
+   "section": "Lead",
+   "text": "Resident Evil was conceived by the producer Tokuro Fujiwara, inspired by the limitations on his 1989 horror game Sweet Home, itself a video game adaption of the Japanese horror film of the same name directed by Kiyoshi Kurosawa.",
+   "links": [
+    {
+     "text": "Tokuro Fujiwara",
+     "title": "Tokuro Fujiwara",
+     "qid": "Q1870392",
+     "description": "Japanese video game designer (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sweet Home",
+     "title": "Sweet Home (video game)",
+     "qid": "Q1523333",
+     "description": "1989 role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Japanese horror film of the same name",
+     "title": "Sweet Home (1989 film)",
+     "qid": "Q1509384",
+     "description": "1989 Japanese horror film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Kiyoshi Kurosawa",
+     "title": "Kiyoshi Kurosawa",
+     "qid": "Q53834",
+     "description": "Japanese filmmaker and critic (born 1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#1",
+   "section": "Lead",
+   "text": "Resident Evil is often ranked as one of the greatest and most influential video games ever made.",
+   "links": [
+    {
+     "text": "greatest and most influential video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#2",
+   "section": "Design",
+   "text": "The inspiration for Resident Evil was the earlier Capcom horror game Sweet Home (1989), itself a video game adaption of the Japanese horror film of the same name directed by Kiyoshi Kurosawa.",
+   "links": [
+    {
+     "text": "Sweet Home",
+     "title": "Sweet Home (video game)",
+     "qid": "Q1523333",
+     "description": "1989 role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Japanese horror film of the same name",
+     "title": "Sweet Home (1989 film)",
+     "qid": "Q1509384",
+     "description": "1989 Japanese horror film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Kiyoshi Kurosawa",
+     "title": "Kiyoshi Kurosawa",
+     "qid": "Q53834",
+     "description": "Japanese filmmaker and critic (born 1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#3",
+   "section": "Design",
+   "text": "Part of the inspiration for limited ammunition came from the MSX port of the game Alcazar: The Forgotten Fortress, according to scenario writer Kenichi Iwao.",
+   "links": [
+    {
+     "text": "MSX",
+     "title": "MSX",
+     "qid": "Q853547",
+     "description": "Family of standardized home computer architectures released between 1983 and 1992",
+     "instanceOf": [
+      "Q10929058",
+      "Q317623"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Alcazar: The Forgotten Fortress",
+     "title": "Alcazar: The Forgotten Fortress",
+     "qid": "Q16245593",
+     "description": "1985 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#4",
+   "section": "Production",
+   "text": "Several of the Resident Evil mansion's pre-rendered backdrops were inspired by The Overlook Hotel, the setting for the 1980 horror film, The Shining.",
+   "links": [
+    {
+     "text": "The Overlook Hotel",
+     "title": "The Stanley Hotel",
+     "qid": "Q7766239",
+     "description": "Colonial Revival hotel in Estes Park, Colorado",
+     "instanceOf": [
+      "Q63099748",
+      "Q27686",
+      "Q15243209"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Shining",
+     "title": "The Shining (film)",
+     "qid": "Q186341",
+     "description": "1980 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#5",
+   "section": "Production",
+   "text": "Mikami also cited the 1978 film Dawn of the Dead as a negative inspiration for the game.",
+   "links": [
+    {
+     "text": "Dawn of the Dead",
+     "title": "Dawn of the Dead (1978 film)",
+     "qid": "Q219155",
+     "description": "1978 film by George A. Romero",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#6",
+   "section": "Production",
+   "text": "A first-person prototype was produced, and initially featured a supernatural, psychological Japanese horror style similar to Sweet Home, before opting for an American zombie horror style influenced by George A.",
+   "links": [
+    {
+     "text": "psychological",
+     "title": "Psychological horror",
+     "qid": "Q604725",
+     "description": "Narrative subgenre",
+     "instanceOf": [
+      "Q116374620"
+     ],
+     "year": null
+    },
+    {
+     "text": "Japanese horror",
+     "title": "Japanese horror",
+     "qid": "Q2584671",
+     "description": "Horror fiction with Japanese themes",
+     "instanceOf": [
+      "Q108699495"
+     ],
+     "year": null
+    },
+    {
+     "text": "George A. Romero",
+     "title": "George A. Romero",
+     "qid": "Q51511",
+     "description": "American filmmaker (1940–2017)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#7",
+   "section": "Production",
+   "text": "During production, Mikami discovered Alone in the Dark (1992), which influenced him to adopt a cinematic fixed-view camera system.",
+   "links": [
+    {
+     "text": "Alone in the Dark",
+     "title": "Alone in the Dark (1992 video game)",
+     "qid": "Q5075219",
+     "description": "Survival horror game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#8",
+   "section": "Other versions",
+   "text": "It uses turn-based movement and grid system combat borrowed from the previous mobile game Resident Evil: Confidential Report.",
+   "links": [
+    {
+     "text": "Resident Evil: Confidential Report",
+     "title": "Mobile games in the Resident Evil series",
+     "qid": "Q137641071",
+     "description": "",
+     "instanceOf": [
+      "Q21484471"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#9",
+   "section": "Other versions",
+   "text": "A sequel to Genesis, Resident Evil: Uprising based on Resident Evil 2, was released in 2009.",
+   "links": [
+    {
+     "text": "Resident Evil: Uprising",
+     "title": "Mobile games in the Resident Evil series",
+     "qid": "Q137641071",
+     "description": "",
+     "instanceOf": [
+      "Q21484471"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#10",
+   "section": "PlayStation",
+   "text": "The original PlayStation version of Resident Evil was critically acclaimed, receiving an aggregated rating of 91 out of 100 at Metacritic based on eight reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#11",
+   "section": "Cultural impact",
+   "text": "GameSpot listed Resident Evil as one of the 15 most influential video games of all time.",
+   "links": [
+    {
+     "text": "GameSpot",
+     "title": "GameSpot",
+     "qid": "Q45836",
+     "description": "American video game website",
+     "instanceOf": [
+      "Q72398691",
+      "Q43229"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#12",
+   "section": "Cultural impact",
+   "text": "A documentary based on his adaptation was released on digital on January 7, 2025.",
+   "links": [
+    {
+     "text": "documentary based on his adaptation",
+     "title": "George A. Romero's Resident Evil",
+     "qid": "Q117705885",
+     "description": "2025 American documentary film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#13",
+   "section": "Cultural impact",
+   "text": "In a 2015 interview with Huffington Post, screenwriter-director Alex Garland credited the original Resident Evil video game as a primary influence on his script for the horror film 28 Days Later (2002), and credited the first Resident Evil game for revitalizing the zombie genre.",
+   "links": [
+    {
+     "text": "Huffington Post",
+     "title": "HuffPost",
+     "qid": "Q18049522",
+     "description": "US progressive news website",
+     "instanceOf": [
+      "Q1153191",
+      "Q28933155"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Alex Garland",
+     "title": "Alex Garland",
+     "qid": "Q542634",
+     "description": "British writer and director (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "horror film",
+     "title": "Horror film",
+     "qid": "Q200092",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "28 Days Later",
+     "title": "28 Days Later",
+     "qid": "Q221075",
+     "description": "2002 film by Danny Boyle",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "resident-evil-1996-video-game#14",
+   "section": "Cultural impact",
+   "text": "The Resident Evil film adaptations also went on to become the highest-grossing film series based on video games, after they grossed more than $1 billion worldwide.",
+   "links": [
+    {
+     "text": "film series based on video games",
+     "title": "List of films based on video games",
+     "qid": "Q1459147",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

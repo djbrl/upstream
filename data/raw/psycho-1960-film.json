@@ -1,0 +1,449 @@
+{
+ "work": {
+  "title": "Psycho (1960 film)",
+  "qid": "Q163038",
+  "description": "1960 film directed by Alfred Hitchcock",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1960,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q7374"
+   ],
+   "screenwriter": [
+    "Q326681",
+    "Q355879"
+   ],
+   "composer": [
+    "Q296804"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "psycho-1960-film#0",
+   "section": "Lead",
+   "text": "The screenplay, written by Joseph Stefano, is based on the 1959 novel by Robert Bloch.",
+   "links": [
+    {
+     "text": "Joseph Stefano",
+     "title": "Joseph Stefano",
+     "qid": "Q326681",
+     "description": "American screenwriter and producer (1922–2006)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the 1959 novel",
+     "title": "Psycho (novel)",
+     "qid": "Q1275361",
+     "description": "1959 novel by Robert Bloch",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Robert Bloch",
+     "title": "Robert Bloch",
+     "qid": "Q355879",
+     "description": "American fiction writer (1917–1994)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#1",
+   "section": "Development",
+   "text": "Psycho is based on Robert Bloch's 1959 novel of the same name, loosely inspired by the case of convicted Wisconsin murderer and grave robber Ed Gein.",
+   "links": [
+    {
+     "text": "Robert Bloch",
+     "title": "Robert Bloch",
+     "qid": "Q355879",
+     "description": "American fiction writer (1917–1994)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "novel of the same name",
+     "title": "Psycho (novel)",
+     "qid": "Q1275361",
+     "description": "1959 novel by Robert Bloch",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "Ed Gein",
+     "title": "Ed Gein",
+     "qid": "Q309643",
+     "description": "American murderer and body snatcher (1906–1984)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#2",
+   "section": "Filming",
+   "text": "The look of the Bates house was modeled on Edward Hopper's painting House by the Railroad, a fanciful portrait of the Second Empire Victorian home at 18 Conger Avenue in Haverstraw, New York.",
+   "links": [
+    {
+     "text": "Edward Hopper",
+     "title": "Edward Hopper",
+     "qid": "Q203401",
+     "description": "American painter and printmaker (1882–1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "House by the Railroad",
+     "title": "House by the Railroad",
+     "qid": "Q15734146",
+     "description": "1925 painting by Edward Hopper",
+     "instanceOf": [
+      "Q3305213"
+     ],
+     "year": 1925
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#3",
+   "section": "Critical reception",
+   "text": "Crowther called the \"slow buildups to sudden shocks\" reliably melodramatic but contested Hitchcock's psychological points, reminiscent of Krafft-Ebing's studies, as less effective.",
+   "links": [
+    {
+     "text": "Krafft-Ebing",
+     "title": "Richard von Krafft-Ebing",
+     "qid": "Q77082",
+     "description": "Austrian neurologist, psychiatrist, and nobleman (1840–1902)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#4",
+   "section": "Critical reception",
+   "text": "Psycho was criticized for inspiring other filmmakers to show gory content; three years later, Blood Feast, considered to be the first \"splatter film\", was released.",
+   "links": [
+    {
+     "text": "Blood Feast",
+     "title": "Blood Feast",
+     "qid": "Q885117",
+     "description": "1963 American independent splatter film by Herschell Gordon Lewis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "splatter film",
+     "title": "Splatter film",
+     "qid": "Q909586",
+     "description": "Horror genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#5",
+   "section": "Critical reception",
+   "text": "Inspired by Psycho, Hammer Film Productions launched a series of mystery thrillers including The Nanny (1965) starring Bette Davis and William Castle's Homicidal (1961) was followed by more than 13 other splatter films.",
+   "links": [
+    {
+     "text": "Hammer Film Productions",
+     "title": "Hammer Film Productions",
+     "qid": "Q1433745",
+     "description": "British horror film studio",
+     "instanceOf": [
+      "Q1762059",
+      "Q11396960"
+     ],
+     "year": 1934
+    },
+    {
+     "text": "The Nanny",
+     "title": "The Nanny (1965 film)",
+     "qid": "Q1891905",
+     "description": "1965 British film by Seth Holt",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "Bette Davis",
+     "title": "Bette Davis",
+     "qid": "Q71206",
+     "description": "American actress (1908–1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "William Castle",
+     "title": "William Castle",
+     "qid": "Q934087",
+     "description": "American filmmaker (1914–1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Homicidal",
+     "title": "Homicidal",
+     "qid": "Q1456124",
+     "description": "1961 film by William Castle",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#6",
+   "section": "Accolades",
+   "text": "In 2012, the Motion Picture Editors Guild listed the film as the twelfth best-edited film of all time based on a survey of its membership.",
+   "links": [
+    {
+     "text": "Motion Picture Editors Guild",
+     "title": "Motion Picture Editors Guild",
+     "qid": "Q6917753",
+     "description": "American guild for film editors and others",
+     "instanceOf": [
+      "Q178790",
+      "Q829080",
+      "Q104649845"
+     ],
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#7",
+   "section": "Legacy",
+   "text": "In 2018, Zachary Paul of Bloody Disgusting said Psycho inspired subsequent horror films that had gender bender reveals, citing Terror Train (1980), Sleepaway Camp (1983), and the Insidious franchise (2011-) as examples.",
+   "links": [
+    {
+     "text": "Terror Train",
+     "title": "Terror Train",
+     "qid": "Q768340",
+     "description": "1980 Canadian horror film by Roger Spottiswoode",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Sleepaway Camp",
+     "title": "Sleepaway Camp",
+     "qid": "Q886669",
+     "description": "1983 film by Robert Hiltzik",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Insidious franchise",
+     "title": "Insidious (film series)",
+     "qid": "Q16997013",
+     "description": "Horror film franchise",
+     "instanceOf": [
+      "Q24856"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#8",
+   "section": "Legacy",
+   "text": "Psycho has been referenced in other films numerous times: examples include the 1974 musical comedy horror film Phantom of the Paradise; the 1978 horror film Halloween (which starred Jamie Lee Curtis, Janet Leigh's daughter, and which featured a character named Sam Loomis); the 1977 Mel Brooks tribute to many of Hitchcock's thrillers, High Anxiety; the 1980 Fade to Black; the 1980 Dressed to Kill; and Wes Craven's 1996 horror satire Scream.",
+   "links": [
+    {
+     "text": "Phantom of the Paradise",
+     "title": "Phantom of the Paradise",
+     "qid": "Q1170086",
+     "description": "1974 film by Brian De Palma",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1974
+    },
+    {
+     "text": "Halloween",
+     "title": "Halloween (1978 film)",
+     "qid": "Q221103",
+     "description": "Film by John Carpenter",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Jamie Lee Curtis",
+     "title": "Jamie Lee Curtis",
+     "qid": "Q106997",
+     "description": "American actress and author (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sam Loomis",
+     "title": "Samuel Loomis",
+     "qid": "Q3169222",
+     "description": "Fictional character",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mel Brooks",
+     "title": "Mel Brooks",
+     "qid": "Q104266",
+     "description": "American filmmaker, actor and comedian (born 1926)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "High Anxiety",
+     "title": "High Anxiety",
+     "qid": "Q1449248",
+     "description": "1977 film by Mel Brooks",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Fade to Black",
+     "title": "Fade to Black (1980 film)",
+     "qid": "Q515251",
+     "description": "1980 film by Vernon Zimmerman",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Dressed to Kill",
+     "title": "Dressed to Kill (1980 film)",
+     "qid": "Q980308",
+     "description": "1980 film by Brian De Palma",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Wes Craven",
+     "title": "Wes Craven",
+     "qid": "Q223992",
+     "description": "American filmmaker (1939–2015)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Scream",
+     "title": "Scream (1996 film)",
+     "qid": "Q27411",
+     "description": "American slasher film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#9",
+   "section": "Legacy",
+   "text": "In the 2003 animated film Finding Nemo, the Psycho theme song is played in reference to Dr.",
+   "links": [
+    {
+     "text": "Finding Nemo",
+     "title": "Finding Nemo",
+     "qid": "Q132863",
+     "description": "2003 film by Andrew Stanton",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#10",
+   "section": "Music",
+   "text": "According to composer and producer Michael Vincent Waller, Herrmann's score for Psycho has had a broad cultural influence beyond film music.",
+   "links": [
+    {
+     "text": "Michael Vincent Waller",
+     "title": "Michael Waller",
+     "qid": "Q6835192",
+     "description": "Musical artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "psycho-1960-film#11",
+   "section": "Music",
+   "text": "Waller also states that Psycho influenced cinematic storytelling more broadly, particularly in the use of music to build tension, and had an impact on later composers such as John Williams in Jaws.",
+   "links": [
+    {
+     "text": "John Williams",
+     "title": "John Williams",
+     "qid": "Q131285",
+     "description": "American composer and conductor (born 1932)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

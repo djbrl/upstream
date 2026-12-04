@@ -1,0 +1,297 @@
+{
+ "work": {
+  "title": "Severance (TV series)",
+  "qid": "Q101096725",
+  "description": "American television series (2022–present)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2022,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q47100",
+    "Q22084141"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q1513322"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q112675318"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "severance-tv-series#0",
+   "section": "Writing",
+   "text": "Media that influenced Severance include the Backrooms creepypasta, the 2013 video game The Stanley Parable, films including Office Space, The Truman Show, Being John Malkovich, and Eternal Sunshine of the Spotless Mind, the Black Mirror episode \"White Christmas\", and the comic strip Dilbert.",
+   "links": [
+    {
+     "text": "the Backrooms",
+     "title": "The Backrooms",
+     "qid": "Q110904767",
+     "description": "Fictional location",
+     "instanceOf": [
+      "Q189349",
+      "Q7725310",
+      "Q115470079",
+      "Q2927074",
+      "Q7725634"
+     ],
+     "year": 2019
+    },
+    {
+     "text": "creepypasta",
+     "title": "Creepypasta",
+     "qid": "Q3002431",
+     "description": "Horror-related media shared around the Internet",
+     "instanceOf": [
+      "Q116374620"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Stanley Parable",
+     "title": "The Stanley Parable",
+     "qid": "Q7766240",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Office Space",
+     "title": "Office Space",
+     "qid": "Q1044523",
+     "description": "1999 film by Mike Judge",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "The Truman Show",
+     "title": "The Truman Show",
+     "qid": "Q214801",
+     "description": "1998 film by Peter Weir",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Being John Malkovich",
+     "title": "Being John Malkovich",
+     "qid": "Q649165",
+     "description": "1999 film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Eternal Sunshine of the Spotless Mind",
+     "title": "Eternal Sunshine of the Spotless Mind",
+     "qid": "Q208269",
+     "description": "2004 film by Michel Gondry",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Black Mirror",
+     "title": "Black Mirror",
+     "qid": "Q558112",
+     "description": "British anthology television series",
+     "instanceOf": [
+      "Q5398426",
+      "Q1259759"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "White Christmas",
+     "title": "White Christmas (Black Mirror)",
+     "qid": "Q19650558",
+     "description": "Episode of Black Mirror",
+     "instanceOf": [
+      "Q21191270",
+      "Q1261214"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Dilbert",
+     "title": "Dilbert",
+     "qid": "Q726431",
+     "description": "American comic strip (1989–2023)",
+     "instanceOf": [
+      "Q838795",
+      "Q21191134",
+      "Q213369"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "severance-tv-series#1",
+   "section": "Writing",
+   "text": "Older influences include the existential hell in the 1944 Jean-Paul Sartre play No Exit and the totalitarian dystopia in the 1949 George Orwell novel Nineteen Eighty-Four.",
+   "links": [
+    {
+     "text": "existential",
+     "title": "Existentialism",
+     "qid": "Q38066",
+     "description": "Philosophy dealing with absurdity of existence",
+     "instanceOf": [
+      "Q2198855",
+      "Q2915955"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jean-Paul Sartre",
+     "title": "Jean-Paul Sartre",
+     "qid": "Q9364",
+     "description": "French philosopher (1905–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "No Exit",
+     "title": "No Exit",
+     "qid": "Q670637",
+     "description": "1944 play by Jean-Paul Sartre",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1947
+    },
+    {
+     "text": "totalitarian",
+     "title": "Totalitarianism",
+     "qid": "Q128135",
+     "description": "Extreme form of authoritarianism and a theoretical concept",
+     "instanceOf": [
+      "Q12909644",
+      "Q33104069",
+      "Q28108"
+     ],
+     "year": null
+    },
+    {
+     "text": "dystopia",
+     "title": "Dystopia",
+     "qid": "Q180774",
+     "description": "Community or society that is undesirable or frightening",
+     "instanceOf": [
+      "Q3526250"
+     ],
+     "year": null
+    },
+    {
+     "text": "George Orwell",
+     "title": "George Orwell",
+     "qid": "Q3335",
+     "description": "English author and journalist (1903–1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nineteen Eighty-Four",
+     "title": "Nineteen Eighty-Four",
+     "qid": "Q208460",
+     "description": "1949 dystopian novel by George Orwell",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "severance-tv-series#2",
+   "section": "Writing",
+   "text": "Aesthetically, the series was influenced by the films Brazil, Dark City, and Playtime.",
+   "links": [
+    {
+     "text": "Brazil",
+     "title": "Brazil (1985 film)",
+     "qid": "Q25057",
+     "description": "1985 film by Terry Gilliam",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "Dark City",
+     "title": "Dark City (1998 film)",
+     "qid": "Q1127281",
+     "description": "1998 film by Alex Proyas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Playtime",
+     "title": "Playtime",
+     "qid": "Q1454574",
+     "description": "1967 film by Jacques Tati",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "severance-tv-series#3",
+   "section": "Set design",
+   "text": "Production designer Jeremy Hindle blended corporate looks from the 1960s, 1970s, and 1980s for the show's distinctive look, and cited modernist architect Eero Saarinen as influential for the building design.",
+   "links": [
+    {
+     "text": "Eero Saarinen",
+     "title": "Eero Saarinen",
+     "qid": "Q167073",
+     "description": "American architect (1910–1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "severance-tv-series#4",
+   "section": "Set design",
+   "text": "Other spaces within Lumon were inspired by the works of M.C.",
+   "links": [
+    {
+     "text": "M.C. Escher",
+     "title": "M. C. Escher",
+     "qid": "Q1470",
+     "description": "Dutch graphic artist (1898–1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

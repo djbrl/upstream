@@ -1,0 +1,314 @@
+{
+ "work": {
+  "title": "Nosferatu",
+  "qid": "Q151895",
+  "description": "1922 silent film by F. W. Murnau",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1922,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q55412"
+   ],
+   "screenwriter": [
+    "Q97411"
+   ],
+   "composer": [
+    "Q99363"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [
+    "Q55412"
+   ],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "nosferatu#0",
+   "section": "Lead",
+   "text": "However, several prints of Nosferatu survived, and the German Expressionist film came to be regarded as an influential masterpiece of cinema and the horror genre.",
+   "links": [
+    {
+     "text": "German Expressionist",
+     "title": "German expressionist cinema",
+     "qid": "Q160476",
+     "description": "German art movement during the 1910s–1930s",
+     "instanceOf": [
+      "Q3001152"
+     ],
+     "year": 1910
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#1",
+   "section": "The Other",
+   "text": "Nosferatu has been noted for its themes regarding fear of the Other, as well as for possible antisemitic undertones, both of which may have been partially derived from the Bram Stoker novel Dracula, upon which the film was based.",
+   "links": [
+    {
+     "text": "the Other",
+     "title": "Other (philosophy)",
+     "qid": "Q1433373",
+     "description": "Concept in philosophy and psychology",
+     "instanceOf": [
+      "Q151885",
+      "Q9332",
+      "Q2515874"
+     ],
+     "year": null
+    },
+    {
+     "text": "antisemitic",
+     "title": "Antisemitism",
+     "qid": "Q22649",
+     "description": "Hostility, prejudice, or discrimination against Jews",
+     "instanceOf": [
+      "Q2729863",
+      "Q859781",
+      "Q169207",
+      "Q7257",
+      "Q7451247",
+      "Q1914636",
+      "Q12909644"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bram Stoker",
+     "title": "Bram Stoker",
+     "qid": "Q36184",
+     "description": "Irish author (1847–1912)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dracula",
+     "title": "Dracula",
+     "qid": "Q41542",
+     "description": "1897 novel by Bram Stoker",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1897
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#2",
+   "section": "Occultism",
+   "text": "The character of Professor Bulwer in the film is named in reference to English occult novelist Edward Bulwer-Lytton.",
+   "links": [
+    {
+     "text": "Edward Bulwer-Lytton",
+     "title": "Edward Bulwer-Lytton",
+     "qid": "Q318462",
+     "description": "British statesman and writer (1803–1873)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#3",
+   "section": "World War I",
+   "text": "He claimed he was inspired to shoot a vampire film by a war experience: in his apocryphal tale, during the winter of 1916, a Serbian farmer told him that his father was a vampire and one of the undead.",
+   "links": [
+    {
+     "text": "apocryphal",
+     "title": "Apocrypha",
+     "qid": "Q3092752",
+     "description": "Works of unknown authorship or of doubtful origin",
+     "instanceOf": [
+      "Q223393"
+     ],
+     "year": null
+    },
+    {
+     "text": "Serbian",
+     "title": "Kingdom of Serbia",
+     "qid": "Q241748",
+     "description": "Country in Southeastern Europe (1882–1918)",
+     "instanceOf": [
+      "Q3024240",
+      "Q3624078"
+     ],
+     "year": 1882
+    },
+    {
+     "text": "undead",
+     "title": "Undead",
+     "qid": "Q239872",
+     "description": "Beings in mythology and fiction",
+     "instanceOf": [
+      "Q210588"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#4",
+   "section": "Production",
+   "text": "Grau's visual style was also deeply influenced by work of the artist Hugo Steiner-Prag, who had illustrated other texts with esoteric subjects such as Gustav Meyrink's Golem and E.",
+   "links": [
+    {
+     "text": "Gustav Meyrink",
+     "title": "Gustav Meyrink",
+     "qid": "Q78511",
+     "description": "Austrian writer and translator (1868–1932)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Golem",
+     "title": "The Golem (Meyrink novel)",
+     "qid": "Q673861",
+     "description": "1915 novel by Gustav Meyrink",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1915
+    },
+    {
+     "text": "E. T. A. Hoffmann",
+     "title": "E. T. A. Hoffmann",
+     "qid": "Q150471",
+     "description": "German author (1776–1822)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#5",
+   "section": "Production",
+   "text": "Diekmann and Grau gave Henrik Galeen, a disciple of Hanns Heinz Ewers, the task to write a screenplay inspired by the Dracula novel, although Prana Film had not obtained the film rights.",
+   "links": [
+    {
+     "text": "Henrik Galeen",
+     "title": "Henrik Galeen",
+     "qid": "Q97411",
+     "description": "Austrian-born actor and screenwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hanns Heinz Ewers",
+     "title": "Hanns Heinz Ewers",
+     "qid": "Q67169",
+     "description": "German actor, poet, philosopher and writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "film rights",
+     "title": "Film rights",
+     "qid": "Q3709045",
+     "description": "Rights to produce a film as a derivative work",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#6",
+   "section": "Production",
+   "text": "Galeen's Expressionist style screenplay was poetically rhythmic without being so dismembered as other books influenced by literary Expressionism, such as those by Carl Mayer.",
+   "links": [
+    {
+     "text": "Expressionist style",
+     "title": "German expressionist cinema",
+     "qid": "Q160476",
+     "description": "German art movement during the 1910s–1930s",
+     "instanceOf": [
+      "Q3001152"
+     ],
+     "year": 1910
+    },
+    {
+     "text": "literary Expressionism",
+     "title": "Expressionism",
+     "qid": "Q80113",
+     "description": "Modernist art movement",
+     "instanceOf": [
+      "Q968159",
+      "Q1792644"
+     ],
+     "year": 1900
+    },
+    {
+     "text": "Carl Mayer",
+     "title": "Carl Mayer",
+     "qid": "Q78758",
+     "description": "Austrian screenwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#7",
+   "section": "Reception",
+   "text": "On review aggregator website Rotten Tomatoes, the film holds an approval rating of 97% based on 72 reviews, with an average rating of 9.05/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "nosferatu#8",
+   "section": "Remakes",
+   "text": "His adaptation or détournement, titled Manuscrito encontrato en Zarazwela or Nos fera tu la pugnete, was based on a Super 8 mm print of the English version.",
+   "links": [
+    {
+     "text": "détournement",
+     "title": "Détournement",
+     "qid": "Q3045377",
+     "description": "Artistic style",
+     "instanceOf": [
+      "Q1792379",
+      "Q1792644"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

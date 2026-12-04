@@ -1,0 +1,326 @@
+{
+ "work": {
+  "title": "Star Trek: The Original Series",
+  "qid": "Q1077",
+  "description": "American sci-fi TV series (1966–1969)",
+  "instanceOf": [
+   "Q5398426",
+   "Q62573441"
+  ],
+  "year": 1966,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q721288",
+    "Q450706"
+   ],
+   "composer": [
+    "Q1394107"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q191716"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "star-trek-the-original-series#0",
+   "section": "Lead",
+   "text": "Through broadcast syndication, it became an international success in the 1970s, achieving cult classic status and a developing influence on popular culture.",
+   "links": [
+    {
+     "text": "broadcast syndication",
+     "title": "Broadcast syndication",
+     "qid": "Q1572845",
+     "description": "Programs broadcast by leasing rights to multiple stations",
+     "instanceOf": [
+      "Q8187769"
+     ],
+     "year": null
+    },
+    {
+     "text": "cult classic",
+     "title": "Cult following",
+     "qid": "Q209672",
+     "description": "Group of fans who are highly dedicated to a specific area of culture",
+     "instanceOf": [
+      "Q3769299"
+     ],
+     "year": null
+    },
+    {
+     "text": "influence on popular culture",
+     "title": "Cultural influence of Star Trek",
+     "qid": "Q4246734",
+     "description": "Star Trek influence on modern society",
+     "instanceOf": [
+      "Q53665230"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#1",
+   "section": "Lead",
+   "text": "Star Trek eventually spawned a media franchise consisting of 13 television series, 14 feature films, and numerous books, games, and toys, and is now widely considered one of the most popular and influential television series of all time.",
+   "links": [
+    {
+     "text": "media franchise",
+     "title": "Media franchise",
+     "qid": "Q196600",
+     "description": "Use of a creative work across several different media",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#2",
+   "section": "Creation",
+   "text": "Roddenberry noted a number of influences on his idea, some of which include A.",
+   "links": [
+    {
+     "text": "A. E. van Vogt",
+     "title": "A. E. van Vogt",
+     "qid": "Q315059",
+     "description": "Canadian-American science fiction writer (1912–2000)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#3",
+   "section": "Production",
+   "text": "In addition to working with his brother, John Jefferies, to create the hand-held phaser weapons of Star Trek, Jefferies also developed the set design for the bridge of the Enterprise (which was based on an earlier design by Pato Guzman).",
+   "links": [
+    {
+     "text": "Pato Guzman",
+     "title": "Pato Guzman",
+     "qid": "Q7145137",
+     "description": "Chilean and American artist (1933–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#4",
+   "section": "Production",
+   "text": "Artist and sculptor Wah Chang, who had worked for Walt Disney Productions, was hired to design and manufacture props: he created the flip-open communicator, often credited as having influenced the configuration of the portable version of the cellular telephone.",
+   "links": [
+    {
+     "text": "Wah Chang",
+     "title": "Wah Chang",
+     "qid": "Q7959690",
+     "description": "American sculptor and animator (1917–2003)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Walt Disney Productions",
+     "title": "The Walt Disney Company",
+     "qid": "Q7414",
+     "description": "American media and entertainment conglomerate",
+     "instanceOf": [
+      "Q1762059",
+      "Q21980538",
+      "Q1916382",
+      "Q4830453",
+      "Q891723"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "cellular telephone",
+     "title": "Mobile phone",
+     "qid": "Q17517",
+     "description": "Portable device to make telephone calls using a radio link",
+     "instanceOf": [
+      "Q140424281",
+      "Q38786485"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#5",
+   "section": "Characters' cameo appearances in later series",
+   "text": "While not appearing in Star Trek Beyond, it is mentioned in the film that the character has died, as an homage to the real-life passing of actor Leonard Nimoy.",
+   "links": [
+    {
+     "text": "Star Trek Beyond",
+     "title": "Star Trek Beyond",
+     "qid": "Q15929448",
+     "description": "2016 film by Justin Lin",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Leonard Nimoy",
+     "title": "Leonard Nimoy",
+     "qid": "Q16345",
+     "description": "American actor (1931–2015)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#6",
+   "section": "Episode analysis",
+   "text": "\"Bread and Circuses\", \"Miri\" and \"The Omega Glory\" depict such worlds; \"A Piece of the Action\", \"Patterns of Force\" and \"Plato's Stepchildren\" are based on alien planets that have adopted period Earth cultures (Prohibition-era Chicago, Nazi Germany and ancient Greece respectively).",
+   "links": [
+    {
+     "text": "Miri",
+     "title": "Miri (Star Trek: The Original Series)",
+     "qid": "Q926323",
+     "description": "8th episode of the 1st season of Star Trek: The Original Series",
+     "instanceOf": [
+      "Q61220733",
+      "Q21191270"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "\"Patterns of Force\"",
+     "title": "Patterns of Force",
+     "qid": "Q520622",
+     "description": "21st episode of the 2nd season of Star Trek: The Original Series",
+     "instanceOf": [
+      "Q61220733",
+      "Q21191270"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#7",
+   "section": "Action figures",
+   "text": "Star Trek fans had frequently wished that Mego had made a \"TV-accurate\" Gorn; EMCE Toys and DST produced a new green Gorn based on the TV episode \"Arena\".",
+   "links": [
+    {
+     "text": "Arena",
+     "title": "Arena (Star Trek: The Original Series)",
+     "qid": "Q5221208",
+     "description": "18th episode of the 1st season of Star Trek: The Original Series",
+     "instanceOf": [
+      "Q61220733",
+      "Q21191270"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#8",
+   "section": "Comic books",
+   "text": "Originally they were illustrated by Alberto Giolitti, an Italian artist who had never seen the series and only had publicity photos to use as references.",
+   "links": [
+    {
+     "text": "Alberto Giolitti",
+     "title": "Alberto Giolitti",
+     "qid": "Q3608343",
+     "description": "Italian-American comic book artist (1923–1993)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#9",
+   "section": "Comic books",
+   "text": "From February 1984 through February 1996, DC Comics held the license to publish comic books based upon the Star Trek franchise, including Star Trek: The Original Series.",
+   "links": [
+    {
+     "text": "DC Comics",
+     "title": "DC Comics",
+     "qid": "Q2924461",
+     "description": "American comic book publisher",
+     "instanceOf": [
+      "Q1114515",
+      "Q1320047"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Star Trek",
+     "title": "Star Trek",
+     "qid": "Q1092",
+     "description": "American science fiction media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#10",
+   "section": "Comic books",
+   "text": "Beginning in 2006, Tokyopop published two projects based upon the original series.",
+   "links": [
+    {
+     "text": "Tokyopop",
+     "title": "Tokyopop",
+     "qid": "Q315736",
+     "description": "German-American entertainment company",
+     "instanceOf": [
+      "Q4830453",
+      "Q1320047",
+      "Q6881511",
+      "Q1114515"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "star-trek-the-original-series#11",
+   "section": "Reception",
+   "text": "On review aggregator Rotten Tomatoes, Season 1 received an approval rating of 71% based on 41 reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  }
+ ]
+}

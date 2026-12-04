@@ -1,0 +1,354 @@
+{
+ "work": {
+  "title": "Final Fantasy VII",
+  "qid": "Q214232",
+  "description": "1997 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1997,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q551344"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q312327"
+   ],
+   "developer": [
+    "Q739552"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "final-fantasy-vii#0",
+   "section": "Lead",
+   "text": "It remains widely regarded as a landmark title and one of the greatest and most influential video games of all time.",
+   "links": [
+    {
+     "text": "one of the greatest and most influential video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#1",
+   "section": "Development",
+   "text": "Their decision was influenced by two factors: a highly successful tech demo based on Final Fantasy VI using the new Softimage 3D software, and the escalating price of cartridge-based games, which was limiting Square's audience.",
+   "links": [
+    {
+     "text": "Softimage 3D",
+     "title": "Softimage 3D",
+     "qid": "Q7554118",
+     "description": "3D graphics program",
+     "instanceOf": [
+      "Q229371",
+      "Q3257916"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#2",
+   "section": "Art design",
+   "text": "When designing Cloud and Sephiroth, Nomura was influenced by his view of their rivalry mirroring the legendary animosity between Miyamoto Musashi and Sasaki Kojirō, with Cloud and Sephiroth being Musashi and Kojirō respectively.",
+   "links": [
+    {
+     "text": "Miyamoto Musashi",
+     "title": "Miyamoto Musashi",
+     "qid": "Q193344",
+     "description": "Japanese swordsman, strategist, writer, artist, and rōnin (c. 1584–1645)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sasaki Kojirō",
+     "title": "Sasaki Kojirō",
+     "qid": "Q549737",
+     "description": "16/17th-century Japanese swordsman",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#3",
+   "section": "Graphics",
+   "text": "This decision was influenced by the team's exposure to the 3D character models used in Alone in the Dark (1992).",
+   "links": [
+    {
+     "text": "Alone in the Dark",
+     "title": "Alone in the Dark (1992 video game)",
+     "qid": "Q5075219",
+     "description": "Survival horror game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#4",
+   "section": "Music",
+   "text": "Inspired by The Rite of Spring by Igor Stravinsky to make a more \"classical\" track, and by rock and roll music from the late 1960s and early 1970s to make an orchestral track with a \"destructive impact\", he spent two weeks composing short unconnected musical phrases, and then arranged them together into \"One-Winged Angel\", an approach he had never used before.",
+   "links": [
+    {
+     "text": "The Rite of Spring",
+     "title": "The Rite of Spring",
+     "qid": "Q206015",
+     "description": "1913 ballet by Igor Stravinsky",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1913
+    },
+    {
+     "text": "Igor Stravinsky",
+     "title": "Igor Stravinsky",
+     "qid": "Q7314",
+     "description": "Russian composer (1882–1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#5",
+   "section": "Later releases",
+   "text": "A release for iOS, based on the PC version and adjusted for mobile devices by D4 Enterprise, was released on August 19, 2015, with an auto-save feature.",
+   "links": [
+    {
+     "text": "iOS",
+     "title": "IOS",
+     "qid": "Q48493",
+     "description": "Mobile operating system by Apple",
+     "instanceOf": [
+      "Q920890",
+      "Q14656",
+      "Q241317"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "D4 Enterprise",
+     "title": "D4 Enterprise",
+     "qid": "Q5204120",
+     "description": "Japanese video game publisher",
+     "instanceOf": [
+      "Q4830453",
+      "Q1137109"
+     ],
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#6",
+   "section": "Commercial",
+   "text": "This popularity inspired thousands of retailers in North America to break street dates in September to meet public demand for the title.",
+   "links": [
+    {
+     "text": "street dates",
+     "title": "Street date",
+     "qid": "Q7622999",
+     "description": "Date in which a product is released to the public",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#7",
+   "section": "Legacy",
+   "text": "The game inspired an unofficial version for the NES by Chinese company Shenzhen Nanjing Technology.",
+   "links": [
+    {
+     "text": "unofficial version",
+     "title": "Final Fantasy VII (NES video game)",
+     "qid": "Q2647594",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q123012190",
+      "Q108905501"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "NES",
+     "title": "Nintendo Entertainment System",
+     "qid": "Q172742",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#8",
+   "section": "Legacy",
+   "text": "The game also inspired a LittleBigPlanet fan remake by Jamie Colliver.",
+   "links": [
+    {
+     "text": "LittleBigPlanet fan remake",
+     "title": "LittleBigPlanet fan remake of Final Fantasy VII",
+     "qid": "Q134469857",
+     "description": "Fan game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#9",
+   "section": "Legacy",
+   "text": "In addition, Final Fantasy VII is also noted for its use of the unreliable narrator literary concept, drawing comparisons to films such as Fight Club (1999), The Sixth Sense (1999), American Psycho (2000), and Memento (2000).",
+   "links": [
+    {
+     "text": "unreliable narrator",
+     "title": "Unreliable narrator",
+     "qid": "Q650118",
+     "description": "Narrator whose credibility is compromised",
+     "instanceOf": [
+      "Q745775",
+      "Q109682310"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fight Club",
+     "title": "Fight Club",
+     "qid": "Q190050",
+     "description": "1999 American film by David Fincher",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "The Sixth Sense",
+     "title": "The Sixth Sense",
+     "qid": "Q183063",
+     "description": "1999 film by M. Night Shyamalan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "American Psycho",
+     "title": "American Psycho (film)",
+     "qid": "Q1405126",
+     "description": "2000 film by Mary Harron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Memento",
+     "title": "Memento (film)",
+     "qid": "Q190525",
+     "description": "2000 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#10",
+   "section": "Legacy",
+   "text": "In December 2015, Cloud was released as a downloadable content character for the Nintendo crossover fighting game Super Smash Bros. for Nintendo 3DS and Wii U (2014), along with a stage based on Midgar.",
+   "links": [
+    {
+     "text": "downloadable content",
+     "title": "Downloadable content",
+     "qid": "Q1066707",
+     "description": "Additional content for a video game",
+     "instanceOf": [
+      "Q81941037"
+     ],
+     "year": null
+    },
+    {
+     "text": "Super Smash Bros. for Nintendo 3DS and Wii U",
+     "title": "Super Smash Bros. for Nintendo 3DS and Wii U",
+     "qid": "Q1195150",
+     "description": "2014 video games",
+     "instanceOf": [
+      "Q7889",
+      "Q21484471"
+     ],
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "final-fantasy-vii#11",
+   "section": "Related media and merchandise",
+   "text": "Final Fantasy VII G-Bike is a mobile game released for iOS and Android in December 2014, based on the motorbike minigame featured in the original game.",
+   "links": [
+    {
+     "text": "Final Fantasy VII G-Bike",
+     "title": "Final Fantasy VII G-Bike",
+     "qid": "Q96377920",
+     "description": "2014 mobile racing game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "iOS",
+     "title": "IOS",
+     "qid": "Q48493",
+     "description": "Mobile operating system by Apple",
+     "instanceOf": [
+      "Q920890",
+      "Q14656",
+      "Q241317"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Android",
+     "title": "Android (operating system)",
+     "qid": "Q94",
+     "description": "Operating system for mobile devices",
+     "instanceOf": [
+      "Q920890",
+      "Q241317",
+      "Q1130645"
+     ],
+     "year": 2008
+    }
+   ]
+  }
+ ]
+}

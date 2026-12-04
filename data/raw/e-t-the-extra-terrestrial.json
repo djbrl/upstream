@@ -1,0 +1,472 @@
+{
+ "work": {
+  "title": "E.T. the Extra-Terrestrial",
+  "qid": "Q11621",
+  "description": "1982 film by Steven Spielberg",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1982,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q8877"
+   ],
+   "screenwriter": [
+    "Q435696"
+   ],
+   "composer": [
+    "Q131285"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "e-t-the-extra-terrestrial#0",
+   "section": "Lead",
+   "text": "The film's concept was based on an imaginary friend that Spielberg created after his parents' divorce.",
+   "links": [
+    {
+     "text": "imaginary friend",
+     "title": "Imaginary friend",
+     "qid": "Q259065",
+     "description": "Psychological and social phenomenon",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#1",
+   "section": "Lead",
+   "text": "E.T. received universal acclaim from critics, and is regarded as one of the greatest and most influential films ever made.",
+   "links": [
+    {
+     "text": "greatest and most influential films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#2",
+   "section": "Plot",
+   "text": "Inspired by a Buck Rogers comic strip depicting the character calling for help with a communication device, E.T. builds a makeshift device to \"phone home\", using parts around the Taylor home.",
+   "links": [
+    {
+     "text": "Buck Rogers",
+     "title": "Buck Rogers",
+     "qid": "Q969746",
+     "description": "Science fiction hero",
+     "instanceOf": [
+      "Q15632617",
+      "Q3658341",
+      "Q1114461",
+      "Q15773347",
+      "Q15773317"
+     ],
+     "year": 1928
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#3",
+   "section": "Pre-production",
+   "text": "Its face was inspired by those of Carl Sandburg, Albert Einstein and Ernest Hemingway.",
+   "links": [
+    {
+     "text": "Carl Sandburg",
+     "title": "Carl Sandburg",
+     "qid": "Q193608",
+     "description": "American writer and editor (1878–1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Albert Einstein",
+     "title": "Albert Einstein",
+     "qid": "Q937",
+     "description": "German-born theoretical physicist (1879–1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ernest Hemingway",
+     "title": "Ernest Hemingway",
+     "qid": "Q23434",
+     "description": "American author and journalist (1899–1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#4",
+   "section": "Filming",
+   "text": "The film was shot so adults, except for Dee Wallace, are never seen from the waist up in its first half, as a tribute to the cartoons of Tex Avery.",
+   "links": [
+    {
+     "text": "Tex Avery",
+     "title": "Tex Avery",
+     "qid": "Q319723",
+     "description": "American animator (1908–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#5",
+   "section": "Themes",
+   "text": "According to Spielberg biographer Joseph McBride, Universal Pictures appealed directly to the Christian market, with a poster reminiscent of Michelangelo's The Creation of Adam (more specifically the \"fingers touching\" detail) and a logo reading \"Peace\".",
+   "links": [
+    {
+     "text": "Joseph McBride",
+     "title": "Joseph McBride (writer)",
+     "qid": "Q3185353",
+     "description": "American journalist (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Michelangelo",
+     "title": "Michelangelo",
+     "qid": "Q5592",
+     "description": "Italian artist and architect (1475–1564)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Creation of Adam",
+     "title": "The Creation of Adam",
+     "qid": "Q500242",
+     "description": "Fresco by Michelangelo on the Sistine Chapel ceiling",
+     "instanceOf": [
+      "Q22669139"
+     ],
+     "year": 1511
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#6",
+   "section": "Critical response",
+   "text": "The film holds a 99% approval rating on Rotten Tomatoes, based on 147 reviews, and an average rating of 9.2/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#7",
+   "section": "Critical response",
+   "text": "On Metacritic, which uses a weighted average, it has a score of 92 out of 100 based on 30 reviews. indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#8",
+   "section": "Legacy",
+   "text": "In American Film Institute polls, the film has been voted the 24th greatest film of all time, the 44th most heart-pounding, and the sixth most inspiring.",
+   "links": [
+    {
+     "text": "American Film Institute",
+     "title": "American Film Institute",
+     "qid": "Q207460",
+     "description": "Nonprofit educational arts organization",
+     "instanceOf": [
+      "Q380093",
+      "Q23002054",
+      "Q104649845",
+      "Q5341295",
+      "Q163740"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "24th greatest film of all time",
+     "title": "AFI's 100 Years...100 Movies (10th Anniversary Edition)",
+     "qid": "Q620121",
+     "description": "Updated list of the best 100 American films",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "44th most heart-pounding",
+     "title": "AFI's 100 Years...100 Thrills",
+     "qid": "Q1767231",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "sixth most inspiring",
+     "title": "AFI's 100 Years...100 Cheers",
+     "qid": "Q2463328",
+     "description": "'Most inspiring movies' list by American Film Institute",
+     "instanceOf": [
+      "Q80096233"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#9",
+   "section": "Legacy",
+   "text": "Elements of the film, particularly the story, iconography and musical score, would go on to influence or be referenced in other media, including the films Back to the Future (1985), Stand by Me (1986), Super 8 (2011), Arrival (2016), Nope (2022) and Elio (2025), as well as the Netflix series Stranger Things (2016–2025).",
+   "links": [
+    {
+     "text": "Back to the Future",
+     "title": "Back to the Future",
+     "qid": "Q91540",
+     "description": "1985 film by Robert Zemeckis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "Stand by Me",
+     "title": "Stand by Me (film)",
+     "qid": "Q494722",
+     "description": "1986 American coming-of-age film directed by Rob Reiner",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Super 8",
+     "title": "Super 8 (2011 film)",
+     "qid": "Q379877",
+     "description": "American film by J. J. Abrams",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Arrival",
+     "title": "Arrival (film)",
+     "qid": "Q20382729",
+     "description": "2016 American science fiction drama film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Nope",
+     "title": "Nope (film)",
+     "qid": "Q107176162",
+     "description": "2022 film by Jordan Peele",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2022
+    },
+    {
+     "text": "Elio",
+     "title": "Elio (film)",
+     "qid": "Q113879962",
+     "description": "2025 film by Madeline Sharafian, Domee Shi, and Adrian Molina",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2025
+    },
+    {
+     "text": "Netflix",
+     "title": "Netflix",
+     "qid": "Q907311",
+     "description": "American video streaming service",
+     "instanceOf": [
+      "Q620615",
+      "Q59152282",
+      "Q723685",
+      "Q35127",
+      "Q7397"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Stranger Things",
+     "title": "Stranger Things",
+     "qid": "Q19798734",
+     "description": "American television series (2016–2025)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#10",
+   "section": "The Alien",
+   "text": "Following the film's release, Indian filmmaker Satyajit Ray claimed that E.T. drew from his unproduced 1967 science-fiction screenplay, The Alien.",
+   "links": [
+    {
+     "text": "Satyajit Ray",
+     "title": "Satyajit Ray",
+     "qid": "Q8873",
+     "description": "Indian filmmaker and writer (1921–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Alien",
+     "title": "The Alien (unproduced film)",
+     "qid": "Q7713108",
+     "description": "Unproduced Indian-American science fiction film",
+     "instanceOf": [
+      "Q18011171"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#11",
+   "section": "Other portrayals",
+   "text": "Atari, Inc. produced a video game based on the film for the Atari 2600 and hired Howard Scott Warshaw to program the game.",
+   "links": [
+    {
+     "text": "Atari, Inc.",
+     "title": "Atari, Inc.",
+     "qid": "Q13409231",
+     "description": "American video game developer (1972–1992)",
+     "instanceOf": [
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "video game based on the film",
+     "title": "E.T. the Extra-Terrestrial (video game)",
+     "qid": "Q977919",
+     "description": "1982 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Atari 2600",
+     "title": "Atari 2600",
+     "qid": "Q206261",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Howard Scott Warshaw",
+     "title": "Howard Scott Warshaw",
+     "qid": "Q377167",
+     "description": "American game designer and psychotherapist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#12",
+   "section": "Other portrayals",
+   "text": "It has been cited as a major contributing factor to the video game industry crash of 1983, and has been frequently referenced and mocked in popular culture as a cautionary tale about the dangers of rushed game development and studio interference.",
+   "links": [
+    {
+     "text": "video game industry crash of 1983",
+     "title": "Video game crash of 1983",
+     "qid": "Q643802",
+     "description": "1983 US video gaming economic recession",
+     "instanceOf": [
+      "Q176494"
+     ],
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "e-t-the-extra-terrestrial#13",
+   "section": "Other portrayals",
+   "text": "Adventure, a theme park ride based on the film and drawing inspiration from The Book of the Green Planet, debuted at Universal Studios Florida on June 7, 1990.",
+   "links": [
+    {
+     "text": "Universal Studios Florida",
+     "title": "Universal Studios Florida",
+     "qid": "Q1880820",
+     "description": "Theme park at Universal Orlando",
+     "instanceOf": [
+      "Q2416723"
+     ],
+     "year": 1990
+    }
+   ]
+  }
+ ]
+}

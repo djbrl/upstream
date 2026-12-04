@@ -1,0 +1,317 @@
+{
+ "work": {
+  "title": "Celeste (video game)",
+  "qid": "Q28451532",
+  "description": "2018 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2018,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q86351247"
+   ],
+   "developer": [
+    "Q91620371"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "celeste-video-game#0",
+   "section": "Lead",
+   "text": "Inspired in part by Super Mario Bros. 3 (1988) and Thorson's own TowerFall (2013), the gameplay was designed to be minimal and to mirror the feeling of bouldering.",
+   "links": [
+    {
+     "text": "Super Mario Bros. 3",
+     "title": "Super Mario Bros. 3",
+     "qid": "Q639619",
+     "description": "1988 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "TowerFall",
+     "title": "TowerFall",
+     "qid": "Q16267679",
+     "description": "2013 action video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "bouldering",
+     "title": "Bouldering",
+     "qid": "Q852989",
+     "description": "Form of rock climbing",
+     "instanceOf": [
+      "Q31629",
+      "Q125942822",
+      "Q47728"
+     ],
+     "year": 1900
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#1",
+   "section": "Gameplay and accessibility",
+   "text": "Thorson and Berry cited multiple games as influencing Celeste's gameplay, including Metroid (1986), Donkey Kong Country 2 (1995), and Kero Blaster (2014).",
+   "links": [
+    {
+     "text": "Metroid",
+     "title": "Metroid (video game)",
+     "qid": "Q2530723",
+     "description": "1986 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Donkey Kong Country 2",
+     "title": "Donkey Kong Country 2",
+     "qid": "Q1072051",
+     "description": "1995 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Kero Blaster",
+     "title": "Kero Blaster",
+     "qid": "Q18928705",
+     "description": "2014 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#2",
+   "section": "Gameplay and accessibility",
+   "text": "Thorson said Super Mario Bros. 3 (1988) was the game that most inspired Celeste, particularly for its approach to problem-solving.",
+   "links": [
+    {
+     "text": "Super Mario Bros. 3",
+     "title": "Super Mario Bros. 3",
+     "qid": "Q639619",
+     "description": "1988 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#3",
+   "section": "Gameplay and accessibility",
+   "text": "Shacknews and Kill Screen said Celeste's level design was reminiscent of levels created by Thorson in Super Mario Maker (2015).",
+   "links": [
+    {
+     "text": "Shacknews",
+     "title": "Shacknews",
+     "qid": "Q4049346",
+     "description": "Video game website",
+     "instanceOf": [
+      "Q35127",
+      "Q72398691"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Kill Screen",
+     "title": "Kill Screen",
+     "qid": "Q22080848",
+     "description": "Online magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q72398691"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Super Mario Maker",
+     "title": "Super Mario Maker",
+     "qid": "Q17164955",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q767899"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#4",
+   "section": "Gameplay and accessibility",
+   "text": "Thorson wanted Madeline's moveset to be minimal while emulating the feeling of bouldering, which inspired Madeline's limited stamina when climbing walls; the stamina system was further shaped by the importance of vertical space given by the mountain-climbing theme.",
+   "links": [
+    {
+     "text": "moveset",
+     "title": "Glossary of video game terms",
+     "qid": "Q8023663",
+     "description": "",
+     "instanceOf": [
+      "Q63254493"
+     ],
+     "year": null
+    },
+    {
+     "text": "bouldering",
+     "title": "Bouldering",
+     "qid": "Q852989",
+     "description": "Form of rock climbing",
+     "instanceOf": [
+      "Q31629",
+      "Q125942822",
+      "Q47728"
+     ],
+     "year": 1900
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#5",
+   "section": "Gameplay and accessibility",
+   "text": "The precise gameplay also influenced the art style, as the team felt that pixel art could more clearly convey information to the player, in addition to the team's familiarity with the style.",
+   "links": [
+    {
+     "text": "pixel art",
+     "title": "Pixel art",
+     "qid": "Q811179",
+     "description": "Form of digital art",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#6",
+   "section": "Story and themes",
+   "text": "At the start of development, the team had little direction for the story, but wanted it to be more introspective than TowerFall and were inspired by Studio Ghibli films such as Spirited Away (2001).",
+   "links": [
+    {
+     "text": "introspective",
+     "title": "Introspection",
+     "qid": "Q210501",
+     "description": "Examining one's own thoughts and feelings",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Studio Ghibli",
+     "title": "Studio Ghibli",
+     "qid": "Q182950",
+     "description": "Japanese animation studio",
+     "instanceOf": [
+      "Q1107679"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "Spirited Away",
+     "title": "Spirited Away",
+     "qid": "Q155653",
+     "description": "2001 film by Hayao Miyazaki",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#7",
+   "section": "Music",
+   "text": "Its synthesizer-heavy sequences, noted by Raine to be reminiscent of Vangelis and Blade Runner (1982), were designed to match the \"cosmic horrors\" experienced by Madeline.",
+   "links": [
+    {
+     "text": "synthesizer",
+     "title": "Synthesizer",
+     "qid": "Q163829",
+     "description": "Electronic musical instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vangelis",
+     "title": "Vangelis",
+     "qid": "Q153172",
+     "description": "Greek composer and musician (1943–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "celeste-video-game#8",
+   "section": "Legacy",
+   "text": "To celebrate Celeste's sixth anniversary in January 2024, the game's developers released Celeste 64: Fragments of the Mountain, a short three-dimensional platform game inspired by games for the Nintendo 64.",
+   "links": [
+    {
+     "text": "Celeste 64: Fragments of the Mountain",
+     "title": "Celeste 64: Fragments of the Mountain",
+     "qid": "Q124380466",
+     "description": "2024 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2024
+    },
+    {
+     "text": "three-dimensional platform game",
+     "title": "Platformer",
+     "qid": "Q828322",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nintendo 64",
+     "title": "Nintendo 64",
+     "qid": "Q184839",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1996
+    }
+   ]
+  }
+ ]
+}

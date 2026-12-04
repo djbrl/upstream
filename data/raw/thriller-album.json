@@ -1,0 +1,232 @@
+{
+ "work": {
+  "title": "Thriller (album)",
+  "qid": "Q44320",
+  "description": "1982 studio album by Michael Jackson",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1982,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q2831"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "thriller-album#0",
+   "section": "Lead",
+   "text": "With an ongoing backlash against disco, Jackson transitioned his sound, with Thriller primarily featuring post-disco and synth-pop among various influences ranging from funk to rock, while its themes include paranoia, romance, and social consciousness.",
+   "links": [
+    {
+     "text": "disco",
+     "title": "Disco",
+     "qid": "Q58339",
+     "description": "Music genre and subculture",
+     "instanceOf": [
+      "Q862597",
+      "Q188451"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "post-disco",
+     "title": "Post-disco",
+     "qid": "Q1190485",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q12020884"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "synth-pop",
+     "title": "Synth-pop",
+     "qid": "Q1298934",
+     "description": "Music genre in which the synthesizer is the main instrument",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "funk",
+     "title": "Funk",
+     "qid": "Q164444",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "rock",
+     "title": "Rock music",
+     "qid": "Q11399",
+     "description": "Broad genre of popular music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1948
+    },
+    {
+     "text": "paranoia",
+     "title": "Paranoia",
+     "qid": "Q1229994",
+     "description": "Psychotic disorder",
+     "instanceOf": [
+      "Q60227865"
+     ],
+     "year": null
+    },
+    {
+     "text": "romance",
+     "title": "Romance",
+     "qid": "Q1189047",
+     "description": "Love focused on feelings",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "social consciousness",
+     "title": "Social consciousness",
+     "qid": "Q2395725",
+     "description": "Consciousness shared by individuals within a society",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "thriller-album#1",
+   "section": "Music and lyrics",
+   "text": "\"Wanna Be Startin' Somethin'\" climaxes in an African-inspired chant (often misidentified as Swahili, but actually syllables based on Duala), giving the song an international flavor.",
+   "links": [
+    {
+     "text": "Swahili",
+     "title": "Swahili",
+     "qid": "Q7838",
+     "description": "Indigenous Bantu language",
+     "instanceOf": [
+      "Q152559",
+      "Q33742",
+      "Q1288568",
+      "Q20162172",
+      "Q1097949"
+     ],
+     "year": null
+    },
+    {
+     "text": "Duala",
+     "title": "Duala language",
+     "qid": "Q33013",
+     "description": "Bantu language spoken by the Duala and Mungo peoples of Cameroon",
+     "instanceOf": [
+      "Q33742",
+      "Q1288568"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "thriller-album#2",
+   "section": "Music and lyrics",
+   "text": "The anti-gang-violence \"Beat It\" became an homage to West Side Story and was Jackson's first successful rock cross-over piece.",
+   "links": [
+    {
+     "text": "West Side Story",
+     "title": "West Side Story",
+     "qid": "Q669010",
+     "description": "Musical by Leonard Bernstein and Stephen Sondheim",
+     "instanceOf": [
+      "Q58483083"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "thriller-album#3",
+   "section": "Rankings",
+   "text": "In 2018, The Independent named Thriller the \"most inspiring album of all time\".",
+   "links": [
+    {
+     "text": "The Independent",
+     "title": "The Independent",
+     "qid": "Q11149",
+     "description": "British online daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1153191"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "thriller-album#4",
+   "section": "Reappraisal",
+   "text": "In 2026, The Washington Post included Thriller in its list of 'The 25 most influential works of American culture in celebration of the United States' 250th birthday.",
+   "links": [
+    {
+     "text": "250th",
+     "title": "United States Semiquincentennial",
+     "qid": "Q55636578",
+     "description": "250th anniversary of US independence",
+     "instanceOf": [
+      "Q2143762",
+      "Q1656682",
+      "Q112251049"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "thriller-album#5",
+   "section": "Musicians",
+   "text": "Michael Boddicker – synthesizers (1, 2), Emulator (6–9), Vocoder (8), background vocals (1)",
+   "links": [
+    {
+     "text": "Michael Boddicker",
+     "title": "Michael Boddicker",
+     "qid": "Q1821130",
+     "description": "American composer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Emulator",
+     "title": "E-mu Emulator",
+     "qid": "Q1273173",
+     "description": "Series of digital sampling synthesizers",
+     "instanceOf": [
+      "Q19716577"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vocoder",
+     "title": "Vocoder",
+     "qid": "Q908562",
+     "description": "Voice encryption, transformation, and synthesis device",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

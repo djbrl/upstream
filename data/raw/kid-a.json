@@ -1,0 +1,688 @@
+{
+ "work": {
+  "title": "Kid A",
+  "qid": "Q220726",
+  "description": "2000 studio album by Radiohead",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2000,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q44190"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "kid-a#0",
+   "section": "Lead",
+   "text": "Departing from their earlier sound, Radiohead incorporated influences from electronic music, krautrock, jazz and 20th-century classical music, with a wider range of instruments and effects.",
+   "links": [
+    {
+     "text": "electronic music",
+     "title": "Electronic music",
+     "qid": "Q9778",
+     "description": "Music genre that uses electronic instruments",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "krautrock",
+     "title": "Krautrock",
+     "qid": "Q320592",
+     "description": "Music genre that originated in Germany in the late 1960s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "jazz",
+     "title": "Jazz",
+     "qid": "Q8341",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q627436"
+     ],
+     "year": 1917
+    },
+    {
+     "text": "20th-century classical music",
+     "title": "20th-century classical music",
+     "qid": "Q1338153",
+     "description": "Art movement",
+     "instanceOf": [
+      "Q106834231",
+      "Q188451",
+      "Q12020884"
+     ],
+     "year": 1900
+    }
+   ]
+  },
+  {
+   "id": "kid-a#1",
+   "section": "Recording",
+   "text": "He cited the later Beatles albums as examples of effective sequencing.",
+   "links": [
+    {
+     "text": "Beatles",
+     "title": "The Beatles",
+     "qid": "Q1299",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "kid-a#2",
+   "section": "Tracks",
+   "text": "In November 1999, Radiohead recorded a brass section inspired by the \"organised chaos\" of The Complete Town Hall Concert by the jazz musician Charles Mingus, instructing the musicians to sound like a \"traffic jam\".",
+   "links": [
+    {
+     "text": "brass section",
+     "title": "Brass section",
+     "qid": "Q16824192",
+     "description": "Group of brass instruments in an ensemble",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "The Complete Town Hall Concert",
+     "title": "The Complete Town Hall Concert",
+     "qid": "Q7727198",
+     "description": "1962 live album by Charles Mingus",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": null
+    },
+    {
+     "text": "Charles Mingus",
+     "title": "Charles Mingus",
+     "qid": "Q107432",
+     "description": "American jazz musician (1922–1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#3",
+   "section": "Tracks",
+   "text": "For Kid A, Yorke recorded it on a pedal organ, influenced by the songwriter Tom Waits.",
+   "links": [
+    {
+     "text": "pedal organ",
+     "title": "Pump organ",
+     "qid": "Q12460259",
+     "description": "Free-reed organ musical instrument",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Tom Waits",
+     "title": "Tom Waits",
+     "qid": "Q184805",
+     "description": "American musician and actor (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#4",
+   "section": "Tracks",
+   "text": "Radiohead added harp samples and double bass, attempting to emulate the soundtracks of 1950s Disney films.",
+   "links": [
+    {
+     "text": "harp",
+     "title": "Harp",
+     "qid": "Q47369",
+     "description": "Plucked string instrument",
+     "instanceOf": [
+      "Q1254773"
+     ],
+     "year": null
+    },
+    {
+     "text": "double bass",
+     "title": "Double bass",
+     "qid": "Q80019",
+     "description": "Bowed string instrument",
+     "instanceOf": [
+      "Q110295396",
+      "Q810447"
+     ],
+     "year": 1400
+    },
+    {
+     "text": "Disney",
+     "title": "The Walt Disney Company",
+     "qid": "Q7414",
+     "description": "American media and entertainment conglomerate",
+     "instanceOf": [
+      "Q1762059",
+      "Q21980538",
+      "Q1916382",
+      "Q4830453",
+      "Q891723"
+     ],
+     "year": 1923
+    }
+   ]
+  },
+  {
+   "id": "kid-a#5",
+   "section": "Style and influences",
+   "text": "Kid A incorporates influences from electronic artists on Warp Records such as the 1990s IDM artists Aphex Twin and Autechre; 1970s Krautrock bands such as Can; the jazz of Charles Mingus, Alice Coltrane and Miles Davis; and abstract hip-hop from the Mo'Wax label, including Blackalicious and DJ Krush.",
+   "links": [
+    {
+     "text": "Warp Records",
+     "title": "Warp Records",
+     "qid": "Q543707",
+     "description": "British independent record label",
+     "instanceOf": [
+      "Q18127"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "IDM",
+     "title": "Intelligent dance music",
+     "qid": "Q660984",
+     "description": "Loose label for experimental electronic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Aphex Twin",
+     "title": "Aphex Twin",
+     "qid": "Q223161",
+     "description": "British electronic musician (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Autechre",
+     "title": "Autechre",
+     "qid": "Q247237",
+     "description": "English electronic music duo",
+     "instanceOf": [
+      "Q9212979",
+      "Q109288825"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Krautrock",
+     "title": "Krautrock",
+     "qid": "Q320592",
+     "description": "Music genre that originated in Germany in the late 1960s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Can",
+     "title": "Can (band)",
+     "qid": "Q170132",
+     "description": "German experimental rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "jazz",
+     "title": "Jazz",
+     "qid": "Q8341",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q627436"
+     ],
+     "year": 1917
+    },
+    {
+     "text": "Charles Mingus",
+     "title": "Charles Mingus",
+     "qid": "Q107432",
+     "description": "American jazz musician (1922–1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alice Coltrane",
+     "title": "Alice Coltrane",
+     "qid": "Q238243",
+     "description": "American jazz musician (1937–2007)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Miles Davis",
+     "title": "Miles Davis",
+     "qid": "Q93341",
+     "description": "American jazz musician (1926–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "abstract hip-hop",
+     "title": "Alternative hip-hop",
+     "qid": "Q438503",
+     "description": "Sub-genre of hip-hop",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Mo'Wax",
+     "title": "Mo' Wax",
+     "qid": "Q1744506",
+     "description": "Defunct English record label",
+     "instanceOf": [
+      "Q18127"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Blackalicious",
+     "title": "Blackalicious",
+     "qid": "Q880681",
+     "description": "American hip hop duo",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "DJ Krush",
+     "title": "DJ Krush",
+     "qid": "Q1154159",
+     "description": "Japanese record producer and DJ",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#6",
+   "section": "Style and influences",
+   "text": "Yorke cited Remain in Light (1980) by Talking Heads as a \"massive reference point\".",
+   "links": [
+    {
+     "text": "Remain in Light",
+     "title": "Remain in Light",
+     "qid": "Q843416",
+     "description": "1980 studio album by Talking Heads",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Talking Heads",
+     "title": "Talking Heads",
+     "qid": "Q205001",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069",
+      "Q215380"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "kid-a#7",
+   "section": "Style and influences",
+   "text": "Björk was another major influence, particularly her 1997 album Homogenic, as was the Beta Band.",
+   "links": [
+    {
+     "text": "Björk",
+     "title": "Björk",
+     "qid": "Q42455",
+     "description": "Icelandic singer (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Homogenic",
+     "title": "Homogenic",
+     "qid": "Q617046",
+     "description": "1997 studio album by Björk",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "the Beta Band",
+     "title": "The Beta Band",
+     "qid": "Q1775665",
+     "description": "Scottish musical group",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "kid-a#8",
+   "section": "Style and influences",
+   "text": "The string orchestration for \"How to Disappear Completely\" was influenced by the Polish composer Krzysztof Penderecki.",
+   "links": [
+    {
+     "text": "Krzysztof Penderecki",
+     "title": "Krzysztof Penderecki",
+     "qid": "Q153469",
+     "description": "Polish composer and conductor (1933–2020)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#9",
+   "section": "Style and influences",
+   "text": "Jonny Greenwood's use of the ondes Martenot was inspired by Olivier Messiaen, who popularised the instrument and was one of Greenwood's teenage heroes.",
+   "links": [
+    {
+     "text": "ondes Martenot",
+     "title": "Ondes Martenot",
+     "qid": "Q862501",
+     "description": "Early electronic musical instrument",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Olivier Messiaen",
+     "title": "Olivier Messiaen",
+     "qid": "Q151593",
+     "description": "French composer (1908–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#10",
+   "section": "Lyrics",
+   "text": "Yorke cited David Byrne's approach to lyrics on Remain in Light as an influence: \"When they made that record, they had no real songs, just wrote it all as they went along.",
+   "links": [
+    {
+     "text": "David Byrne",
+     "title": "David Byrne",
+     "qid": "Q336640",
+     "description": "American musician (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#11",
+   "section": "Lyrics",
+   "text": "The refrain of \"How to Disappear Completely\" was inspired by R.E.M. singer Michael Stipe, who advised Yorke to relieve tour stress by repeating to himself: \"I'm not here, this isn't happening\".",
+   "links": [
+    {
+     "text": "R.E.M.",
+     "title": "R.E.M.",
+     "qid": "Q134969",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Michael Stipe",
+     "title": "Michael Stipe",
+     "qid": "Q215182",
+     "description": "American singer (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#12",
+   "section": "Artwork",
+   "text": "While working on the artwork, Yorke and Donwood became \"obsessed\" with the Worldwatch Institute website, which was full of \"scary statistics about ice caps melting, and weather patterns changing\"; this inspired them to use an image of a mountain range as the cover art.",
+   "links": [
+    {
+     "text": "Worldwatch Institute",
+     "title": "Worldwatch Institute",
+     "qid": "Q1427926",
+     "description": "American environmental organization",
+     "instanceOf": [
+      "Q1785733",
+      "Q163740"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "kid-a#13",
+   "section": "Artwork",
+   "text": "Donwood was inspired by a photograph taken during the Kosovo War depicting a square metre of snow full of the \"detritus of war\", such as military equipment and cigarette stains.",
+   "links": [
+    {
+     "text": "Kosovo War",
+     "title": "Kosovo War",
+     "qid": "Q190029",
+     "description": "1998–1999 armed conflict in the Balkans",
+     "instanceOf": [
+      "Q198"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "kid-a#14",
+   "section": "Artwork",
+   "text": "The red swimming pool on the album spine and disc was inspired by the 1988 graphic novel Brought to Light by Alan Moore and Bill Sienkiewicz, in which the number of people killed by state terrorism is measured in swimming pools filled with blood.",
+   "links": [
+    {
+     "text": "Brought to Light",
+     "title": "Brought to Light",
+     "qid": "Q4975786",
+     "description": "1988 comics anthology",
+     "instanceOf": [
+      "Q867242"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Alan Moore",
+     "title": "Alan Moore",
+     "qid": "Q205739",
+     "description": "English author (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bill Sienkiewicz",
+     "title": "Bill Sienkiewicz",
+     "qid": "Q862461",
+     "description": "American comic book artist (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "state terrorism",
+     "title": "State terrorism",
+     "qid": "Q623179",
+     "description": "Acts of terrorism conducted by a state",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#15",
+   "section": "Artwork",
+   "text": "Yorke and Donwood cited a Paris exhibition of paintings by David Hockney as another influence.",
+   "links": [
+    {
+     "text": "David Hockney",
+     "title": "David Hockney",
+     "qid": "Q159907",
+     "description": "British artist (1937–2026)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#16",
+   "section": "Critical reception",
+   "text": "In an NME editorial, James Oldham wrote that the electronic influences were \"mired in compromise\", with Radiohead still operating as a rock band, and concluded: \"Time will judge it.",
+   "links": [
+    {
+     "text": "NME",
+     "title": "NME",
+     "qid": "Q192632",
+     "description": "British music, film, gaming and culture website",
+     "instanceOf": [
+      "Q62470341",
+      "Q847906"
+     ],
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "kid-a#17",
+   "section": "Critical reception",
+   "text": "Robert Christgau wrote that Kid A was \"an imaginative, imitative variation on a pop staple: sadness made pretty\".",
+   "links": [
+    {
+     "text": "Robert Christgau",
+     "title": "Robert Christgau",
+     "qid": "Q314382",
+     "description": "American music journalist (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kid-a#18",
+   "section": "Critical reception",
+   "text": "At Metacritic, which aggregates ratings from critics, Kid A has a score of 80 based on 24 reviews, indicating \"generally favourable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "kid-a#19",
+   "section": "Legacy",
+   "text": "Speaking at Radiohead's induction to the Rock and Roll Hall of Fame 2019, David Byrne of Talking Heads, one of Radiohead's formative influences, said: \"What was really weird and very encouraging was that [Kid A] was popular.",
+   "links": [
+    {
+     "text": "Rock and Roll Hall of Fame",
+     "title": "Rock and Roll Hall of Fame",
+     "qid": "Q179191",
+     "description": "Music museum in Cleveland, Ohio, US",
+     "instanceOf": [
+      "Q17455058",
+      "Q24699794",
+      "Q1046088",
+      "Q618779"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "David Byrne",
+     "title": "David Byrne",
+     "qid": "Q336640",
+     "description": "American musician (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Talking Heads",
+     "title": "Talking Heads",
+     "qid": "Q205001",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069",
+      "Q215380"
+     ],
+     "year": 1975
+    }
+   ]
+  }
+ ]
+}

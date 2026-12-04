@@ -1,0 +1,716 @@
+{
+ "work": {
+  "title": "The Legend of Zelda: Ocarina of Time",
+  "qid": "Q213911",
+  "description": "1998 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1998,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q12382",
+    "Q731575"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q356782"
+   ],
+   "developer": [
+    "Q170420",
+    "Q8093"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q731575",
+    "Q12382",
+    "Q2094438"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#0",
+   "section": "Lead",
+   "text": "They sought to create a cinematic game that combined a sword and sorcery setting inspired by medieval Europe with combat modeled after samurai cinema.",
+   "links": [
+    {
+     "text": "sword and sorcery",
+     "title": "Sword and sorcery",
+     "qid": "Q1999690",
+     "description": "Genre of fantasy fiction",
+     "instanceOf": [
+      "Q20644555"
+     ],
+     "year": null
+    },
+    {
+     "text": "medieval Europe",
+     "title": "Middle Ages",
+     "qid": "Q12554",
+     "description": "European history from the 5th to 15th centuries",
+     "instanceOf": [
+      "Q17522177",
+      "Q11514315"
+     ],
+     "year": 476
+    },
+    {
+     "text": "samurai cinema",
+     "title": "Samurai cinema",
+     "qid": "Q169672",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#1",
+   "section": "Lead",
+   "text": "Video game journalists have ranked Ocarina of Time as one of the greatest and most influential video games.",
+   "links": [
+    {
+     "text": "Video game journalists",
+     "title": "Video game journalism",
+     "qid": "Q1122591",
+     "description": "Journalism genre that reports on video games",
+     "instanceOf": [
+      "Q4894405"
+     ],
+     "year": null
+    },
+    {
+     "text": "one of the greatest",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#2",
+   "section": "Development",
+   "text": "The towns in Ocarina of Time were based on medieval Europe.",
+   "links": [
+    {
+     "text": "medieval Europe",
+     "title": "Middle Ages",
+     "qid": "Q12554",
+     "description": "European history from the 5th to 15th centuries",
+     "instanceOf": [
+      "Q17522177",
+      "Q11514315"
+     ],
+     "year": 476
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#3",
+   "section": "Development",
+   "text": "When creating Hyrule Castle's market, Miyamoto traveled to Germany for inspiration of its half-timbered architecture in Lower Franconia, spending a few weeks in northern Bavaria.",
+   "links": [
+    {
+     "text": "Germany",
+     "title": "Germany",
+     "qid": "Q183",
+     "description": "Country in Europe",
+     "instanceOf": [
+      "Q3624078",
+      "Q619610",
+      "Q4209223",
+      "Q63791824",
+      "Q6256"
+     ],
+     "year": 1949
+    },
+    {
+     "text": "half-timbered architecture",
+     "title": "Timber framing",
+     "qid": "Q629000",
+     "description": "Traditional building technique",
+     "instanceOf": [
+      "Q32880"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lower Franconia",
+     "title": "Lower Franconia",
+     "qid": "Q10547",
+     "description": "Regierungsbezirk in Bavaria, Germany",
+     "instanceOf": [
+      "Q22721",
+      "Q464235"
+     ],
+     "year": 1838
+    },
+    {
+     "text": "Bavaria",
+     "title": "Bavaria",
+     "qid": "Q980",
+     "description": "State in Germany",
+     "instanceOf": [
+      "Q1221156",
+      "Q107390",
+      "Q836915",
+      "Q596321"
+     ],
+     "year": 1919
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#4",
+   "section": "Development",
+   "text": "Toru Osawa created the story based on an idea by Miyamoto and Yoshiaki Koizumi.",
+   "links": [
+    {
+     "text": "Yoshiaki Koizumi",
+     "title": "Yoshiaki Koizumi",
+     "qid": "Q2094438",
+     "description": "Japanese video game designer (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#5",
+   "section": "Music",
+   "text": "The original musical theme for the Fire Temple area contained a sample of the adhan and was altered in later revisions of the game, due to Nintendo's policy of not including real religious references in their products; the altered theme simply removed the sample.",
+   "links": [
+    {
+     "text": "sample",
+     "title": "Sampling (music)",
+     "qid": "Q596446",
+     "description": "Reuse of sound recording in another recording",
+     "instanceOf": [
+      "Q109659781"
+     ],
+     "year": null
+    },
+    {
+     "text": "adhan",
+     "title": "Adhan",
+     "qid": "Q165494",
+     "description": "Islamic call to prayer",
+     "instanceOf": [
+      "Q23847174",
+      "Q2270606",
+      "Q188451"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#6",
+   "section": "Rereleases",
+   "text": "These re-releases are emulations of the original Nintendo 64 version.",
+   "links": [
+    {
+     "text": "emulations",
+     "title": "Video game console emulator",
+     "qid": "Q1196126",
+     "description": "Program that reproduces video game console's behavior",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#7",
+   "section": "Rereleases",
+   "text": "The emulated ports run at a resolution of 640×480, double that of the original, and support progressive scan.",
+   "links": [
+    {
+     "text": "progressive scan",
+     "title": "Progressive scan",
+     "qid": "Q685264",
+     "description": "Format of image storage or transmission in which each line is read sequentially",
+     "instanceOf": [
+      "Q2695280"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#8",
+   "section": "Master Quest",
+   "text": "It uses the same engine and plot of Ocarina of Time, but with increased difficulty and altered dungeons and puzzles, inspired by the \"Second Quest\" from the original The Legend of Zelda (1986).",
+   "links": [
+    {
+     "text": "The Legend of Zelda",
+     "title": "The Legend of Zelda (video game)",
+     "qid": "Q12395",
+     "description": "1986 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#9",
+   "section": "Reception",
+   "text": "Nintendo Power cited Ocarina of Time, along with Super Mario 64, as two games that \"blazed trails\" into the 3D era.",
+   "links": [
+    {
+     "text": "Nintendo Power",
+     "title": "Nintendo Power",
+     "qid": "Q719801",
+     "description": "American video game magazine and podcast (1988–2012)",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#10",
+   "section": "Impact",
+   "text": "Multiple members of the video game industry have expressed how the game influenced them and the industry.",
+   "links": [
+    {
+     "text": "video game industry",
+     "title": "Video game industry",
+     "qid": "Q941594",
+     "description": "Economic sector of video games",
+     "instanceOf": [
+      "Q136653105"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#11",
+   "section": "Impact",
+   "text": "Former Rockstar Games vice president of creativity Dan Houser stated in 2012 that \"anyone who makes 3-D games who says they've not borrowed something from Mario or Zelda [on the Nintendo 64] is lying\".",
+   "links": [
+    {
+     "text": "Rockstar Games",
+     "title": "Rockstar Games",
+     "qid": "Q94912",
+     "description": "American video game publisher",
+     "instanceOf": [
+      "Q1137109"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Dan Houser",
+     "title": "Dan Houser",
+     "qid": "Q935340",
+     "description": "English video game producer (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#12",
+   "section": "Impact",
+   "text": "Rockstar founder and Grand Theft Auto director Sam Houser described Grand Theft Auto III as \"Zelda meets Goodfellas\". Ōkami director Hideki Kamiya (Capcom, PlatinumGames) said that he had been influenced by Zelda when he developed Ōkami.",
+   "links": [
+    {
+     "text": "Sam Houser",
+     "title": "Sam Houser",
+     "qid": "Q984061",
+     "description": "English video game producer (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Grand Theft Auto III",
+     "title": "Grand Theft Auto III",
+     "qid": "Q149106",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Goodfellas",
+     "title": "Goodfellas",
+     "qid": "Q42047",
+     "description": "1990 film by Martin Scorsese",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Ōkami",
+     "title": "Ōkami",
+     "qid": "Q385184",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Hideki Kamiya",
+     "title": "Hideki Kamiya",
+     "qid": "Q555749",
+     "description": "Japanese video game designer and director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Capcom",
+     "title": "Capcom",
+     "qid": "Q14428",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q1137109",
+      "Q6881511",
+      "Q210167"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "PlatinumGames",
+     "title": "PlatinumGames",
+     "qid": "Q1576758",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#13",
+   "section": "Impact",
+   "text": "Soul Reaver and Uncharted director Amy Hennig (Crystal Dynamics and Naughty Dog) cited Zelda as an influence for the Legacy of Kain series, noting Ocarina of Time's influence on Soul Reaver.",
+   "links": [
+    {
+     "text": "Soul Reaver",
+     "title": "Legacy of Kain: Soul Reaver",
+     "qid": "Q282623",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Uncharted",
+     "title": "Uncharted",
+     "qid": "Q1064135",
+     "description": "Video game franchise",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Amy Hennig",
+     "title": "Amy Hennig",
+     "qid": "Q2844562",
+     "description": "American video game writer and director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Crystal Dynamics",
+     "title": "Crystal Dynamics",
+     "qid": "Q928122",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Naughty Dog",
+     "title": "Naughty Dog",
+     "qid": "Q720871",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Legacy of Kain",
+     "title": "Legacy of Kain",
+     "qid": "Q289129",
+     "description": "Action-adventure video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Soul Reaver",
+     "title": "Legacy of Kain: Soul Reaver",
+     "qid": "Q282623",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#14",
+   "section": "Impact",
+   "text": "Nier director Yoko Taro cited Ocarina of Time as a major influence, writing, \"When I first saw a third-person 3D action game with a semi-open world and progression systems, I was blown away by how it had 'everything.'\"",
+   "links": [
+    {
+     "text": "Nier",
+     "title": "Drakengard and Nier",
+     "qid": "Q16000078",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yoko Taro",
+     "title": "Yoko Taro",
+     "qid": "Q11542446",
+     "description": "Japanese video game director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#15",
+   "section": "Impact",
+   "text": "Ico director Fumito Ueda (Team Ico) cited Zelda as an influence on Shadow of the Colossus.",
+   "links": [
+    {
+     "text": "Ico",
+     "title": "Ico",
+     "qid": "Q1324448",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Fumito Ueda",
+     "title": "Fumito Ueda",
+     "qid": "Q2524011",
+     "description": "Japanese video game designer (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Team Ico",
+     "title": "Japan Studio",
+     "qid": "Q334904",
+     "description": "Japanese video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Shadow of the Colossus",
+     "title": "Shadow of the Colossus",
+     "qid": "Q846051",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#16",
+   "section": "Impact",
+   "text": "Darksiders director David Adams (Vigil Games) cited Zelda as an influence on his work.",
+   "links": [
+    {
+     "text": "Darksiders",
+     "title": "Darksiders",
+     "qid": "Q10264262",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Adams",
+     "title": "David Adams (video game designer)",
+     "qid": "Q5236172",
+     "description": "American video game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vigil Games",
+     "title": "Vigil Games",
+     "qid": "Q2663520",
+     "description": "American game development company",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#17",
+   "section": "Impact",
+   "text": "CD Projekt Red (The Witcher, Cyberpunk 2077) cited Zelda as an influence on The Witcher series, including The Witcher 3: Wild Hunt (2015).",
+   "links": [
+    {
+     "text": "CD Projekt Red",
+     "title": "CD Projekt Red",
+     "qid": "Q7098994",
+     "description": "Polish video game company",
+     "instanceOf": [
+      "Q6881511",
+      "Q891723"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "The Witcher",
+     "title": "The Witcher (video game)",
+     "qid": "Q287637",
+     "description": "2007 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Cyberpunk 2077",
+     "title": "Cyberpunk 2077",
+     "qid": "Q3182559",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "The Witcher 3: Wild Hunt",
+     "title": "The Witcher 3: Wild Hunt",
+     "qid": "Q4267401",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-ocarina-of-time#18",
+   "section": "Impact",
+   "text": "Final Fantasy and The 3rd Birthday director Hajime Tabata (Square Enix) cited Ocarina of Time as inspiration for the seamless open world of Final Fantasy XV.",
+   "links": [
+    {
+     "text": "Final Fantasy",
+     "title": "Final Fantasy",
+     "qid": "Q12391356",
+     "description": "Japanese media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    },
+    {
+     "text": "The 3rd Birthday",
+     "title": "The 3rd Birthday",
+     "qid": "Q2531910",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Hajime Tabata",
+     "title": "Hajime Tabata",
+     "qid": "Q210456",
+     "description": "Japanese video game director (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Square Enix",
+     "title": "Square Enix",
+     "qid": "Q207784",
+     "description": "Japanese entertainment company",
+     "instanceOf": [
+      "Q210167",
+      "Q1320047",
+      "Q1137109",
+      "Q59284933",
+      "Q891723"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "open world",
+     "title": "Open world",
+     "qid": "Q867123",
+     "description": "Type of video game design",
+     "instanceOf": [
+      "Q107647829"
+     ],
+     "year": null
+    },
+    {
+     "text": "Final Fantasy XV",
+     "title": "Final Fantasy XV",
+     "qid": "Q1779100",
+     "description": "2016 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2016
+    }
+   ]
+  }
+ ]
+}

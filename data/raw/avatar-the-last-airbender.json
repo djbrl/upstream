@@ -1,0 +1,732 @@
+{
+ "work": {
+  "title": "Avatar: The Last Airbender",
+  "qid": "Q11572",
+  "description": "American animated television series",
+  "instanceOf": [
+   "Q117467246"
+  ],
+  "year": 2005,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q3310084",
+    "Q26204996",
+    "Q85178",
+    "Q85175"
+   ],
+   "composer": [
+    "Q3247705"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q85178",
+    "Q85175"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "avatar-the-last-airbender#0",
+   "section": "Lead",
+   "text": "The series is set in a largely Asian-inspired world in which some people can telekinetically manipulate one of the four elements—water, earth, fire or air—through practices known as \"bending\", inspired by Chinese martial arts.",
+   "links": [
+    {
+     "text": "telekinetically",
+     "title": "Telekinesis",
+     "qid": "Q186446",
+     "description": "Manipulation of objects without physical interaction, with one's mind",
+     "instanceOf": [
+      "Q1047698"
+     ],
+     "year": null
+    },
+    {
+     "text": "four elements",
+     "title": "Classical element",
+     "qid": "Q188520",
+     "description": "Earth, water, air, fire, and (later) aether",
+     "instanceOf": [
+      "Q17737",
+      "Q29428373",
+      "Q858894"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chinese martial arts",
+     "title": "Chinese martial arts",
+     "qid": "Q3705105",
+     "description": "Variety of fighting styles developed in China",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#1",
+   "section": "Lead",
+   "text": "Avatar: The Last Airbender is presented and animated in a style that combines Japanese anime influences with those of American cartoons and relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "American cartoons",
+     "title": "Modern animation in the United States",
+     "qid": "Q1038653",
+     "description": "Period of U.S. animation when the animation medium experienced a revival",
+     "instanceOf": [
+      "Q11514315",
+      "Q15272421"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chinese culture",
+     "title": "Chinese culture",
+     "qid": "Q645917",
+     "description": "",
+     "instanceOf": [
+      "Q19958368"
+     ],
+     "year": null
+    },
+    {
+     "text": "East Asian",
+     "title": "East Asia",
+     "qid": "Q27231",
+     "description": "Subregion of the Asian continent",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "Southeast Asian",
+     "title": "Southeast Asia",
+     "qid": "Q11708",
+     "description": "Subregion of Asia",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "South Asian",
+     "title": "South Asia",
+     "qid": "Q771405",
+     "description": "Sub-region of the Asian continent",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "North Asian",
+     "title": "North Asia",
+     "qid": "Q27329",
+     "description": "Subregion of Asia",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "indigenous American",
+     "title": "Indigenous peoples of the Americas",
+     "qid": "Q36747",
+     "description": "",
+     "instanceOf": [
+      "Q41710",
+      "Q851990",
+      "Q16334295"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#2",
+   "section": "Setting",
+   "text": "In each nation, certain people, known as \"benders\" (waterbenders, earthbenders, firebenders, and airbenders), have the ability to telekinetically manipulate and control the element corresponding to their nation, using gestures based on Chinese martial arts.",
+   "links": [
+    {
+     "text": "telekinetically",
+     "title": "Telekinesis",
+     "qid": "Q186446",
+     "description": "Manipulation of objects without physical interaction, with one's mind",
+     "instanceOf": [
+      "Q1047698"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chinese martial arts",
+     "title": "Chinese martial arts",
+     "qid": "Q3705105",
+     "description": "Variety of fighting styles developed in China",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#3",
+   "section": "Conception and production",
+   "text": "During Konietzko's stint as an art director on Invader Zim, he and DiMartino formulated the idea of pitching a coming-to-age series based on their childhoods, but were too busy with their respective jobs to solidify the concept.",
+   "links": [
+    {
+     "text": "Invader Zim",
+     "title": "Invader Zim",
+     "qid": "Q607346",
+     "description": "American animated television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#4",
+   "section": "Conception and production",
+   "text": "Konietzko's sketch, a \"half-baked\" sci-fi adventure, was primarily influenced by Cowboy Bebop.",
+   "links": [
+    {
+     "text": "Cowboy Bebop",
+     "title": "Cowboy Bebop",
+     "qid": "Q101244908",
+     "description": "1998 space western anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#5",
+   "section": "Conception and production",
+   "text": "The sketch was influenced by the works of renowned anime film director Hayao Miyazaki, of whom Konietzko and DiMartino were fans.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hayao Miyazaki",
+     "title": "Hayao Miyazaki",
+     "qid": "Q55400",
+     "description": "Japanese animator and artist (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#6",
+   "section": "Conception and production",
+   "text": "DiMartino drew inspiration for what would become the Southern Water Tribe from a documentary on the Imperial Trans-Antarctic Expedition, and he pitched Konietzko the idea of a group of people similarly trapped in the South Pole.",
+   "links": [
+    {
+     "text": "Imperial Trans-Antarctic Expedition",
+     "title": "Imperial Trans-Antarctic Expedition",
+     "qid": "Q1162294",
+     "description": "1914–17 British Expedition led by Sir Ernest Shackleton",
+     "instanceOf": [
+      "Q366301",
+      "Q69502940"
+     ],
+     "year": 1914
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#7",
+   "section": "Conception and production",
+   "text": "Although DiMartino and Konietzko were themselves fans of the two successful British fantasy series that Nickelodeon sought to emulate, the pair chose to differentiate their own series by inserting influences from Asian cultures and philosophies, traditional martial arts, yoga, anime, and Hong Kong cinema.",
+   "links": [
+    {
+     "text": "martial arts",
+     "title": "Martial arts",
+     "qid": "Q11417",
+     "description": "Codified systems and traditions of combat",
+     "instanceOf": [
+      "Q56055944",
+      "Q31629"
+     ],
+     "year": null
+    },
+    {
+     "text": "yoga",
+     "title": "Yoga",
+     "qid": "Q9350",
+     "description": "Spiritual practices from ancient India",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Hong Kong cinema",
+     "title": "Cinema of Hong Kong",
+     "qid": "Q1198185",
+     "description": "Cinema originating from the city of Hong Kong",
+     "instanceOf": [
+      "Q67515288"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#8",
+   "section": "Influences",
+   "text": "The series is notable for its extensive influence from East Asian culture, art and mythology for its universe, especially Chinese culture.",
+   "links": [
+    {
+     "text": "East Asian",
+     "title": "East Asia",
+     "qid": "Q27231",
+     "description": "Subregion of the Asian continent",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "culture",
+     "title": "East Asia",
+     "qid": "Q27231",
+     "description": "Subregion of the Asian continent",
+     "instanceOf": [
+      "Q82794"
+     ],
+     "year": null
+    },
+    {
+     "text": "art",
+     "title": "Asian art",
+     "qid": "Q149444",
+     "description": "",
+     "instanceOf": [
+      "Q115857096"
+     ],
+     "year": null
+    },
+    {
+     "text": "mythology",
+     "title": "List of Asian mythologies",
+     "qid": "Q4817868",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chinese culture",
+     "title": "Chinese culture",
+     "qid": "Q645917",
+     "description": "",
+     "instanceOf": [
+      "Q19958368"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#9",
+   "section": "Influences",
+   "text": "The creators have cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences on the series.",
+   "links": [
+    {
+     "text": "Chinese art",
+     "title": "Chinese art",
+     "qid": "Q756615",
+     "description": "",
+     "instanceOf": [
+      "Q11862829",
+      "Q25679497"
+     ],
+     "year": null
+    },
+    {
+     "text": "history",
+     "title": "History of China",
+     "qid": "Q82972",
+     "description": "",
+     "instanceOf": [
+      "Q17544377"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hinduism",
+     "title": "Hinduism",
+     "qid": "Q9089",
+     "description": "Range of Indian religious traditions",
+     "instanceOf": [
+      "Q9174",
+      "Q6957341",
+      "Q32090",
+      "Q11042",
+      "Q81639"
+     ],
+     "year": null
+    },
+    {
+     "text": "Taoism",
+     "title": "Taoism",
+     "qid": "Q9598",
+     "description": "Traditionally Chinese religious and philosophical tradition",
+     "instanceOf": [
+      "Q2915955",
+      "Q9174",
+      "Q11042"
+     ],
+     "year": null
+    },
+    {
+     "text": "Buddhism",
+     "title": "Buddhism",
+     "qid": "Q748",
+     "description": "Indian religion and philosophy",
+     "instanceOf": [
+      "Q9174",
+      "Q6957341",
+      "Q2915955",
+      "Q49447",
+      "Q32090"
+     ],
+     "year": null
+    },
+    {
+     "text": "yoga",
+     "title": "Yoga",
+     "qid": "Q9350",
+     "description": "Spiritual practices from ancient India",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#10",
+   "section": "Influences",
+   "text": "They experimented with a wide range of instruments, including the guzheng, pipa, and duduk, to match the show's Asian-influenced setting.",
+   "links": [
+    {
+     "text": "guzheng",
+     "title": "Guzheng",
+     "qid": "Q726303",
+     "description": "Chinese musical instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    },
+    {
+     "text": "pipa",
+     "title": "Pipa",
+     "qid": "Q6685124",
+     "description": "Chinese plucked lute",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    },
+    {
+     "text": "duduk",
+     "title": "Duduk",
+     "qid": "Q737917",
+     "description": "Armenian woodwind musical instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#11",
+   "section": "Influences",
+   "text": "Sites such as the Forbidden City and the Great Wall of China in Beijing were inspirations for the Earth Kingdom city of Ba Sing Se, and Water Tribe locations were based on Inuit and Sireniki cultures.",
+   "links": [
+    {
+     "text": "Forbidden City",
+     "title": "Forbidden City",
+     "qid": "Q80290",
+     "description": "Imperial palace complex in Beijing, China",
+     "instanceOf": [
+      "Q16560",
+      "Q1497364",
+      "Q33506",
+      "Q6838244",
+      "Q10300916"
+     ],
+     "year": 1420
+    },
+    {
+     "text": "Great Wall of China",
+     "title": "Great Wall of China",
+     "qid": "Q12501",
+     "description": "Series of fortifications in northern China",
+     "instanceOf": [
+      "Q1784293"
+     ],
+     "year": 700
+    },
+    {
+     "text": "Beijing",
+     "title": "Beijing",
+     "qid": "Q956",
+     "description": "Capital city of China",
+     "instanceOf": [
+      "Q515",
+      "Q1208802",
+      "Q108178728",
+      "Q1066538",
+      "Q208511",
+      "Q174844",
+      "Q200250",
+      "Q1549591",
+      "Q129268952"
+     ],
+     "year": null
+    },
+    {
+     "text": "Inuit",
+     "title": "Inuit",
+     "qid": "Q189975",
+     "description": "Ethnic group",
+     "instanceOf": [
+      "Q41710"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sireniki",
+     "title": "Sireniks",
+     "qid": "Q4811111",
+     "description": "Extinct Siberian language",
+     "instanceOf": [
+      "Q41710"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#12",
+   "section": "Influences",
+   "text": "For instance, the Fire Temple was based on the Yellow Crane Tower, as its flame-like architectural elements were considered a perfect motif for the Fire Nation architecture, according to the creators.",
+   "links": [
+    {
+     "text": "Yellow Crane Tower",
+     "title": "Yellow Crane Tower",
+     "qid": "Q462372",
+     "description": "Building in Wuhan of ancient Chinese origin",
+     "instanceOf": [
+      "Q199451",
+      "Q136522486",
+      "Q6838244"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#13",
+   "section": "Influences",
+   "text": "The gestures used by the \"bender\" characters are derived from Chinese martial arts, for which the creators employed Sifu Kisu of the Harmonious Fist Chinese Athletic Association as a consultant.",
+   "links": [
+    {
+     "text": "Chinese martial arts",
+     "title": "Chinese martial arts",
+     "qid": "Q3705105",
+     "description": "Variety of fighting styles developed in China",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#14",
+   "section": "Influences",
+   "text": "For example, practitioners of \"waterbending\" use movements influenced by tai chi and focus on alignment, body structure, breath, and visualization.",
+   "links": [
+    {
+     "text": "tai chi",
+     "title": "Tai chi",
+     "qid": "Q167987",
+     "description": "Chinese martial art",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#15",
+   "section": "Influences",
+   "text": "Hung Gar was the inspiration for practitioners of \"earthbending\", and was chosen for its firmly rooted stances and powerful strikes as a representation of the solidity of earth.",
+   "links": [
+    {
+     "text": "Hung Gar",
+     "title": "Hung Ga",
+     "qid": "Q863141",
+     "description": "Chinese martial art",
+     "instanceOf": [
+      "Q31629"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#16",
+   "section": "Influences",
+   "text": "Asian cinema also influenced the presentation of these martial-art bending moves.",
+   "links": [
+    {
+     "text": "Asian cinema",
+     "title": "Cinema of Asia",
+     "qid": "Q1969166",
+     "description": "",
+     "instanceOf": [
+      "Q74817647"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#17",
+   "section": "Ratings",
+   "text": "The finale's popularity was reflected in online media; Rise of the Phoenix King, a Nick.com online game based on \"Sozin's Comet\", had almost 815,000 plays in three days.",
+   "links": [
+    {
+     "text": "Nick.com",
+     "title": "Nick.com",
+     "qid": "Q3244027",
+     "description": "Website owned and developed by Nickelodeon",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#18",
+   "section": "Critical response",
+   "text": "As of July 2020, the show has a critics score of 100% on Rotten Tomatoes based on 23 reviews.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#19",
+   "section": "Critical response",
+   "text": "Joshua Miller of CHUD.com called it \"phenomenal\" and \"one of the most well animated programs (children's or adult) American TV has ever had\"; according to Miller, the series is heavily influenced by anime.",
+   "links": [
+    {
+     "text": "CHUD.com",
+     "title": "CHUD.com",
+     "qid": "Q23680068",
+     "description": "American film review website",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#20",
+   "section": "Critical response",
+   "text": "Scott Thill of Wired called the series engaging and its setting, influenced by the Eastern world, \"fantastic\".",
+   "links": [
+    {
+     "text": "Wired",
+     "title": "Wired (magazine)",
+     "qid": "Q520154",
+     "description": "American technology magazine",
+     "instanceOf": [
+      "Q113772731",
+      "Q17232649"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#21",
+   "section": "Critical response",
+   "text": "Steven Pearce of The Encyclopedia of Science Fiction described Avatar: The Last Airbender as a landmark of Western children's animation, praising its intelligent writing, character development, thoughtful and sometimes dark storylines, humor, strong female characters, and incorporation of Asian and Pacific cultural and philosophical influences.",
+   "links": [
+    {
+     "text": "The Encyclopedia of Science Fiction",
+     "title": "The Encyclopedia of Science Fiction",
+     "qid": "Q5099499",
+     "description": "English language reference work",
+     "instanceOf": [
+      "Q47461344",
+      "Q13136",
+      "Q2217301",
+      "Q615699",
+      "Q35127"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "avatar-the-last-airbender#22",
+   "section": "Critical response",
+   "text": "According to Amaya, elements were influenced by the work of Hayao Miyazaki.",
+   "links": [
+    {
+     "text": "Hayao Miyazaki",
+     "title": "Hayao Miyazaki",
+     "qid": "Q55400",
+     "description": "Japanese animator and artist (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

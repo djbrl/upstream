@@ -1,0 +1,145 @@
+{
+ "work": {
+  "title": "Katamari Damacy",
+  "qid": "Q1206519",
+  "description": "2004 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2004,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q3114182"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q3574299"
+   ],
+   "developer": [
+    "Q309996"
+   ],
+   "performer": [],
+   "creator": [
+    "Q3114182"
+   ],
+   "author": [],
+   "designer": [
+    "Q3114182"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "katamari-damacy#0",
+   "section": "Lead",
+   "text": "Its success led to the creation of the greater Katamari franchise, and inspired numerous subsequent games imitating its quirky, colorful charm.",
+   "links": [
+    {
+     "text": "Katamari franchise",
+     "title": "Katamari",
+     "qid": "Q6375076",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "katamari-damacy#1",
+   "section": "Development",
+   "text": "One of these was called Action Drive, inspired by Crazy Taxi but with more spy-based elements atop the driving gameplay.",
+   "links": [
+    {
+     "text": "Crazy Taxi",
+     "title": "Crazy Taxi",
+     "qid": "Q4808072",
+     "description": "Series of racing video games",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "katamari-damacy#2",
+   "section": "Music",
+   "text": "Its eclectic composition featured elements of traditional electronic video game music, as well as heavy jazz, Shibuya-Kei and samba influences.",
+   "links": [
+    {
+     "text": "Shibuya-Kei",
+     "title": "Shibuya-kei",
+     "qid": "Q1207347",
+     "description": "Japanese pop music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "katamari-damacy#3",
+   "section": "Reception",
+   "text": "Since its release, a number of other games have been inspired by Katamari, such as The Wonderful End of the World and Donut County.",
+   "links": [
+    {
+     "text": "The Wonderful End of the World",
+     "title": "The Wonderful End of the World",
+     "qid": "Q19881902",
+     "description": "2008 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Donut County",
+     "title": "Donut County",
+     "qid": "Q19627412",
+     "description": "2018 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "katamari-damacy#4",
+   "section": "Legacy",
+   "text": "Its story is self-referential, following on the success of the first game, most of the levels are based on requests from newfound fans of the King and the Prince.",
+   "links": [
+    {
+     "text": "self-referential",
+     "title": "Self-reference",
+     "qid": "Q1129622",
+     "description": "Sentence, idea or formula that refers to itself",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "katamari-damacy#5",
+   "section": "Legacy",
+   "text": "In a retrospective in 2019, Edge noted that playing the game 15 years after its initial release reveals how influential the game has been for independent games following it, and added that Takahashi's game is \"playful and tremendously funny, deeply weird and a game with real heart\".",
+   "links": [
+    {
+     "text": "Edge",
+     "title": "Edge (magazine)",
+     "qid": "Q793975",
+     "description": "UK video game magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q72398691"
+     ],
+     "year": 1993
+    }
+   ]
+  }
+ ]
+}

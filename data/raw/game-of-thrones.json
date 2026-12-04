@@ -1,0 +1,633 @@
+{
+ "work": {
+  "title": "Game of Thrones",
+  "qid": "Q23572",
+  "description": "American fantasy drama TV series (2011–2019)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2011,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q181677",
+    "Q503997",
+    "Q1151388",
+    "Q4980025",
+    "Q289973",
+    "Q15710074",
+    "Q19560737"
+   ],
+   "composer": [
+    "Q57577"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q1151388",
+    "Q503997"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "game-of-thrones#0",
+   "section": "Premise",
+   "text": "Game of Thrones is roughly based on the storylines of the A Song of Ice and Fire book series by George R.",
+   "links": [
+    {
+     "text": "A Song of Ice and Fire",
+     "title": "A Song of Ice and Fire",
+     "qid": "Q45875",
+     "description": "Series of novels by George R. R. Martin",
+     "instanceOf": [
+      "Q1667921"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "George R. R. Martin",
+     "title": "George R. R. Martin",
+     "qid": "Q181677",
+     "description": "American writer and television producer (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#1",
+   "section": "Inspirations and derivations",
+   "text": "Most of Westeros is reminiscent of high medieval Europe, from its geography and castles to its cultures, the feudal system, palace intrigues, and the knights' tournaments.",
+   "links": [
+    {
+     "text": "high medieval",
+     "title": "High Middle Ages",
+     "qid": "Q212685",
+     "description": "Period of European history between AD 1000 and 1300",
+     "instanceOf": [
+      "Q11514315"
+     ],
+     "year": 1000
+    },
+    {
+     "text": "feudal system",
+     "title": "Feudalism",
+     "qid": "Q37739",
+     "description": "Legal and military structure in medieval Europe",
+     "instanceOf": [
+      "Q28108",
+      "Q273005"
+     ],
+     "year": null
+    },
+    {
+     "text": "knights' tournaments",
+     "title": "Tournament (medieval)",
+     "qid": "Q736161",
+     "description": "Chivalrous competition or mock fight from the Middle Ages",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#2",
+   "section": "Inspirations and derivations",
+   "text": "A principal inspiration for the novels is the English Wars of the Roses (1455–1485) between the houses of Lancaster and York, reflected in Martin's houses of Lannister and Stark.",
+   "links": [
+    {
+     "text": "Wars of the Roses",
+     "title": "Wars of the Roses",
+     "qid": "Q127751",
+     "description": "Series of civil wars in England (1455–1487)",
+     "instanceOf": [
+      "Q198",
+      "Q8465"
+     ],
+     "year": 1455
+    },
+    {
+     "text": "Lancaster",
+     "title": "House of Lancaster",
+     "qid": "Q105278",
+     "description": "Cadet branch of the House of Plantagenet",
+     "instanceOf": [
+      "Q13417114",
+      "Q164950"
+     ],
+     "year": null
+    },
+    {
+     "text": "York",
+     "title": "House of York",
+     "qid": "Q105285",
+     "description": "Cadet branch of the House of Plantagenet",
+     "instanceOf": [
+      "Q13417114"
+     ],
+     "year": 1385
+    },
+    {
+     "text": "Lannister",
+     "title": "List of A Song of Ice and Fire characters",
+     "qid": "Q2728258",
+     "description": "Cast of the novels by George R. R. Martin",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stark",
+     "title": "List of A Song of Ice and Fire characters",
+     "qid": "Q2728258",
+     "description": "Cast of the novels by George R. R. Martin",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#3",
+   "section": "Inspirations and derivations",
+   "text": "She and her family, as portrayed in Maurice Druon's historical novel series, The Accursed Kings, were a main inspiration of Martin's.",
+   "links": [
+    {
+     "text": "Maurice Druon",
+     "title": "Maurice Druon",
+     "qid": "Q223949",
+     "description": "French writer and scholar (1918–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Accursed Kings",
+     "title": "The Accursed Kings",
+     "qid": "Q684593",
+     "description": "Series of historical novels by French author Maurice Druon",
+     "instanceOf": [
+      "Q1667921"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#4",
+   "section": "Production design",
+   "text": "The designs for the series's costumes were inspired by several sources, such as Japanese and Persian armor.",
+   "links": [
+    {
+     "text": "Japanese",
+     "title": "Japanese armour",
+     "qid": "Q3671179",
+     "description": "Armor originating from Japan",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Persian",
+     "title": "Persian clothing",
+     "qid": "Q7170231",
+     "description": "Traditional and historical Iranian costume of the courtly and urban population of Iran",
+     "instanceOf": [
+      "Q2998482"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#5",
+   "section": "Production design",
+   "text": "Björk's Alexander McQueen high-neckline dresses inspired Margaery Tyrell's funnel-neck outfit, and prostitutes' dresses were designed for easy removal.",
+   "links": [
+    {
+     "text": "Björk",
+     "title": "Björk",
+     "qid": "Q42455",
+     "description": "Icelandic singer (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alexander McQueen",
+     "title": "Alexander McQueen",
+     "qid": "Q207939",
+     "description": "British fashion designer (1969–2010)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#6",
+   "section": "Music",
+   "text": "In addition to the originally scored music, Columbia Records released the For the Throne: Music Inspired by the HBO Series Game of Thrones companion album on April 26, 2019.",
+   "links": [
+    {
+     "text": "Columbia Records",
+     "title": "Columbia Records",
+     "qid": "Q183387",
+     "description": "American record label",
+     "instanceOf": [
+      "Q18127",
+      "Q167270"
+     ],
+     "year": 1889
+    },
+    {
+     "text": "For the Throne: Music Inspired by the HBO Series Game of Thrones",
+     "title": "For the Throne: Music Inspired by the HBO Series Game of Thrones",
+     "qid": "Q63664373",
+     "description": "2019 soundtrack album by various artists",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#7",
+   "section": "Language",
+   "text": "Peterson with constructing Dothraki and Valyrian languages based on the few words in the novels.",
+   "links": [
+    {
+     "text": "constructing",
+     "title": "Constructed language",
+     "qid": "Q33215",
+     "description": "Intentionally devised human language",
+     "instanceOf": [
+      "Q20829075",
+      "Q941501"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dothraki",
+     "title": "Dothraki language",
+     "qid": "Q2914733",
+     "description": "Fictional language in \"Game of Thrones\"",
+     "instanceOf": [
+      "Q278379",
+      "Q17017124",
+      "Q33215",
+      "Q2623733"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Valyrian languages",
+     "title": "Valyrian languages",
+     "qid": "Q13563729",
+     "description": "Fictional languages in \"Game of Thrones\"",
+     "instanceOf": [
+      "Q18011202",
+      "Q33215",
+      "Q2623733"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#8",
+   "section": "General",
+   "text": "Writing for Vox, Emily VanDerWerff cited the departure from the source material as a reason for the \"circular storytelling\".",
+   "links": [
+    {
+     "text": "Vox",
+     "title": "Vox (website)",
+     "qid": "Q20877087",
+     "description": "American news website",
+     "instanceOf": [
+      "Q1153191"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Emily VanDerWerff",
+     "title": "Emily St. James",
+     "qid": "Q64356062",
+     "description": "American journalist and author (born 1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#9",
+   "section": "Concerns over depiction of sex and violence",
+   "text": "One commentator cited the male gaze as one of main sources of the \"romanticized female rape\" and general nudity throughout the series.",
+   "links": [
+    {
+     "text": "male gaze",
+     "title": "Male gaze",
+     "qid": "Q15930278",
+     "description": "Concept in feminist theory",
+     "instanceOf": [
+      "Q184511"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#10",
+   "section": "Cultural influence",
+   "text": "On the eve of the second season's premiere, CNN said, \"after this weekend, you may be hard pressed to find someone who isn't a fan of some form of epic fantasy\" and cited Ian Bogost as saying that the series continues a trend of successful screen adaptations beginning with Peter Jackson's The Lord of the Rings film trilogy (2001–2003) and the Harry Potter films (2001–2011) establishing fantasy as a mass-market genre; they are \"gateway drugs to fantasy fan culture\".",
+   "links": [
+    {
+     "text": "CNN",
+     "title": "CNN",
+     "qid": "Q48340",
+     "description": "American news channel",
+     "instanceOf": [
+      "Q7892363",
+      "Q561068",
+      "Q17232649",
+      "Q1762059"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "epic fantasy",
+     "title": "High fantasy",
+     "qid": "Q326439",
+     "description": "Subgenre of fiction",
+     "instanceOf": [
+      "Q20644555"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ian Bogost",
+     "title": "Ian Bogost",
+     "qid": "Q3147236",
+     "description": "American philosopher",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Peter Jackson",
+     "title": "Peter Jackson",
+     "qid": "Q4465",
+     "description": "New Zealand filmmaker (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Lord of the Rings film trilogy",
+     "title": "The Lord of the Rings (film series)",
+     "qid": "Q190214",
+     "description": "2001–2003 films by Peter Jackson",
+     "instanceOf": [
+      "Q13593818"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Harry Potter films",
+     "title": "Harry Potter (film series)",
+     "qid": "Q216930",
+     "description": "Fantasy film series",
+     "instanceOf": [
+      "Q24856"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "gateway drugs",
+     "title": "Gateway drug effect",
+     "qid": "Q1309388",
+     "description": "Substance-related disorder",
+     "instanceOf": [
+      "Q3239681"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#11",
+   "section": "Cultural influence",
+   "text": "With other fantasy series, it has been cited as a reason for an increase in the purchase (and abandonment) of huskies and other wolf-like dogs.",
+   "links": [
+    {
+     "text": "huskies",
+     "title": "Husky",
+     "qid": "Q3244349",
+     "description": "Dog type",
+     "instanceOf": [
+      "Q38672"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#12",
+   "section": "Cultural influence",
+   "text": "In 2019, singer-songwriter Taylor Swift told Entertainment Weekly that several songs on her 2017 album Reputation were inspired by Game of Thrones characters and plots.",
+   "links": [
+    {
+     "text": "Taylor Swift",
+     "title": "Taylor Swift",
+     "qid": "Q26876",
+     "description": "American singer-songwriter (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Reputation",
+     "title": "Reputation (album)",
+     "qid": "Q37814092",
+     "description": "2017 studio album by Taylor Swift",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#13",
+   "section": "Fandom",
+   "text": "Vulture.com cited Westeros.org and WinterIsComing.net (news and discussion forums), ToweroftheHand.com (which organizes communal readings of the novels) and Podcastoficeandfire.com as fan sites dedicated to the TV and novel series; and podcasts cover Game of Thrones.",
+   "links": [
+    {
+     "text": "fan sites",
+     "title": "Fansite",
+     "qid": "Q1350108",
+     "description": "Website created and maintained by a fan of something or someone",
+     "instanceOf": [
+      "Q27949697",
+      "Q134995802"
+     ],
+     "year": null
+    },
+    {
+     "text": "podcasts",
+     "title": "Podcast",
+     "qid": "Q20899",
+     "description": "Type of audio digital media",
+     "instanceOf": [
+      "Q121132955",
+      "Q81941037"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#14",
+   "section": "Spin-offs",
+   "text": "In July 2021, two more animated series were in development at HBO Max, with one being set in Yi Ti, a nation in Essos loosely based on Imperial China.",
+   "links": [
+    {
+     "text": "Imperial China",
+     "title": "History of China",
+     "qid": "Q82972",
+     "description": "",
+     "instanceOf": [
+      "Q17544377"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#15",
+   "section": "Spin-offs",
+   "text": "In March 2021, it was reported that three Game of Thrones spin-offs were in development at HBO; they include 10,000 Ships (from Amanda Segal), a reference to the voyages made by warrior queen Princess Nymeria, who later founds Dorne; 9 Voyages aka The Sea Snake (from Bruno Heller), about the voyages of Corlys Velaryon on his vessel the Sea Snake; and a project based on Flea Bottom, the poorest slum in King's Landing.",
+   "links": [
+    {
+     "text": "Bruno Heller",
+     "title": "Bruno Heller",
+     "qid": "Q965484",
+     "description": "British screenwriter and producer (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#16",
+   "section": "House of the Dragon",
+   "text": "The 10-episode series is to be based on material from Fire and Blood, executive produced by Martin, Vince Gerardis, Condal, and Miguel Sapochnik; the latter two are to be its showrunners as well.",
+   "links": [
+    {
+     "text": "Fire and Blood",
+     "title": "Fire & Blood (novel)",
+     "qid": "Q55611675",
+     "description": "2018 book by George R. R. Martin",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#17",
+   "section": "A Knight of the Seven Kingdoms",
+   "text": "In January 2021, it was revealed that HBO were developing another prequel series to be based on Martin's novella series Tales of Dunk and Egg.",
+   "links": [
+    {
+     "text": "Tales of Dunk and Egg",
+     "title": "Tales of Dunk and Egg",
+     "qid": "Q2975594",
+     "description": "Series of novellas by George R. R. Martin",
+     "instanceOf": [
+      "Q277759",
+      "Q27888335"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "game-of-thrones#18",
+   "section": "Merchandise and exhibition",
+   "text": "HBO has licensed a variety of merchandise based on Game of Thrones, including games, replica weapons and armor, jewelry, bobblehead dolls by Funko, beer by Ommegang and apparel.",
+   "links": [
+    {
+     "text": "merchandise",
+     "title": "Merchandising",
+     "qid": "Q740777",
+     "description": "Promotion of product sales",
+     "instanceOf": [
+      "Q11862829"
+     ],
+     "year": null
+    },
+    {
+     "text": "games",
+     "title": "Game of Thrones (franchise)",
+     "qid": "Q17164884",
+     "description": "American fantasy media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    },
+    {
+     "text": "bobblehead",
+     "title": "Bobblehead",
+     "qid": "Q359678",
+     "description": "Doll with a large head on a spring",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Funko",
+     "title": "Funko",
+     "qid": "Q5509271",
+     "description": "American toy company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q891723"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Ommegang",
+     "title": "Brewery Ommegang",
+     "qid": "Q2425707",
+     "description": "Brewery near Cooperstown, New York",
+     "instanceOf": [
+      "Q4830453",
+      "Q131734"
+     ],
+     "year": 1997
+    }
+   ]
+  }
+ ]
+}

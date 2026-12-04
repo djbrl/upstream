@@ -1,0 +1,311 @@
+{
+ "work": {
+  "title": "Homogenic",
+  "qid": "Q617046",
+  "description": "1997 studio album by Björk",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1997,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q42455"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "homogenic#0",
+   "section": "Lead",
+   "text": "Produced by Björk, Mark Bell, Guy Sigsworth, Howie B, and Markus Dravs, the album marked a stylistic change, focusing on similar-sounding music combining electronic beats and string instruments with songs in tribute to her native country Iceland.",
+   "links": [
+    {
+     "text": "Mark Bell",
+     "title": "Mark Bell (British musician)",
+     "qid": "Q5569354",
+     "description": "British DJ, record producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Guy Sigsworth",
+     "title": "Guy Sigsworth",
+     "qid": "Q2522695",
+     "description": "English record producer and songwriter (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Howie B",
+     "title": "Howie B",
+     "qid": "Q974221",
+     "description": "Scottish musician (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Markus Dravs",
+     "title": "Markus Dravs",
+     "qid": "Q6771437",
+     "description": "Music producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "electronic",
+     "title": "Electronic music",
+     "qid": "Q9778",
+     "description": "Music genre that uses electronic instruments",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "string instruments",
+     "title": "String instrument",
+     "qid": "Q1798603",
+     "description": "Class of musical instruments with vibrating strings",
+     "instanceOf": [
+      "Q1254773"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "homogenic#1",
+   "section": "Writing and recording",
+   "text": "If I were to say who has influenced me most it would be Stockhausen, Kraftwerk, Brian Eno and Mark Bell\".",
+   "links": [
+    {
+     "text": "Stockhausen",
+     "title": "Karlheinz Stockhausen",
+     "qid": "Q154556",
+     "description": "German composer (1928–2007)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kraftwerk",
+     "title": "Kraftwerk",
+     "qid": "Q44892",
+     "description": "German electronic band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "Brian Eno",
+     "title": "Brian Eno",
+     "qid": "Q569003",
+     "description": "English musician and producer (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "homogenic#2",
+   "section": "Singles",
+   "text": "The video is often cited as one of the best of all time and a milestone in computer animation; it has been displayed in art exhibitions and was on display at the Museum of Modern Art in New York City.",
+   "links": [
+    {
+     "text": "computer animation",
+     "title": "Computer animation",
+     "qid": "Q1401416",
+     "description": "Art of creating moving images using computers",
+     "instanceOf": [
+      "Q3516833"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Museum of Modern Art",
+     "title": "Museum of Modern Art",
+     "qid": "Q188740",
+     "description": "Art museum in New York City, US",
+     "instanceOf": [
+      "Q33506",
+      "Q97662266",
+      "Q207694",
+      "Q11396960",
+      "Q163740",
+      "Q24699794"
+     ],
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "homogenic#3",
+   "section": "Critical reception",
+   "text": "Neva Chonin of Rolling Stone cited it as \"one of the boldest—and most exciting—albums of the year\", while Los Angeles Times critic Richard Cromelin wrote that it \"affirms [Björk's] stature as one of pop music's most uncompromising adventurers\".",
+   "links": [
+    {
+     "text": "Rolling Stone",
+     "title": "Rolling Stone",
+     "qid": "Q33511",
+     "description": "American monthly music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Los Angeles Times",
+     "title": "Los Angeles Times",
+     "qid": "Q188515",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1881
+    }
+   ]
+  },
+  {
+   "id": "homogenic#4",
+   "section": "Legacy",
+   "text": "In a retrospective review, Heather Phares of AllMusic cited Homogenic as being more emotionally deep than any of Björk's previous work and called it a \"seamless fusion of chilly strings, stuttering, abstract beats, and unique touches like an accordion and glass harmonica.\"",
+   "links": [
+    {
+     "text": "AllMusic",
+     "title": "AllMusic",
+     "qid": "Q31181",
+     "description": "American online music database",
+     "instanceOf": [
+      "Q59825643",
+      "Q35127"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "homogenic#5",
+   "section": "Legacy",
+   "text": "Their guitarist Ed O'Brien claimed Björk inspired them to change their musical style for their fourth studio album Kid A (2000), stating: \"I think we've all been a bit envious about the way Björk has been able to reinvent music.\"",
+   "links": [
+    {
+     "text": "Ed O'Brien",
+     "title": "Ed O'Brien",
+     "qid": "Q842850",
+     "description": "English musician (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kid A",
+     "title": "Kid A",
+     "qid": "Q220726",
+     "description": "2000 studio album by Radiohead",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "homogenic#6",
+   "section": "Legacy",
+   "text": "Bloc Party frontman Kele Okereke cited it as his favourite album.",
+   "links": [
+    {
+     "text": "Bloc Party",
+     "title": "Bloc Party",
+     "qid": "Q205838",
+     "description": "English indie rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Kele Okereke",
+     "title": "Kele Okereke",
+     "qid": "Q457060",
+     "description": "English singer and guitarist (born 1981)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "homogenic#7",
+   "section": "Legacy",
+   "text": "Homogenic has also been noted to have had influence on Kanye West by various sources, as he departed hip hop in favor of a more experimental sound for his fourth studio album 808s & Heartbreak (2008).",
+   "links": [
+    {
+     "text": "Kanye West",
+     "title": "Kanye West",
+     "qid": "Q15935",
+     "description": "American rapper and producer (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "hip hop",
+     "title": "Hip-hop",
+     "qid": "Q11401",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "experimental",
+     "title": "Experimental music",
+     "qid": "Q1640319",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "808s & Heartbreak",
+     "title": "808s & Heartbreak",
+     "qid": "Q271308",
+     "description": "2008 studio album by Kanye West",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2008
+    }
+   ]
+  }
+ ]
+}

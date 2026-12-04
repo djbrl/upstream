@@ -1,0 +1,1978 @@
+[
+ {
+  "sentence": "blade-runner#1",
+  "from": "Q184843",
+  "to": "Q8646",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drew on the landscape of \"Hong Kong on a very bad day\""
+ },
+ {
+  "sentence": "blade-runner#2",
+  "from": "Q184843",
+  "to": "Q382053",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "influenced by the work of futurist Italian architect Antonio Sant'Elia"
+ },
+ {
+  "sentence": "blade-runner#7",
+  "from": "Q21500755",
+  "to": "Q184843",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "Blade Runner 2049"
+ },
+ {
+  "sentence": "blade-runner#7",
+  "from": "Q548823",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cites the film as a huge influence"
+ },
+ {
+  "sentence": "blade-runner#8",
+  "from": "Q184843",
+  "to": "Q5532837",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It also draws on Biblical images, such as Noah's flood, and literary sources, such as Frankenstein and William Blake"
+ },
+ {
+  "sentence": "blade-runner#8",
+  "from": "Q184843",
+  "to": "Q150827",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It also draws on Biblical images, such as Noah's flood, and literary sources, such as Frankenstein and William Blake"
+ },
+ {
+  "sentence": "blade-runner#8",
+  "from": "Q184843",
+  "to": "Q41513",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It also draws on Biblical images, such as Noah's flood, and literary sources, such as Frankenstein and William Blake"
+ },
+ {
+  "sentence": "blade-runner#9",
+  "from": "Q184843",
+  "to": "Q723704",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the chess game between Sebastian and Tyrell was based on the Immortal Game of 1851"
+ },
+ {
+  "sentence": "blade-runner#11",
+  "from": "Q3017834",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "David Eick have all cited it as an influence"
+ },
+ {
+  "sentence": "blade-runner#12",
+  "from": "Q119809480",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited the film as \"the most visually stunning of all time\" and as an influence on his work"
+ },
+ {
+  "sentence": "blade-runner#14",
+  "from": "Q1315951",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "highly influenced by the film"
+ },
+ {
+  "sentence": "blade-runner#15",
+  "from": "Q92580",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "cited as an important influence to both the style and story of the Ghost in the Shell franchise"
+ },
+ {
+  "sentence": "blade-runner#16",
+  "from": "Q174526",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Blade Runner has been very influential to the cyberpunk movement"
+ },
+ {
+  "sentence": "blade-runner#17",
+  "from": "Q1077883",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It also influenced the cyberpunk derivative biopunk"
+ },
+ {
+  "sentence": "blade-runner#18",
+  "from": "Q5967420",
+  "to": "Q184843",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes numerous references to the genetic engineering and cloning themes from the film"
+ },
+ {
+  "sentence": "blade-runner#19",
+  "from": "Q964255",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited as a major influence on Warren Spector"
+ },
+ {
+  "sentence": "blade-runner#19",
+  "from": "Q644793",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "displays evidence of the film's influence in both its visual rendering and plot"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q13512079",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q2319072",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q1288651",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q1470832",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q816823",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q1001925",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q997465",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q1042442",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q1408723",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q3486451",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#20",
+  "from": "Q3979131",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It has influenced adventure games such as"
+ },
+ {
+  "sentence": "blade-runner#21",
+  "from": "Q66311587",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "design of Tesla's Cybertruck was inspired by the film"
+ },
+ {
+  "sentence": "blade-runner#23",
+  "from": "Q4923701",
+  "to": "Q184843",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "There are two video games based on the film"
+ },
+ {
+  "sentence": "blade-runner#23",
+  "from": "Q881018",
+  "to": "Q184843",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "There are two video games based on the film"
+ },
+ {
+  "sentence": "blade-runner#24",
+  "from": "Q2638002",
+  "to": "Q222018",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "initially planned as a spin-off of the film Total Recall"
+ },
+ {
+  "sentence": "blade-runner#26",
+  "from": "Q1138936",
+  "to": "Q184843",
+  "kind": "SUCCEEDS",
+  "evidence": "creator",
+  "quote": "spiritual successor to the original film"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#3",
+  "from": "Q174284",
+  "to": "Q237220",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "based on his own appreciation for archaeology and famous archaeologists like Hiram Bingham III, Roy Chapman Andrews, and Leonard Woolley"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#3",
+  "from": "Q174284",
+  "to": "Q266266",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "based on his own appreciation for archaeology and famous archaeologists like Hiram Bingham III, Roy Chapman Andrews, and Leonard Woolley"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#3",
+  "from": "Q174284",
+  "to": "Q356134",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "based on his own appreciation for archaeology and famous archaeologists like Hiram Bingham III, Roy Chapman Andrews, and Leonard Woolley"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#5",
+  "from": "Q174284",
+  "to": "Q43203",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "based on actors Clint Eastwood and Toshiro Mifune, and the fictional character James Bond"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#5",
+  "from": "Q174284",
+  "to": "Q37001",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "based on actors Clint Eastwood and Toshiro Mifune, and the fictional character James Bond"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#5",
+  "from": "Q174284",
+  "to": "Q2009573",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "based on actors Clint Eastwood and Toshiro Mifune, and the fictional character James Bond"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#6",
+  "from": "Q174284",
+  "to": "Q1133647",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "taking inspiration from early 20th-century serials and adventure films like Red River (1948), Seven Samurai (1954), and The Magnificent Seven (1960)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#6",
+  "from": "Q174284",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "taking inspiration from early 20th-century serials and adventure films like Red River (1948), Seven Samurai (1954), and The Magnificent Seven (1960)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#6",
+  "from": "Q174284",
+  "to": "Q19069",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "taking inspiration from early 20th-century serials and adventure films like Red River (1948), Seven Samurai (1954), and The Magnificent Seven (1960)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#10",
+  "from": "Q174284",
+  "to": "Q1346566",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Williams took inspiration from older films like the drama Now, Voyager (1942)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#11",
+  "from": "Q174284",
+  "to": "Q734709",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "created the BV-38 flying wing based on the Horten Ho 229, the Northrop N-1M and the Vought V-173"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#11",
+  "from": "Q174284",
+  "to": "Q937048",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "created the BV-38 flying wing based on the Horten Ho 229, the Northrop N-1M and the Vought V-173"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#11",
+  "from": "Q174284",
+  "to": "Q15264668",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "created the BV-38 flying wing based on the Horten Ho 229, the Northrop N-1M and the Vought V-173"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#12",
+  "from": "Q174284",
+  "to": "Q251559",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "based on Humphrey Bogart's in The Treasure of the Sierra Madre (1948)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#12",
+  "from": "Q174284",
+  "to": "Q7444182",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Charlton Heston in Secret of the Incas (1954)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#16",
+  "from": "Q174284",
+  "to": "Q151472",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "an adventure epic in the vein of Star Wars, the James Bond films, and Superman"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#18",
+  "from": "Q174284",
+  "to": "Q24815",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the film contains references to Citizen Kane (1941)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#18",
+  "from": "Q174284",
+  "to": "Q2061752",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the film noir Kiss Me Deadly (1955)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#18",
+  "from": "Q174284",
+  "to": "Q20475",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the samurai film Yojimbo (1961)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#18",
+  "from": "Q174284",
+  "to": "Q228186",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the epic Lawrence of Arabia (1962)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#19",
+  "from": "Q174284",
+  "to": "Q783365",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "a reference to science fiction film THX 1138 (1971)"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#19",
+  "from": "Q174284",
+  "to": "Q51788",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "numerous nods to Star Wars including the characters of R2-D2 and C-3PO appearing as hieroglyphs"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#19",
+  "from": "Q174284",
+  "to": "Q51787",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "numerous nods to Star Wars including the characters of R2-D2 and C-3PO appearing as hieroglyphs"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#23",
+  "from": "Q437267",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Chris Carter"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#23",
+  "from": "Q129591",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Chris Carter, Hugh Jackman"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#23",
+  "from": "Q5567967",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Chris Carter, Hugh Jackman, Glen Powell"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#23",
+  "from": "Q219507",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Chris Carter, Hugh Jackman, Glen Powell, Simon Kinberg"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#23",
+  "from": "Q470251",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Chris Carter, Hugh Jackman, Glen Powell, Simon Kinberg, Jon Turteltaub"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#23",
+  "from": "Q59259",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Chris Carter, Hugh Jackman, Glen Powell, Simon Kinberg, Jon Turteltaub, Michael Bay"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#23",
+  "from": "Q7345",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Chris Carter, Hugh Jackman, Glen Powell, Simon Kinberg, Jon Turteltaub, Michael Bay, Dan Brown"
+ },
+ {
+  "sentence": "raiders-of-the-lost-ark#24",
+  "from": "Q275120",
+  "to": "Q174284",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "had an explicit influence on Johnston's directorial effort Captain America: The First Avenger (2011)"
+ },
+ {
+  "sentence": "akira-1988-film#0",
+  "from": "Q1905968",
+  "to": "Q91486",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on Otomo's 1982 manga Akira"
+ },
+ {
+  "sentence": "akira-1988-film#1",
+  "from": "Q4538441",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influential work in the development of anime, adult animation, and Japanese cyberpunk"
+ },
+ {
+  "sentence": "akira-1988-film#4",
+  "from": "Q1905968",
+  "to": "Q263730",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the inspiration for its conclusion arose from a conversation that he had with Alejandro Jodorowsky"
+ },
+ {
+  "sentence": "akira-1988-film#7",
+  "from": "Q1905968",
+  "to": "Q845613",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Nicholls identified influences from Theodore Sturgeon's More Than Human (1953)"
+ },
+ {
+  "sentence": "akira-1988-film#7",
+  "from": "Q1905968",
+  "to": "Q240253",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Nicholls identified influences from Theodore Sturgeon's More Than Human (1953)"
+ },
+ {
+  "sentence": "akira-1988-film#7",
+  "from": "Q1905968",
+  "to": "Q171091",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "identified influences from Theodore Sturgeon's More Than Human (1953), particularly in the relationship between adolescent alienation and psychic abilities, as well as the works of Philip K."
+ },
+ {
+  "sentence": "akira-1988-film#11",
+  "from": "Q1993",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "recalled being fascinated with the way the poster was made"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q92580",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q810987",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q101244908",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q858387",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q214771",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q185884",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q1288651",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q2632560",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q6582527",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#12",
+  "from": "Q214232",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It inspired a wave of Japanese science fiction and cyberpunk works"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q83495",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q1127281",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q165325",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q1087883",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q53719",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q163872",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q17025594",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q25188",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q1388653",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q7731172",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q29588607",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q31271384",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q130639284",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q19798734",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q659990",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q752241",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#13",
+  "from": "Q2351397",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has been cited as a major influence on Hollywood films"
+ },
+ {
+  "sentence": "akira-1988-film#14",
+  "from": "Q11305",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Akira as artistic inspiration for the bullet time effect"
+ },
+ {
+  "sentence": "akira-1988-film#14",
+  "from": "Q13014087",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Akira as artistic inspiration for the bullet time effect in The Matrix films"
+ },
+ {
+  "sentence": "akira-1988-film#15",
+  "from": "Q462",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has also been credited with influencing the Star Wars franchise"
+ },
+ {
+  "sentence": "akira-1988-film#15",
+  "from": "Q25540924",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has also been credited with influencing the Star Wars franchise"
+ },
+ {
+  "sentence": "akira-1988-film#15",
+  "from": "Q1133061",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Akira has also been credited with influencing the Star Wars franchise"
+ },
+ {
+  "sentence": "akira-1988-film#16",
+  "from": "Q3106852",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Akira as an influence on HBO animated television series Spawn"
+ },
+ {
+  "sentence": "akira-1988-film#17",
+  "from": "Q15935",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Akira as a major influence on his work"
+ },
+ {
+  "sentence": "akira-1988-film#17",
+  "from": "Q2018005",
+  "to": "Q1905968",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "paid homage to the film in the \"Stronger\" (2007) music video"
+ },
+ {
+  "sentence": "akira-1988-film#18",
+  "from": "Q19772510",
+  "to": "Q1905968",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "paid homage to the film's poster"
+ },
+ {
+  "sentence": "akira-1988-film#19",
+  "from": "Q734641",
+  "to": "Q1905968",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "contains references to Akira"
+ },
+ {
+  "sentence": "akira-1988-film#20",
+  "from": "Q95592719",
+  "to": "Q1905968",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "pays homage to Tetsuo's penultimate moments on the Olympic throne"
+ },
+ {
+  "sentence": "black-mirror#0",
+  "from": "Q558112",
+  "to": "Q742103",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The series is inspired by The Twilight Zone"
+ },
+ {
+  "sentence": "black-mirror#1",
+  "from": "Q558112",
+  "to": "Q3430031",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The title was inspired by the Arcade Fire song of the same name"
+ },
+ {
+  "sentence": "black-mirror#6",
+  "from": "Q558112",
+  "to": "Q1330737",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by works such as the 1983 science fiction film Twilight Zone: The Movie"
+ },
+ {
+  "sentence": "black-mirror#9",
+  "from": "Q57270033",
+  "to": "Q558112",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "A 2019 reboot of The Twilight Zone, the primary show to inspire Black Mirror, can be seen as an example of this"
+ },
+ {
+  "sentence": "black-mirror#10",
+  "from": "Q60776367",
+  "to": "Q558112",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "drew many comparisons to Black Mirror in themes and its near-future technology"
+ },
+ {
+  "sentence": "black-mirror#13",
+  "from": "Q558112",
+  "to": "Q556444",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a virtual animated audience based on Britain's Got Talent"
+ },
+ {
+  "sentence": "black-mirror#16",
+  "from": "Q64624343",
+  "to": "Q1034643",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "is based on the Nine Inch Nails song \"Head Like a Hole\""
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#0",
+  "from": "Q213911",
+  "to": "Q12554",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "a sword and sorcery setting inspired by medieval Europe"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#0",
+  "from": "Q213911",
+  "to": "Q169672",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "combat modeled after samurai cinema"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#2",
+  "from": "Q213911",
+  "to": "Q12554",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The towns in Ocarina of Time were based on medieval Europe"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#3",
+  "from": "Q213911",
+  "to": "Q10547",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyamoto traveled to Germany for inspiration of its half-timbered architecture in Lower Franconia"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#3",
+  "from": "Q213911",
+  "to": "Q980",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyamoto traveled to Germany for inspiration of its half-timbered architecture in Lower Franconia"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#3",
+  "from": "Q213911",
+  "to": "Q183",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyamoto traveled to Germany for inspiration of its half-timbered architecture in Lower Franconia"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#5",
+  "from": "Q213911",
+  "to": "Q165494",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "contained a sample of the adhan"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#11",
+  "from": "Q935340",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "anyone who makes 3-D games who says they've not borrowed something from Mario or Zelda"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#12",
+  "from": "Q149106",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "described Grand Theft Auto III as \"Zelda meets Goodfellas\""
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#12",
+  "from": "Q385184",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "he had been influenced by Zelda when he developed Ōkami"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#13",
+  "from": "Q289129",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Zelda as an influence for the Legacy of Kain series"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#13",
+  "from": "Q282623",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "noting Ocarina of Time's influence on Soul Reaver"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#14",
+  "from": "Q16000078",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ocarina of Time as a major influence"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#15",
+  "from": "Q846051",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Zelda as an influence on Shadow of the Colossus"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#16",
+  "from": "Q10264262",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Zelda as an influence on his work"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#17",
+  "from": "Q287637",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Zelda as an influence on The Witcher series"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#17",
+  "from": "Q4267401",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Zelda as an influence on The Witcher series"
+ },
+ {
+  "sentence": "the-legend-of-zelda-ocarina-of-time#18",
+  "from": "Q1779100",
+  "to": "Q213911",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ocarina of Time as inspiration for the seamless open world of Final Fantasy XV"
+ },
+ {
+  "sentence": "lost-tv-series#0",
+  "from": "Q23567",
+  "to": "Q213411",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired by the 2000 film Cast Away"
+ },
+ {
+  "sentence": "lost-tv-series#4",
+  "from": "Q23567",
+  "to": "Q457977",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "One notable reference to a novel is John Steinbeck's Of Mice and Men"
+ },
+ {
+  "sentence": "lost-tv-series#5",
+  "from": "Q23567",
+  "to": "Q210146",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The idea of a story arc spanning several years was inspired by Babylon 5"
+ },
+ {
+  "sentence": "lost-tv-series#6",
+  "from": "Q23567",
+  "to": "Q6497116",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Lindelof has stated that the video game Myst influenced Lost"
+ },
+ {
+  "sentence": "lost-tv-series#7",
+  "from": "Q23567",
+  "to": "Q742103",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "which were inspired by The Twilight Zone"
+ },
+ {
+  "sentence": "lost-tv-series#15",
+  "from": "Q24259207",
+  "to": "Q23567",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "Wrecked has been defined as a parody of Lost"
+ },
+ {
+  "sentence": "seven-samurai#1",
+  "from": "Q19069",
+  "to": "Q189540",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "remade and reiterated upon numerous times, most notably in the 1960 film The Magnificent Seven"
+ },
+ {
+  "sentence": "seven-samurai#7",
+  "from": "Q17337292",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "used Samurai as a reference for depicting violence when making Sicario (2015)"
+ },
+ {
+  "sentence": "seven-samurai#8",
+  "from": "Q223687",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Wes Anderson has been influenced by the film"
+ },
+ {
+  "sentence": "seven-samurai#8",
+  "from": "Q28065409",
+  "to": "Q189540",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "using the \"Samurai Theme\" from the movie's soundtrack for his film Isle of Dogs (2018)"
+ },
+ {
+  "sentence": "seven-samurai#9",
+  "from": "Q42564798",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the video game Ghost of Tsushima was influenced by the film"
+ },
+ {
+  "sentence": "seven-samurai#12",
+  "from": "Q249288",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Samurai and A Bug's Life, which she (along with Three Amigos (1986) and Galaxy Quest (1999)) identifies as a comic legacy of how the film's structure has been adapted"
+ },
+ {
+  "sentence": "seven-samurai#12",
+  "from": "Q502067",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Samurai and A Bug's Life, which she (along with Three Amigos (1986) and Galaxy Quest (1999)) identifies as a comic legacy of how the film's structure has been adapted"
+ },
+ {
+  "sentence": "seven-samurai#12",
+  "from": "Q207536",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "she frames the influence of Samurai's narrative techniques through discussions of modern action and drama films, including The Matrix Revolutions (2003) and The Lord of the Rings trilogy (2001–2003)"
+ },
+ {
+  "sentence": "seven-samurai#12",
+  "from": "Q190214",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "she frames the influence of Samurai's narrative techniques through discussions of modern action and drama films, including The Matrix Revolutions (2003) and The Lord of the Rings trilogy (2001–2003)"
+ },
+ {
+  "sentence": "seven-samurai#13",
+  "from": "Q111629600",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Zack Snyder was inspired by the film when developing Rebel Moon (2023)"
+ },
+ {
+  "sentence": "seven-samurai#14",
+  "from": "Q949228",
+  "to": "Q189540",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was also inspired by Seven Samurai"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#2",
+  "from": "Q11621",
+  "to": "Q969746",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired by a Buck Rogers comic strip"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#3",
+  "from": "Q11621",
+  "to": "Q193608",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its face was inspired by those of Carl Sandburg, Albert Einstein and Ernest Hemingway"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#3",
+  "from": "Q11621",
+  "to": "Q937",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its face was inspired by those of Carl Sandburg, Albert Einstein and Ernest Hemingway"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#3",
+  "from": "Q11621",
+  "to": "Q23434",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its face was inspired by those of Carl Sandburg, Albert Einstein and Ernest Hemingway"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#4",
+  "from": "Q11621",
+  "to": "Q319723",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "as a tribute to the cartoons of Tex Avery"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#5",
+  "from": "Q11621",
+  "to": "Q500242",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "a poster reminiscent of Michelangelo's The Creation of Adam"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#9",
+  "from": "Q91540",
+  "to": "Q11621",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "would go on to influence or be referenced in other media"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#9",
+  "from": "Q494722",
+  "to": "Q11621",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "would go on to influence or be referenced in other media"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#9",
+  "from": "Q379877",
+  "to": "Q11621",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "would go on to influence or be referenced in other media"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#9",
+  "from": "Q20382729",
+  "to": "Q11621",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "would go on to influence or be referenced in other media"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#9",
+  "from": "Q107176162",
+  "to": "Q11621",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "would go on to influence or be referenced in other media"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#9",
+  "from": "Q113879962",
+  "to": "Q11621",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "would go on to influence or be referenced in other media"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#9",
+  "from": "Q19798734",
+  "to": "Q11621",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "would go on to influence or be referenced in other media"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#10",
+  "from": "Q11621",
+  "to": "Q7713108",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "claimed that E.T. drew from his unproduced 1967 science-fiction screenplay, The Alien"
+ },
+ {
+  "sentence": "e-t-the-extra-terrestrial#11",
+  "from": "Q977919",
+  "to": "Q11621",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "produced a video game based on the film"
+ },
+ {
+  "sentence": "attack-on-titan#1",
+  "from": "Q586025",
+  "to": "Q2759489",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Attack on Titan was inspired in part by Muv-Luv Alternative"
+ },
+ {
+  "sentence": "attack-on-titan#2",
+  "from": "Q586025",
+  "to": "Q687240",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "his image of carnivorous titans was inspired by Gyaos from the Gamera franchise"
+ },
+ {
+  "sentence": "attack-on-titan#2",
+  "from": "Q586025",
+  "to": "Q1444735",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "his image of carnivorous titans was inspired by Gyaos from the Gamera franchise"
+ },
+ {
+  "sentence": "attack-on-titan#2",
+  "from": "Q586025",
+  "to": "Q704164",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "his image of carnivorous titans was inspired by Gyaos from the Gamera franchise"
+ },
+ {
+  "sentence": "attack-on-titan#2",
+  "from": "Q586025",
+  "to": "Q2336369",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "his image of carnivorous titans was inspired by Gyaos from the Gamera franchise"
+ },
+ {
+  "sentence": "attack-on-titan#3",
+  "from": "Q20856829",
+  "to": "Q586025",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "A chibi parody spin-off based on the series"
+ },
+ {
+  "sentence": "attack-on-titan#4",
+  "from": "Q21160018",
+  "to": "Q586025",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "prequel light novel series Attack on Titan: Before the Fall"
+ },
+ {
+  "sentence": "attack-on-titan#5",
+  "from": "Q24037178",
+  "to": "Q586025",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "An additional spin-off based on the No Regrets visual novel"
+ },
+ {
+  "sentence": "attack-on-titan#11",
+  "from": "Q586025",
+  "to": "Q419492",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the design of the character Dot Pixis was based on the Imperial Japanese General Akiyama Yoshifuru"
+ },
+ {
+  "sentence": "vertigo-film#0",
+  "from": "Q202548",
+  "to": "Q3010971",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on the 1954 novel D'entre les morts (From Among the Dead) by Boileau-Narcejac"
+ },
+ {
+  "sentence": "vertigo-film#2",
+  "from": "Q202548",
+  "to": "Q1324254",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "The score extensively references Richard Wagner's opera Tristan und Isolde"
+ },
+ {
+  "sentence": "vertigo-film#5",
+  "from": "Q4004435",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "is heavily influenced by Vertigo"
+ },
+ {
+  "sentence": "vertigo-film#6",
+  "from": "Q2002001",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Obsession, a 1976 film by Brian De Palma, is heavily influenced by Vertigo"
+ },
+ {
+  "sentence": "vertigo-film#6",
+  "from": "Q1197501",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Body Double combines the plot elements of both Vertigo and Rear Window"
+ },
+ {
+  "sentence": "vertigo-film#6",
+  "from": "Q1197501",
+  "to": "Q34414",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Body Double combines the plot elements of both Vertigo and Rear Window"
+ },
+ {
+  "sentence": "vertigo-film#7",
+  "from": "Q290796",
+  "to": "Q202548",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes reference to the movie"
+ },
+ {
+  "sentence": "vertigo-film#8",
+  "from": "Q289204",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "are reportedly influenced by Vertigo"
+ },
+ {
+  "sentence": "vertigo-film#8",
+  "from": "Q272608",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "are reportedly influenced by Vertigo"
+ },
+ {
+  "sentence": "vertigo-film#9",
+  "from": "Q2085",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "is also heavily inspired by Vertigo"
+ },
+ {
+  "sentence": "vertigo-film#10",
+  "from": "Q1421185",
+  "to": "Q202548",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "critics saw as an homage to Vertigo"
+ },
+ {
+  "sentence": "vertigo-film#11",
+  "from": "Q37912621",
+  "to": "Q202548",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "pays homage to Saul Bass' designs for the film's poster and opening credits"
+ },
+ {
+  "sentence": "vertigo-film#12",
+  "from": "Q107160862",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "contains a plot inspired by but not directly adapted from the film"
+ },
+ {
+  "sentence": "la-la-land#1",
+  "from": "Q20856802",
+  "to": "Q2098642",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Chazelle was moved by the tradition of 1920s \"city symphony\" films, such as Manhatta (1921) and Man with a Movie Camera (1929)"
+ },
+ {
+  "sentence": "la-la-land#1",
+  "from": "Q20856802",
+  "to": "Q829250",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Chazelle was moved by the tradition of 1920s \"city symphony\" films, such as Manhatta (1921) and Man with a Movie Camera (1929)"
+ },
+ {
+  "sentence": "la-la-land#2",
+  "from": "Q20856802",
+  "to": "Q163868",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by Jacques Demy's The Umbrellas of Cherbourg and The Young Girls of Rochefort"
+ },
+ {
+  "sentence": "la-la-land#2",
+  "from": "Q20856802",
+  "to": "Q1214975",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by Jacques Demy's The Umbrellas of Cherbourg and The Young Girls of Rochefort"
+ },
+ {
+  "sentence": "la-la-land#3",
+  "from": "Q20856802",
+  "to": "Q603651",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "emulate the widescreen, CinemaScope look of 1950s musicals such as It's Always Fair Weather"
+ },
+ {
+  "sentence": "la-la-land#9",
+  "from": "Q60740712",
+  "to": "Q20856802",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "drew heavy inspiration from the film's epilogue sequence"
+ },
+ {
+  "sentence": "la-la-land#10",
+  "from": "Q105839824",
+  "to": "Q20856802",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "was also said to have been influenced by the film"
+ },
+ {
+  "sentence": "kingdom-hearts-video-game#3",
+  "from": "Q225912",
+  "to": "Q764186",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the name of the game was inspired by Disney Theme Parks, particularly Animal Kingdom"
+ },
+ {
+  "sentence": "kingdom-hearts-video-game#3",
+  "from": "Q225912",
+  "to": "Q1431781",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the name of the game was inspired by Disney Theme Parks, particularly Animal Kingdom"
+ },
+ {
+  "sentence": "kingdom-hearts-video-game#7",
+  "from": "Q843205",
+  "to": "Q225912",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "the game's sequels: Kingdom Hearts: Chain of Memories and Kingdom Hearts II"
+ },
+ {
+  "sentence": "kingdom-hearts-video-game#7",
+  "from": "Q626802",
+  "to": "Q225912",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "the game's sequels: Kingdom Hearts: Chain of Memories and Kingdom Hearts II"
+ },
+ {
+  "sentence": "kingdom-hearts-video-game#8",
+  "from": "Q225912",
+  "to": "Q1501747",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "pale imitations of the Star Fox series"
+ },
+ {
+  "sentence": "kingdom-hearts-video-game#9",
+  "from": "Q2451278",
+  "to": "Q225912",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "looked at other titles for inspiration, particularly Kingdom Hearts"
+ },
+ {
+  "sentence": "arrival-film#0",
+  "from": "Q20382729",
+  "to": "Q7620415",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on the 1998 novella \"Story of Your Life\" by Ted Chiang"
+ },
+ {
+  "sentence": "arrival-film#1",
+  "from": "Q20382729",
+  "to": "Q7620415",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Arrival is based on the Nebula-winning 1998 science fiction novella \"Story of Your Life\""
+ },
+ {
+  "sentence": "arrival-film#2",
+  "from": "Q20382729",
+  "to": "Q740966",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "a big influence on the film's look was the works of James Turrell"
+ },
+ {
+  "sentence": "arrival-film#3",
+  "from": "Q20382729",
+  "to": "Q107528",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The asteroid 15 Eunomia is the inspiration for the look of the heptapod ships"
+ },
+ {
+  "sentence": "in-the-mood-for-love#1",
+  "from": "Q1056853",
+  "to": "Q202548",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "he was influenced by Hitchcock's Vertigo while making this film"
+ },
+ {
+  "sentence": "in-the-mood-for-love#2",
+  "from": "Q1056853",
+  "to": "Q216179",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "\"I'm in the Mood for Love\" (the inspiration for the English title"
+ },
+ {
+  "sentence": "in-the-mood-for-love#3",
+  "from": "Q1056853",
+  "to": "Q1207860",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "(the inspiration for the original Chinese title)"
+ },
+ {
+  "sentence": "in-the-mood-for-love#6",
+  "from": "Q193628",
+  "to": "Q1056853",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "crediting it as a great film and a major influence on their own work"
+ },
+ {
+  "sentence": "in-the-mood-for-love#6",
+  "from": "Q26821227",
+  "to": "Q1056853",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "crediting it as a great film and a major influence on their own work"
+ },
+ {
+  "sentence": "in-the-mood-for-love#7",
+  "from": "Q83808444",
+  "to": "Q1056853",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "paid homage to the style of In the Mood for Love in the film Everything Everywhere All at Once"
+ },
+ {
+  "sentence": "system-shock#1",
+  "from": "Q1151634",
+  "to": "Q461760",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Grossman took influence from Edgar Lee Masters' Spoon River Anthology"
+ },
+ {
+  "sentence": "system-shock#2",
+  "from": "Q1151634",
+  "to": "Q16203925",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a robotic effect inspired by the voice of Max Headroom"
+ },
+ {
+  "sentence": "system-shock#6",
+  "from": "Q57270",
+  "to": "Q1151634",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "System Shock was one of the key inspirations behind Irrational's BioShock"
+ },
+ {
+  "sentence": "hotline-miami#1",
+  "from": "Q3389836",
+  "to": "Q907",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Another inspiration was Gordon Freeman"
+ },
+ {
+  "sentence": "hotline-miami#2",
+  "from": "Q3389836",
+  "to": "Q23984530",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Beard being based on artist Niklas Åkerblad"
+ },
+ {
+  "sentence": "hotline-miami#5",
+  "from": "Q27950674",
+  "to": "Q3389836",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Games influenced by Hotline Miami continued to be made"
+ },
+ {
+  "sentence": "the-binding-of-isaac-video-game#0",
+  "from": "Q1041427",
+  "to": "Q5007906",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game's title and plot are inspired by the Biblical story of the Binding of Isaac"
+ },
+ {
+  "sentence": "the-binding-of-isaac-video-game#2",
+  "from": "Q1041427",
+  "to": "Q5007906",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "very loosely inspired by the biblical story of the same name"
+ },
+ {
+  "sentence": "the-binding-of-isaac-video-game#3",
+  "from": "Q1041427",
+  "to": "Q12395",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "a roguelike title based on the first The Legend of Zelda game's dungeon structure"
+ },
+ {
+  "sentence": "the-binding-of-isaac-video-game#4",
+  "from": "Q1041427",
+  "to": "Q12382",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "McMillen had been inspired by Shigeru Miyamoto"
+ },
+ {
+  "sentence": "the-binding-of-isaac-video-game#5",
+  "from": "Q1041427",
+  "to": "Q1375",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "designed four of the selectable characters based on the main classes of Dungeons & Dragons"
+ },
+ {
+  "sentence": "the-binding-of-isaac-video-game#6",
+  "from": "Q1041427",
+  "to": "Q312327",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other works were inspired by boss fight songs composed by Nobuo Uematsu for the Final Fantasy series"
+ },
+ {
+  "sentence": "the-binding-of-isaac-video-game#6",
+  "from": "Q1041427",
+  "to": "Q12391356",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other works were inspired by boss fight songs composed by Nobuo Uematsu for the Final Fantasy series"
+ },
+ {
+  "sentence": "moonlight-2016-film#0",
+  "from": "Q21527875",
+  "to": "Q2394090",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on Tarell Alvin McCraney's unpublished semi-autobiographical play"
+ },
+ {
+  "sentence": "blonde-frank-ocean-album#2",
+  "from": "Q26450992",
+  "to": "Q714",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the album draws influences from Stevie Wonder"
+ },
+ {
+  "sentence": "blonde-frank-ocean-album#3",
+  "from": "Q26450992",
+  "to": "Q313013",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Brian Wilson is recognized as a strong influence on the album's lush arrangements and layered vocal harmonies"
+ },
+ {
+  "sentence": "blonde-frank-ocean-album#4",
+  "from": "Q135104518",
+  "to": "Q210428",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "interpolates a spoken word part by Elliott Smith"
+ },
+ {
+  "sentence": "blonde-frank-ocean-album#4",
+  "from": "Q131513360",
+  "to": "Q1343063",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "borrows musical elements from the Beatles' song \"Here, There and Everywhere\""
+ },
+ {
+  "sentence": "limbo-video-game#1",
+  "from": "Q1339030",
+  "to": "Q185867",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Jensen drew inspiration from film genres, including works of film noir"
+ },
+ {
+  "sentence": "limbo-video-game#5",
+  "from": "Q1339030",
+  "to": "Q444011",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "reminiscent of the art of Lotte Reiniger, Edward Gorey, Fritz Lang, and Tim Burton"
+ },
+ {
+  "sentence": "limbo-video-game#5",
+  "from": "Q1339030",
+  "to": "Q982401",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "reminiscent of the art of Lotte Reiniger, Edward Gorey, Fritz Lang, and Tim Burton"
+ },
+ {
+  "sentence": "limbo-video-game#5",
+  "from": "Q1339030",
+  "to": "Q19504",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "reminiscent of the art of Lotte Reiniger, Edward Gorey, Fritz Lang, and Tim Burton"
+ },
+ {
+  "sentence": "limbo-video-game#5",
+  "from": "Q1339030",
+  "to": "Q56008",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "reminiscent of the art of Lotte Reiniger, Edward Gorey, Fritz Lang, and Tim Burton"
+ },
+ {
+  "sentence": "the-dark-side-of-the-moon#0",
+  "from": "Q526812",
+  "to": "Q280736",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the opening line of \"Breathe\" came from an earlier work by Waters and Ron Geesin, written for the soundtrack of The Body"
+ },
+ {
+  "sentence": "the-dark-side-of-the-moon#2",
+  "from": "Q150901",
+  "to": "Q738795",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "as well as by an illustration by Alex Steinweiss"
+ },
+ {
+  "sentence": "the-dark-side-of-the-moon#5",
+  "from": "Q3933856",
+  "to": "Q150901",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "is a cover album of The Dark Side of the Moon"
+ },
+ {
+  "sentence": "elden-ring#1",
+  "from": "Q64826862",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyazaki named Shadow of the Colossus, The Elder Scrolls, The Witcher 3, and The Legend of Zelda: Breath of the Wild as design influences"
+ },
+ {
+  "sentence": "elden-ring#1",
+  "from": "Q64826862",
+  "to": "Q466530",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyazaki named Shadow of the Colossus, The Elder Scrolls, The Witcher 3, and The Legend of Zelda: Breath of the Wild as design influences"
+ },
+ {
+  "sentence": "elden-ring#1",
+  "from": "Q64826862",
+  "to": "Q4267401",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyazaki named Shadow of the Colossus, The Elder Scrolls, The Witcher 3, and The Legend of Zelda: Breath of the Wild as design influences"
+ },
+ {
+  "sentence": "elden-ring#1",
+  "from": "Q64826862",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyazaki named Shadow of the Colossus, The Elder Scrolls, The Witcher 3, and The Legend of Zelda: Breath of the Wild as design influences"
+ },
+ {
+  "sentence": "elden-ring#2",
+  "from": "Q64826862",
+  "to": "Q681338",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He credited the tabletop role-playing game RuneQuest, and the novels The Lord of the Rings and The Eternal Champion as inspirations"
+ },
+ {
+  "sentence": "elden-ring#2",
+  "from": "Q64826862",
+  "to": "Q15228",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He credited the tabletop role-playing game RuneQuest, and the novels The Lord of the Rings and The Eternal Champion as inspirations"
+ },
+ {
+  "sentence": "elden-ring#2",
+  "from": "Q64826862",
+  "to": "Q7732542",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He credited the tabletop role-playing game RuneQuest, and the novels The Lord of the Rings and The Eternal Champion as inspirations"
+ },
+ {
+  "sentence": "purple-rain-album#0",
+  "from": "Q253004",
+  "to": "Q6243659",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "borrowed the bridge/portal section from the then-unreleased Father's Song, by his father jazz musician John L."
+ },
+ {
+  "sentence": "unknown-pleasures#1",
+  "from": "Q735573",
+  "to": "Q1319958",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "based on an image of radio waves from pulsar CP 1919"
+ },
+ {
+  "sentence": "unknown-pleasures#2",
+  "from": "Q20647980",
+  "to": "Q735573",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "is based on the Unknown Pleasures image"
+ }
+]

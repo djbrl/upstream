@@ -1,0 +1,496 @@
+{
+ "work": {
+  "title": "Spirited Away",
+  "qid": "Q155653",
+  "description": "2001 film by Hayao Miyazaki",
+  "instanceOf": [
+   "Q20650540"
+  ],
+  "year": 2001,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q55400"
+   ],
+   "screenwriter": [
+    "Q55400"
+   ],
+   "composer": [
+    "Q275900"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "spirited-away#0",
+   "section": "Development and inspiration",
+   "text": "For inspiration, he read the shōjo manga magazines (like Nakayoshi and Ribon) that the girls had left at the cabin, but felt they only offered subjects on \"crushes\" and romance.",
+   "links": [
+    {
+     "text": "shōjo manga",
+     "title": "Shōjo manga",
+     "qid": "Q242492",
+     "description": "Manga aimed at a teenage female readership",
+     "instanceOf": [
+      "Q28468127",
+      "Q103112098"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nakayoshi",
+     "title": "Nakayoshi",
+     "qid": "Q749250",
+     "description": "Japanese manga magazine",
+     "instanceOf": [
+      "Q15296520"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "Ribon",
+     "title": "Ribon",
+     "qid": "Q1189613",
+     "description": "Japanese manga magazine",
+     "instanceOf": [
+      "Q15296520"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#1",
+   "section": "Development and inspiration",
+   "text": "During production, Miyazaki often sought inspiration by visiting the Edo-Tokyo Open Air Architectural Museum in Koganei, Tokyo.",
+   "links": [
+    {
+     "text": "Edo-Tokyo Open Air Architectural Museum",
+     "title": "Edo-Tokyo Open Air Architectural Museum",
+     "qid": "Q1051229",
+     "description": "Architecture museum in Tokyo, Japan",
+     "instanceOf": [
+      "Q756102",
+      "Q26945165"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Koganei, Tokyo",
+     "title": "Koganei",
+     "qid": "Q242874",
+     "description": "City in Kantō, Japan",
+     "instanceOf": [
+      "Q494721",
+      "Q1549591"
+     ],
+     "year": 1889
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#2",
+   "section": "Development and inspiration",
+   "text": "While some guidebooks and articles claim that the old gold town of Jiufen in Taiwan served as an inspirational model for the film, Miyazaki has denied this.",
+   "links": [
+    {
+     "text": "Jiufen",
+     "title": "Jiufen",
+     "qid": "Q31093",
+     "description": "Historic town in Ruifang District near Keelung, Taiwan",
+     "instanceOf": [
+      "Q486972"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#3",
+   "section": "Development and inspiration",
+   "text": "The Dōgo Onsen was also an inspiration for the film's bathhouse.",
+   "links": [
+    {
+     "text": "Dōgo Onsen",
+     "title": "Dōgo Onsen",
+     "qid": "Q1037748",
+     "description": "Onsen in Matsuyama, Japan",
+     "instanceOf": [
+      "Q655311",
+      "Q11408869"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#4",
+   "section": "Development and inspiration",
+   "text": "Toshio Suzuki, the producer of the film, also cites European inspirations and influences in the production of Spirited Away.",
+   "links": [
+    {
+     "text": "Toshio Suzuki",
+     "title": "Toshio Suzuki",
+     "qid": "Q713511",
+     "description": "Japanese film producer (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#5",
+   "section": "Development and inspiration",
+   "text": "He specifically invokes the structure of the film as European-inspired due to Miyazaki's own influences by European films such as The Snow Queen and The Shepherdess and the Chimney Sweep [d].",
+   "links": [
+    {
+     "text": "The Snow Queen",
+     "title": "The Snow Queen (1957 film)",
+     "qid": "Q2376391",
+     "description": "1957 Soviet animated musical fantasy film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#6",
+   "section": "Supernaturalism",
+   "text": "The major themes of Spirited Away, heavily influenced by Japanese Shinto-Buddhist folklore, center on the protagonist, Chihiro, and her liminal journey through the realm of spirits.",
+   "links": [
+    {
+     "text": "Shinto",
+     "title": "Shinto",
+     "qid": "Q812767",
+     "description": "Religion from Japan",
+     "instanceOf": [
+      "Q1189816",
+      "Q32090",
+      "Q108704490",
+      "Q9174"
+     ],
+     "year": null
+    },
+    {
+     "text": "Buddhist",
+     "title": "Buddhism in Japan",
+     "qid": "Q736311",
+     "description": "",
+     "instanceOf": [
+      "Q12933353"
+     ],
+     "year": 600
+    },
+    {
+     "text": "liminal",
+     "title": "Liminality",
+     "qid": "Q1825499",
+     "description": "Quality of ambiguity, disorientation, or state of transition",
+     "instanceOf": [
+      "Q100212002",
+      "Q1969448"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#7",
+   "section": "Western consumerism",
+   "text": "For instance, Yubaba is stylistically unique within the bathhouse, wearing a Western dress and living among European décor and furnishings, in contrast with the minimalist Japanese style of her employees' quarters, representing the Western capitalist influence over Japan in its Meiji period and beyond.",
+   "links": [
+    {
+     "text": "minimalist",
+     "title": "Minimalism",
+     "qid": "Q173436",
+     "description": "Movement in various forms of art and design",
+     "instanceOf": [
+      "Q968159",
+      "Q32880"
+     ],
+     "year": null
+    },
+    {
+     "text": "capitalist",
+     "title": "Capitalism",
+     "qid": "Q6206",
+     "description": "Economic system based on private ownership",
+     "instanceOf": [
+      "Q1641112",
+      "Q49773"
+     ],
+     "year": null
+    },
+    {
+     "text": "Meiji period",
+     "title": "Meiji era",
+     "qid": "Q3125096",
+     "description": "Period of Japanese history (1868–1912)",
+     "instanceOf": [
+      "Q24706",
+      "Q7310094",
+      "Q11514315"
+     ],
+     "year": 1868
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#8",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, the film holds a 96% approval rating based on 226 reviews, with an average rating of 8.8/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#9",
+   "section": "Critical response",
+   "text": "On Metacritic, it has a weighted average score of 96 out of 100 based on reviews from 41 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#10",
+   "section": "Critical response",
+   "text": "Mitchell drew a favorable comparison to Lewis Carroll's Through the Looking-Glass, and wrote that Miyazaki's \"movies are as much about moodiness as mood\" and that \"the prospect of animated figures not being what they seem – either spiritually or physically – heightens the tension.\"",
+   "links": [
+    {
+     "text": "Through the Looking-Glass",
+     "title": "Through the Looking-Glass",
+     "qid": "Q220331",
+     "description": "1871 children's novel by Lewis Carroll",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1871
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#11",
+   "section": "Film industry",
+   "text": "The film has been cited as an influence on various Disney and Pixar animated films.",
+   "links": [
+    {
+     "text": "Disney",
+     "title": "Walt Disney Animation Studios",
+     "qid": "Q1047410",
+     "description": "American animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1762059"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "Pixar",
+     "title": "Pixar",
+     "qid": "Q127552",
+     "description": "American computer animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1762059",
+      "Q4830453"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#12",
+   "section": "Film industry",
+   "text": "Production designer Harley Jessup said that he initially looked at Spirited Away and was inspired by its spiritual elements to utilize similar themes in Coco.",
+   "links": [
+    {
+     "text": "Harley Jessup",
+     "title": "Harley Jessup",
+     "qid": "Q668877",
+     "description": "American production designer and visual effects art director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Coco",
+     "title": "Coco (2017 film)",
+     "qid": "Q5815826",
+     "description": "American animated fantasy film by Lee Unkrich",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#13",
+   "section": "Film industry",
+   "text": "Co-writers Ken and Ryan Firpo cited the film as one of the influences that helped them explore \"ideas of morality and humanity\" in Eternals.",
+   "links": [
+    {
+     "text": "Eternals",
+     "title": "Eternals (film)",
+     "qid": "Q23894629",
+     "description": "2021 Marvel Studios film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2021
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#14",
+   "section": "Film industry",
+   "text": "Turning Red's director Domee Shi named Spirited Away as one of her favorite animated films and one of the influences for her film.",
+   "links": [
+    {
+     "text": "Turning Red",
+     "title": "Turning Red",
+     "qid": "Q104845027",
+     "description": "2022 film by Domee Shi",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2022
+    },
+    {
+     "text": "Domee Shi",
+     "title": "Domee Shi",
+     "qid": "Q55070915",
+     "description": "Canadian filmmaker (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#15",
+   "section": "Commercial and cultural significance",
+   "text": "Denison emphasized that John Lasseter and Disney \"boosted Spirited Away's visibility in America by heavily campaigning for the film to be considered for the Academy Awards\", and cited it as one of the reasons why it won Academy Award for Best Animated Feature.",
+   "links": [
+    {
+     "text": "John Lasseter",
+     "title": "John Lasseter",
+     "qid": "Q269214",
+     "description": "American filmmaker and animator (born 1957)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Disney",
+     "title": "Walt Disney Animation Studios",
+     "qid": "Q1047410",
+     "description": "American animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1762059"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "Academy Award for Best Animated Feature",
+     "title": "Academy Award for Best Animated Feature",
+     "qid": "Q106800",
+     "description": "Film award",
+     "instanceOf": [
+      "Q96474688",
+      "Q19020"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#16",
+   "section": "Commercial and cultural significance",
+   "text": "In 2024, Billie Eilish released the song \"Chihiro\", inspired by the film and named after the main character.",
+   "links": [
+    {
+     "text": "Billie Eilish",
+     "title": "Billie Eilish",
+     "qid": "Q29564107",
+     "description": "American singer-songwriter (born 2001)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chihiro",
+     "title": "Chihiro (song)",
+     "qid": "Q126374965",
+     "description": "2025 single by Billie Eilish",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "spirited-away#17",
+   "section": "Magazine and news sources",
+   "text": "\"How Coco was influenced by John Wick, Spirited Away, and Mexican history\". /Film.",
+   "links": [
+    {
+     "text": "/Film",
+     "title": "/Film",
+     "qid": "Q573998",
+     "description": "American film blog",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 2005
+    }
+   ]
+  }
+ ]
+}

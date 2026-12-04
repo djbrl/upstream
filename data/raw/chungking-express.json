@@ -1,0 +1,133 @@
+{
+ "work": {
+  "title": "Chungking Express",
+  "qid": "Q766263",
+  "description": "1994 Hong Kong film by Wong Kar-wai",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1994,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q55431"
+   ],
+   "screenwriter": [
+    "Q55431"
+   ],
+   "composer": [
+    "Q5490946",
+    "Q555542",
+    "Q123416958"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "chungking-express#0",
+   "section": "Production",
+   "text": "Wong has said he is inspired by the works of Haruki Murakami.",
+   "links": [
+    {
+     "text": "Haruki Murakami",
+     "title": "Haruki Murakami",
+     "qid": "Q134798",
+     "description": "Japanese writer (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "chungking-express#1",
+   "section": "Critical response and legacy",
+   "text": "On review aggregator website Rotten Tomatoes, the film holds an approval rating of 89% based on 70 reviews, and an average rating of 7.90/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "chungking-express#2",
+   "section": "Critical response and legacy",
+   "text": "On Metacritic, the film has a weighted average score of 78 out of 100 based on 18 critic reviews, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "chungking-express#3",
+   "section": "Critical response and legacy",
+   "text": "Academy Award–winning director Barry Jenkins (Moonlight) is said to be influenced by this film.",
+   "links": [
+    {
+     "text": "Academy Award",
+     "title": "Academy Awards",
+     "qid": "Q19020",
+     "description": "Annual awards for cinematic achievements",
+     "instanceOf": [
+      "Q107655869"
+     ],
+     "year": 1929
+    },
+    {
+     "text": "Barry Jenkins",
+     "title": "Barry Jenkins",
+     "qid": "Q26821227",
+     "description": "American filmmaker (born 1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Moonlight",
+     "title": "Moonlight (2016 film)",
+     "qid": "Q21527875",
+     "description": "American drama film by Barry Jenkins",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2016
+    }
+   ]
+  }
+ ]
+}

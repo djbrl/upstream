@@ -1,0 +1,367 @@
+{
+ "work": {
+  "title": "Planescape: Torment",
+  "qid": "Q847638",
+  "description": "1999 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1999,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q4069109"
+   ],
+   "developer": [
+    "Q743712"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q520809"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "planescape-torment#0",
+   "section": "Lead",
+   "text": "It is commonly cited as one of the greatest video games of all time.",
+   "links": [
+    {
+     "text": "greatest video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#1",
+   "section": "Gameplay",
+   "text": "The game's role-playing ruleset is based on that of Advanced Dungeons & Dragons 2nd Edition.",
+   "links": [
+    {
+     "text": "Advanced Dungeons & Dragons 2nd Edition",
+     "title": "Editions of Dungeons & Dragons",
+     "qid": "Q5338719",
+     "description": "Fantasy role-playing game history",
+     "instanceOf": [
+      "Q277759",
+      "Q136384529",
+      "Q1643932"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#2",
+   "section": "Development",
+   "text": "It was released for Windows on December 10, 1999, in the United States and on January 7, 2000 in the United Kingdom, as one of three Planescape games being developed by Black Isle at the time, along with a PlayStation game by Colin McComb based on FromSoftware's King's Field, and a PC game by Zeb Cook; the other two were canceled, and only Last Rites was released as Torment.",
+   "links": [
+    {
+     "text": "Windows",
+     "title": "Microsoft Windows",
+     "qid": "Q1406",
+     "description": "Computer operating system",
+     "instanceOf": [
+      "Q137396449",
+      "Q241317",
+      "Q431289",
+      "Q131406845"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "PlayStation",
+     "title": "PlayStation (console)",
+     "qid": "Q10677",
+     "description": "Home video game console by Sony",
+     "instanceOf": [
+      "Q10929058"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Colin McComb",
+     "title": "Colin McComb",
+     "qid": "Q5145353",
+     "description": "American writer and game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "FromSoftware",
+     "title": "FromSoftware",
+     "qid": "Q2414469",
+     "description": "Japanese video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "King's Field",
+     "title": "King's Field",
+     "qid": "Q3775962",
+     "description": "Action role-playing game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "PC game",
+     "title": "PC game",
+     "qid": "Q4485157",
+     "description": "Video game for a personal computer",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Zeb Cook",
+     "title": "David Cook (game designer)",
+     "qid": "Q5232538",
+     "description": "American game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#3",
+   "section": "Development",
+   "text": "According to lead designer and writer Chris Avellone, Planescape: Torment was inspired by books, comics, and games, including Archie Comics, The Chronicles of Amber, The Elementals, and Shadowrun.",
+   "links": [
+    {
+     "text": "Chris Avellone",
+     "title": "Chris Avellone",
+     "qid": "Q520809",
+     "description": "American video game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Archie Comics",
+     "title": "Archie Comics",
+     "qid": "Q633812",
+     "description": "American comic book publisher",
+     "instanceOf": [
+      "Q4830453",
+      "Q1320047",
+      "Q1114515"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "The Chronicles of Amber",
+     "title": "The Chronicles of Amber",
+     "qid": "Q1053330",
+     "description": "Fantasy book series",
+     "instanceOf": [
+      "Q277759"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "The Elementals",
+     "title": "Elementals (Comico Comics)",
+     "qid": "Q5358871",
+     "description": "Comic book superhero team",
+     "instanceOf": [
+      "Q15720567"
+     ],
+     "year": null
+    },
+    {
+     "text": "Shadowrun",
+     "title": "Shadowrun",
+     "qid": "Q1042442",
+     "description": "1989 Tabletop science fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q136384529"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#4",
+   "section": "Development",
+   "text": "The game's 1997 outline also makes references to The Lord of the Rings to describe some characters.",
+   "links": [
+    {
+     "text": "The Lord of the Rings",
+     "title": "The Lord of the Rings",
+     "qid": "Q15228",
+     "description": "1954–1955 fantasy novel by J. R. R. Tolkien",
+     "instanceOf": [
+      "Q1667921",
+      "Q13593966",
+      "Q7725634"
+     ],
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#5",
+   "section": "Development",
+   "text": "The game's credits also cite Final Fantasy VII as an inspiration.",
+   "links": [
+    {
+     "text": "Final Fantasy VII",
+     "title": "Final Fantasy VII",
+     "qid": "Q214232",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#6",
+   "section": "Adaptations",
+   "text": "For the game's 2010 re-release on GOG.com, a second, more accurate, novelization produced by Rhyss Hess was bundled with it, based on the game script by Chris Avellone and Colin McComb.",
+   "links": [
+    {
+     "text": "GOG.com",
+     "title": "GOG.com",
+     "qid": "Q1486288",
+     "description": "Digital video game distribution platform",
+     "instanceOf": [
+      "Q1194970",
+      "Q81989119"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Colin McComb",
+     "title": "Colin McComb",
+     "qid": "Q5145353",
+     "description": "American writer and game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#7",
+   "section": "Reception",
+   "text": "Allgame's Derek Williams considered the game's combat simplistic (with a comparison to Diablo), which made the game too easy.",
+   "links": [
+    {
+     "text": "Allgame",
+     "title": "RhythmOne",
+     "qid": "Q4118540",
+     "description": "American digital advertising technology company",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Diablo",
+     "title": "Diablo (video game)",
+     "qid": "Q220960",
+     "description": "1997 video game developed by Blizzard North",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#8",
+   "section": "Awards",
+   "text": "Planescape: Torment is commonly cited to as one of the greatest video games of all time and has attracted a cult following.",
+   "links": [
+    {
+     "text": "greatest video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "cult following",
+     "title": "Cult following",
+     "qid": "Q209672",
+     "description": "Group of fans who are highly dedicated to a specific area of culture",
+     "instanceOf": [
+      "Q3769299"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "planescape-torment#9",
+   "section": "Legacy",
+   "text": "In January 2013, Brian Fargo announced that the spiritual successor, titled Torment: Tides of Numenera, was in production and would be set in the Numenera universe created by Monte Cook.",
+   "links": [
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Torment: Tides of Numenera",
+     "title": "Torment: Tides of Numenera",
+     "qid": "Q6568802",
+     "description": "Role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Numenera",
+     "title": "Numenera",
+     "qid": "Q17155477",
+     "description": "2013 Science fantasy tabletop role-playing game",
+     "instanceOf": [
+      "Q1643932"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Monte Cook",
+     "title": "Monte Cook",
+     "qid": "Q1945820",
+     "description": "American writer and game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

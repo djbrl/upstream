@@ -1,0 +1,192 @@
+{
+ "work": {
+  "title": "Papers, Please",
+  "qid": "Q14565978",
+  "description": "2013 puzzle simulation video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2013,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q15732499"
+   ],
+   "developer": [
+    "Q15732499"
+   ],
+   "performer": [],
+   "creator": [
+    "Q15732499"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "papers-please#0",
+   "section": "Development",
+   "text": "Inspiration came from films like Argo and the Bourne series, which feature characters infiltrating or escaping countries using forged documents.",
+   "links": [
+    {
+     "text": "Argo",
+     "title": "Argo (2012 film)",
+     "qid": "Q59653",
+     "description": "American thriller film by Ben Affleck",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Bourne",
+     "title": "Bourne (franchise)",
+     "qid": "Q868683",
+     "description": "Series of German/American action films",
+     "instanceOf": [
+      "Q24856"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "papers-please#1",
+   "section": "Development",
+   "text": "Arstotzka drew partial inspiration from Pope's earlier game The Republia Times, where players act as a newspaper editor in a totalitarian state.",
+   "links": [
+    {
+     "text": "The Republia Times",
+     "title": "The Republia Times",
+     "qid": "Q22908270",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "papers-please#2",
+   "section": "Development",
+   "text": "He also incorporated elements inspired by the Berlin Wall and the division between East and West Germany, admitting he was \"naturally attracted to Orwellian communist bureaucracy.\"",
+   "links": [
+    {
+     "text": "East",
+     "title": "East Germany",
+     "qid": "Q16957",
+     "description": "Country in Central Europe (1949–1990)",
+     "instanceOf": [
+      "Q3024240",
+      "Q325261",
+      "Q7275",
+      "Q17007978"
+     ],
+     "year": 1949
+    },
+    {
+     "text": "West Germany",
+     "title": "West Germany",
+     "qid": "Q713750",
+     "description": "Federal Republic of Germany (1949–1990)",
+     "instanceOf": [
+      "Q7275",
+      "Q11514315",
+      "Q3024240",
+      "Q3624078"
+     ],
+     "year": 1949
+    },
+    {
+     "text": "Orwellian",
+     "title": "Orwellian",
+     "qid": "Q2156379",
+     "description": "Adjective derived from the author George Orwell",
+     "instanceOf": [
+      "Q185957"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "papers-please#3",
+   "section": "Development",
+   "text": "The game's \"clunky\" user interface was a deliberate design choice, inspired by Pope's earlier experiences with visual programming tools like HyperCard.",
+   "links": [
+    {
+     "text": "HyperCard",
+     "title": "HyperCard",
+     "qid": "Q1053749",
+     "description": "Hypermedia system for Apple Macintosh and Apple IIGS computers",
+     "instanceOf": [
+      "Q7397",
+      "Q65966993"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "papers-please#4",
+   "section": "Reception",
+   "text": "Some critics received the story very well: Ben \"Yahtzee\" Croshaw of The Escapist's series Zero Punctuation lauded the game for being a truly unique entry for 2013 and even made it one of his top five games for that year; he cited the game's morality as his reasoning by explaining that \"[Papers, Please] presents us constant moral choices, but makes it really hard to be a good person... while you could waive the rules to reunite a couple [...] you do it at the expense of your own family...",
+   "links": [
+    {
+     "text": "Ben \"Yahtzee\" Croshaw",
+     "title": "Yahtzee Croshaw",
+     "qid": "Q730941",
+     "description": "British video game journalist and author (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Escapist",
+     "title": "The Escapist (magazine)",
+     "qid": "Q3520773",
+     "description": "American video game magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q72398691",
+      "Q57904379"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Zero Punctuation",
+     "title": "Zero Punctuation",
+     "qid": "Q8069547",
+     "description": "Video-game comedy-review series",
+     "instanceOf": [
+      "Q15416",
+      "Q526877"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "papers-please#5",
+   "section": "Short film adaptation",
+   "text": "Two Russian filmmakers, Liliya Tkach and Nikita Ordynskiy of Kinodom Productions, developed an 11-minute live-action film based on Papers, Please, entitled Papers, Please: The Short Film, starring Igor Savochkin as the passport inspector.",
+   "links": [
+    {
+     "text": "Igor Savochkin",
+     "title": "Igor Savochkin",
+     "qid": "Q3148282",
+     "description": "Russian Actor (1963-2021)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

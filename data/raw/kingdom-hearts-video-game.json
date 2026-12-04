@@ -1,0 +1,242 @@
+{
+ "work": {
+  "title": "Kingdom Hearts (video game)",
+  "qid": "Q225912",
+  "description": "2002 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2002,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q355062"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q1073854"
+   ],
+   "developer": [
+    "Q739552"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "kingdom-hearts-video-game#0",
+   "section": "Gameplay",
+   "text": "Kingdom Hearts is influenced by its parent franchise, Final Fantasy, and carries gameplay elements over into its own action-based, hack and slash system.",
+   "links": [
+    {
+     "text": "hack and slash",
+     "title": "Hack and slash",
+     "qid": "Q1163960",
+     "description": "Tabletop and video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#1",
+   "section": "Gummi Ship",
+   "text": "Geppetto also gives the player different Gummi Ship designs based on the number of Heartless defeated.",
+   "links": [
+    {
+     "text": "Geppetto",
+     "title": "Geppetto",
+     "qid": "Q1428120",
+     "description": "Carpenter of Pinocchio",
+     "instanceOf": [
+      "Q15632617",
+      "Q3658341",
+      "Q15773347"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#2",
+   "section": "Setting",
+   "text": "Ten worlds are based on films from the Disney animated features canon, and the other four were created by Square specifically for the game.",
+   "links": [
+    {
+     "text": "Disney animated features canon",
+     "title": "List of Walt Disney Animation Studios films",
+     "qid": "Q6603742",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#3",
+   "section": "Development",
+   "text": "In a 2013 interview, Nomura stated the name of the game was inspired by Disney Theme Parks, particularly Animal Kingdom, which had recently opened when development on the game began.",
+   "links": [
+    {
+     "text": "Disney Theme Parks",
+     "title": "Disney Experiences",
+     "qid": "Q1431781",
+     "description": "Theme park and travel division of The Walt Disney Company",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "Animal Kingdom",
+     "title": "Disney's Animal Kingdom",
+     "qid": "Q764186",
+     "description": "Theme park at Walt Disney World",
+     "instanceOf": [
+      "Q3363974",
+      "Q2416723"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#4",
+   "section": "Development",
+   "text": "A world based on The Lion King, for instance, was unfeasible due to the difficulties involved programming Sora's quadrupedal lion form.",
+   "links": [
+    {
+     "text": "The Lion King",
+     "title": "The Lion King",
+     "qid": "Q36479",
+     "description": "1994 American animated film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "quadrupedal",
+     "title": "Quadrupedalism",
+     "qid": "Q21907045",
+     "description": "Form of locomotion using four limbs",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#5",
+   "section": "Music",
+   "text": "While there are arranged melodies derived from previous Disney films, most of the soundtrack consists of original themes written specifically for the game by Shimomura.",
+   "links": [
+    {
+     "text": "arranged",
+     "title": "Arrangement",
+     "qid": "Q379755",
+     "description": "Musical adaptation of a previous work",
+     "instanceOf": [
+      "Q105107008"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#6",
+   "section": "Related media",
+   "text": "A manga series based on the game was released in Japan and the United States.",
+   "links": [
+    {
+     "text": "manga series",
+     "title": "List of Kingdom Hearts media",
+     "qid": "Q20107633",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#7",
+   "section": "Related media",
+   "text": "The series was followed by others based on the game's sequels: Kingdom Hearts: Chain of Memories and Kingdom Hearts II.",
+   "links": [
+    {
+     "text": "Kingdom Hearts: Chain of Memories",
+     "title": "Kingdom Hearts: Chain of Memories",
+     "qid": "Q843205",
+     "description": "2004 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Kingdom Hearts II",
+     "title": "Kingdom Hearts II",
+     "qid": "Q626802",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#8",
+   "section": "Critical response",
+   "text": "GameSpot cited \"tedious\" gameplay and Gummi Ship sections as \"pale imitations of the Star Fox series\", but stated that the combat was fun, particularly the boss fights.",
+   "links": [
+    {
+     "text": "GameSpot",
+     "title": "GameSpot",
+     "qid": "Q45836",
+     "description": "American video game website",
+     "instanceOf": [
+      "Q72398691",
+      "Q43229"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Star Fox",
+     "title": "Star Fox",
+     "qid": "Q1501747",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "kingdom-hearts-video-game#9",
+   "section": "Critical response",
+   "text": "In the making of the 2004 video game Fullmetal Alchemist and the Broken Angel the developers, Racjin, looked at other titles for inspiration, particularly Kingdom Hearts when making the game.",
+   "links": [
+    {
+     "text": "Fullmetal Alchemist and the Broken Angel",
+     "title": "Fullmetal Alchemist and the Broken Angel",
+     "qid": "Q2451278",
+     "description": "2003 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2003
+    }
+   ]
+  }
+ ]
+}

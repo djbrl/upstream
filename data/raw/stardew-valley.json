@@ -1,0 +1,99 @@
+{
+ "work": {
+  "title": "Stardew Valley",
+  "qid": "Q23013817",
+  "description": "2016 video game",
+  "instanceOf": [
+   "Q7889",
+   "Q112144412"
+  ],
+  "year": 2016,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q44914560"
+   ],
+   "screenwriter": [
+    "Q44914560"
+   ],
+   "composer": [
+    "Q44914560"
+   ],
+   "developer": [
+    "Q137650268",
+    "Q44914560"
+   ],
+   "performer": [],
+   "creator": [
+    "Q44914560"
+   ],
+   "author": [],
+   "designer": [
+    "Q44914560"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "stardew-valley#0",
+   "section": "Lead",
+   "text": "He was heavily inspired by the Harvest Moon series (now named Story of Seasons), with additions to address some of those games' shortcomings.",
+   "links": [
+    {
+     "text": "Harvest Moon",
+     "title": "Story of Seasons",
+     "qid": "Q1195594",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stardew-valley#1",
+   "section": "Lead",
+   "text": "The game has been cited as one of the best video games ever made and is credited with causing a resurgence in popularity for the farming sim genre.",
+   "links": [
+    {
+     "text": "best video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "farming sim",
+     "title": "Farm life sim",
+     "qid": "Q124694932",
+     "description": "Farm and social sim hybrid video games",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stardew-valley#2",
+   "section": "Other media",
+   "text": "On September 2, 2025, Infinity Nikki released a collaboration with Stardew Valley, introducing music and rhythm games-inspired content that allows players to unlock cosmetic items.",
+   "links": [
+    {
+     "text": "Infinity Nikki",
+     "title": "Infinity Nikki",
+     "qid": "Q126199544",
+     "description": "2024 open-world dress-up adventure game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2024
+    }
+   ]
+  }
+ ]
+}

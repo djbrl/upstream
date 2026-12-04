@@ -1,0 +1,250 @@
+{
+ "work": {
+  "title": "The Terminator",
+  "qid": "Q162255",
+  "description": "1984 film by James Cameron",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1984,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q42574"
+   ],
+   "screenwriter": [
+    "Q42574",
+    "Q269895",
+    "Q769868"
+   ],
+   "composer": [
+    "Q896786"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-terminator#0",
+   "section": "Development",
+   "text": "Inspired by director John Carpenter, who had made the slasher film Halloween (1978) on a low budget, Cameron used the dream as a \"launching pad\" to write a slasher-style film.",
+   "links": [
+    {
+     "text": "John Carpenter",
+     "title": "John Carpenter",
+     "qid": "Q95008",
+     "description": "American filmmaker (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "slasher film",
+     "title": "Slasher film",
+     "qid": "Q853630",
+     "description": "Horror film subgenre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Halloween",
+     "title": "Halloween (1978 film)",
+     "qid": "Q221103",
+     "description": "Film by John Carpenter",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "the-terminator#1",
+   "section": "Development",
+   "text": "Cameron's influences included 1950s science fiction films, the 1960s fantasy television series The Outer Limits, and contemporary films such as The Driver (1978) and Mad Max 2 (1981).",
+   "links": [
+    {
+     "text": "The Outer Limits",
+     "title": "The Outer Limits (1963 TV series)",
+     "qid": "Q839437",
+     "description": "American anthology television series (1963–1965)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "The Driver",
+     "title": "The Driver",
+     "qid": "Q1259427",
+     "description": "1978 film by Walter Hill",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Mad Max 2",
+     "title": "Mad Max 2",
+     "qid": "Q1125262",
+     "description": "1981 Australian post-apocalyptic action film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "the-terminator#2",
+   "section": "Plagiarism and aftermath",
+   "text": "Writer Harlan Ellison stated that he \"loved the movie, was just blown away by it,\" but believed that the screenplay was based on a short story, \"Soldier from Tomorrow\", and an episode of The Outer Limits, \"Soldier\", he had written, and threatened to sue for infringement.",
+   "links": [
+    {
+     "text": "Harlan Ellison",
+     "title": "Harlan Ellison",
+     "qid": "Q311253",
+     "description": "American writer (1934–2018)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Soldier from Tomorrow",
+     "title": "Soldier from Tomorrow",
+     "qid": "Q7557293",
+     "description": "Short story by Harlan Ellison",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Outer Limits",
+     "title": "The Outer Limits (1963 TV series)",
+     "qid": "Q839437",
+     "description": "American anthology television series (1963–1965)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "Soldier",
+     "title": "Soldier (The Outer Limits)",
+     "qid": "Q4427572",
+     "description": "1st episode of the 2nd season of The Outer Limits",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "the-terminator#3",
+   "section": "Legacy",
+   "text": "The Terminator has an approval rating of 90% based on 129 professional reviews on the review aggregator website Rotten Tomatoes.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "the-terminator#4",
+   "section": "Legacy",
+   "text": "Metacritic (which uses a weighted average) assigned The Terminator a score of 84 out of 100 based on 21 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-terminator#5",
+   "section": "Legacy",
+   "text": "Schwarzenegger's biographer Laurence Leamer wrote that The Terminator is \"an influential film affecting a whole generation of darkly hued science fiction, and it was one of Arnold's best performances\".",
+   "links": [
+    {
+     "text": "Laurence Leamer",
+     "title": "Laurence Leamer",
+     "qid": "Q6500693",
+     "description": "American author and journalist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-terminator#6",
+   "section": "Merchandise",
+   "text": "Several video games based on The Terminator were released between 1991 and 1993 for various Nintendo and Sega systems.",
+   "links": [
+    {
+     "text": "Nintendo",
+     "title": "Nintendo",
+     "qid": "Q8093",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q1058914",
+      "Q1137109",
+      "Q891723",
+      "Q210167"
+     ],
+     "year": 1889
+    },
+    {
+     "text": "Sega",
+     "title": "Sega",
+     "qid": "Q122741",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1960
+    }
+   ]
+  }
+ ]
+}

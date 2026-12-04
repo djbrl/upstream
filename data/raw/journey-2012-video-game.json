@@ -1,0 +1,126 @@
+{
+ "work": {
+  "title": "Journey (2012 video game)",
+  "qid": "Q677274",
+  "description": "Adventure game by Thatgamecompany",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2012,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q710724"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q2582691"
+   ],
+   "developer": [
+    "Q286780"
+   ],
+   "performer": [
+    "Q2582691"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "journey-2012-video-game#0",
+   "section": "Development",
+   "text": "The game's desert setting is largely based on the Middle East, and incorporates Arabic culture, art and architecture.",
+   "links": [
+    {
+     "text": "Middle East",
+     "title": "Middle East",
+     "qid": "Q7204",
+     "description": "Transcontinental geopolitical region",
+     "instanceOf": [
+      "Q137186904",
+      "Q3502482"
+     ],
+     "year": null
+    },
+    {
+     "text": "Arabic culture",
+     "title": "Arab culture",
+     "qid": "Q3309134",
+     "description": "Culture of the Arab people",
+     "instanceOf": [
+      "Q97272357",
+      "Q19958368"
+     ],
+     "year": null
+    },
+    {
+     "text": "art",
+     "title": "Islamic art",
+     "qid": "Q189594",
+     "description": "Visual art in Islamic cultures",
+     "instanceOf": [
+      "Q1792644"
+     ],
+     "year": null
+    },
+    {
+     "text": "architecture",
+     "title": "Islamic architecture",
+     "qid": "Q212940",
+     "description": "Architectural styles of buildings associated with Islam",
+     "instanceOf": [
+      "Q32880"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "journey-2012-video-game#1",
+   "section": "Development",
+   "text": "In addition, Journey also incorporates Chinese and Tibetan cultural influences, drawing from Chen's childhood in China.",
+   "links": [
+    {
+     "text": "Chinese",
+     "title": "Chinese culture",
+     "qid": "Q645917",
+     "description": "",
+     "instanceOf": [
+      "Q19958368"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tibetan cultural",
+     "title": "Tibetan culture",
+     "qid": "Q3007484",
+     "description": "",
+     "instanceOf": [
+      "Q19958368"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "journey-2012-video-game#2",
+   "section": "Development",
+   "text": "A PlayStation Home Game Space, or themed area, based on Journey was released on March 14, 2012, and is similar in appearance to the game.",
+   "links": [
+    {
+     "text": "PlayStation Home",
+     "title": "PlayStation Home",
+     "qid": "Q1758399",
+     "description": "Social gaming platform developed by London Studio",
+     "instanceOf": [
+      "Q3220391",
+      "Q7889"
+     ],
+     "year": 2008
+    }
+   ]
+  }
+ ]
+}

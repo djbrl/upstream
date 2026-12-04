@@ -1,0 +1,137 @@
+{
+ "work": {
+  "title": "Purple Rain (album)",
+  "qid": "Q253004",
+  "description": "1984 soundtrack and studio album by Prince and the Revolution",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1984,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q519725",
+    "Q7542"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "purple-rain-album#0",
+   "section": "Music and lyrics",
+   "text": "Prince borrowed the bridge/portal section from the then-unreleased Father's Song, by his father jazz musician John L.",
+   "links": [
+    {
+     "text": "John L. Nelson",
+     "title": "John L. Nelson",
+     "qid": "Q6243659",
+     "description": "American jazz musician (1916–2001)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "purple-rain-album#1",
+   "section": "Music and lyrics",
+   "text": "With there being no bass line, the song's production is noted for being unconventionally bare in comparison to 1980s pop hits.",
+   "links": [
+    {
+     "text": "bass line",
+     "title": "Bassline",
+     "qid": "Q810540",
+     "description": "Low-pitched instrumental part",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "1980s pop",
+     "title": "1980s in music",
+     "qid": "Q4579570",
+     "description": "",
+     "instanceOf": [
+      "Q18340514"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "purple-rain-album#2",
+   "section": "Critical reception",
+   "text": "Stephen Erlewine of AllMusic wrote that Purple Rain finds Prince \"consolidating his funk and R&B roots while moving boldly into pop, rock, and heavy metal\", as well as \"push[ing] heavily into psychedelia\" under the influence of the Revolution.",
+   "links": [
+    {
+     "text": "Stephen Erlewine",
+     "title": "Stephen Thomas Erlewine",
+     "qid": "Q976031",
+     "description": "American music journalist (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "AllMusic",
+     "title": "AllMusic",
+     "qid": "Q31181",
+     "description": "American online music database",
+     "instanceOf": [
+      "Q59825643",
+      "Q35127"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "psychedelia",
+     "title": "Psychedelic music",
+     "qid": "Q846119",
+     "description": "Range of popular music styles and genres",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "purple-rain-album#3",
+   "section": "Legacy",
+   "text": "Writing for Pitchfork, Carvell Wallace appraised the album's influence and Prince's musicianship, \"With Purple Rain, Prince bursts forth from the ghetto created by mainstream radio and launches himself directly onto the Mt.",
+   "links": [
+    {
+     "text": "Pitchfork",
+     "title": "Pitchfork (website)",
+     "qid": "Q721140",
+     "description": "American online music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q1327300",
+      "Q35127",
+      "Q1591288"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Carvell Wallace",
+     "title": "Carvell Wallace",
+     "qid": "Q83186002",
+     "description": "American author",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "proposed": 2135,
+ "kept": 2029,
+ "rejected": {},
+ "nodes": 4615,
+ "relationships": [
+  {
+   "type": "INSPIRED_BY",
+   "n": 1673
+  },
+  {
+   "type": "CREDITS",
+   "n": 854
+  },
+  {
+   "type": "REFERENCES",
+   "n": 250
+  },
+  {
+   "type": "ADAPTS",
+   "n": 74
+  },
+  {
+   "type": "SUCCEEDS",
+   "n": 32
+  }
+ ]
+}

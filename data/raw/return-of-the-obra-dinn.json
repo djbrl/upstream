@@ -1,0 +1,106 @@
+{
+ "work": {
+  "title": "Return of the Obra Dinn",
+  "qid": "Q48987695",
+  "description": "2018 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2018,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q15732499"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "return-of-the-obra-dinn#0",
+   "section": "Lead",
+   "text": "The game, played in first-person perspective, uses a \"1-bit\" monochromatic graphical style inspired by games on early Macintosh computers.",
+   "links": [
+    {
+     "text": "first-person perspective",
+     "title": "First-person (video games)",
+     "qid": "Q1299049",
+     "description": "Graphical perspective in video games",
+     "instanceOf": [
+      "Q125984830"
+     ],
+     "year": null
+    },
+    {
+     "text": "\"1-bit\" monochromatic graphical style",
+     "title": "Binary image",
+     "qid": "Q864118",
+     "description": "Image comprising exactly two colors, typically black and white",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Macintosh",
+     "title": "Mac (computer)",
+     "qid": "Q75687",
+     "description": "Family of personal computers made by Apple",
+     "instanceOf": [
+      "Q128558762",
+      "Q431289"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "return-of-the-obra-dinn#1",
+   "section": "Lead",
+   "text": "It was cited by several outlets as among the best video games of 2018, and retrospectively, one of the greatest of all time.",
+   "links": [
+    {
+     "text": "greatest of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "return-of-the-obra-dinn#2",
+   "section": "Legacy",
+   "text": "Return of the Obra Dinn is credited with inspiring a wave of deduction-based games over the following years, such as The Case of the Golden Idol (2022) and The Roottrees are Dead (2023).",
+   "links": [
+    {
+     "text": "The Case of the Golden Idol",
+     "title": "The Case of the Golden Idol",
+     "qid": "Q114661375",
+     "description": "2022 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2022
+    },
+    {
+     "text": "The Roottrees are Dead",
+     "title": "The Roottrees are Dead",
+     "qid": "Q130731883",
+     "description": "2023 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2025
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "work": {
+  "title": "In the Aeroplane Over the Sea",
+  "qid": "Q1660782",
+  "description": "1998 studio album by Neutral Milk Hotel",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1998,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q849875"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "in-the-aeroplane-over-the-sea#0",
+   "section": "Lead",
+   "text": "An important influence for the album was The Diary of a Young Girl, a book of writings from the diary of Anne Frank.",
+   "links": [
+    {
+     "text": "The Diary of a Young Girl",
+     "title": "The Diary of a Young Girl",
+     "qid": "Q6911",
+     "description": "Diary by Anne Frank",
+     "instanceOf": [
+      "Q17518461",
+      "Q7725634"
+     ],
+     "year": 1947
+    },
+    {
+     "text": "Anne Frank",
+     "title": "Anne Frank",
+     "qid": "Q4583",
+     "description": "German-born diarist and Holocaust victim (1929–1945)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "in-the-aeroplane-over-the-sea#1",
+   "section": "Music",
+   "text": "Critics generally describe it as indie rock and psychedelic folk with a lo-fi sound, but also note the wide range of influences, including Eastern European choral music, Canterbury Sound, circus music, musique concrète, drone music, free jazz, and Tropicália.",
+   "links": [
+    {
+     "text": "indie rock",
+     "title": "Indie rock",
+     "qid": "Q183504",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "psychedelic folk",
+     "title": "Psychedelic folk",
+     "qid": "Q1500364",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "choral music",
+     "title": "Choir",
+     "qid": "Q131186",
+     "description": "Ensemble of singers",
+     "instanceOf": [
+      "Q105756498"
+     ],
+     "year": null
+    },
+    {
+     "text": "Canterbury Sound",
+     "title": "Canterbury scene",
+     "qid": "Q727803",
+     "description": "British musical scene",
+     "instanceOf": [
+      "Q188451",
+      "Q28820001"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "circus music",
+     "title": "Circus music",
+     "qid": "Q205978",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "musique concrète",
+     "title": "Musique concrète",
+     "qid": "Q823560",
+     "description": "Form of electroacoustic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1948
+    },
+    {
+     "text": "drone music",
+     "title": "Drone music",
+     "qid": "Q650316",
+     "description": "Minimalist musical genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "free jazz",
+     "title": "Free jazz",
+     "qid": "Q211781",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "Tropicália",
+     "title": "Tropicália",
+     "qid": "Q1413061",
+     "description": "Brazilian music genre and cultural movement",
+     "instanceOf": [
+      "Q2198855",
+      "Q188451"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "in-the-aeroplane-over-the-sea#2",
+   "section": "Lyrics",
+   "text": "While the lyrics are about childhood fantasies, there are references to sexual awakenings, domestic violence, religious fanaticism, and tarot card readings.",
+   "links": [
+    {
+     "text": "childhood fantasies",
+     "title": "Wonder (emotion)",
+     "qid": "Q977433",
+     "description": "Emotion comparable to surprise",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "sexual awakenings",
+     "title": "Sexual arousal",
+     "qid": "Q215127",
+     "description": "Physiological and psychological changes in preparation for sexual intercourse",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "domestic violence",
+     "title": "Domestic violence",
+     "qid": "Q156537",
+     "description": "Abuse of members of the same household",
+     "instanceOf": [
+      "Q130583773",
+      "Q137774087",
+      "Q26256810",
+      "Q1931388"
+     ],
+     "year": null
+    },
+    {
+     "text": "religious fanaticism",
+     "title": "Religious fanaticism",
+     "qid": "Q2639721",
+     "description": "Fanaticism towards a religion",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "tarot card readings",
+     "title": "Tarot card reading",
+     "qid": "Q126645",
+     "description": "Using tarot cards to perform divination",
+     "instanceOf": [
+      "Q1914636",
+      "Q8011595",
+      "Q1043197",
+      "Q1546695"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "in-the-aeroplane-over-the-sea#3",
+   "section": "Lyrics",
+   "text": "Although there is little concrete information as to the genesis of some of the lyrics, Mangum has stated a major influence was Anne Frank, a teenage girl who died in a Nazi concentration camp.",
+   "links": [
+    {
+     "text": "Anne Frank",
+     "title": "Anne Frank",
+     "qid": "Q4583",
+     "description": "German-born diarist and Holocaust victim (1929–1945)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nazi concentration camp",
+     "title": "Nazi concentration camps",
+     "qid": "Q328468",
+     "description": "Concentration camps operated by Nazi Germany",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "in-the-aeroplane-over-the-sea#4",
+   "section": "Critical reevaluation and sales",
+   "text": "Mangum's vocals influenced singers such as Colin Meloy of the Decemberists and Zach Condon of Beirut.",
+   "links": [
+    {
+     "text": "Colin Meloy",
+     "title": "Colin Meloy",
+     "qid": "Q505568",
+     "description": "American musician (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Decemberists",
+     "title": "The Decemberists",
+     "qid": "Q930112",
+     "description": "American indie rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Beirut",
+     "title": "Beirut (band)",
+     "qid": "Q692668",
+     "description": "American folk band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2006
+    }
+   ]
+  }
+ ]
+}

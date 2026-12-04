@@ -1,0 +1,208 @@
+{
+ "work": {
+  "title": "Portal (video game)",
+  "qid": "Q274897",
+  "description": "2007 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2007,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q3194883",
+    "Q6848094"
+   ],
+   "developer": [
+    "Q193559"
+   ],
+   "performer": [],
+   "creator": [
+    "Q193559"
+   ],
+   "author": [
+    "Q5388918",
+    "Q5094089",
+    "Q6409464"
+   ],
+   "designer": [
+    "Q6409464"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "portal-video-game#0",
+   "section": "Lead",
+   "text": "This gameplay element is based on a similar concept from the game Narbacular Drop; many of the team members from the DigiPen Institute of Technology who worked on Narbacular Drop were hired by Valve for the creation of Portal.",
+   "links": [
+    {
+     "text": "Narbacular Drop",
+     "title": "Narbacular Drop",
+     "qid": "Q2025263",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "DigiPen Institute of Technology",
+     "title": "DigiPen Institute of Technology",
+     "qid": "Q1027869",
+     "description": "University in the United States",
+     "instanceOf": [
+      "Q3918",
+      "Q23002052"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "portal-video-game#1",
+   "section": "Lead",
+   "text": "Portal is often cited as one of the greatest video games ever made.",
+   "links": [
+    {
+     "text": "greatest video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "portal-video-game#2",
+   "section": "Design",
+   "text": "According to project lead Kim Swift, the final battle with GLaDOS went through many iterations, including having the player chased by James Bond-inspired lasers (later applied in part to the turrets), a concept jokingly nicknamed \"Portal Kombat\" where the player would have needed to redirect rockets while avoiding turret fire, and a chase sequence following a fleeing GLaDOS.",
+   "links": [
+    {
+     "text": "James Bond-inspired lasers",
+     "title": "Goldfinger (film)",
+     "qid": "Q106440",
+     "description": "1964 spy film by Guy Hamilton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "Portal Kombat",
+     "title": "Mortal Kombat",
+     "qid": "Q241163",
+     "description": "Video game series and multimedia franchise",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "portal-video-game#3",
+   "section": "Design",
+   "text": "Chell's face and body are modeled after Alésia Glidewell, an American freelance actress and voice-over artist, selected by Valve from a local modeling agency for her face and body structure.",
+   "links": [
+    {
+     "text": "Alésia Glidewell",
+     "title": "Alésia Glidewell",
+     "qid": "Q4738855",
+     "description": "American voice actress",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "portal-video-game#4",
+   "section": "Soundtrack",
+   "text": "The use of the song over the closing credits was based on a similar concept from the game God Hand, one of Wolpaw's favorite titles.",
+   "links": [
+    {
+     "text": "God Hand",
+     "title": "God Hand",
+     "qid": "Q2553176",
+     "description": "2006 game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "portal-video-game#5",
+   "section": "Critical reception",
+   "text": "Eurogamer cited that \"the way the game progresses from being a simple set of perfunctory tasks to a full-on part of the Half-Life story is absolute genius\", while GameSpy noted, \"What Portal lacks in length, it more than makes up for in exhilaration.\"",
+   "links": [
+    {
+     "text": "Eurogamer",
+     "title": "Eurogamer",
+     "qid": "Q281243",
+     "description": "Video games news and reviews website",
+     "instanceOf": [
+      "Q72398691"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "GameSpy",
+     "title": "GameSpy",
+     "qid": "Q281239",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q7397",
+      "Q41298",
+      "Q72398691",
+      "Q43229",
+      "Q14946528"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "portal-video-game#6",
+   "section": "Critical reception",
+   "text": "Portal has been cited as a strong example of instructional scaffolding that can be adapted for more academic learning situations, as the player, through careful design of levels by Valve, is first hand-held in solving simple puzzles with many hints at the correct solution, but this support is slowly removed as the player progresses in the game, and completely removed when the player reaches the second half of the game.",
+   "links": [
+    {
+     "text": "instructional scaffolding",
+     "title": "Instructional scaffolding",
+     "qid": "Q1235043",
+     "description": "Support given to a student by an instructor",
+     "instanceOf": [
+      "Q1813494"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "portal-video-game#7",
+   "section": "Legacy",
+   "text": "On March 10, 2010, Portal 2 was officially announced for a release late in that year; the announcement was preceded by an alternate reality game based on unexpected patches made to Portal that contained cryptic messages in relation to Portal 2's announcement, including an update to the game, creating a different ending for the fate of Chell.",
+   "links": [
+    {
+     "text": "alternate reality game",
+     "title": "Alternate reality game",
+     "qid": "Q438419",
+     "description": "Alternate storytelling in media",
+     "instanceOf": [
+      "Q56055944"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

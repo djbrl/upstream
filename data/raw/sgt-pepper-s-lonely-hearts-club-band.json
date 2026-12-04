@@ -1,0 +1,1326 @@
+{
+ "work": {
+  "title": "Sgt. Pepper's Lonely Hearts Club Band",
+  "qid": "Q169226",
+  "description": "1967 studio album by the Beatles",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1967,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q1299"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#0",
+   "section": "Lead",
+   "text": "Sessions began on 24 November at EMI Studios with compositions inspired by the Beatles' youth, but after pressure from EMI, the songs \"Strawberry Fields Forever\" and \"Penny Lane\" were released as a double A-side single in February 1967 and left off the LP.",
+   "links": [
+    {
+     "text": "EMI Studios",
+     "title": "Abbey Road Studios",
+     "qid": "Q209651",
+     "description": "Recording studio in London, England",
+     "instanceOf": [
+      "Q746369",
+      "Q67605749",
+      "Q67604973"
+     ],
+     "year": 1931
+    },
+    {
+     "text": "EMI",
+     "title": "EMI",
+     "qid": "Q183412",
+     "description": "British music recording and publishing company",
+     "instanceOf": [
+      "Q18127"
+     ],
+     "year": 1931
+    },
+    {
+     "text": "Strawberry Fields Forever",
+     "title": "Strawberry Fields Forever",
+     "qid": "Q213718",
+     "description": "1967 single by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Penny Lane",
+     "title": "Penny Lane",
+     "qid": "Q842168",
+     "description": "1967 single by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "double A-side",
+     "title": "A-side and B-side",
+     "qid": "Q215233",
+     "description": "Two sides of phonograph records and cassettes",
+     "instanceOf": [
+      "Q59913930"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#1",
+   "section": "Lead",
+   "text": "It incorporates a range of stylistic influences, including vaudeville, circus, music hall, avant-garde, and Western and Indian classical music.",
+   "links": [
+    {
+     "text": "vaudeville",
+     "title": "Vaudeville",
+     "qid": "Q186286",
+     "description": "Entertainment genre",
+     "instanceOf": [
+      "Q7777573"
+     ],
+     "year": null
+    },
+    {
+     "text": "circus",
+     "title": "Circus music",
+     "qid": "Q205978",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "music hall",
+     "title": "Music hall",
+     "qid": "Q940462",
+     "description": "Type of British theatrical entertainment popular between 1850 and 1960",
+     "instanceOf": [
+      "Q7777573",
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "avant-garde",
+     "title": "Avant-garde music",
+     "qid": "Q2332751",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1945
+    },
+    {
+     "text": "Indian",
+     "title": "Indian classical music",
+     "qid": "Q1323698",
+     "description": "Classical music from the Indian subcontinent",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#2",
+   "section": "Inspiration and conception",
+   "text": "Freak Out! by the Mothers of Invention has also been cited as having influenced Sgt.",
+   "links": [
+    {
+     "text": "Freak Out!",
+     "title": "Freak Out!",
+     "qid": "Q835474",
+     "description": "1966 studio album by the Mothers of Invention",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "the Mothers of Invention",
+     "title": "The Mothers of Invention",
+     "qid": "Q530362",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#3",
+   "section": "Inspiration and conception",
+   "text": "The music journalist Chet Flippo stated that McCartney was inspired to record a concept album after hearing Freak Out!",
+   "links": [
+    {
+     "text": "Chet Flippo",
+     "title": "Chet Flippo",
+     "qid": "Q23579423",
+     "description": "American music journalist and biographer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "concept album",
+     "title": "Concept album",
+     "qid": "Q207393",
+     "description": "Album that tells a self-contained story",
+     "instanceOf": [
+      "Q59913930",
+      "Q108040195",
+      "Q106043376"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#4",
+   "section": "Technical aspects",
+   "text": "Pepper as the Beatles' \"homage\" to Stockhausen and Cage, adding that its \"rich, tape-manipulated sound\" shows the influence of electronic and experimental composer Pierre Schaeffer.",
+   "links": [
+    {
+     "text": "Stockhausen",
+     "title": "Karlheinz Stockhausen",
+     "qid": "Q154556",
+     "description": "German composer (1928–2007)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Cage",
+     "title": "John Cage",
+     "qid": "Q180727",
+     "description": "American avant-garde composer (1912–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pierre Schaeffer",
+     "title": "Pierre Schaeffer",
+     "qid": "Q315744",
+     "description": "French musicologist (1910–1995)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#5",
+   "section": "Overview",
+   "text": "According to Hannan and Wagner, the music incorporates the stylistic influences of rock and roll, vaudeville, big band, piano jazz, blues, chamber, circus, music hall, avant-garde, and Western and Indian classical music.",
+   "links": [
+    {
+     "text": "rock and roll",
+     "title": "Rock and roll",
+     "qid": "Q7749",
+     "description": "Genre of popular music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1949
+    },
+    {
+     "text": "vaudeville",
+     "title": "Vaudeville",
+     "qid": "Q186286",
+     "description": "Entertainment genre",
+     "instanceOf": [
+      "Q7777573"
+     ],
+     "year": null
+    },
+    {
+     "text": "big band",
+     "title": "Big band",
+     "qid": "Q207378",
+     "description": "Music ensemble associated with jazz music",
+     "instanceOf": [
+      "Q105756498"
+     ],
+     "year": null
+    },
+    {
+     "text": "piano jazz",
+     "title": "Jazz piano",
+     "qid": "Q13403364",
+     "description": "Techniques pianists use when playing jazz",
+     "instanceOf": [
+      "Q6942574",
+      "Q188451",
+      "Q1914636"
+     ],
+     "year": null
+    },
+    {
+     "text": "blues",
+     "title": "Blues",
+     "qid": "Q9759",
+     "description": "Music genre originating in 1860s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1890
+    },
+    {
+     "text": "chamber",
+     "title": "Chamber music",
+     "qid": "Q189201",
+     "description": "Form of classical music composed for a small group of instruments",
+     "instanceOf": [
+      "Q107487333",
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "circus",
+     "title": "Circus music",
+     "qid": "Q205978",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "music hall",
+     "title": "Music hall",
+     "qid": "Q940462",
+     "description": "Type of British theatrical entertainment popular between 1850 and 1960",
+     "instanceOf": [
+      "Q7777573",
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "Indian",
+     "title": "Indian classical music",
+     "qid": "Q1323698",
+     "description": "Classical music from the Indian subcontinent",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#6",
+   "section": "Overview",
+   "text": "Fans speculated that Henry the Horse was a drug dealer and \"Fixing a Hole\" was a reference to heroin use.",
+   "links": [
+    {
+     "text": "Fixing a Hole",
+     "title": "Fixing a Hole",
+     "qid": "Q1352599",
+     "description": "1967 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#7",
+   "section": "\"Lucy in the Sky with Diamonds\"",
+   "text": "Despite widespread suspicion that the title of \"Lucy in the Sky with Diamonds\" contained a hidden reference to LSD, Lennon insisted that it was derived from a pastel drawing by his four-year-old son Julian.",
+   "links": [
+    {
+     "text": "Lucy in the Sky with Diamonds",
+     "title": "Lucy in the Sky with Diamonds",
+     "qid": "Q723178",
+     "description": "1967 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "pastel",
+     "title": "Pastel",
+     "qid": "Q189085",
+     "description": "Powdered-pigment-based art medium",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Julian",
+     "title": "Julian Lennon",
+     "qid": "Q357974",
+     "description": "English musician, photographer, and philanthropist (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#8",
+   "section": "\"Lucy in the Sky with Diamonds\"",
+   "text": "A hallucinatory chapter from Lewis Carroll's 1871 novel Through the Looking-Glass, a favourite of Lennon's, inspired the song's atmosphere.",
+   "links": [
+    {
+     "text": "Lewis Carroll",
+     "title": "Lewis Carroll",
+     "qid": "Q38082",
+     "description": "British author and scholar (1832–1898)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Through the Looking-Glass",
+     "title": "Through the Looking-Glass",
+     "qid": "Q220331",
+     "description": "1871 children's novel by Lewis Carroll",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1871
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#9",
+   "section": "\"She's Leaving Home\"",
+   "text": "McCartney's narrative details the plight of a young woman escaping the control of her parents, and was inspired by a piece about teenage runaways published in the Daily Mail.",
+   "links": [
+    {
+     "text": "Daily Mail",
+     "title": "Daily Mail",
+     "qid": "Q210534",
+     "description": "British tabloid newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q1449648",
+      "Q66475652",
+      "Q1002697"
+     ],
+     "year": 1896
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#10",
+   "section": "\"Within You Without You\"",
+   "text": "Harrison's Hindustani classical music-inspired \"Within You Without You\" reflects his immersion in the teachings of the Hindu Vedas, while its musical form and Indian instrumentation, such as sitar, tabla, dilrubas and tamburas, recalls the Hindu devotional tradition known as bhajan.",
+   "links": [
+    {
+     "text": "Hindustani classical music",
+     "title": "Hindustani classical music",
+     "qid": "Q1770695",
+     "description": "Art music of northern regions of the Indian subcontinent",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "Within You Without You",
+     "title": "Within You Without You",
+     "qid": "Q541835",
+     "description": "1967 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Vedas",
+     "title": "Vedas",
+     "qid": "Q39950",
+     "description": "Oldest scriptures of Hinduism",
+     "instanceOf": [
+      "Q1194040",
+      "Q1295240",
+      "Q47148",
+      "Q465299"
+     ],
+     "year": 1500
+    },
+    {
+     "text": "tabla",
+     "title": "Tabla",
+     "qid": "Q213100",
+     "description": "Indian pair of hand drums",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    },
+    {
+     "text": "dilrubas",
+     "title": "Dilruba",
+     "qid": "Q5277044",
+     "description": "Sikh bowed musical instrument",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "bhajan",
+     "title": "Bhajan",
+     "qid": "Q854775",
+     "description": "Singing of poems or hymns in Indian traditions",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#11",
+   "section": "\"Within You Without You\"",
+   "text": "The song's pitch is derived from the eastern Khamaj scale, which is akin to the Mixolydian mode in the West.",
+   "links": [
+    {
+     "text": "Khamaj",
+     "title": "Khamaj",
+     "qid": "Q6399897",
+     "description": "Hindustani classical music raga",
+     "instanceOf": [
+      "Q216926"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mixolydian mode",
+     "title": "Mixolydian mode",
+     "qid": "Q321814",
+     "description": "Musical mode",
+     "instanceOf": [
+      "Q731978",
+      "Q1058106"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#12",
+   "section": "\"When I'm Sixty-Four\"",
+   "text": "MacDonald characterises McCartney's \"When I'm Sixty-Four\" as a song \"aimed chiefly at parents\", borrowing heavily from the English music hall style of George Formby, while invoking images of the illustrator Donald McGill's seaside postcards.",
+   "links": [
+    {
+     "text": "When I'm Sixty-Four",
+     "title": "When I'm Sixty-Four",
+     "qid": "Q1141022",
+     "description": "1967 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "George Formby",
+     "title": "George Formby Sr",
+     "qid": "Q5539359",
+     "description": "English comedian and singer (1875–1921)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Donald McGill",
+     "title": "Donald McGill",
+     "qid": "Q5294836",
+     "description": "English graphic artist (1875–1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#13",
+   "section": "\"Lovely Rita\"",
+   "text": "Citing McCartney's recollection that he drew inspiration from learning that the American term for a female traffic warden was a meter maid, Gould deems it a celebration of an encounter that evokes Swinging London and the contemporaneous chic for military-style uniforms.",
+   "links": [
+    {
+     "text": "traffic warden",
+     "title": "Parking enforcement officer",
+     "qid": "Q518180",
+     "description": "Official who issues tickets for vehicle parking violations",
+     "instanceOf": [
+      "Q28640"
+     ],
+     "year": null
+    },
+    {
+     "text": "Swinging London",
+     "title": "Swinging Sixties",
+     "qid": "Q2037910",
+     "description": "Youth-driven cultural revolution centred in London in the 1960s",
+     "instanceOf": [
+      "Q8059289",
+      "Q2198855"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#14",
+   "section": "\"Good Morning Good Morning\"",
+   "text": "Lennon was inspired to write \"Good Morning Good Morning\" after watching a television commercial for Kellogg's Corn Flakes, the jingle of which he adapted for the song's refrain.",
+   "links": [
+    {
+     "text": "Good Morning Good Morning",
+     "title": "Good Morning Good Morning",
+     "qid": "Q532784",
+     "description": "1967 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Kellogg's",
+     "title": "Kellogg's",
+     "qid": "Q856897",
+     "description": "American multinational food company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q891723"
+     ],
+     "year": 1906
+    },
+    {
+     "text": "jingle",
+     "title": "Jingle",
+     "qid": "Q264922",
+     "description": "Short song or tune used in advertising and for other commercial uses",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "refrain",
+     "title": "Refrain",
+     "qid": "Q191609",
+     "description": "Repeated lines in music or poetry",
+     "instanceOf": [
+      "Q116748678",
+      "Q19610271"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#15",
+   "section": "\"A Day in the Life\"",
+   "text": "Lennon drew inspiration for the lyrics from a Daily Mail report on potholes in the Lancashire town of Blackburn and an article in the same newspaper relating to the death of Beatles friend and Guinness heir Tara Browne.",
+   "links": [
+    {
+     "text": "Blackburn",
+     "title": "Blackburn",
+     "qid": "Q188313",
+     "description": "Town in Lancashire, England",
+     "instanceOf": [
+      "Q100503226",
+      "Q7897276"
+     ],
+     "year": null
+    },
+    {
+     "text": "Guinness",
+     "title": "Guinness",
+     "qid": "Q194297",
+     "description": "Irish brand of beer",
+     "instanceOf": [
+      "Q15075508",
+      "Q167270",
+      "Q4830453",
+      "Q217825"
+     ],
+     "year": 1759
+    },
+    {
+     "text": "Tara Browne",
+     "title": "Tara Browne",
+     "qid": "Q2478274",
+     "description": "Irish socialite (1945-1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#16",
+   "section": "\"A Day in the Life\"",
+   "text": "Martin said that Lennon requested \"a tremendous build-up, from nothing up to something absolutely like the end of the world\", while McCartney realised this idea by drawing inspiration from Cage and Stockhausen.",
+   "links": [
+    {
+     "text": "Cage",
+     "title": "John Cage",
+     "qid": "Q180727",
+     "description": "American avant-garde composer (1912–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stockhausen",
+     "title": "Karlheinz Stockhausen",
+     "qid": "Q154556",
+     "description": "German composer (1928–2007)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#17",
+   "section": "Concept",
+   "text": "These include evocations of the postwar Northern music-hall tradition, references to Northern industrial towns and Liverpool schooldays, Lewis Carroll-inspired imagery (acknowledging Lennon's favourite childhood reading), the use of brass instrumentation in the style of park bandstand performances (familiar to McCartney through his visits to Sefton Park), and the album cover's flower arrangement akin to a floral clock.",
+   "links": [
+    {
+     "text": "Sefton Park",
+     "title": "Sefton Park",
+     "qid": "Q7446116",
+     "description": "Public park in south Liverpool, England",
+     "instanceOf": [
+      "Q22698"
+     ],
+     "year": 1872
+    },
+    {
+     "text": "floral clock",
+     "title": "Floral clock",
+     "qid": "Q3067433",
+     "description": "Decorative chronometer made of flowers",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#18",
+   "section": "Front cover",
+   "text": "The moustaches reflected the growing influence of hippie style trends, while the group's clothing, in Gould's description, \"spoofed the vogue in Britain for military fashions\".",
+   "links": [
+    {
+     "text": "hippie",
+     "title": "Hippie",
+     "qid": "Q339747",
+     "description": "1960s subculture",
+     "instanceOf": [
+      "Q264965",
+      "Q4442611",
+      "Q188976"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#19",
+   "section": "Front cover",
+   "text": "Next to the Beatles are wax sculptures of the band members in their suits and moptop haircuts from the Beatlemania era, borrowed from Madame Tussauds.",
+   "links": [
+    {
+     "text": "wax sculptures",
+     "title": "Wax sculpture",
+     "qid": "Q1055622",
+     "description": "Depiction made by waxy substances",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Beatlemania",
+     "title": "Beatlemania",
+     "qid": "Q549544",
+     "description": "Fan frenzy for the British band the Beatles",
+     "instanceOf": [
+      "Q58854080"
+     ],
+     "year": null
+    },
+    {
+     "text": "Madame Tussauds",
+     "title": "Madame Tussauds",
+     "qid": "Q186309",
+     "description": "Wax museum in London",
+     "instanceOf": [
+      "Q667018"
+     ],
+     "year": 1839
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#20",
+   "section": "Front cover",
+   "text": "A photograph of late member Stuart Sutcliffe was included as a homage.",
+   "links": [
+    {
+     "text": "Stuart Sutcliffe",
+     "title": "Stuart Sutcliffe",
+     "qid": "Q204218",
+     "description": "British painter and musician (1940–1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#21",
+   "section": "Back cover, gatefold and cut-outs",
+   "text": "Pepper (probably based on a photograph of British Army officer James Melville Babington, but also noted as being similar to a statue from Lennon's house that was used on the front cover), a fake moustache, two sets of sergeant stripes, two lapel badges, and a stand-up cut-out of the band in their satin uniforms.",
+   "links": [
+    {
+     "text": "British Army",
+     "title": "British Army",
+     "qid": "Q222595",
+     "description": "Land warfare force of the United Kingdom",
+     "instanceOf": [
+      "Q37726"
+     ],
+     "year": 1707
+    },
+    {
+     "text": "James Melville Babington",
+     "title": "James Melville Babington",
+     "qid": "Q6139632",
+     "description": "",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "fake moustache",
+     "title": "Fake moustache",
+     "qid": "Q5431487",
+     "description": "Fashion item, disguise component, or performing arts tool",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#22",
+   "section": "Radio previews and launch party",
+   "text": "Music journalist Ray Coleman recalled that Lennon looked \"haggard, old, ill\" and clearly under the influence of drugs.",
+   "links": [
+    {
+     "text": "Ray Coleman",
+     "title": "Ray Coleman",
+     "qid": "Q7297340",
+     "description": "20th century British journalist and writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#23",
+   "section": "Contemporary youth and counterculture",
+   "text": "The American psychologist and counterculture figure Timothy Leary labelled the Beatles \"avatars of the new world order\" and said that the LP \"gave a voice to the feeling that the old ways were over\" by stressing the need for cultural change based on a peaceful agenda.",
+   "links": [
+    {
+     "text": "Timothy Leary",
+     "title": "Timothy Leary",
+     "qid": "Q211731",
+     "description": "American psychologist (1920–1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#24",
+   "section": "Contemporary youth and counterculture",
+   "text": "In the UK, according to historian David Simonelli, the album's obvious drug allusions inspired a hierarchy within the youth movement for the first time, based on listeners' ability to \"get\" psychedelia and align with the elite notion of Romantic artistry.",
+   "links": [
+    {
+     "text": "Romantic",
+     "title": "Romanticism",
+     "qid": "Q37068",
+     "description": "Artistic and intellectual movement",
+     "instanceOf": [
+      "Q2198855",
+      "Q968159",
+      "Q3326717",
+      "Q32880",
+      "Q1792644"
+     ],
+     "year": 1800
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#25",
+   "section": "Contemporary youth and counterculture",
+   "text": "American social activist Abbie Hoffman credited the album as his inspiration for staging the attempted levitation of the Pentagon during the Mobe's anti-Vietnam War rally in October 1967.",
+   "links": [
+    {
+     "text": "Abbie Hoffman",
+     "title": "Abbie Hoffman",
+     "qid": "Q306514",
+     "description": "American activist (1936–1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Pentagon",
+     "title": "The Pentagon",
+     "qid": "Q11208",
+     "description": "Headquarters of the U.S. Department of Defense",
+     "instanceOf": [
+      "Q47272186",
+      "Q16831714",
+      "Q1021645",
+      "Q5611017"
+     ],
+     "year": 1941
+    },
+    {
+     "text": "the Mobe",
+     "title": "National Mobilization Committee to End the War in Vietnam",
+     "qid": "Q6974373",
+     "description": "Coalition of American activist groups (1966–69)",
+     "instanceOf": [
+      "Q7210356",
+      "Q794691"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Vietnam War",
+     "title": "Vietnam War",
+     "qid": "Q8740",
+     "description": "1955–1975 war in Southeast Asia",
+     "instanceOf": [
+      "Q864113",
+      "Q8465"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#26",
+   "section": "Albums and artistry",
+   "text": "Roger Waters cited Sgt.",
+   "links": [
+    {
+     "text": "Roger Waters",
+     "title": "Roger Waters",
+     "qid": "Q180861",
+     "description": "English musician and songwriter (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#27",
+   "section": "Albums and artistry",
+   "text": "Pepper as his influence when Pink Floyd created their 1973 album The Dark Side of the Moon, saying: \"I learned from Lennon, McCartney and Harrison that it was OK for us to write about our lives and express what we felt ...",
+   "links": [
+    {
+     "text": "The Dark Side of the Moon",
+     "title": "The Dark Side of the Moon",
+     "qid": "Q150901",
+     "description": "1973 studio album by Pink Floyd",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#28",
+   "section": "Albums and artistry",
+   "text": "Writing for Mojo in 2007, John Harris said that the album's influence resonates in the \"identity games\" of Gnarls Barkley, in the ambitious song cycle of Green Day's 2004 album American Idiot, in the respect afforded adventurous musicians such as Damon Albarn and Wayne Coyne, and particularly in the audience's expectation that foremost artists will \"progress\" and perhaps \"ascend to a watershed point at which influence, experience and ambition cohere into something that just might blow our minds\".",
+   "links": [
+    {
+     "text": "John Harris",
+     "title": "John Harris (critic)",
+     "qid": "Q3809316",
+     "description": "British journalist, writer and critic (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gnarls Barkley",
+     "title": "Gnarls Barkley",
+     "qid": "Q726773",
+     "description": "American soul duo",
+     "instanceOf": [
+      "Q9212979",
+      "Q109288825"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Green Day",
+     "title": "Green Day",
+     "qid": "Q47871",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "American Idiot",
+     "title": "American Idiot",
+     "qid": "Q151714",
+     "description": "2004 studio album by Green Day",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Damon Albarn",
+     "title": "Damon Albarn",
+     "qid": "Q272069",
+     "description": "British musician (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wayne Coyne",
+     "title": "Wayne Coyne",
+     "qid": "Q530109",
+     "description": "American musician (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#29",
+   "section": "Stylistic developments",
+   "text": "Pepper was highly influential on bands in the US acid rock (or psychedelic rock) scene.",
+   "links": [
+    {
+     "text": "acid rock",
+     "title": "Acid rock",
+     "qid": "Q236932",
+     "description": "Subgenre of psychedelic rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#30",
+   "section": "Stylistic developments",
+   "text": "In addition to influencing Pink Floyd records such as Atom Heart Mother, it was a source of inspiration for Robert Fripp when he formed King Crimson.",
+   "links": [
+    {
+     "text": "Atom Heart Mother",
+     "title": "Atom Heart Mother",
+     "qid": "Q210122",
+     "description": "1970 studio album by Pink Floyd",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Robert Fripp",
+     "title": "Robert Fripp",
+     "qid": "Q203185",
+     "description": "English musician (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "King Crimson",
+     "title": "King Crimson",
+     "qid": "Q189382",
+     "description": "English progressive rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#31",
+   "section": "Stylistic developments",
+   "text": "The band's 1969 debut In the Court of the Crimson King was intended as a homage to Sgt.",
+   "links": [
+    {
+     "text": "In the Court of the Crimson King",
+     "title": "In the Court of the Crimson King",
+     "qid": "Q212799",
+     "description": "1969 studio album by King Crimson",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#32",
+   "section": "Stylistic developments",
+   "text": "It also inspired rock opera works such as the Who's double album Tommy and the musical Jesus Christ Superstar.",
+   "links": [
+    {
+     "text": "rock opera",
+     "title": "Rock opera",
+     "qid": "Q253137",
+     "description": "Rock music with a story told over multiple parts",
+     "instanceOf": [
+      "Q188451",
+      "Q7777573"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "the Who",
+     "title": "The Who",
+     "qid": "Q93346",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "Tommy",
+     "title": "Tommy (The Who album)",
+     "qid": "Q372055",
+     "description": "1969 studio album by the Who",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Jesus Christ Superstar",
+     "title": "Jesus Christ Superstar",
+     "qid": "Q242667",
+     "description": "Rock opera by Andrew Lloyd Webber and Tim Rice",
+     "instanceOf": [
+      "Q58483083"
+     ],
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#33",
+   "section": "Stylistic developments",
+   "text": "He also says that, although the band are usually viewed as modernists, the album \"can be heard as a crucial postmodernist moment\", through its incorporation of self-conscious artistry, irony and pastiche, and \"arguably marked rock music's entry into postmodernism as opposed to high-modernism\".",
+   "links": [
+    {
+     "text": "modernists",
+     "title": "Modernism",
+     "qid": "Q878985",
+     "description": "Cultural and artistic movement",
+     "instanceOf": [
+      "Q2198855",
+      "Q968159"
+     ],
+     "year": 1900
+    },
+    {
+     "text": "postmodernist",
+     "title": "Postmodernism",
+     "qid": "Q47783",
+     "description": "Artistic, cultural, and theoretical movement",
+     "instanceOf": [
+      "Q968159",
+      "Q2198855"
+     ],
+     "year": 1940
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#34",
+   "section": "Further public and critical recognition",
+   "text": "It was voted in first place in Paul Gambaccini's 1978 book Critic's Choice: Top 200 Albums, based on submissions from around 50 British and American critics and broadcasters including Christgau and Marcus, and again in the 1987 edition.",
+   "links": [
+    {
+     "text": "Paul Gambaccini",
+     "title": "Paul Gambaccini",
+     "qid": "Q653683",
+     "description": "American radio and television presenter (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Critic's Choice: Top 200 Albums",
+     "title": "Critic's Choice: Top 200 Albums",
+     "qid": "Q85754603",
+     "description": "1978 reference book by Paul Gambaccini",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#35",
+   "section": "Further public and critical recognition",
+   "text": "It is featured in Chris Smith's 2009 book 101 Albums That Changed Popular Music, where Smith highlights the album among the most \"obvious\" choices for inclusion due to its continued commercial success, the wealth of imitative works it inspired, and its ongoing recognition as \"a defining moment in the history of music\".",
+   "links": [
+    {
+     "text": "101 Albums That Changed Popular Music",
+     "title": "101 Albums That Changed Popular Music",
+     "qid": "Q60754017",
+     "description": "2009 book by Chris Smith",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#36",
+   "section": "Adaptations, tributes and anniversary projects",
+   "text": "The album inspired the 1974 off-Broadway musical Sgt.",
+   "links": [
+    {
+     "text": "off-Broadway",
+     "title": "Off-Broadway",
+     "qid": "Q1058828",
+     "description": "Type of theatre in New York City",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Sgt. Pepper's Lonely Hearts Club Band on the Road",
+     "title": "Sgt. Pepper's Lonely Hearts Club Band on the Road",
+     "qid": "Q7459778",
+     "description": "1974 off-Broadway musical directed by Tom O'Horgan",
+     "instanceOf": [
+      "Q59163902",
+      "Q58483083"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#37",
+   "section": "Adaptations, tributes and anniversary projects",
+   "text": "Pepper uniforms to pay tribute to the Beatles' album during the opening ceremony of the London Olympics.",
+   "links": [
+    {
+     "text": "London Olympics",
+     "title": "2012 Summer Olympics",
+     "qid": "Q8577",
+     "description": "Multi-sport event in London, England",
+     "instanceOf": [
+      "Q135976384",
+      "Q14547231"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#38",
+   "section": "Adaptations, tributes and anniversary projects",
+   "text": "Pepper has been the subject of many tribute albums, including a multi-artist CD available with the March 2007 issue of Mojo and a 2009 live album, Sgt.",
+   "links": [
+    {
+     "text": "Sgt. Pepper Live",
+     "title": "Sgt. Pepper Live",
+     "qid": "Q7459779",
+     "description": "2009 American film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "sgt-pepper-s-lonely-hearts-club-band#39",
+   "section": "Adaptations, tributes and anniversary projects",
+   "text": "Other tribute recordings include Sgt.",
+   "links": [
+    {
+     "text": "Sgt. Pepper Knew My Father",
+     "title": "Sgt. Pepper Knew My Father",
+     "qid": "Q7459780",
+     "description": "1988 compilation album by Various Artists",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1988
+    }
+   ]
+  }
+ ]
+}

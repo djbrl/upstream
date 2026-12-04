@@ -1,0 +1,332 @@
+{
+ "work": {
+  "title": "The Simpsons",
+  "qid": "Q886",
+  "description": "American animated sitcom",
+  "instanceOf": [
+   "Q117467246"
+  ],
+  "year": 1989,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q925968"
+   ],
+   "developer": [
+    "Q95125",
+    "Q365090"
+   ],
+   "performer": [],
+   "creator": [
+    "Q43994"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-simpsons#0",
+   "section": "Humor",
+   "text": "These calls were apparently based on a series of prank calls known as the Tube Bar recordings, though Groening has denied any causal connection.",
+   "links": [
+    {
+     "text": "Tube Bar recordings",
+     "title": "Tube Bar prank calls",
+     "qid": "Q2936904",
+     "description": "Series of prank calls made in the 1970s",
+     "instanceOf": [
+      "Q1394256"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#1",
+   "section": "Idioms",
+   "text": "The voice of Homer, Dan Castellaneta, says he borrowed the phrase from James Finlayson, an actor in many Laurel and Hardy comedies, who pronounced it in a more elongated and whining tone.",
+   "links": [
+    {
+     "text": "James Finlayson",
+     "title": "James Finlayson (actor)",
+     "qid": "Q963194",
+     "description": "British actor (1887–1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Laurel and Hardy",
+     "title": "Laurel and Hardy",
+     "qid": "Q33497",
+     "description": "English-American comedy duo",
+     "instanceOf": [
+      "Q1141470",
+      "Q109288825"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#2",
+   "section": "Television",
+   "text": "The Simpsons has also influenced live-action shows like Malcolm in the Middle, which featured the use of sight gags and did not use a laugh track, unlike most sitcoms.",
+   "links": [
+    {
+     "text": "Malcolm in the Middle",
+     "title": "Malcolm in the Middle",
+     "qid": "Q242596",
+     "description": "American television sitcom (2000–2006)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "sight gags",
+     "title": "Visual gag",
+     "qid": "Q1191969",
+     "description": "Humor through visualization rather than sound or words",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "laugh track",
+     "title": "Laugh track",
+     "qid": "Q1427463",
+     "description": "Recorded laughter in broadcast comedy show",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#3",
+   "section": "Television",
+   "text": "Ricky Gervais called The Simpsons an influence on The Office, and fellow British sitcom Spaced was, according to its director Edgar Wright, \"an attempt to do a live-action The Simpsons\".",
+   "links": [
+    {
+     "text": "Ricky Gervais",
+     "title": "Ricky Gervais",
+     "qid": "Q23517",
+     "description": "English comedian (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Office",
+     "title": "The Office (British TV series)",
+     "qid": "Q23829",
+     "description": "British mockumentary television sitcom (2001–2003)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Spaced",
+     "title": "Spaced",
+     "qid": "Q114231",
+     "description": "British TV sitcom (1999–2001)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Edgar Wright",
+     "title": "Edgar Wright",
+     "qid": "Q522057",
+     "description": "English filmmaker (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#4",
+   "section": "Early success",
+   "text": "The rating is based on the number of household televisions that were tuned into the show, but Nielsen Media Research estimated that 33.6 million viewers watched the episode, making it the number one show in terms of actual viewers that week.",
+   "links": [
+    {
+     "text": "Nielsen Media Research",
+     "title": "Nielsen Media Research",
+     "qid": "Q699413",
+     "description": "American audience measurement service",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#5",
+   "section": "Awards and honors",
+   "text": "In that same issue, Time included Bart Simpson in the Time 100, the publication's list of the century's 100 most influential people.",
+   "links": [
+    {
+     "text": "Time 100",
+     "title": "Time 100: The Most Important People of the Century",
+     "qid": "Q2584203",
+     "description": "List of influential people of the 20th century",
+     "instanceOf": [
+      "Q13406463",
+      "Q5760634"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#6",
+   "section": "Perceived decline in quality",
+   "text": "Jim Schembri of The Sydney Morning Herald attributed the decline in quality to an abandonment of character-driven storylines in favor of celebrity cameo appearances and references to popular culture.",
+   "links": [
+    {
+     "text": "The Sydney Morning Herald",
+     "title": "The Sydney Morning Herald",
+     "qid": "Q390216",
+     "description": "Daily compact newspaper in Australia",
+     "instanceOf": [
+      "Q11032",
+      "Q35127",
+      "Q1416653",
+      "Q11396960"
+     ],
+     "year": 1831
+    },
+    {
+     "text": "cameo appearances",
+     "title": "Cameo appearance",
+     "qid": "Q191796",
+     "description": "Brief appearance in performing art",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#7",
+   "section": "Perceived decline in quality",
+   "text": "Jon Heacock of LucidWorks stated that \"for the first ten years [seasons], the show was consistently at the top of its game\", with \"so many moments, quotations, and references – both epic and obscure – that helped turn the Simpson family into the cultural icons that they remain to this day\".",
+   "links": [
+    {
+     "text": "Jon Heacock",
+     "title": "Jon Heacock",
+     "qid": "Q16193627",
+     "description": "American football player and coach (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "LucidWorks",
+     "title": "Lucidworks",
+     "qid": "Q6696906",
+     "description": "SaaS software company",
+     "instanceOf": [
+      "Q4830453",
+      "Q7397"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#8",
+   "section": "Perceived decline in quality",
+   "text": "In the season thirty-two episode \"I, Carumbus\", the show itself makes a nod to these concerns in its credits gag where the god Jupiter notes that \"It definitely feels like they're wrapping it up ... any day now.\"",
+   "links": [
+    {
+     "text": "season thirty-two",
+     "title": "The Simpsons season 32",
+     "qid": "Q61816313",
+     "description": "Season of television series",
+     "instanceOf": [
+      "Q125354488"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "I, Carumbus",
+     "title": "I, Carumbus",
+     "qid": "Q99362017",
+     "description": "2nd episode of the 32nd season of The Simpsons",
+     "instanceOf": [
+      "Q116048824"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "Jupiter",
+     "title": "Jupiter (god)",
+     "qid": "Q4649",
+     "description": "Chief deity of Roman state religion",
+     "instanceOf": [
+      "Q11688446",
+      "Q1589492",
+      "Q6058157"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#9",
+   "section": "Comic books",
+   "text": "The first comic strips based on The Simpsons appeared in 1991 in the magazine Simpsons Illustrated, which was a companion magazine to the show.",
+   "links": [
+    {
+     "text": "comic strips",
+     "title": "Comic strip",
+     "qid": "Q838795",
+     "description": "Short serialized comics",
+     "instanceOf": [
+      "Q26971562"
+     ],
+     "year": null
+    },
+    {
+     "text": "Simpsons Illustrated",
+     "title": "Simpsons Illustrated",
+     "qid": "Q2127092",
+     "description": "Magazine about The Simpsons",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "the-simpsons#10",
+   "section": "Video games",
+   "text": "Electronic Arts, which produced The Simpsons Game, secured the exclusive rights to create video games based on the show in 2005.",
+   "links": [
+    {
+     "text": "Electronic Arts",
+     "title": "Electronic Arts",
+     "qid": "Q173941",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q1137109",
+      "Q210167",
+      "Q891723"
+     ],
+     "year": 1982
+    }
+   ]
+  }
+ ]
+}

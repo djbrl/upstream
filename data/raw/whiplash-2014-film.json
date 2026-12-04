@@ -1,0 +1,113 @@
+{
+ "work": {
+  "title": "Whiplash (2014 film)",
+  "qid": "Q15648198",
+  "description": "2014 film by Damien Chazelle",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2014,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q18350026"
+   ],
+   "screenwriter": [
+    "Q18350026"
+   ],
+   "composer": [
+    "Q21012756"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "whiplash-2014-film#0",
+   "section": "Development",
+   "text": "While attending Princeton High School, writer-director Damien Chazelle was in a \"very competitive\" studio band and drew on the dread he felt in those years.",
+   "links": [
+    {
+     "text": "Princeton High School",
+     "title": "Princeton High School (New Jersey)",
+     "qid": "Q5353476",
+     "description": "High school in Mercer County, New Jersey, US",
+     "instanceOf": [
+      "Q9826"
+     ],
+     "year": 1898
+    },
+    {
+     "text": "Damien Chazelle",
+     "title": "Damien Chazelle",
+     "qid": "Q18350026",
+     "description": "American and French filmmaker (born 1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "whiplash-2014-film#1",
+   "section": "Critical response",
+   "text": "On the review aggregation website Rotten Tomatoes, Whiplash scored 94% based on 304 reviews, with an average rating of 8.6/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "whiplash-2014-film#2",
+   "section": "Critical response",
+   "text": "On Metacritic, it has a score of 89 out of 100, based on reviews from 49 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "whiplash-2014-film#3",
+   "section": "Legacy",
+   "text": "In June 2025, Tom Bernard, co-President of Sony Pictures Classics, cited Whiplash as among the best films to come from the studio in the 21st century.",
+   "links": [
+    {
+     "text": "Tom Bernard",
+     "title": "Tom Bernard",
+     "qid": "Q16886151",
+     "description": "American film distributor",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

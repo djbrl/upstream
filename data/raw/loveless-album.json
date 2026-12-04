@@ -1,0 +1,121 @@
+{
+ "work": {
+  "title": "Loveless (album)",
+  "qid": "Q174163",
+  "description": "1991 album by My Bloody Valentine",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1991,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q841042"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "loveless-album#0",
+   "section": "Lead",
+   "text": "Since its release, Loveless has been widely cited by critics as one of the greatest albums of all time, a landmark work of the shoegaze subgenre, and a significant influence on various subsequent artists.",
+   "links": [
+    {
+     "text": "shoegaze",
+     "title": "Shoegaze",
+     "qid": "Q272167",
+     "description": "Genre of alternative rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "loveless-album#1",
+   "section": "Aftermath",
+   "text": "According to sources, some of the music was possibly influenced by jungle music.",
+   "links": [
+    {
+     "text": "jungle music",
+     "title": "Jungle music",
+     "qid": "Q1102161",
+     "description": "Genre of electronic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "loveless-album#2",
+   "section": "Aftermath",
+   "text": "He told Magnet of his certainty in recording another My Bloody Valentine album, and attributed the sparse output to a lack of inspiration.",
+   "links": [
+    {
+     "text": "Magnet",
+     "title": "Magnet (magazine)",
+     "qid": "Q15864914",
+     "description": "American independent music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "loveless-album#3",
+   "section": "Legacy",
+   "text": "Critic Jim DeRogatis wrote that \"the forward-looking sounds of this unique disc have positioned the band as one of the most influential and inspiring bands since the Velvet Underground.\"",
+   "links": [
+    {
+     "text": "Jim DeRogatis",
+     "title": "Jim DeRogatis",
+     "qid": "Q723229",
+     "description": "American music critic and podcast host (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Velvet Underground",
+     "title": "The Velvet Underground",
+     "qid": "Q103550",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "loveless-album#4",
+   "section": "Legacy",
+   "text": "Also appearing on the album are musician Jeff Kazor of The Crooked Jades and engineer Bruce Kaphan who helped Feinstein create an \"acoustic wall of sound\" that emulates the original album's distorted layers.",
+   "links": [
+    {
+     "text": "Bruce Kaphan",
+     "title": "Bruce Kaphan",
+     "qid": "Q4977770",
+     "description": "",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

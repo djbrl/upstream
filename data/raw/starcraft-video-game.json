@@ -1,0 +1,199 @@
+{
+ "work": {
+  "title": "StarCraft (video game)",
+  "qid": "Q165929",
+  "description": "1998 real-time strategy game",
+  "instanceOf": [
+   "Q7889",
+   "Q112144412"
+  ],
+  "year": 1998,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q4100650"
+   ],
+   "developer": [
+    "Q178824"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q1077554"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "starcraft-video-game#0",
+   "section": "Development",
+   "text": "According to programmer Patrick Wyatt, the E3 1996 build of StarCraft fared especially poorly in comparison to Dominion: Storm Over Gift 3, another science fiction real-time strategy game which was being demoed at E3, despite the fact that the demo had been faked by Ion Storm employees; in reality, the demo for Dominion was actually a pre-rendered video that the employees were merely pretending to play.",
+   "links": [
+    {
+     "text": "Patrick Wyatt",
+     "title": "Patrick Wyatt",
+     "qid": "Q7147866",
+     "description": "American video game programmer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dominion: Storm Over Gift 3",
+     "title": "Dominion: Storm Over Gift 3",
+     "qid": "Q3034910",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Ion Storm",
+     "title": "Ion Storm",
+     "qid": "Q1070755",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "starcraft-video-game#1",
+   "section": "Development",
+   "text": "Bill Roper, one of the game's producers, stated this would be a major departure from the Warcraft approach, comparing its two equal sides to those of chess and stating that StarCraft would allow players to \"develop very unique strategies based on which species is being played, and will require players to think of different strategies to combat the other two species.\"",
+   "links": [
+    {
+     "text": "Bill Roper",
+     "title": "Bill Roper (video game producer)",
+     "qid": "Q862425",
+     "description": "American video game designer and producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "starcraft-video-game#2",
+   "section": "Development",
+   "text": "The continual delays inspired a group of StarCraft fans on the official forums who labeled themselves \"Operation: Can't Wait Any Longer\" to write a series of fictional stories in which the members of Operation CWAL attempted to retrieve the beta version of StarCraft from Blizzard's headquarters in Irvine, California.",
+   "links": [
+    {
+     "text": "beta",
+     "title": "Software release life cycle",
+     "qid": "Q1211457",
+     "description": "Stages in development and support of computer software",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Irvine, California",
+     "title": "Irvine, California",
+     "qid": "Q49219",
+     "description": "City in Orange County, California, US",
+     "instanceOf": [
+      "Q13218357",
+      "Q1549591",
+      "Q13218391"
+     ],
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "starcraft-video-game#3",
+   "section": "Music",
+   "text": "The musical score of the game was received well by reviewers, who have described it as \"appropriately melodic and dark\" and \"impressive\", with one reviewer noting that some of the music owed much of its inspiration to Jerry Goldsmith's score for the film Alien.",
+   "links": [
+    {
+     "text": "Jerry Goldsmith",
+     "title": "Jerry Goldsmith",
+     "qid": "Q235077",
+     "description": "American film composer (1929–2004)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "starcraft-video-game#4",
+   "section": "Music",
+   "text": "The first official game soundtrack, StarCraft: Game Music Vol. 1, was released in 2000, comprising tracks from both StarCraft and Brood War, as well as a sizable portion of remix tracks and music inspired by StarCraft, created by several South Korean disc jockeys.",
+   "links": [
+    {
+     "text": "Brood War",
+     "title": "StarCraft: Brood War",
+     "qid": "Q840409",
+     "description": "Expansion pack for StarCraft",
+     "instanceOf": [
+      "Q209163",
+      "Q112144412"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "starcraft-video-game#5",
+   "section": "Legacy",
+   "text": "During the 2022 Russian Invasion of Ukraine, Ukrainian presidential spokesman and Chief of Staff Oleksiy Arestovych described reports of a potential Russian offensive as a \"zerg rush\" of 10,000 volunteers (in reference to Zerg swarm species tactics from the game), and proceeded to explain the meaning of the term.",
+   "links": [
+    {
+     "text": "2022 Russian Invasion of Ukraine",
+     "title": "2022 Russian invasion of Ukraine",
+     "qid": "Q136556880",
+     "description": "Campaign in ongoing war since 2014",
+     "instanceOf": [
+      "Q467011"
+     ],
+     "year": null
+    },
+    {
+     "text": "Oleksiy Arestovych",
+     "title": "Oleksii Arestovych",
+     "qid": "Q63666332",
+     "description": "Former Ukrainian presidential adviser and blogger (born 1975)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "starcraft-video-game#6",
+   "section": "Merchandise",
+   "text": "A number of action figures and collectable statues based upon the characters and units in StarCraft have been produced by ToyCom.",
+   "links": [
+    {
+     "text": "action figures",
+     "title": "Action figure",
+     "qid": "Q343566",
+     "description": "Character toy figurine made commonly of plastic",
+     "instanceOf": [],
+     "year": 1964
+    }
+   ]
+  }
+ ]
+}

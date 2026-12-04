@@ -1,0 +1,232 @@
+{
+ "work": {
+  "title": "No Country for Old Men",
+  "qid": "Q183081",
+  "description": "2007 film by Ethan and Joel Coen",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2007,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q13595531",
+    "Q13595311"
+   ],
+   "screenwriter": [
+    "Q272610",
+    "Q13595531",
+    "Q13595311"
+   ],
+   "composer": [
+    "Q374754"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q13595531"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "no-country-for-old-men-film#0",
+   "section": "Lead",
+   "text": "No Country for Old Men is a 2007 American neo-Western crime thriller film written, directed, produced, and edited by Joel and Ethan Coen, based on Cormac McCarthy's 2005 novel.",
+   "links": [
+    {
+     "text": "neo-Western",
+     "title": "Contemporary Western",
+     "qid": "Q116955088",
+     "description": "Genre of fiction, primarily American, in various media",
+     "instanceOf": [
+      "Q108465955"
+     ],
+     "year": null
+    },
+    {
+     "text": "crime thriller film",
+     "title": "Crime film",
+     "qid": "Q959790",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Joel and Ethan Coen",
+     "title": "Coen brothers",
+     "qid": "Q56095",
+     "description": "American filmmakers",
+     "instanceOf": [
+      "Q125258836"
+     ],
+     "year": null
+    },
+    {
+     "text": "Cormac McCarthy",
+     "title": "Cormac McCarthy",
+     "qid": "Q272610",
+     "description": "American writer (1933–2023)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "2005 novel",
+     "title": "No Country for Old Men (novel)",
+     "qid": "Q611689",
+     "description": "2005 novel by Cormac McCarthy",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "no-country-for-old-men-film#1",
+   "section": "Lead",
+   "text": "The Guardian's John Patterson wrote: \"the Coens' technical abilities, and their feel for a landscape-based Western classicism reminiscent of Anthony Mann and Sam Peckinpah, are matched by few living directors\", and Peter Travers of Rolling Stone said that it is \"a new career peak for the Coen brothers\" and \"as entertaining as hell\".",
+   "links": [
+    {
+     "text": "The Guardian",
+     "title": "The Guardian",
+     "qid": "Q11148",
+     "description": "British national daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032"
+     ],
+     "year": 1821
+    },
+    {
+     "text": "Anthony Mann",
+     "title": "Anthony Mann",
+     "qid": "Q269975",
+     "description": "American film director (1906–1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sam Peckinpah",
+     "title": "Sam Peckinpah",
+     "qid": "Q51461",
+     "description": "American filmmaker (1925–1984)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Peter Travers",
+     "title": "Peter Travers",
+     "qid": "Q890207",
+     "description": "American film critic (born 1943 or 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rolling Stone",
+     "title": "Rolling Stone",
+     "qid": "Q33511",
+     "description": "American monthly music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "no-country-for-old-men-film#2",
+   "section": "Style",
+   "text": "Numerous critics cited the importance of chance to both the novel and the film, focusing on Chigurh's fate-deciding coin flipping, but noted that the nature of the film medium made it difficult to include the \"self-reflective qualities of McCarthy's novel.\"",
+   "links": [
+    {
+     "text": "coin flipping",
+     "title": "Coin flipping",
+     "qid": "Q825367",
+     "description": "Practice of throwing a coin in the air to choose between two alternatives",
+     "instanceOf": [
+      "Q3590573"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "no-country-for-old-men-film#3",
+   "section": "Critical response",
+   "text": "On the review aggregator Rotten Tomatoes, the film holds an approval rating of 93% based on reviews from 288 critics.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "no-country-for-old-men-film#4",
+   "section": "Critical response",
+   "text": "The film also holds a rating of 92 out of 100 on Metacritic, based on 39 reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "no-country-for-old-men-film#5",
+   "section": "Accolades",
+   "text": "The Screen Actors Guild gave a nomination nod to the cast for its \"Outstanding Performance\".",
+   "links": [
+    {
+     "text": "Screen Actors Guild",
+     "title": "Screen Actors Guild",
+     "qid": "Q1141037",
+     "description": "American labor union (1933–2012)",
+     "instanceOf": [
+      "Q178790"
+     ],
+     "year": 1933
+    }
+   ]
+  }
+ ]
+}

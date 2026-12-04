@@ -1,0 +1,6272 @@
+[
+ {
+  "work": {
+   "qid": "Q212863",
+   "title": "Pet Sounds",
+   "year": 1966,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "pet-sounds#0",
+    "section": "Lead",
+    "text": "Mike Love named the album in reference to its concluding sounds of barking dogs and the San Diego Zoo photoshoot that yielded its cover.",
+    "links": [
+     {
+      "qid": "Q453330",
+      "title": "Mike Love",
+      "description": "American singer and lyricist (1941–2026)",
+      "year": null
+     },
+     {
+      "qid": "Q818395",
+      "title": "San Diego Zoo",
+      "description": "Zoo in San Diego, California, U.S",
+      "year": 1916
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#1",
+    "section": "Lead",
+    "text": "Pet Sounds is recognized for its ambitious production and sophisticated harmonic structures, and it is widely regarded as among the greatest and most influential albums in music history.",
+    "links": [
+     {
+      "qid": "Q184421",
+      "title": "Harmony",
+      "description": "Aspect of music",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#2",
+    "section": "Writing sessions",
+    "text": "Asher later cited significant musical contributions to \"I Just Wasn't Made for These Times\", \"Caroline, No\", and \"That's Not Me\" and claimed conceptual input on three songs.",
+    "links": [
+     {
+      "qid": "Q897593",
+      "title": "I Just Wasn't Made for These Times",
+      "description": "1966 song by the Beach Boys",
+      "year": null
+     },
+     {
+      "qid": "Q601862",
+      "title": "Caroline, No",
+      "description": "1966 song by Brian Wilson and the Beach Boys",
+      "year": 1966
+     },
+     {
+      "qid": "Q685150",
+      "title": "That's Not Me (The Beach Boys song)",
+      "description": "1966 song by the Beach Boys",
+      "year": 1966
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#3",
+    "section": "Concept and lyrics",
+    "text": "Wilson identified Pet Sounds as an \"interpretation\" of Phil Spector's Wall of Sound technique that aimed to emulate aspects of Spector's productions, particularly the combination of color tones to create new textures.",
+    "links": [
+     {
+      "qid": "Q213793",
+      "title": "Phil Spector",
+      "description": "American record producer and murderer (1939–2021)",
+      "year": null
+     },
+     {
+      "qid": "Q1856554",
+      "title": "Wall of Sound",
+      "description": "Production method developed by Phil Spector",
+      "year": null
+     },
+     {
+      "qid": "Q176501",
+      "title": "Timbre",
+      "description": "Quality of a musical note or sound or tone",
+      "year": null
+     },
+     {
+      "qid": "Q325944",
+      "title": "Texture (music)",
+      "description": "Way in which tempo, melody, and harmony are combined in a musical composition",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#4",
+    "section": "Concept and lyrics",
+    "text": "In 2009, he said that although \"Rubber Soul didn't clarify my ideas for Pet Sounds\", the Beatles' use of sitar had inspired his choice of instrumentation for the album.",
+    "links": [
+     {
+      "qid": "Q229205",
+      "title": "Sitar",
+      "description": "Indian plucked stringed instrument",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#5",
+    "section": "Concept and lyrics",
+    "text": "Nelson Riddle's orchestral arrangements also influenced Wilson's approach; biographer Jon Stebbins felt Riddle's impact was more pronounced than Spector's on the album.",
+    "links": [
+     {
+      "qid": "Q961851",
+      "title": "Nelson Riddle",
+      "description": "American arranger, composer, bandleader and orchestrator (1921–1985)",
+      "year": null
+     },
+     {
+      "qid": "Q6271624",
+      "title": "Jon Stebbins",
+      "description": "Musical artist",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#6",
+    "section": "Spirituality and coming of age themes",
+    "text": "Suffering from lifelong auditory hallucinations that emerged shortly after his first LSD experience, he later attributed the drug's influence to himself developing \"insecurities ... which I think went into the music\".",
+    "links": [
+     {
+      "qid": "Q1054088",
+      "title": "Auditory hallucination",
+      "description": "Perception of sound without auditory stimulus",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#7",
+    "section": "Spirituality and coming of age themes",
+    "text": "Lambert argued that Wilson likely intended a narrative, influenced by \"theme albums\" by Frank Sinatra and the Four Freshmen.",
+    "links": [
+     {
+      "qid": "Q40912",
+      "title": "Frank Sinatra",
+      "description": "American singer and actor (1915–1998)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#8",
+    "section": "Genre, debate over categorization and psychedelia",
+    "text": "Johnston heard persistent doo-wop and R&B influences.",
+    "links": [
+     {
+      "qid": "Q546359",
+      "title": "Doo-wop",
+      "description": "Style of rhythm and blues music",
+      "year": 1930
+     },
+     {
+      "qid": "Q45981",
+      "title": "Rhythm and blues",
+      "description": "Music genre originating in the 1940s in the United States",
+      "year": 1938
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#9",
+    "section": "Genre, debate over categorization and psychedelia",
+    "text": "Having seldom used string ensembles prior to Pet Sounds, Wilson drew from older popular music styles, as did Spector, and some of his innovations had precedents in 1950s incidental music and Muzak arrangements.",
+    "links": [
+     {
+      "qid": "Q1090674",
+      "title": "String orchestra",
+      "description": "Musical ensemble",
+      "year": null
+     },
+     {
+      "qid": "Q1147752",
+      "title": "Incidental music",
+      "description": "Musical composition for a play",
+      "year": null
+     },
+     {
+      "qid": "Q17155557",
+      "title": "Muzak",
+      "description": "Brand of background music",
+      "year": 1922
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#10",
+    "section": "Genre, debate over categorization and psychedelia",
+    "text": "Academics Paul Hegarty and Martin Halliwell attribute the psychedelic sound to Wilson's production approach—eclectic instrumentation, echo, reverb, and Spector-inspired techniques—which created layered and interwoven soundscapes.",
+    "links": [
+     {
+      "qid": "Q7151223",
+      "title": "Paul Hegarty (musician)",
+      "description": "Musician",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#11",
+    "section": "Genre, debate over categorization and psychedelia",
+    "text": "The term \"baroque pop\" was absent from early critical discussions about Pet Sounds, which instead favored \"progressive\", and emerged later in 1990s critiques of artists it influenced.",
+    "links": [
+     {
+      "qid": "Q46046",
+      "title": "Baroque pop",
+      "description": "Music genre",
+      "year": 1965
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#12",
+    "section": "Structural unity",
+    "text": "The use of major and minor submediants, which establish tonic–submediant (I–vi/VI) relationships in all key-shifting tracks except \"God Only Knows\", is cited by Lambert as another \"important source of overall unity\".",
+    "links": [
+     {
+      "qid": "Q2482085",
+      "title": "Submediant",
+      "description": "Tonal degree of the diatonic scale",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#13",
+    "section": "Structural unity",
+    "text": "(1963), may have been inspired by the Beatles' \"I'll Be Back\" (1964).",
+    "links": [
+     {
+      "qid": "Q2455161",
+      "title": "I'll Be Back (song)",
+      "description": "1964 song by the Beatles",
+      "year": 1964
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#14",
+    "section": "Side one",
+    "text": "Musicologist Larry Starr references the piece's unusual AABCC structure as an example of the album's occasional formal experimentation.",
+    "links": [
+     {
+      "qid": "Q6490726",
+      "title": "Larry M. Starr",
+      "description": "Academic administrator",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#15",
+    "section": "Sleeve design and title",
+    "text": "Brian, in the 1970s, told biographer Byron Preiss the album was named for \"the dogs\", and later suggested the name paid homage to Phil Spector through shared initials (PS).",
+    "links": [
+     {
+      "qid": "Q1018628",
+      "title": "Byron Preiss",
+      "description": "American writer, editor, and publisher",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#16",
+    "section": "Smile and spiritual successors",
+    "text": "Wilson, in 1976, cited the band's 1968 release Friends as his second \"solo album\" after Pet Sounds.",
+    "links": [
+     {
+      "qid": "Q175658",
+      "title": "Friends (The Beach Boys album)",
+      "description": "1968 album by the Beach Boys",
+      "year": 1968
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#17",
+    "section": "Popular music and record production",
+    "text": "Despite limited initial commercial success, its impact was immediate and far-reaching, later influencing artists across rock, pop, hip-hop, jazz, electronic, experimental, and punk.",
+    "links": [
+     {
+      "qid": "Q11401",
+      "title": "Hip-hop",
+      "description": "Music genre",
+      "year": 1973
+     },
+     {
+      "qid": "Q9778",
+      "title": "Electronic music",
+      "description": "Music genre that uses electronic instruments",
+      "year": 1920
+     },
+     {
+      "qid": "Q1640319",
+      "title": "Experimental music",
+      "description": "Music genre",
+      "year": 1960
+     },
+     {
+      "qid": "Q3071",
+      "title": "Punk rock",
+      "description": "Music genre",
+      "year": 1975
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#18",
+    "section": "Rock, psychedelic, and progressive music",
+    "text": "The album is also cited as a precursor to synthesizer adoption; music writer Jeff Nordstedt contends that Wilson's layered instrumental combinations, achieved without electronic tools, foreshadowed and \"fueled the drive toward\" the synthesizer's capacity to unify organic tones into novel timbres.",
+    "links": [
+     {
+      "qid": "Q163829",
+      "title": "Synthesizer",
+      "description": "Electronic musical instrument",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#19",
+    "section": "Rock, psychedelic, and progressive music",
+    "text": "According to music writer Noel Murray, while the Beach Boys' music diverged from the subsequent sunshine pop movement—a retrospective label for music originally categorized as \"soft pop\" or \"soft rock\"—the record's orchestration techniques were widely emulated by producers.",
+    "links": [
+     {
+      "qid": "Q2461933",
+      "title": "Sunshine pop",
+      "description": "Subgenre of pop music",
+      "year": 1965
+     },
+     {
+      "qid": "Q217191",
+      "title": "Soft rock",
+      "description": "Music genre derived from popular and rock music",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#20",
+    "section": "Rock, psychedelic, and progressive music",
+    "text": "Jimmy Webb, who penned songs for several of these groups, cited Pet Sounds as a benchmark work, declaring, \"There's no way I can overemphasize its importance to us, in terms of inspiration and our development.\"",
+    "links": [
+     {
+      "qid": "Q1287983",
+      "title": "Jimmy Webb",
+      "description": "American songwriter, composer, and singer (born 1946)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#21",
+    "section": "Rock, psychedelic, and progressive music",
+    "text": "Chicago Reader's Noah Berlatsky posited that the Beach Boys helped bridge a gap between the pop harmonizing and \"melancholy\" of the Drifters and the \"psychedelic\" experimentation of the Chi-Lites, influencing the development of smooth soul.",
+    "links": [
+     {
+      "qid": "Q2076422",
+      "title": "Chicago Reader",
+      "description": "Alternative weekly newspaper in Chicago",
+      "year": 1971
+     },
+     {
+      "qid": "Q1060576",
+      "title": "The Drifters",
+      "description": "American pop and R&B/soul vocal group",
+      "year": 1953
+     },
+     {
+      "qid": "Q467933",
+      "title": "The Chi-Lites",
+      "description": "American R&B/soul vocal group from Chicago, Illinois",
+      "year": null
+     },
+     {
+      "qid": "Q3963051",
+      "title": "Smooth soul",
+      "description": "Music genre",
+      "year": 1975
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#22",
+    "section": "Rock, psychedelic, and progressive music",
+    "text": "The album's impact extended to the mid-1970s subgenre later dubbed \"yacht rock\", retroactively applied to soft rock characterized by jazz-influenced arrangements, introspective lyrics, and apolitical themes; in particular, the track \"Sloop John B\" is frequently cited as a precursor to the genre's occasional nautical themes.",
+    "links": [
+     {
+      "qid": "Q28401124",
+      "title": "Yacht rock",
+      "description": "Neologism for 1970s–1980s soft rock music style",
+      "year": 1971
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#23",
+    "section": "Rock, psychedelic, and progressive music",
+    "text": "It influenced producer Tony Clarke's orchestral-rock fusion on the Moody Blues' Days of Future Passed (1967).",
+    "links": [
+     {
+      "qid": "Q2360618",
+      "title": "Tony Clarke (music producer)",
+      "description": "English record producer and guitarist (1941–2010)",
+      "year": null
+     },
+     {
+      "qid": "Q211965",
+      "title": "The Moody Blues",
+      "description": "English rock band",
+      "year": 1964
+     },
+     {
+      "qid": "Q555980",
+      "title": "Days of Future Passed",
+      "description": "1967 studio album by The Moody Blues",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#24",
+    "section": "Rock, psychedelic, and progressive music",
+    "text": "Musician and journalist Andy Gill suggested that Pet Sounds ultimately inspired rock bands to \"get clever\" and experiment with orchestration and time signatures.",
+    "links": [
+     {
+      "qid": "Q2524045",
+      "title": "Andy Gill",
+      "description": "British guitarist and record producer (1956–2020)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#25",
+    "section": "Indie/alternative music and continued impact",
+    "text": "By the 1990s, Pet Sounds had become a major influence on indie pop, with Wilson described as a \"godfather\" to indie musicians influenced by his melodic sensibilities, studio experimentation, and chamber orchestrations.",
+    "links": [
+     {
+      "qid": "Q842324",
+      "title": "Indie pop",
+      "description": "Genre of pop music",
+      "year": 1980
+     },
+     {
+      "qid": "Q189201",
+      "title": "Chamber music",
+      "description": "Form of classical music composed for a small group of instruments",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#26",
+    "section": "Indie/alternative music and continued impact",
+    "text": "During the mid-1990s, underground artists including Cardinal, the High Llamas, Yum-Yum, and members of the Elephant 6 collective drew inspiration from the album's arrangements, spurring a movement termed \"ork-pop\".",
+    "links": [
+     {
+      "qid": "Q96374447",
+      "title": "Cardinal (band)",
+      "description": "American indie-pop band",
+      "year": null
+     },
+     {
+      "qid": "Q729248",
+      "title": "Elephant 6",
+      "description": "American musical collective",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#27",
+    "section": "Indie/alternative music and continued impact",
+    "text": "The album has been cited as a precursor to emo music, with writer Sean Cureton identifying parallels in the introspective themes of Weezer's Pinkerton (1996) and Death Cab for Cutie's Transatlanticism (2003).",
+    "links": [
+     {
+      "qid": "Q10926",
+      "title": "Emo",
+      "description": "Music genre derivative of punk rock",
+      "year": 1984
+     },
+     {
+      "qid": "Q209956",
+      "title": "Weezer",
+      "description": "American rock band",
+      "year": 1992
+     },
+     {
+      "qid": "Q1536639",
+      "title": "Pinkerton (album)",
+      "description": "1996 studio album by Weezer",
+      "year": 1996
+     },
+     {
+      "qid": "Q16414",
+      "title": "Death Cab for Cutie",
+      "description": "American rock band",
+      "year": 1997
+     },
+     {
+      "qid": "Q16418",
+      "title": "Transatlanticism",
+      "description": "2003 studio album by Death Cab for Cutie",
+      "year": 2003
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#28",
+    "section": "Indie/alternative music and continued impact",
+    "text": "In 1998, Lester cited the High Llamas, Saint Etienne, Stereolab, Air, Kid Loco, and Lewis Taylor among \"today's most interesting acts\" drawing on Wilson's songwriting as part of a broader \"electronic pop\" category.",
+    "links": [
+     {
+      "qid": "Q318452",
+      "title": "Air (French band)",
+      "description": "French music duo",
+      "year": 1995
+     },
+     {
+      "qid": "Q1277171",
+      "title": "Kid Loco",
+      "description": "Musical artist",
+      "year": null
+     },
+     {
+      "qid": "Q1363303",
+      "title": "Lewis Taylor",
+      "description": "Musical artist",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#29",
+    "section": "Indie/alternative music and continued impact",
+    "text": "The Japanese release Smiling Pets was one of the earliest tribute albums dedicated to Pet Sounds, including contributions from Seagull Screaming Kiss Her Kiss Her and Melt Banana.",
+    "links": [
+     {
+      "qid": "Q16206156",
+      "title": "Smiling Pets",
+      "description": "1998 compilation album by various artists",
+      "year": 1998
+     },
+     {
+      "qid": "Q482994",
+      "title": "Album",
+      "description": "Collection of audio recordings",
+      "year": null
+     },
+     {
+      "qid": "Q7440464",
+      "title": "Seagull Screaming Kiss Her Kiss Her",
+      "description": "Japanese rock band",
+      "year": null
+     },
+     {
+      "qid": "Q1119071",
+      "title": "Melt-Banana",
+      "description": "Japanese noise rock band",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#30",
+    "section": "Indie/alternative music and continued impact",
+    "text": "To honor the album's 50th anniversary, 26 artists contributed to a Pitchfork retrospective on its enduring influence, including comments from members of Talking Heads, Yo La Tengo, Chairlift, and Deftones, among others.",
+    "links": [
+     {
+      "qid": "Q205001",
+      "title": "Talking Heads",
+      "description": "American rock band",
+      "year": 1975
+     },
+     {
+      "qid": "Q221021",
+      "title": "Yo La Tengo",
+      "description": "American indie rock band",
+      "year": 1984
+     },
+     {
+      "qid": "Q762601",
+      "title": "Chairlift (band)",
+      "description": "American synth-pop band",
+      "year": 2005
+     },
+     {
+      "qid": "Q485039",
+      "title": "Deftones",
+      "description": "American alternative metal band",
+      "year": 1988
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#31",
+    "section": "Indie/alternative music and continued impact",
+    "text": "PopMatters contributor Danilo Castro acknowledged the album had \"restructured the landscape of modern music in its image\", with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean.",
+    "links": [
+     {
+      "qid": "Q1322364",
+      "title": "PopMatters",
+      "description": "International online pop culture magazine",
+      "year": 1999
+     },
+     {
+      "qid": "Q5383",
+      "title": "David Bowie",
+      "description": "English musician and actor (1947–2016)",
+      "year": null
+     },
+     {
+      "qid": "Q1225",
+      "title": "Bruce Springsteen",
+      "description": "American musician and songwriter (born 1949)",
+      "year": null
+     },
+     {
+      "qid": "Q523184",
+      "title": "The Flaming Lips",
+      "description": "American rock band",
+      "year": 1983
+     },
+     {
+      "qid": "Q15935",
+      "title": "Kanye West",
+      "description": "American rapper and producer (born 1977)",
+      "year": null
+     },
+     {
+      "qid": "Q852335",
+      "title": "Fleet Foxes",
+      "description": "American indie folk band",
+      "year": 2001
+     },
+     {
+      "qid": "Q357645",
+      "title": "Frank Ocean",
+      "description": "American singer (born 1987)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#32",
+    "section": "Before the 1990s",
+    "text": "Melody Maker journalist Richard Williams, in a 1971 reappraisal, shared this sentiment, attributing the album's muted reception, relative to the Beatles, to a perceived narrower range of influences.",
+    "links": [
+     {
+      "qid": "Q7330008",
+      "title": "Richard Williams (journalist)",
+      "description": "British music and sports journalist (born 1947)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#33",
+    "section": "Later acclaim",
+    "text": "Music critic Tim Sommer considered it the greatest album of all time, \"probably by about 20 or 30 lengths\", and distinguished it as the only one among frequently cited masterpieces like Jethro Tull's Thick as a Brick (1972), Pink Floyd's The Dark Side of the Moon (1973), and Radiohead's OK Computer to have been written from a teenage or adolescent perspective.",
+    "links": [
+     {
+      "qid": "Q7804313",
+      "title": "Tim Sommer",
+      "description": "American music journalist and producer",
+      "year": null
+     },
+     {
+      "qid": "Q192353",
+      "title": "Jethro Tull (band)",
+      "description": "British rock band",
+      "year": 1967
+     },
+     {
+      "qid": "Q19076",
+      "title": "Thick as a Brick",
+      "description": "1972 studio album by Jethro Tull",
+      "year": 1972
+     },
+     {
+      "qid": "Q150901",
+      "title": "The Dark Side of the Moon",
+      "description": "1973 studio album by Pink Floyd",
+      "year": 1973
+     }
+    ]
+   },
+   {
+    "id": "pet-sounds#34",
+    "section": "Totemic status and criticism",
+    "text": "Comedian Fred Armisen portrayed a character in the television series Portlandia (2011–2018) that was based on his observations of recording engineers fixated on Pet Sounds and vintage studio equipment, whom he likened to 1950s car enthusiasts in their technical obsession.",
+    "links": [
+     {
+      "qid": "Q14535",
+      "title": "Fred Armisen",
+      "description": "American comedian and actor (born 1966)",
+      "year": null
+     },
+     {
+      "qid": "Q1645442",
+      "title": "Portlandia",
+      "description": "2011 American TV series",
+      "year": 2011
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q163872",
+   "title": "The Dark Knight",
+   "year": 2008,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "the-dark-knight#0",
+    "section": "Lead",
+    "text": "Based on the DC Comics superhero Batman, it is the sequel to Batman Begins (2005), and the second installment in The Dark Knight trilogy.",
+    "links": [
+     {
+      "qid": "Q2924461",
+      "title": "DC Comics",
+      "description": "American comic book publisher",
+      "year": 1977
+     },
+     {
+      "qid": "Q2695156",
+      "title": "Batman",
+      "description": "DC Comics superhero",
+      "year": 1939
+     },
+     {
+      "qid": "Q166262",
+      "title": "Batman Begins",
+      "description": "2005 film by Christopher Nolan",
+      "year": 2005
+     },
+     {
+      "qid": "Q2111133",
+      "title": "Batman in film",
+      "description": "Film adaptations of the DC superhero",
+      "year": 1940
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#1",
+    "section": "Writing",
+    "text": "Influenced by films such as The Godfather (1972) and Heat (1995), and maintaining the tone of Batman Begins, their finished script bore more resemblance to a crime drama than a traditional superhero film.",
+    "links": [
+     {
+      "qid": "Q47703",
+      "title": "The Godfather",
+      "description": "1972 film by Francis Ford Coppola",
+      "year": 1972
+     },
+     {
+      "qid": "Q42198",
+      "title": "Heat (1995 film)",
+      "description": "Crime drama film by Michael Mann",
+      "year": 1995
+     },
+     {
+      "qid": "Q1535153",
+      "title": "Superhero film",
+      "description": "Film genre revolving around superheroes",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#2",
+    "section": "Writing",
+    "text": "Comic-book influences included writer Frank Miller's 1980s works, which portray characters in a serious tone, and the limited series Batman: The Long Halloween (1996–1997), which explores the relationship between Batman, Dent, and Gordon.",
+    "links": [
+     {
+      "qid": "Q207676",
+      "title": "Frank Miller",
+      "description": "American writer, artist, and director (born 1957)",
+      "year": null
+     },
+     {
+      "qid": "Q512835",
+      "title": "Batman: The Long Halloween",
+      "description": "Limited comic book series by Jeph Loeb (1996–1997)",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#3",
+    "section": "Writing",
+    "text": "The Nolans identified the traits common to his media incarnations and were influenced by the character's comic-book appearances as well as the villain Dr.",
+    "links": [
+     {
+      "qid": "Q590350",
+      "title": "Dr. Mabuse",
+      "description": "Fictional villain created by Norbert Jacques",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#4",
+    "section": "Writing",
+    "text": "Writer Alan Moore's graphic novel, Batman: The Killing Joke (1988), did not influence the main narrative but Christopher believed his interpretation of the Joker as someone partially driven to prove anyone can become like him when pushed far enough helped the Nolans give purpose to an \"inherently purposeless\" character.",
+    "links": [
+     {
+      "qid": "Q205739",
+      "title": "Alan Moore",
+      "description": "English author (born 1953)",
+      "year": null
+     },
+     {
+      "qid": "Q725377",
+      "title": "Graphic novel",
+      "description": "Book with primarily comics contents",
+      "year": null
+     },
+     {
+      "qid": "Q240358",
+      "title": "Batman: The Killing Joke",
+      "description": "1988 graphic novel by Alan Moore and Brian Bolland",
+      "year": 1988
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#5",
+    "section": "Special effects and design",
+    "text": "Corbould's team built the Batpod, which is based on a prototype Crowley and Nolan built by combining different commercial model components.",
+    "links": [
+     {
+      "qid": "Q6417941",
+      "title": "Kitbashing",
+      "description": "Creation of a new model by combining elements of multiple commercial kit models",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#6",
+    "section": "Special effects and design",
+    "text": "Influence also came from the 1953 painting Study after Velázquez's Portrait of Pope Innocent X by Francis Bacon—suggested by Nolan—and the character's comic-book appearances.",
+    "links": [
+     {
+      "qid": "Q3976302",
+      "title": "Study after Velázquez's Portrait of Pope Innocent X",
+      "description": "1953 painting by Francis Bacon",
+      "year": 1953
+     },
+     {
+      "qid": "Q154340",
+      "title": "Francis Bacon (artist)",
+      "description": "Irish-born British figurative painter (1909–1992)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#7",
+    "section": "Special effects and design",
+    "text": "Prosthetics supervisor Conor O'Sullivan created Joker's scars, which he partly based on a scarred delivery man he met, and used his own technique to create and apply the supple, skin-like prosthesis.",
+    "links": [
+     {
+      "qid": "Q16253881",
+      "title": "Conor O'Sullivan (make-up artist)",
+      "description": "British prosthetic makeup artist",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#8",
+    "section": "Special effects and design",
+    "text": "John Caglione Jr designed Joker's \"organic\" makeup to look as though it had been worn for days; this idea was partly based on more of Bacon's works.",
+    "links": [
+     {
+      "qid": "Q6224742",
+      "title": "John Caglione Jr.",
+      "description": "American make-up artist",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#9",
+    "section": "Music",
+    "text": "He could not make it work, however, and used two notes with alternating tempos and a \"punk\" influence.",
+    "links": [
+     {
+      "qid": "Q3071",
+      "title": "Punk rock",
+      "description": "Music genre",
+      "year": 1975
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#10",
+    "section": "Music",
+    "text": "The theme was influenced by electronic music innovators Kraftwerk and Zimmer's work with rock band The Damned.",
+    "links": [
+     {
+      "qid": "Q9778",
+      "title": "Electronic music",
+      "description": "Music genre that uses electronic instruments",
+      "year": 1920
+     },
+     {
+      "qid": "Q44892",
+      "title": "Kraftwerk",
+      "description": "German electronic band",
+      "year": 1961
+     },
+     {
+      "qid": "Q940536",
+      "title": "The Damned (band)",
+      "description": "English rock band",
+      "year": 1976
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#11",
+    "section": "Marketing and anti-piracy",
+    "text": "Influenced by the script and the comic books The Killing Joke, The Long Halloween, and Arkham Asylum: A Serious House on Serious Earth (1989), 42 Entertainment paced the ARG over annual events, although Warner Bros. rejected their ideas to use Jokerized Santas at Christmas, coffins filled with chattering teeth on Mother's Day (mocking Wayne's late mother), and Batman actors on rooftops due to safety concerns.",
+    "links": [
+     {
+      "qid": "Q791347",
+      "title": "Arkham Asylum: A Serious House on Serious Earth",
+      "description": "1989 Batman graphic novel by Grant Morrison",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#12",
+    "section": "Marketing and anti-piracy",
+    "text": "Following Ledger's death, the campaign continued unchanged with a focus on Dent's election, which was influenced by the ongoing 2008 United States presidential election.",
+    "links": [
+     {
+      "qid": "Q45578",
+      "title": "2008 United States presidential election",
+      "description": "Election of Barack Obama",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#13",
+    "section": "Context",
+    "text": "Analysts said its success would be influenced by the lengthy running time that limited the number of screenings per day, and counter-programming from the romantic comedy Mamma Mia!—which surveyed well with women—and the family comedy Space Chimps.",
+    "links": [
+     {
+      "qid": "Q17150965",
+      "title": "Counterprogramming (film distribution)",
+      "description": "Film industry marketing strategy",
+      "year": null
+     },
+     {
+      "qid": "Q188850",
+      "title": "Mamma Mia! (film)",
+      "description": "2008 film by Phyllida Lloyd",
+      "year": 2008
+     },
+     {
+      "qid": "Q2558033",
+      "title": "Space Chimps",
+      "description": "2008 animated comic science fiction film",
+      "year": 2008
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#14",
+    "section": "Critical response",
+    "text": "On Metacritic the film has a weighted average score of 85 out of 100 based on 41 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#15",
+    "section": "Accolades",
+    "text": "Before The Dark Knight's release, film industry discourse focused on Ledger potentially earning an Academy Award nomination at the 81st Academy Awards in 2009, making him only the seventh person to be nominated posthumously, and if the decision would be influenced by his death or performance.",
+    "links": [
+     {
+      "qid": "Q190441",
+      "title": "81st Academy Awards",
+      "description": "Award ceremony for films of 2008",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#16",
+    "section": "Terrorism and escalation",
+    "text": "The scene in which Batman stands in the ruins of a destroyed building, having failed to prevent the Joker's plot, is reminiscent of the World Trade Center site after September 11.",
+    "links": [
+     {
+      "qid": "Q1692282",
+      "title": "World Trade Center site",
+      "description": "Region in New York City",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#17",
+    "section": "Terrorism and escalation",
+    "text": "Adlakha described this act as a \"militaristic fantasy\", in which a significant violation of civil liberties is required through the means of advanced technology to capture a dangerous terrorist, reminiscent of the 2001 Patriot Act.",
+    "links": [
+     {
+      "qid": "Q221689",
+      "title": "Patriot Act",
+      "description": "2001 United States anti-terrorism law",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#18",
+    "section": "Cultural influence",
+    "text": "Before The Dark Knight, superhero films closely emulated their comic-book source material, and though the genre had seen significant successes such as Superman (1978), Batman (1989), X-Men (2000), and Spider-Man (2002), they were often considered disposable entertainment that did not garner much industry respect.",
+    "links": [
+     {
+      "qid": "Q213053",
+      "title": "Superman (1978 film)",
+      "description": "1978 superhero film by Richard Donner",
+      "year": 1978
+     },
+     {
+      "qid": "Q116852",
+      "title": "Batman (1989 film)",
+      "description": "1989 superhero film by Tim Burton",
+      "year": 1989
+     },
+     {
+      "qid": "Q106182",
+      "title": "X-Men (film)",
+      "description": "2000 film",
+      "year": 2000
+     },
+     {
+      "qid": "Q484442",
+      "title": "Spider-Man (2002 film)",
+      "description": "2002 film by Sam Raimi",
+      "year": 2002
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#19",
+    "section": "Cultural influence",
+    "text": "The MCU is seen as a successful continuation of what made The Dark Knight a success, combining genres and tones relevant to each respective film while treating the source material seriously, unlike the DC Extended Universe, which more closely emulated the tone of The Dark Knight but failed to replicate its success.",
+    "links": [
+     {
+      "qid": "Q18281265",
+      "title": "DC Extended Universe",
+      "description": "2013–2023 superhero media franchise",
+      "year": 2013
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#20",
+    "section": "Cultural influence",
+    "text": "Directors including Sam Mendes (Skyfall, 2012), Ryan Coogler (Black Panther), and David Ayer (Suicide Squad, 2016), have cited it as an influence on their work, Steven Spielberg and Leonardo DiCaprio listed it among their favorite films, and Timothée Chalamet said it inspired him to become an actor.",
+    "links": [
+     {
+      "qid": "Q223233",
+      "title": "Sam Mendes",
+      "description": "British filmmaker and stage director (born 1965)",
+      "year": null
+     },
+     {
+      "qid": "Q4941",
+      "title": "Skyfall",
+      "description": "2012 James Bond film by Sam Mendes",
+      "year": 2012
+     },
+     {
+      "qid": "Q7383978",
+      "title": "Ryan Coogler",
+      "description": "American filmmaker (born 1986)",
+      "year": null
+     },
+     {
+      "qid": "Q1091339",
+      "title": "David Ayer",
+      "description": "American filmmaker (born 1968)",
+      "year": null
+     },
+     {
+      "qid": "Q18604504",
+      "title": "Suicide Squad (2016 film)",
+      "description": "2016 American film by David Ayer",
+      "year": 2016
+     },
+     {
+      "qid": "Q8877",
+      "title": "Steven Spielberg",
+      "description": "American filmmaker (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q38111",
+      "title": "Leonardo DiCaprio",
+      "description": "American actor (born 1974)",
+      "year": null
+     },
+     {
+      "qid": "Q19877770",
+      "title": "Timothée Chalamet",
+      "description": "American and French actor (born 1995)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#21",
+    "section": "Cultural influence",
+    "text": "Joker's appearance became a popular Halloween costume and also influenced the 2009 Barack Obama \"Joker\" poster.",
+    "links": [
+     {
+      "qid": "Q4858105",
+      "title": "Barack Obama \"Joker\" poster",
+      "description": "Digitally manipulated image of former United States President Barack Obama",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-dark-knight#22",
+    "section": "Retrospective assessments",
+    "text": "Jordan cited the character as an inspiration for his character Erik Killmonger in Black Panther.",
+    "links": [
+     {
+      "qid": "Q5388669",
+      "title": "Erik Killmonger",
+      "description": "Marvel Comics character",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q220726",
+   "title": "Kid A",
+   "year": 2000,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "kid-a#0",
+    "section": "Lead",
+    "text": "Departing from their earlier sound, Radiohead incorporated influences from electronic music, krautrock, jazz and 20th-century classical music, with a wider range of instruments and effects.",
+    "links": [
+     {
+      "qid": "Q9778",
+      "title": "Electronic music",
+      "description": "Music genre that uses electronic instruments",
+      "year": 1920
+     },
+     {
+      "qid": "Q320592",
+      "title": "Krautrock",
+      "description": "Music genre that originated in Germany in the late 1960s",
+      "year": 1967
+     },
+     {
+      "qid": "Q8341",
+      "title": "Jazz",
+      "description": "Music genre",
+      "year": 1917
+     },
+     {
+      "qid": "Q1338153",
+      "title": "20th-century classical music",
+      "description": "Art movement",
+      "year": 1900
+     }
+    ]
+   },
+   {
+    "id": "kid-a#1",
+    "section": "Recording",
+    "text": "He cited the later Beatles albums as examples of effective sequencing.",
+    "links": [
+     {
+      "qid": "Q1299",
+      "title": "The Beatles",
+      "description": "English rock band",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "kid-a#2",
+    "section": "Tracks",
+    "text": "In November 1999, Radiohead recorded a brass section inspired by the \"organised chaos\" of The Complete Town Hall Concert by the jazz musician Charles Mingus, instructing the musicians to sound like a \"traffic jam\".",
+    "links": [
+     {
+      "qid": "Q16824192",
+      "title": "Brass section",
+      "description": "Group of brass instruments in an ensemble",
+      "year": null
+     },
+     {
+      "qid": "Q7727198",
+      "title": "The Complete Town Hall Concert",
+      "description": "1962 live album by Charles Mingus",
+      "year": null
+     },
+     {
+      "qid": "Q107432",
+      "title": "Charles Mingus",
+      "description": "American jazz musician (1922–1979)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#3",
+    "section": "Tracks",
+    "text": "For Kid A, Yorke recorded it on a pedal organ, influenced by the songwriter Tom Waits.",
+    "links": [
+     {
+      "qid": "Q12460259",
+      "title": "Pump organ",
+      "description": "Free-reed organ musical instrument",
+      "year": null
+     },
+     {
+      "qid": "Q184805",
+      "title": "Tom Waits",
+      "description": "American musician and actor (born 1949)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#4",
+    "section": "Tracks",
+    "text": "Radiohead added harp samples and double bass, attempting to emulate the soundtracks of 1950s Disney films.",
+    "links": [
+     {
+      "qid": "Q47369",
+      "title": "Harp",
+      "description": "Plucked string instrument",
+      "year": null
+     },
+     {
+      "qid": "Q80019",
+      "title": "Double bass",
+      "description": "Bowed string instrument",
+      "year": 1400
+     },
+     {
+      "qid": "Q7414",
+      "title": "The Walt Disney Company",
+      "description": "American media and entertainment conglomerate",
+      "year": 1923
+     }
+    ]
+   },
+   {
+    "id": "kid-a#5",
+    "section": "Style and influences",
+    "text": "Kid A incorporates influences from electronic artists on Warp Records such as the 1990s IDM artists Aphex Twin and Autechre; 1970s Krautrock bands such as Can; the jazz of Charles Mingus, Alice Coltrane and Miles Davis; and abstract hip-hop from the Mo'Wax label, including Blackalicious and DJ Krush.",
+    "links": [
+     {
+      "qid": "Q543707",
+      "title": "Warp Records",
+      "description": "British independent record label",
+      "year": 1989
+     },
+     {
+      "qid": "Q660984",
+      "title": "Intelligent dance music",
+      "description": "Loose label for experimental electronic music",
+      "year": 1992
+     },
+     {
+      "qid": "Q223161",
+      "title": "Aphex Twin",
+      "description": "British electronic musician (born 1971)",
+      "year": null
+     },
+     {
+      "qid": "Q247237",
+      "title": "Autechre",
+      "description": "English electronic music duo",
+      "year": 1987
+     },
+     {
+      "qid": "Q320592",
+      "title": "Krautrock",
+      "description": "Music genre that originated in Germany in the late 1960s",
+      "year": 1967
+     },
+     {
+      "qid": "Q170132",
+      "title": "Can (band)",
+      "description": "German experimental rock band",
+      "year": 1968
+     },
+     {
+      "qid": "Q8341",
+      "title": "Jazz",
+      "description": "Music genre",
+      "year": 1917
+     },
+     {
+      "qid": "Q107432",
+      "title": "Charles Mingus",
+      "description": "American jazz musician (1922–1979)",
+      "year": null
+     },
+     {
+      "qid": "Q238243",
+      "title": "Alice Coltrane",
+      "description": "American jazz musician (1937–2007)",
+      "year": null
+     },
+     {
+      "qid": "Q93341",
+      "title": "Miles Davis",
+      "description": "American jazz musician (1926–1991)",
+      "year": null
+     },
+     {
+      "qid": "Q438503",
+      "title": "Alternative hip-hop",
+      "description": "Sub-genre of hip-hop",
+      "year": 1988
+     },
+     {
+      "qid": "Q1744506",
+      "title": "Mo' Wax",
+      "description": "Defunct English record label",
+      "year": 1992
+     },
+     {
+      "qid": "Q880681",
+      "title": "Blackalicious",
+      "description": "American hip hop duo",
+      "year": 1994
+     },
+     {
+      "qid": "Q1154159",
+      "title": "DJ Krush",
+      "description": "Japanese record producer and DJ",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#6",
+    "section": "Style and influences",
+    "text": "Yorke cited Remain in Light (1980) by Talking Heads as a \"massive reference point\".",
+    "links": [
+     {
+      "qid": "Q843416",
+      "title": "Remain in Light",
+      "description": "1980 studio album by Talking Heads",
+      "year": 1980
+     },
+     {
+      "qid": "Q205001",
+      "title": "Talking Heads",
+      "description": "American rock band",
+      "year": 1975
+     }
+    ]
+   },
+   {
+    "id": "kid-a#7",
+    "section": "Style and influences",
+    "text": "Björk was another major influence, particularly her 1997 album Homogenic, as was the Beta Band.",
+    "links": [
+     {
+      "qid": "Q42455",
+      "title": "Björk",
+      "description": "Icelandic singer (born 1965)",
+      "year": null
+     },
+     {
+      "qid": "Q617046",
+      "title": "Homogenic",
+      "description": "1997 studio album by Björk",
+      "year": 1997
+     },
+     {
+      "qid": "Q1775665",
+      "title": "The Beta Band",
+      "description": "Scottish musical group",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "kid-a#8",
+    "section": "Style and influences",
+    "text": "The string orchestration for \"How to Disappear Completely\" was influenced by the Polish composer Krzysztof Penderecki.",
+    "links": [
+     {
+      "qid": "Q153469",
+      "title": "Krzysztof Penderecki",
+      "description": "Polish composer and conductor (1933–2020)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#9",
+    "section": "Style and influences",
+    "text": "Jonny Greenwood's use of the ondes Martenot was inspired by Olivier Messiaen, who popularised the instrument and was one of Greenwood's teenage heroes.",
+    "links": [
+     {
+      "qid": "Q862501",
+      "title": "Ondes Martenot",
+      "description": "Early electronic musical instrument",
+      "year": null
+     },
+     {
+      "qid": "Q151593",
+      "title": "Olivier Messiaen",
+      "description": "French composer (1908–1992)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#10",
+    "section": "Lyrics",
+    "text": "Yorke cited David Byrne's approach to lyrics on Remain in Light as an influence: \"When they made that record, they had no real songs, just wrote it all as they went along.",
+    "links": [
+     {
+      "qid": "Q336640",
+      "title": "David Byrne",
+      "description": "American musician (born 1952)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#11",
+    "section": "Lyrics",
+    "text": "The refrain of \"How to Disappear Completely\" was inspired by R.E.M. singer Michael Stipe, who advised Yorke to relieve tour stress by repeating to himself: \"I'm not here, this isn't happening\".",
+    "links": [
+     {
+      "qid": "Q134969",
+      "title": "R.E.M.",
+      "description": "American rock band",
+      "year": 1980
+     },
+     {
+      "qid": "Q215182",
+      "title": "Michael Stipe",
+      "description": "American singer (born 1960)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#12",
+    "section": "Artwork",
+    "text": "While working on the artwork, Yorke and Donwood became \"obsessed\" with the Worldwatch Institute website, which was full of \"scary statistics about ice caps melting, and weather patterns changing\"; this inspired them to use an image of a mountain range as the cover art.",
+    "links": [
+     {
+      "qid": "Q1427926",
+      "title": "Worldwatch Institute",
+      "description": "American environmental organization",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "kid-a#13",
+    "section": "Artwork",
+    "text": "Donwood was inspired by a photograph taken during the Kosovo War depicting a square metre of snow full of the \"detritus of war\", such as military equipment and cigarette stains.",
+    "links": [
+     {
+      "qid": "Q190029",
+      "title": "Kosovo War",
+      "description": "1998–1999 armed conflict in the Balkans",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "kid-a#14",
+    "section": "Artwork",
+    "text": "The red swimming pool on the album spine and disc was inspired by the 1988 graphic novel Brought to Light by Alan Moore and Bill Sienkiewicz, in which the number of people killed by state terrorism is measured in swimming pools filled with blood.",
+    "links": [
+     {
+      "qid": "Q4975786",
+      "title": "Brought to Light",
+      "description": "1988 comics anthology",
+      "year": 1988
+     },
+     {
+      "qid": "Q205739",
+      "title": "Alan Moore",
+      "description": "English author (born 1953)",
+      "year": null
+     },
+     {
+      "qid": "Q862461",
+      "title": "Bill Sienkiewicz",
+      "description": "American comic book artist (born 1958)",
+      "year": null
+     },
+     {
+      "qid": "Q623179",
+      "title": "State terrorism",
+      "description": "Acts of terrorism conducted by a state",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#15",
+    "section": "Artwork",
+    "text": "Yorke and Donwood cited a Paris exhibition of paintings by David Hockney as another influence.",
+    "links": [
+     {
+      "qid": "Q159907",
+      "title": "David Hockney",
+      "description": "British artist (1937–2026)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#16",
+    "section": "Critical reception",
+    "text": "In an NME editorial, James Oldham wrote that the electronic influences were \"mired in compromise\", with Radiohead still operating as a rock band, and concluded: \"Time will judge it.",
+    "links": [
+     {
+      "qid": "Q192632",
+      "title": "NME",
+      "description": "British music, film, gaming and culture website",
+      "year": 1952
+     }
+    ]
+   },
+   {
+    "id": "kid-a#17",
+    "section": "Critical reception",
+    "text": "Robert Christgau wrote that Kid A was \"an imaginative, imitative variation on a pop staple: sadness made pretty\".",
+    "links": [
+     {
+      "qid": "Q314382",
+      "title": "Robert Christgau",
+      "description": "American music journalist (born 1942)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kid-a#18",
+    "section": "Critical reception",
+    "text": "At Metacritic, which aggregates ratings from critics, Kid A has a score of 80 based on 24 reviews, indicating \"generally favourable reviews\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "kid-a#19",
+    "section": "Legacy",
+    "text": "Speaking at Radiohead's induction to the Rock and Roll Hall of Fame 2019, David Byrne of Talking Heads, one of Radiohead's formative influences, said: \"What was really weird and very encouraging was that [Kid A] was popular.",
+    "links": [
+     {
+      "qid": "Q179191",
+      "title": "Rock and Roll Hall of Fame",
+      "description": "Music museum in Cleveland, Ohio, US",
+      "year": 1983
+     },
+     {
+      "qid": "Q336640",
+      "title": "David Byrne",
+      "description": "American musician (born 1952)",
+      "year": null
+     },
+     {
+      "qid": "Q205001",
+      "title": "Talking Heads",
+      "description": "American rock band",
+      "year": 1975
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q151599",
+   "title": "Metropolis (1927 film)",
+   "year": 1927,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "metropolis-1927-film#0",
+    "section": "Lead",
+    "text": "Metropolis is a 1927 German expressionist science-fiction, silent film directed by Fritz Lang and written by Thea von Harbou in collaboration with Lang, based on von Harbou's 1925 novel of the same name (which was written as a treatment).",
+    "links": [
+     {
+      "qid": "Q160476",
+      "title": "German expressionist cinema",
+      "description": "German art movement during the 1910s–1930s",
+      "year": 1910
+     },
+     {
+      "qid": "Q471839",
+      "title": "Science fiction film",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q226730",
+      "title": "Silent film",
+      "description": "Motion pictures without synchronized recorded sound",
+      "year": null
+     },
+     {
+      "qid": "Q19504",
+      "title": "Fritz Lang",
+      "description": "Austrian filmmaker (1890–1976)",
+      "year": null
+     },
+     {
+      "qid": "Q58866",
+      "title": "Thea von Harbou",
+      "description": "German author, film director, & actress (1888–1954)",
+      "year": null
+     },
+     {
+      "qid": "Q3307458",
+      "title": "Metropolis (novel)",
+      "description": "1926 German-language book by Thea von Harbou",
+      "year": 1926
+     },
+     {
+      "qid": "Q2345947",
+      "title": "Film treatment",
+      "description": "Prose summary of a planned screenplay or script",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#1",
+    "section": "Lead",
+    "text": "Critics found it visually beautiful and powerful – the film's art direction by Otto Hunte, Erich Kettelhut, and Karl Vollbrecht draws influence from opera, Bauhaus, Cubist, and Futurist design, along with touches of the Gothic in the scenes in the catacombs, the cathedral and Rotwang's house – and lauded its complex special effects, but accused its story of being naïve.",
+    "links": [
+     {
+      "qid": "Q2039252",
+      "title": "Otto Hunte",
+      "description": "German production designer",
+      "year": null
+     },
+     {
+      "qid": "Q1352557",
+      "title": "Erich Kettelhut",
+      "description": "German production designer",
+      "year": null
+     },
+     {
+      "qid": "Q124354",
+      "title": "Bauhaus",
+      "description": "German art school and art movement",
+      "year": 1919
+     },
+     {
+      "qid": "Q42934",
+      "title": "Cubism",
+      "description": "20th-century avant-garde art movement",
+      "year": 1907
+     },
+     {
+      "qid": "Q131221",
+      "title": "Futurism",
+      "description": "Artistic and social movement",
+      "year": 1909
+     },
+     {
+      "qid": "Q46825",
+      "title": "Gothic art",
+      "description": "Style of medieval art",
+      "year": 1140
+     },
+     {
+      "qid": "Q172896",
+      "title": "Catacombs",
+      "description": "Subterranean passageways used as burial place",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#2",
+    "section": "Lead",
+    "text": "Metropolis is now widely regarded as being one of the greatest and most influential films ever made, ranking 67th in Sight and Sound's 2022 critics' poll, and receiving general critical acclaim.",
+    "links": [
+     {
+      "qid": "Q1898121",
+      "title": "List of films voted the best",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q1546271",
+      "title": "Sight and Sound",
+      "description": "British film magazine",
+      "year": 1932
+     },
+     {
+      "qid": "Q115577992",
+      "title": "The Sight and Sound Greatest Films of All Time 2022",
+      "description": "Opinion poll by the British Film Institute",
+      "year": 2022
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#3",
+    "section": "Influences",
+    "text": "The New Babel Tower, for instance, has been inspired by Upper Silesian Tower in Poznań fairgrounds, which was recognized in Germany as a masterpiece of architecture.",
+    "links": [
+     {
+      "qid": "Q268",
+      "title": "Poznań",
+      "description": "City in Greater Poland Voivodeship, Poland",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#4",
+    "section": "Pre-production",
+    "text": "The novel in turn drew inspiration from H.G.",
+    "links": [
+     {
+      "qid": "Q42511",
+      "title": "H. G. Wells",
+      "description": "English writer (1866–1946)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#5",
+    "section": "Original score",
+    "text": "He drew inspiration from Richard Wagner and Richard Strauss, and combined a classical orchestral style with mild modernist touches to portray the film's massive industrial city of workers.",
+    "links": [
+     {
+      "qid": "Q1511",
+      "title": "Richard Wagner",
+      "description": "German composer (1813–1883)",
+      "year": null
+     },
+     {
+      "qid": "Q13894",
+      "title": "Richard Strauss",
+      "description": "German composer and conductor (1864–1949)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#6",
+    "section": "Release and reception",
+    "text": "Pollock shortened the film dramatically, altered its intertitles and removed all references to the character of Hel, because the name sounded too similar to the English word Hell, thereby removing Rotwang's original motivation for creating his robot.",
+    "links": [
+     {
+      "qid": "Q564",
+      "title": "Hell",
+      "description": "Abode of the dead, in various cultures",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#7",
+    "section": "Later acclaim",
+    "text": "The film has an approval rating of 97% on Rotten Tomatoes based on 126 reviews, with an average rating of 9.1/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#8",
+    "section": "Later acclaim",
+    "text": "Peter Bradshaw noted that the Maschinenmensch based on Maria is \"a brilliant eroticisation and fetishisation of modern technology\".",
+    "links": [
+     {
+      "qid": "Q3376474",
+      "title": "Peter Bradshaw",
+      "description": "British writer and film critic",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#9",
+    "section": "In popular culture",
+    "text": "David Bowie's 1974 album Diamond Dogs and its following tour were inspired by the film, with Amanda Lear recalling \"He rented the film and ran it over and over again in his house.",
+    "links": [
+     {
+      "qid": "Q5383",
+      "title": "David Bowie",
+      "description": "English musician and actor (1947–2016)",
+      "year": null
+     },
+     {
+      "qid": "Q1629619",
+      "title": "Diamond Dogs",
+      "description": "1974 studio album by David Bowie",
+      "year": 1974
+     },
+     {
+      "qid": "Q4037297",
+      "title": "Diamond Dogs Tour",
+      "description": "1974 concert tour by David Bowie",
+      "year": 1974
+     },
+     {
+      "qid": "Q454010",
+      "title": "Amanda Lear",
+      "description": "French singer, actress, television presenter",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#10",
+    "section": "In popular culture",
+    "text": "When designing the character of C-3PO for Star Wars, Ralph McQuarrie was inspired by the aesthetic of the Maschinenmensch, the two bearing a striking resemblance to one another.",
+    "links": [
+     {
+      "qid": "Q51787",
+      "title": "C-3PO",
+      "description": "Robot character from Star Wars",
+      "year": null
+     },
+     {
+      "qid": "Q462",
+      "title": "Star Wars",
+      "description": "American media franchise",
+      "year": 1977
+     },
+     {
+      "qid": "Q508242",
+      "title": "Ralph McQuarrie",
+      "description": "American concept artist and illustrator (1929–2012)",
+      "year": null
+     },
+     {
+      "qid": "Q10327120",
+      "title": "Maschinenmensch",
+      "description": "Fictional character in Metropolis",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#11",
+    "section": "In popular culture",
+    "text": "Madonna's 1989 music video \"Express Yourself\" pays homage to the film.",
+    "links": [
+     {
+      "qid": "Q1744",
+      "title": "Madonna",
+      "description": "American singer and songwriter (born 1958)",
+      "year": null
+     },
+     {
+      "qid": "Q582091",
+      "title": "Express Yourself (Madonna song)",
+      "description": "1989 single by Madonna",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#12",
+    "section": "In popular culture",
+    "text": "Haddaway's 1993 music video \"Life\" was inspired by the film.",
+    "links": [
+     {
+      "qid": "Q156783",
+      "title": "Haddaway",
+      "description": "Trinidadian-German singer (born 1965)",
+      "year": null
+     },
+     {
+      "qid": "Q6544664",
+      "title": "Life (Haddaway song)",
+      "description": "1993 single by Haddaway",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#13",
+    "section": "In popular culture",
+    "text": "Whitney Houston's 1994 music video \"Queen of the Night\" also pays homage to Lang's film, with Houston wearing a metallic costume inspired by the Maschinenmensch.",
+    "links": [
+     {
+      "qid": "Q34389",
+      "title": "Whitney Houston",
+      "description": "American singer and actress (1963–2012)",
+      "year": null
+     },
+     {
+      "qid": "Q1407945",
+      "title": "Queen of the Night (song)",
+      "description": "1993 single by Whitney Houston",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#14",
+    "section": "In popular culture",
+    "text": "Lady Gaga has made a series of references to Lang's film in some videos for her songs.",
+    "links": [
+     {
+      "qid": "Q19848",
+      "title": "Lady Gaga",
+      "description": "American singer, songwriter and actress (born 1986)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#15",
+    "section": "In popular culture",
+    "text": "Beyoncé has also made a series of references to Lang's film, wearing costumes inspired by Maschinenmensch.",
+    "links": [
+     {
+      "qid": "Q36153",
+      "title": "Beyoncé",
+      "description": "American singer and songwriter (born 1981)",
+      "year": null
+     },
+     {
+      "qid": "Q10327120",
+      "title": "Maschinenmensch",
+      "description": "Fictional character in Metropolis",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#16",
+    "section": "In popular culture",
+    "text": "The 2012 EP Metropolis Part I by the electronic music trio The M Machine is a conceptual work inspired by the film.",
+    "links": [
+     {
+      "qid": "Q20013456",
+      "title": "Metropolis Part I",
+      "description": "2012 EP by The M Machine",
+      "year": 2012
+     },
+     {
+      "qid": "Q7749260",
+      "title": "The M Machine",
+      "description": "American electronic music duo",
+      "year": 2011
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#17",
+    "section": "In popular culture",
+    "text": "In the video game Layers of Fear 2, parts of the chapter \"Living Mannequins\" take direct inspiration from the movie.",
+    "links": [
+     {
+      "qid": "Q110680823",
+      "title": "Layers of Fear 2",
+      "description": "2019 video game",
+      "year": 2019
+     }
+    ]
+   },
+   {
+    "id": "metropolis-1927-film#18",
+    "section": "In popular culture",
+    "text": "\"Monsters in Metropolis,\" a 2021 Doctor Who audio play released by Big Finish Productions, features the Ninth Doctor battling a Cyberman on the set of the film and includes many references both to the film itself and its legacy.",
+    "links": [
+     {
+      "qid": "Q34316",
+      "title": "Doctor Who",
+      "description": "British science fiction TV series (1963–2025)",
+      "year": 1963
+     },
+     {
+      "qid": "Q6569120",
+      "title": "List of Doctor Who: The Classic Series audio plays by Big Finish",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q4905688",
+      "title": "Big Finish Productions",
+      "description": "British company producing books and audio dramas",
+      "year": 1996
+     },
+     {
+      "qid": "Q2662867",
+      "title": "Ninth Doctor",
+      "description": "Fictional character from Doctor Who",
+      "year": null
+     },
+     {
+      "qid": "Q3008212",
+      "title": "Cyberman",
+      "description": "Fictional race of cyborgs from Doctor Who",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q13417189",
+   "title": "Interstellar (film)",
+   "year": 2014,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "interstellar-film#0",
+    "section": "Development and financing",
+    "text": "The two conceived a scenario, based on Thorne's work, about \"the most exotic events in the universe suddenly becoming accessible to humans\", and attracted Steven Spielberg's interest in directing.",
+    "links": [
+     {
+      "qid": "Q8877",
+      "title": "Steven Spielberg",
+      "description": "American filmmaker (born 1946)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#1",
+    "section": "Development and financing",
+    "text": "The film began development in June 2006, when Spielberg and Paramount Pictures announced plans for a science fiction film based on an eight-page treatment written by Obst and Thorne.",
+    "links": [
+     {
+      "qid": "Q159846",
+      "title": "Paramount Pictures",
+      "description": "American film and distribution company",
+      "year": 1912
+     },
+     {
+      "qid": "Q471839",
+      "title": "Science fiction film",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q2345947",
+      "title": "Film treatment",
+      "description": "Prose summary of a planned screenplay or script",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#2",
+    "section": "Development and financing",
+    "text": "Warner Bros. sought a stake in Nolan's production of Interstellar from Paramount, despite their traditional rivalry, and agreed to give Paramount its rights to co-finance the next film in the Friday the 13th horror franchise, with a stake in a future film based on the television series South Park, the second after South Park: Bigger, Longer & Uncut (1999).",
+    "links": [
+     {
+      "qid": "Q1138878",
+      "title": "Friday the 13th (franchise)",
+      "description": "American horror franchise",
+      "year": null
+     },
+     {
+      "qid": "Q16538",
+      "title": "South Park",
+      "description": "American animated sitcom",
+      "year": 1997
+     },
+     {
+      "qid": "Q656118",
+      "title": "South Park: Bigger, Longer & Uncut",
+      "description": "1999 film directed by Trey Parker",
+      "year": 1999
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#3",
+    "section": "Writing and casting",
+    "text": "He was pessimistic about the Space Shuttle program ending and how NASA lacked financing for a human mission to Mars, drawing inspiration from science-fiction films with apocalyptic themes, such as WALL-E (2008) and Avatar (2009).",
+    "links": [
+     {
+      "qid": "Q1775296",
+      "title": "Space Shuttle program",
+      "description": "1972–2011 United States human spaceflight program",
+      "year": 1972
+     },
+     {
+      "qid": "Q51075",
+      "title": "Human mission to Mars",
+      "description": "Proposed crewed spaceflight to Mars",
+      "year": null
+     },
+     {
+      "qid": "Q197949",
+      "title": "Apocalyptic and post-apocalyptic fiction",
+      "description": "Genre of fiction",
+      "year": null
+     },
+     {
+      "qid": "Q104905",
+      "title": "WALL-E",
+      "description": "2008 film by Andrew Stanton",
+      "year": 2008
+     },
+     {
+      "qid": "Q24871",
+      "title": "Avatar (2009 film)",
+      "description": "2009 film by James Cameron",
+      "year": 2009
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#4",
+    "section": "Writing and casting",
+    "text": "The setting was inspired by the Dust Bowl that took place in the United States during the Great Depression in the 1930s.",
+    "links": [
+     {
+      "qid": "Q726501",
+      "title": "Dust Bowl",
+      "description": "1930s period of severe dust storms in North America",
+      "year": 1930
+     },
+     {
+      "qid": "Q8698",
+      "title": "Great Depression",
+      "description": "Worldwide economic depression (1929–1939)",
+      "year": 1929
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#5",
+    "section": "Writing and casting",
+    "text": "After watching the 2012 documentary The Dust Bowl for inspiration, Christopher contacted the director, Ken Burns, and the producer, Dayton Duncan.",
+    "links": [
+     {
+      "qid": "Q7731250",
+      "title": "The Dust Bowl (miniseries)",
+      "description": "2012 American TV series or program",
+      "year": 2012
+     },
+     {
+      "qid": "Q616886",
+      "title": "Ken Burns",
+      "description": "American documentarian and filmmaker (born 1953)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#6",
+    "section": "Production design",
+    "text": "Production designer Nathan Crowley said the Endurance was based on the International Space Station: \"It's a real mish-mash of different kinds of technology.",
+    "links": [
+     {
+      "qid": "Q25271",
+      "title": "International Space Station",
+      "description": "Modular space station in low Earth orbit",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#7",
+    "section": "Themes and influences",
+    "text": "Nolan was influenced by what he called \"key touchstones\" of science fiction cinema, including Metropolis (1927), 2001: A Space Odyssey (1968), Blade Runner (1982), Star Wars (1977), and Alien (1979).",
+    "links": [
+     {
+      "qid": "Q151599",
+      "title": "Metropolis (1927 film)",
+      "description": "German silent science-fiction film",
+      "year": 1927
+     },
+     {
+      "qid": "Q103474",
+      "title": "2001: A Space Odyssey",
+      "description": "1968 film by Stanley Kubrick",
+      "year": 1968
+     },
+     {
+      "qid": "Q184843",
+      "title": "Blade Runner",
+      "description": "1982 film by Ridley Scott",
+      "year": 1982
+     },
+     {
+      "qid": "Q17738",
+      "title": "Star Wars (film)",
+      "description": "1977 film by George Lucas",
+      "year": 1977
+     },
+     {
+      "qid": "Q103569",
+      "title": "Alien (film)",
+      "description": "1979 film by Ridley Scott",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#8",
+    "section": "Themes and influences",
+    "text": "Andrei Tarkovsky's Mirror (1975) influenced \"elemental things in the story to do with wind and dust and water\", according to Nolan, who also compared Interstellar to The Treasure of the Sierra Madre (1948) as a film about human nature.",
+    "links": [
+     {
+      "qid": "Q853",
+      "title": "Andrei Tarkovsky",
+      "description": "Soviet filmmaker (1932–1986)",
+      "year": null
+     },
+     {
+      "qid": "Q838149",
+      "title": "Mirror (1975 film)",
+      "description": "1975 Soviet experimental drama film by Andrei Tarkovsky",
+      "year": 1975
+     },
+     {
+      "qid": "Q251559",
+      "title": "The Treasure of the Sierra Madre (film)",
+      "description": "1948 film",
+      "year": 1948
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#9",
+    "section": "Themes and influences",
+    "text": "He sought to emulate films like Steven Spielberg's Jaws (1975) and Close Encounters of the Third Kind (1977) for being family-friendly but also \"as edgy and incisive and challenging as anything else on the blockbuster spectrum\".",
+    "links": [
+     {
+      "qid": "Q8877",
+      "title": "Steven Spielberg",
+      "description": "American filmmaker (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q189505",
+      "title": "Jaws (film)",
+      "description": "1975 film by Steven Spielberg",
+      "year": 1975
+     },
+     {
+      "qid": "Q320588",
+      "title": "Close Encounters of the Third Kind",
+      "description": "1977 science fiction film by Steven Spielberg",
+      "year": 1977
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#10",
+    "section": "Themes and influences",
+    "text": "For further inspiration, Nolan invited former astronaut Marsha Ivins to the set.",
+    "links": [
+     {
+      "qid": "Q41632",
+      "title": "Marsha Ivins",
+      "description": "American astronaut (born 1951)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#11",
+    "section": "Themes and influences",
+    "text": "Nolan and his crew studied the IMAX NASA documentaries of filmmaker Toni Myers for visual reference of spacefaring missions, and strove to imitate their use of IMAX cameras in the enclosed spaces of spacecraft interiors.",
+    "links": [
+     {
+      "qid": "Q24572362",
+      "title": "Toni Myers",
+      "description": "Canadian director and filmmaker (1943–2019)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#12",
+    "section": "Themes and influences",
+    "text": "Clark Kent's upbringing in Man of Steel (2013) was the inspiration for the farm setting in the Midwest.",
+    "links": [
+     {
+      "qid": "Q79015",
+      "title": "Superman",
+      "description": "DC Comics superhero",
+      "year": 1938
+     },
+     {
+      "qid": "Q622769",
+      "title": "Man of Steel (film)",
+      "description": "2013 film by Zack Snyder",
+      "year": 2013
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#13",
+    "section": "Themes and influences",
+    "text": "Apart from the films, Nolan drew inspiration from the architecture of Ludwig Mies van der Rohe.",
+    "links": [
+     {
+      "qid": "Q41508",
+      "title": "Ludwig Mies van der Rohe",
+      "description": "German-American architect (1886–1969)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#14",
+    "section": "Scientific accuracy",
+    "text": "Regarding the concepts of wormholes and black holes, Kip Thorne, said he \"worked on the equations that would enable tracing of light rays as they traveled through a wormhole or around a black hole—so what you see is based on Einstein's general relativity equations\".",
+    "links": [
+     {
+      "qid": "Q937",
+      "title": "Albert Einstein",
+      "description": "German-born theoretical physicist (1879–1955)",
+      "year": null
+     },
+     {
+      "qid": "Q273711",
+      "title": "Einstein field equations",
+      "description": "Field-equations in general relativity",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#15",
+    "section": "Wormholes and black holes",
+    "text": "To create the visual effects for the wormhole and a rotating, supermassive black hole (possessing an ergosphere, as opposed to a non-rotating black hole), Thorne collaborated with Franklin and a team of 30 people at Double Negative, providing pages of deeply sourced theoretical equations to the engineers, who then wrote new CGI rendering software based on these equations to create accurate simulations of the gravitational lensing caused by these phenomena.",
+    "links": [
+     {
+      "qid": "Q1094364",
+      "title": "Rotating black hole",
+      "description": "Black hole which possesses angular momentum",
+      "year": null
+     },
+     {
+      "qid": "Q40392",
+      "title": "Supermassive black hole",
+      "description": "Largest type of black hole",
+      "year": null
+     },
+     {
+      "qid": "Q656650",
+      "title": "Ergosphere",
+      "description": "Region outside of a rotating black hole's event horizon",
+      "year": null
+     },
+     {
+      "qid": "Q2742913",
+      "title": "DNEG",
+      "description": "British visual effects company",
+      "year": 1998
+     },
+     {
+      "qid": "Q18362",
+      "title": "Theoretical physics",
+      "description": "Branch of physics",
+      "year": null
+     },
+     {
+      "qid": "Q6002306",
+      "title": "Computer-generated imagery",
+      "description": "Application of computer graphics to create or contribute to images",
+      "year": null
+     },
+     {
+      "qid": "Q185243",
+      "title": "Gravitational lens",
+      "description": "Light bending by mass between source and observer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#16",
+    "section": "Critical response",
+    "text": "Metacritic assigned the film a score of 74 out of 100 based on 46 critics, indicating \"generally favorable\" reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "interstellar-film#17",
+    "section": "Critical response",
+    "text": "In 2025, it ranked number 89 on The New York Times' list of \"The 100 Best Movies of the 21st Century\", based on votes from about 500 directors, actors, and others in the film industry.",
+    "links": [
+     {
+      "qid": "Q9684",
+      "title": "The New York Times",
+      "description": "American daily newspaper",
+      "year": 1851
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q846051",
+   "title": "Shadow of the Colossus",
+   "year": 2005,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "shadow-of-the-colossus#0",
+    "section": "Lead",
+    "text": "The game was directed by Fumito Ueda and developed at Sony Computer Entertainment's International Production Studio 1, also known as Team Ico, the same development team responsible for the acclaimed PlayStation 2 title Ico, to which the game is considered a spiritual successor. Сonceived as an online multiplayer game titled NICO directly after Ico's completion, Shadow of the Colossus underwent a lengthy production cycle during which it was redeveloped as a single-player title.",
+    "links": [
+     {
+      "qid": "Q2524011",
+      "title": "Fumito Ueda",
+      "description": "Japanese video game designer (born 1970)",
+      "year": null
+     },
+     {
+      "qid": "Q18594",
+      "title": "Sony Interactive Entertainment",
+      "description": "American video game company",
+      "year": 1993
+     },
+     {
+      "qid": "Q1324448",
+      "title": "Ico",
+      "description": "2001 video game",
+      "year": 2001
+     },
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     },
+     {
+      "qid": "Q6895044",
+      "title": "Multiplayer video game",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q208850",
+      "title": "Single-player video game",
+      "description": "Video game that permits only one player",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#1",
+    "section": "Lead",
+    "text": "Cited as an influential title in the video game industry and one of the best video games of all time, Shadow of the Colossus is often regarded as an important example of video games as serious art due to its minimalist landscape designs, immersive gameplay, and emotional weight of the player character's journey.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q14930380",
+      "title": "Video games as an art form",
+      "description": "Artistic value of video games",
+      "year": null
+     },
+     {
+      "qid": "Q173436",
+      "title": "Minimalism",
+      "description": "Movement in various forms of art and design",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#2",
+    "section": "Characters",
+    "text": "One of the commentators of the game's plot speculated that the name \"Dormin\", which spells \"Nimrod\" backwards, serves as a reference to the body of the biblical King Nimrod which was cut up and scattered.",
+    "links": [
+     {
+      "qid": "Q201861",
+      "title": "Nimrod",
+      "description": "Biblical figure",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#3",
+    "section": "Origin",
+    "text": "Ueda cited The Legend of Zelda series as an influence, as he grew up wanting to make a game like Zelda and designed the Colossi bosses like \"inverted Zelda dungeons.\"",
+    "links": [
+     {
+      "qid": "Q12393",
+      "title": "The Legend of Zelda",
+      "description": "Video game series",
+      "year": 1986
+     },
+     {
+      "qid": "Q468388",
+      "title": "Boss (video games)",
+      "description": "Significant and especially strong opponent in video games",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#4",
+    "section": "Early prototypes",
+    "text": "However, contemporary and retrospective sources described Team Ico's second game as both a spiritual successor and prequel to Ico.",
+    "links": [
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     },
+     {
+      "qid": "Q678345",
+      "title": "Prequel",
+      "description": "Fictional work whose story precedes that of a previous work",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#5",
+    "section": "Production",
+    "text": "Publisher SCEI gave the project a greater amount of development time, funding and creative freedom in comparison to the resources of the Ico team, measures that arose from the company's recognition of that game's critical success.",
+    "links": [
+     {
+      "qid": "Q41263",
+      "title": "Budget",
+      "description": "Balance sheet or statement of estimated receipts and expenditures",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#6",
+    "section": "Production",
+    "text": "Character animation is accomplished via key frame animation, the game's simulated physics and inverse kinematics (IK)–a method derived from the field of robotics.",
+    "links": [
+     {
+      "qid": "Q1493902",
+      "title": "Key frame",
+      "description": "Drawing that defines the starting and ending points of any smooth transition",
+      "year": null
+     },
+     {
+      "qid": "Q1501872",
+      "title": "Inverse kinematics",
+      "description": "Computing joint values of a kinematic chain from a known end position",
+      "year": null
+     },
+     {
+      "qid": "Q170978",
+      "title": "Robotics",
+      "description": "Design, construction, use, and application of robots",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#7",
+    "section": "Production",
+    "text": "However, several spectators complained about the low frame rate of the title, and Andrew Vestal of Electronic Gaming Monthly, commenting on the game's status in a preview, cited problems that pertained to its collision detection.",
+    "links": [
+     {
+      "qid": "Q119565",
+      "title": "Frame rate",
+      "description": "Number of frames rendered in one second",
+      "year": null
+     },
+     {
+      "qid": "Q793981",
+      "title": "Electronic Gaming Monthly",
+      "description": "American video game magazine",
+      "year": 1988
+     },
+     {
+      "qid": "Q1550329",
+      "title": "Collision detection",
+      "description": "Term in computer science",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#8",
+    "section": "Design",
+    "text": "He visited geographical landmarks of the Southwestern United States such as the Grand Canyon and Death Valley to seek inspiration for the game's setting.",
+    "links": [
+     {
+      "qid": "Q858847",
+      "title": "Southwestern United States",
+      "description": "Geographical region",
+      "year": null
+     },
+     {
+      "qid": "Q118841",
+      "title": "Grand Canyon",
+      "description": "Steep-sided canyon in Arizona, US",
+      "year": null
+     },
+     {
+      "qid": "Q118388",
+      "title": "Death Valley",
+      "description": "Valley in the Mojave Desert, Eastern California",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#9",
+    "section": "Design",
+    "text": "The colossi's design was derived from that of the gameplay, and was meant to invoke a simultaneous sense of peculiarity and realism while not indicating their true nature.",
+    "links": [
+     {
+      "qid": "Q10857409",
+      "title": "Realism (arts)",
+      "description": "Artistic style of representing subjects realistically",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#10",
+    "section": "Design",
+    "text": "Kaido was especially satisfied with Agro's implementation, and Ueda was inspired by the interplay between the horse and the protagonist to focus his following game, The Last Guardian, on a similar relationship.",
+    "links": [
+     {
+      "qid": "Q2701341",
+      "title": "The Last Guardian",
+      "description": "2016 video game",
+      "year": 2016
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#11",
+    "section": "Music",
+    "text": "Inspired by the opening theme from Silent Hill, Ueda also intended the soundtrack to reflect a melancholic ambiance as well as the history of the game's setting, based on the narrative's elements of death and resurrection.",
+    "links": [
+     {
+      "qid": "Q753164",
+      "title": "Silent Hill (video game)",
+      "description": "1999 video game",
+      "year": 1999
+     },
+     {
+      "qid": "Q4",
+      "title": "Death",
+      "description": "End of an organism's life",
+      "year": null
+     },
+     {
+      "qid": "Q188681",
+      "title": "Resurrection",
+      "description": "Concept of coming back to life",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#12",
+    "section": "Music",
+    "text": "The development staff's enthusiasm in bringing the game to completion motivated Otani to deliver tracks with which he meant to convey a sense of wonder, and he drew inspiration from the portrayal of Wander's determination to revive Mono in the game.",
+    "links": [
+     {
+      "qid": "Q977433",
+      "title": "Wonder (emotion)",
+      "description": "Emotion comparable to surprise",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#13",
+    "section": "Awards",
+    "text": "It was nominated for \"Best Original Music\", \"Best Artistic Graphics\" and \"Best PS2 Game\", yet also \"Most Aggravating Frame Rate\" in GameSpot's awards for 2005, while it won \"Best Adventure Game\" and \"Best Artistic Design\" in IGN's Best of 2005 awards, who cited Agro as the best sidekick in the history of video games.",
+    "links": [
+     {
+      "qid": "Q918316",
+      "title": "History of video games",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#14",
+    "section": "Legacy",
+    "text": "Shadow of the Colossus has been cited as an influence on various video games, including God of War II (2007), God of War III (2010), Titan Souls (2015), The Legend of Zelda: Breath of the Wild (2017), Death's Gambit (2018), Praey for the Gods (2019), and Elden Ring (2022).",
+    "links": [
+     {
+      "qid": "Q2252689",
+      "title": "God of War II",
+      "description": "2007 video game",
+      "year": 2007
+     },
+     {
+      "qid": "Q1129452",
+      "title": "God of War III",
+      "description": "2010 video game",
+      "year": 2010
+     },
+     {
+      "qid": "Q19896736",
+      "title": "Titan Souls",
+      "description": "2015 action-adventure game",
+      "year": 2015
+     },
+     {
+      "qid": "Q17185964",
+      "title": "The Legend of Zelda: Breath of the Wild",
+      "description": "2017 video game",
+      "year": 2017
+     },
+     {
+      "qid": "Q56282378",
+      "title": "Death's Gambit",
+      "description": "2018 video game",
+      "year": 2018
+     },
+     {
+      "qid": "Q24895022",
+      "title": "Praey for the Gods",
+      "description": "2021 video game",
+      "year": 2021
+     },
+     {
+      "qid": "Q64826862",
+      "title": "Elden Ring",
+      "description": "2022 video game",
+      "year": 2022
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#15",
+    "section": "Legacy",
+    "text": "Film director Guillermo del Toro considers both Ico and Shadow of the Colossus as \"masterpieces\" and part of his directorial influence.",
+    "links": [
+     {
+      "qid": "Q219124",
+      "title": "Guillermo del Toro",
+      "description": "Mexican filmmaker (born 1964)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "shadow-of-the-colossus#16",
+    "section": "Legacy",
+    "text": "Shadow of the Colossus is also cited numerous times in debates regarding the art quality and emotional perspectives of video games.",
+    "links": [
+     {
+      "qid": "Q14930380",
+      "title": "Video games as an art form",
+      "description": "Artistic value of video games",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q1248594",
+   "title": "Resident Evil (1996 video game)",
+   "year": 1996,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "resident-evil-1996-video-game#0",
+    "section": "Lead",
+    "text": "Resident Evil was conceived by the producer Tokuro Fujiwara, inspired by the limitations on his 1989 horror game Sweet Home, itself a video game adaption of the Japanese horror film of the same name directed by Kiyoshi Kurosawa.",
+    "links": [
+     {
+      "qid": "Q1870392",
+      "title": "Tokuro Fujiwara",
+      "description": "Japanese video game designer (born 1961)",
+      "year": null
+     },
+     {
+      "qid": "Q1523333",
+      "title": "Sweet Home (video game)",
+      "description": "1989 role-playing video game",
+      "year": 1989
+     },
+     {
+      "qid": "Q1509384",
+      "title": "Sweet Home (1989 film)",
+      "description": "1989 Japanese horror film",
+      "year": 1989
+     },
+     {
+      "qid": "Q53834",
+      "title": "Kiyoshi Kurosawa",
+      "description": "Japanese filmmaker and critic (born 1955)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#1",
+    "section": "Lead",
+    "text": "Resident Evil is often ranked as one of the greatest and most influential video games ever made.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#2",
+    "section": "Design",
+    "text": "The inspiration for Resident Evil was the earlier Capcom horror game Sweet Home (1989), itself a video game adaption of the Japanese horror film of the same name directed by Kiyoshi Kurosawa.",
+    "links": [
+     {
+      "qid": "Q1523333",
+      "title": "Sweet Home (video game)",
+      "description": "1989 role-playing video game",
+      "year": 1989
+     },
+     {
+      "qid": "Q1509384",
+      "title": "Sweet Home (1989 film)",
+      "description": "1989 Japanese horror film",
+      "year": 1989
+     },
+     {
+      "qid": "Q53834",
+      "title": "Kiyoshi Kurosawa",
+      "description": "Japanese filmmaker and critic (born 1955)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#3",
+    "section": "Design",
+    "text": "Part of the inspiration for limited ammunition came from the MSX port of the game Alcazar: The Forgotten Fortress, according to scenario writer Kenichi Iwao.",
+    "links": [
+     {
+      "qid": "Q853547",
+      "title": "MSX",
+      "description": "Family of standardized home computer architectures released between 1983 and 1992",
+      "year": 1983
+     },
+     {
+      "qid": "Q16245593",
+      "title": "Alcazar: The Forgotten Fortress",
+      "description": "1985 video game",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#4",
+    "section": "Production",
+    "text": "Several of the Resident Evil mansion's pre-rendered backdrops were inspired by The Overlook Hotel, the setting for the 1980 horror film, The Shining.",
+    "links": [
+     {
+      "qid": "Q7766239",
+      "title": "The Stanley Hotel",
+      "description": "Colonial Revival hotel in Estes Park, Colorado",
+      "year": null
+     },
+     {
+      "qid": "Q186341",
+      "title": "The Shining (film)",
+      "description": "1980 film by Stanley Kubrick",
+      "year": 1980
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#5",
+    "section": "Production",
+    "text": "Mikami also cited the 1978 film Dawn of the Dead as a negative inspiration for the game.",
+    "links": [
+     {
+      "qid": "Q219155",
+      "title": "Dawn of the Dead (1978 film)",
+      "description": "1978 film by George A. Romero",
+      "year": 1978
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#6",
+    "section": "Production",
+    "text": "A first-person prototype was produced, and initially featured a supernatural, psychological Japanese horror style similar to Sweet Home, before opting for an American zombie horror style influenced by George A.",
+    "links": [
+     {
+      "qid": "Q604725",
+      "title": "Psychological horror",
+      "description": "Narrative subgenre",
+      "year": null
+     },
+     {
+      "qid": "Q2584671",
+      "title": "Japanese horror",
+      "description": "Horror fiction with Japanese themes",
+      "year": null
+     },
+     {
+      "qid": "Q51511",
+      "title": "George A. Romero",
+      "description": "American filmmaker (1940–2017)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#7",
+    "section": "Production",
+    "text": "During production, Mikami discovered Alone in the Dark (1992), which influenced him to adopt a cinematic fixed-view camera system.",
+    "links": [
+     {
+      "qid": "Q5075219",
+      "title": "Alone in the Dark (1992 video game)",
+      "description": "Survival horror game",
+      "year": 1994
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#8",
+    "section": "Other versions",
+    "text": "It uses turn-based movement and grid system combat borrowed from the previous mobile game Resident Evil: Confidential Report.",
+    "links": [
+     {
+      "qid": "Q137641071",
+      "title": "Mobile games in the Resident Evil series",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#9",
+    "section": "Other versions",
+    "text": "A sequel to Genesis, Resident Evil: Uprising based on Resident Evil 2, was released in 2009.",
+    "links": [
+     {
+      "qid": "Q137641071",
+      "title": "Mobile games in the Resident Evil series",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#10",
+    "section": "PlayStation",
+    "text": "The original PlayStation version of Resident Evil was critically acclaimed, receiving an aggregated rating of 91 out of 100 at Metacritic based on eight reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#11",
+    "section": "Cultural impact",
+    "text": "GameSpot listed Resident Evil as one of the 15 most influential video games of all time.",
+    "links": [
+     {
+      "qid": "Q45836",
+      "title": "GameSpot",
+      "description": "American video game website",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#12",
+    "section": "Cultural impact",
+    "text": "A documentary based on his adaptation was released on digital on January 7, 2025.",
+    "links": [
+     {
+      "qid": "Q117705885",
+      "title": "George A. Romero's Resident Evil",
+      "description": "2025 American documentary film",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#13",
+    "section": "Cultural impact",
+    "text": "In a 2015 interview with Huffington Post, screenwriter-director Alex Garland credited the original Resident Evil video game as a primary influence on his script for the horror film 28 Days Later (2002), and credited the first Resident Evil game for revitalizing the zombie genre.",
+    "links": [
+     {
+      "qid": "Q18049522",
+      "title": "HuffPost",
+      "description": "US progressive news website",
+      "year": 2005
+     },
+     {
+      "qid": "Q542634",
+      "title": "Alex Garland",
+      "description": "British writer and director (born 1970)",
+      "year": null
+     },
+     {
+      "qid": "Q200092",
+      "title": "Horror film",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q221075",
+      "title": "28 Days Later",
+      "description": "2002 film by Danny Boyle",
+      "year": 2002
+     }
+    ]
+   },
+   {
+    "id": "resident-evil-1996-video-game#14",
+    "section": "Cultural impact",
+    "text": "The Resident Evil film adaptations also went on to become the highest-grossing film series based on video games, after they grossed more than $1 billion worldwide.",
+    "links": [
+     {
+      "qid": "Q1459147",
+      "title": "List of films based on video games",
+      "description": "",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q843416",
+   "title": "Remain in Light",
+   "year": 1980,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "remain-in-light#0",
+    "section": "Lead",
+    "text": "Drawing influence from Nigerian Afrobeat musician Fela Kuti, they blended African polyrhythms and funk with electronics, recording instrumental tracks as a series of looping grooves.",
+    "links": [
+     {
+      "qid": "Q388296",
+      "title": "Afrobeat",
+      "description": "West African music genre",
+      "year": 1970
+     },
+     {
+      "qid": "Q313868",
+      "title": "Fela Kuti",
+      "description": "Nigerian musician and activist (1938–1997)",
+      "year": null
+     },
+     {
+      "qid": "Q747529",
+      "title": "Polyrhythm",
+      "description": "Simultaneous use of two or more conflicting rhythms",
+      "year": null
+     },
+     {
+      "qid": "Q164444",
+      "title": "Funk",
+      "description": "Music genre",
+      "year": 1965
+     },
+     {
+      "qid": "Q1758908",
+      "title": "Loop (music)",
+      "description": "Repeating section of sound material in electroacoustic music",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#1",
+    "section": "Lead",
+    "text": "Byrne struggled with writer's block, but adopted a scattered, stream of consciousness lyrical style inspired by early rap and academic literature on Africa.",
+    "links": [
+     {
+      "qid": "Q178927",
+      "title": "Writer's block",
+      "description": "Condition in which an author experiences creative slowdown",
+      "year": null
+     },
+     {
+      "qid": "Q3284176",
+      "title": "Stream of consciousness",
+      "description": "Narrative device used in literature",
+      "year": null
+     },
+     {
+      "qid": "Q11401",
+      "title": "Hip-hop",
+      "description": "Music genre",
+      "year": 1973
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#2",
+    "section": "Recording and production",
+    "text": "According to Harrison, the band's ambition was to blend rock and African genres rather than simply imitate African music.",
+    "links": [
+     {
+      "qid": "Q369820",
+      "title": "Music of Africa",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#3",
+    "section": "Music and lyrics",
+    "text": "Remain in Light has been described as new wave, post-punk, worldbeat, dance-rock, art pop, art rock, avant-pop, and psychedelic funk with Afrobeat influences.",
+    "links": [
+     {
+      "qid": "Q187760",
+      "title": "New wave music",
+      "description": "Music genre from the 1970s and 1980s",
+      "year": 1976
+     },
+     {
+      "qid": "Q598929",
+      "title": "Post-punk",
+      "description": "Subgenre and period of rock music",
+      "year": 1978
+     },
+     {
+      "qid": "Q2064394",
+      "title": "Worldbeat",
+      "description": "Music genre",
+      "year": 1985
+     },
+     {
+      "qid": "Q2281409",
+      "title": "Dance-rock",
+      "description": "Genre of rock music",
+      "year": 1983
+     },
+     {
+      "qid": "Q25094849",
+      "title": "Art pop",
+      "description": "Style of pop music",
+      "year": 1955
+     },
+     {
+      "qid": "Q217467",
+      "title": "Art rock",
+      "description": "Subgenre of rock music",
+      "year": 1968
+     },
+     {
+      "qid": "Q9162904",
+      "title": "Avant-pop",
+      "description": "Experimental genre of popular music",
+      "year": null
+     },
+     {
+      "qid": "Q29025044",
+      "title": "Psychedelic funk",
+      "description": "Music genre",
+      "year": null
+     },
+     {
+      "qid": "Q388296",
+      "title": "Afrobeat",
+      "description": "West African music genre",
+      "year": 1970
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#4",
+    "section": "Music and lyrics",
+    "text": "Byrne included a bibliography with the album press kit along with a statement that explained how the album was inspired by African mythologies and rhythms.",
+    "links": [
+     {
+      "qid": "Q12827256",
+      "title": "Myth",
+      "description": "Type of traditional narrative",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#5",
+    "section": "Music and lyrics",
+    "text": "Like the other tracks, album opener \"Born Under Punches (The Heat Goes On)\" borrows from \"preaching, shouting and ranting\".",
+    "links": [
+     {
+      "qid": "Q4945861",
+      "title": "Born Under Punches (The Heat Goes On)",
+      "description": "1981 single by Talking Heads",
+      "year": 1980
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#6",
+    "section": "Music and lyrics",
+    "text": "The expression \"And the Heat Goes On\", used in the title and repeated in the chorus, is based on a New York Post headline Eno read in the summer of 1980, while Byrne rewrote the song title \"Don't Worry About the Government\" from Talking Heads' debut studio album, Talking Heads: 77 (1977), into the lyric \"Look at the hands of a government man\".",
+    "links": [
+     {
+      "qid": "Q211374",
+      "title": "New York Post",
+      "description": "American conservative newspaper",
+      "year": 1801
+     },
+     {
+      "qid": "Q1066535",
+      "title": "Talking Heads: 77",
+      "description": "1977 studio album by Talking Heads",
+      "year": 1977
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#7",
+    "section": "Music and lyrics",
+    "text": "Facts are lazy and facts are late\"—was influenced by early hip-hop, specifically Kurtis Blow's \"The Breaks\", which was given to Byrne by Frantz.",
+    "links": [
+     {
+      "qid": "Q868855",
+      "title": "Old-school hip-hop",
+      "description": "Historical musical period",
+      "year": 1978
+     },
+     {
+      "qid": "Q961447",
+      "title": "Kurtis Blow",
+      "description": "American rapper (born 1959)",
+      "year": null
+     },
+     {
+      "qid": "Q2410017",
+      "title": "The Breaks (song)",
+      "description": "1980 single by Kurtis Blow",
+      "year": 1980
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#8",
+    "section": "Music and lyrics",
+    "text": "\"Once in a Lifetime\" pays homage to early rap techniques and the music of the Velvet Underground.",
+    "links": [
+     {
+      "qid": "Q103550",
+      "title": "The Velvet Underground",
+      "description": "American rock band",
+      "year": 1965
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#9",
+    "section": "Music and lyrics",
+    "text": "\"Listening Wind\" features Arabic music influences, with Belew adding textural content via the Electric Mistress and \"[bending] the sound up and down while working a delay and the volume control on my guitar\".",
+    "links": [
+     {
+      "qid": "Q624044",
+      "title": "Arabic music",
+      "description": "Music of the Arab World",
+      "year": null
+     },
+     {
+      "qid": "Q25303634",
+      "title": "String bending",
+      "description": "Guitar playing technique",
+      "year": null
+     },
+     {
+      "qid": "Q3021489",
+      "title": "Delay (audio effect)",
+      "description": "Echo-like effect",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#10",
+    "section": "Packaging and title",
+    "text": "Using Melody Attack as inspiration, the couple created a collage of red warplanes flying in formation over the Himalayas.",
+    "links": [
+     {
+      "qid": "Q15627509",
+      "title": "Military organization",
+      "description": "Structuring of armed forces of a state",
+      "year": null
+     },
+     {
+      "qid": "Q5451",
+      "title": "Himalayas",
+      "description": "Mountain range in Asia",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#11",
+    "section": "Critical reception",
+    "text": "AllMusic's William Ruhlmann wrote that Talking Heads' musical transition, first witnessed in Fear of Music, came to full fruition in Remain in Light: \"Talking Heads were connecting with an audience ready to follow their musical evolution, and the album was so inventive and influential.\"",
+    "links": [
+     {
+      "qid": "Q31181",
+      "title": "AllMusic",
+      "description": "American online music database",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#12",
+    "section": "Accolades and legacy",
+    "text": "Radiohead credited Remain in Light as an influence on their fourth album, Kid A (2000).",
+    "links": [
+     {
+      "qid": "Q44190",
+      "title": "Radiohead",
+      "description": "English rock band",
+      "year": 1985
+     },
+     {
+      "qid": "Q220726",
+      "title": "Kid A",
+      "description": "2000 studio album by Radiohead",
+      "year": 2000
+     }
+    ]
+   },
+   {
+    "id": "remain-in-light#13",
+    "section": "Accolades and legacy",
+    "text": "In 2023, they expanded the project to a full North American tour, and included material from Belew's period in the Talking Heads-influenced 1980s incarnation of King Crimson.",
+    "links": [
+     {
+      "qid": "Q189382",
+      "title": "King Crimson",
+      "description": "English progressive rock band",
+      "year": 1968
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q57270",
+   "title": "BioShock",
+   "year": 2007,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "bioshock-video-game#0",
+    "section": "Lead",
+    "text": "Additionally, the game borrows concepts from the survival horror genre, notably the Resident Evil series.",
+    "links": [
+     {
+      "qid": "Q333967",
+      "title": "Survival horror",
+      "description": "Video game subgenre",
+      "year": null
+     },
+     {
+      "qid": "Q220260",
+      "title": "Resident Evil",
+      "description": "Japanese horror game series and media franchise",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#1",
+    "section": "Lead",
+    "text": "BioShock is considered a spiritual successor to the System Shock series, on which many of Irrational's team, including Levine, had worked previously.",
+    "links": [
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     },
+     {
+      "qid": "Q108371532",
+      "title": "System Shock (series)",
+      "description": "Video game series",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#2",
+    "section": "Setting",
+    "text": "As Rapture flourished, wealth disparities grew, and con man Frank Fontaine used his influence over the disenfranchised working class to establish illegal enterprises and obtain power—enough to rival Ryan.",
+    "links": [
+     {
+      "qid": "Q7023752",
+      "title": "Scam",
+      "description": "Attempt to defraud a person or group",
+      "year": null
+     },
+     {
+      "qid": "Q6371889",
+      "title": "Atlas (BioShock)",
+      "description": "BioShock character",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#3",
+    "section": "Development",
+    "text": "Levine had attempted to pitch a sequel to System Shock 2 to Electronic Arts, but the publisher rejected the idea based on System Shock 2's disappointing sales.",
+    "links": [
+     {
+      "qid": "Q173941",
+      "title": "Electronic Arts",
+      "description": "American video game company",
+      "year": 1982
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#4",
+    "section": "Development",
+    "text": "A 2002 demonstration version was based on the Unreal Engine 2 for the Xbox.",
+    "links": [
+     {
+      "qid": "Q13156650",
+      "title": "Unreal Engine 2",
+      "description": "Game engine",
+      "year": 2001
+     },
+     {
+      "qid": "Q132020",
+      "title": "Xbox (console)",
+      "description": "Home video game console",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#5",
+    "section": "Development",
+    "text": "They considered ending development, but as news about their efforts to create a spiritual successor to System Shock 2 began to appear in gaming magazines and websites, the team opted to continue development, performing a full revamp.",
+    "links": [
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#6",
+    "section": "Art and design",
+    "text": "The artists drew inspiration from a Gotham-style metropolis, with Hugh Ferriss's architectural illustrations and the Art Deco architecture of New York City providing inspiration for the look and massing of Rapture's skyline.",
+    "links": [
+     {
+      "qid": "Q732858",
+      "title": "Gotham City",
+      "description": "Fictional city, home of Batman",
+      "year": null
+     },
+     {
+      "qid": "Q1634329",
+      "title": "Hugh Ferriss",
+      "description": "American architect (1889–1962)",
+      "year": null
+     },
+     {
+      "qid": "Q85743118",
+      "title": "Art Deco architecture of New York City",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#7",
+    "section": "Art and design",
+    "text": "He cited Capcom's survival horror series Resident Evil as a significant influence on BioShock, stating there are \"all these nods and all these little elements that I think you can see where Resident Evil inspired us\".",
+    "links": [
+     {
+      "qid": "Q14428",
+      "title": "Capcom",
+      "description": "Japanese video game company",
+      "year": 1979
+     },
+     {
+      "qid": "Q333967",
+      "title": "Survival horror",
+      "description": "Video game subgenre",
+      "year": null
+     },
+     {
+      "qid": "Q220260",
+      "title": "Resident Evil",
+      "description": "Japanese horror game series and media franchise",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#8",
+    "section": "Art and design",
+    "text": "The team were particularly influenced by Resident Evil 4, including its approach to the environments, combat, and tools, its game design and tactical elements, its \"gameplay fuelled storytelling\" and inventory system, and its opening village level in terms of how it \"handled the sandbox nature of the combat\" and in terms of \"the environment\".",
+    "links": [
+     {
+      "qid": "Q275950",
+      "title": "Resident Evil 4",
+      "description": "2005 video game",
+      "year": 2005
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#9",
+    "section": "Story development",
+    "text": "Regarding artistic influences, Levine cited the books Nineteen Eighty-Four and Logan's Run, representing societies that have \"really interesting ideas screwed up by the fact that we're people\".",
+    "links": [
+     {
+      "qid": "Q208460",
+      "title": "Nineteen Eighty-Four",
+      "description": "1949 dystopian novel by George Orwell",
+      "year": 1949
+     },
+     {
+      "qid": "Q1131423",
+      "title": "Logan's Run",
+      "description": "1967 novel by William F. Nolan & George Clayton Johnson",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#10",
+    "section": "Story development",
+    "text": "The idea of the mind control used on Jack was offered by LeBreton, inspired by films like The Manchurian Candidate, as a means to provide a better reason to limit the player's actions as opposed to the traditional use of locked doors to prevent them exploring areas they should not.",
+    "links": [
+     {
+      "qid": "Q521387",
+      "title": "The Manchurian Candidate (1962 film)",
+      "description": "American thriller by John Frankenheimer",
+      "year": 1962
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#11",
+    "section": "Legacy",
+    "text": "In homage to BioShock, Black Mirror's video game-centric episode \"Playtest\" includes the phrase.",
+    "links": [
+     {
+      "qid": "Q558112",
+      "title": "Black Mirror",
+      "description": "British anthology television series",
+      "year": 2011
+     },
+     {
+      "qid": "Q27877322",
+      "title": "Playtest (Black Mirror)",
+      "description": "2nd episode of the 3rd series of Black Mirror",
+      "year": 2016
+     }
+    ]
+   },
+   {
+    "id": "bioshock-video-game#12",
+    "section": "Analysis",
+    "text": "Jennings found that 15 used BioShock or BioShock Infinite as primary case studies, describing the franchise as disproportionately influential in academic discussions of choice, free will, and control.",
+    "links": [
+     {
+      "qid": "Q2074746",
+      "title": "BioShock Infinite",
+      "description": "2013 video game",
+      "year": 2013
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q214232",
+   "title": "Final Fantasy VII",
+   "year": 1997,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "final-fantasy-vii#0",
+    "section": "Lead",
+    "text": "It remains widely regarded as a landmark title and one of the greatest and most influential video games of all time.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#1",
+    "section": "Development",
+    "text": "Their decision was influenced by two factors: a highly successful tech demo based on Final Fantasy VI using the new Softimage 3D software, and the escalating price of cartridge-based games, which was limiting Square's audience.",
+    "links": [
+     {
+      "qid": "Q7554118",
+      "title": "Softimage 3D",
+      "description": "3D graphics program",
+      "year": 1988
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#2",
+    "section": "Art design",
+    "text": "When designing Cloud and Sephiroth, Nomura was influenced by his view of their rivalry mirroring the legendary animosity between Miyamoto Musashi and Sasaki Kojirō, with Cloud and Sephiroth being Musashi and Kojirō respectively.",
+    "links": [
+     {
+      "qid": "Q193344",
+      "title": "Miyamoto Musashi",
+      "description": "Japanese swordsman, strategist, writer, artist, and rōnin (c. 1584–1645)",
+      "year": null
+     },
+     {
+      "qid": "Q549737",
+      "title": "Sasaki Kojirō",
+      "description": "16/17th-century Japanese swordsman",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#3",
+    "section": "Graphics",
+    "text": "This decision was influenced by the team's exposure to the 3D character models used in Alone in the Dark (1992).",
+    "links": [
+     {
+      "qid": "Q5075219",
+      "title": "Alone in the Dark (1992 video game)",
+      "description": "Survival horror game",
+      "year": 1994
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#4",
+    "section": "Music",
+    "text": "Inspired by The Rite of Spring by Igor Stravinsky to make a more \"classical\" track, and by rock and roll music from the late 1960s and early 1970s to make an orchestral track with a \"destructive impact\", he spent two weeks composing short unconnected musical phrases, and then arranged them together into \"One-Winged Angel\", an approach he had never used before.",
+    "links": [
+     {
+      "qid": "Q206015",
+      "title": "The Rite of Spring",
+      "description": "1913 ballet by Igor Stravinsky",
+      "year": 1913
+     },
+     {
+      "qid": "Q7314",
+      "title": "Igor Stravinsky",
+      "description": "Russian composer (1882–1971)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#5",
+    "section": "Later releases",
+    "text": "A release for iOS, based on the PC version and adjusted for mobile devices by D4 Enterprise, was released on August 19, 2015, with an auto-save feature.",
+    "links": [
+     {
+      "qid": "Q48493",
+      "title": "IOS",
+      "description": "Mobile operating system by Apple",
+      "year": 2007
+     },
+     {
+      "qid": "Q5204120",
+      "title": "D4 Enterprise",
+      "description": "Japanese video game publisher",
+      "year": 2004
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#6",
+    "section": "Commercial",
+    "text": "This popularity inspired thousands of retailers in North America to break street dates in September to meet public demand for the title.",
+    "links": [
+     {
+      "qid": "Q7622999",
+      "title": "Street date",
+      "description": "Date in which a product is released to the public",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#7",
+    "section": "Legacy",
+    "text": "The game inspired an unofficial version for the NES by Chinese company Shenzhen Nanjing Technology.",
+    "links": [
+     {
+      "qid": "Q2647594",
+      "title": "Final Fantasy VII (NES video game)",
+      "description": "2005 video game",
+      "year": 2005
+     },
+     {
+      "qid": "Q172742",
+      "title": "Nintendo Entertainment System",
+      "description": "Home video game console",
+      "year": 1983
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#8",
+    "section": "Legacy",
+    "text": "The game also inspired a LittleBigPlanet fan remake by Jamie Colliver.",
+    "links": [
+     {
+      "qid": "Q134469857",
+      "title": "LittleBigPlanet fan remake of Final Fantasy VII",
+      "description": "Fan game",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#9",
+    "section": "Legacy",
+    "text": "In addition, Final Fantasy VII is also noted for its use of the unreliable narrator literary concept, drawing comparisons to films such as Fight Club (1999), The Sixth Sense (1999), American Psycho (2000), and Memento (2000).",
+    "links": [
+     {
+      "qid": "Q650118",
+      "title": "Unreliable narrator",
+      "description": "Narrator whose credibility is compromised",
+      "year": null
+     },
+     {
+      "qid": "Q190050",
+      "title": "Fight Club",
+      "description": "1999 American film by David Fincher",
+      "year": 1999
+     },
+     {
+      "qid": "Q183063",
+      "title": "The Sixth Sense",
+      "description": "1999 film by M. Night Shyamalan",
+      "year": 1999
+     },
+     {
+      "qid": "Q1405126",
+      "title": "American Psycho (film)",
+      "description": "2000 film by Mary Harron",
+      "year": 2000
+     },
+     {
+      "qid": "Q190525",
+      "title": "Memento (film)",
+      "description": "2000 film by Christopher Nolan",
+      "year": 2000
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#10",
+    "section": "Legacy",
+    "text": "In December 2015, Cloud was released as a downloadable content character for the Nintendo crossover fighting game Super Smash Bros. for Nintendo 3DS and Wii U (2014), along with a stage based on Midgar.",
+    "links": [
+     {
+      "qid": "Q1066707",
+      "title": "Downloadable content",
+      "description": "Additional content for a video game",
+      "year": null
+     },
+     {
+      "qid": "Q1195150",
+      "title": "Super Smash Bros. for Nintendo 3DS and Wii U",
+      "description": "2014 video games",
+      "year": 2014
+     }
+    ]
+   },
+   {
+    "id": "final-fantasy-vii#11",
+    "section": "Related media and merchandise",
+    "text": "Final Fantasy VII G-Bike is a mobile game released for iOS and Android in December 2014, based on the motorbike minigame featured in the original game.",
+    "links": [
+     {
+      "qid": "Q96377920",
+      "title": "Final Fantasy VII G-Bike",
+      "description": "2014 mobile racing game",
+      "year": 2014
+     },
+     {
+      "qid": "Q48493",
+      "title": "IOS",
+      "description": "Mobile operating system by Apple",
+      "year": 2007
+     },
+     {
+      "qid": "Q94",
+      "title": "Android (operating system)",
+      "description": "Operating system for mobile devices",
+      "year": 2008
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q171048",
+   "title": "Toy Story",
+   "year": 1995,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "toy-story#0",
+    "section": "Writing",
+    "text": "Lightyear's design was modeled on the suits worn by Apollo astronauts as well as the aforementioned G.I.",
+    "links": [
+     {
+      "qid": "Q46611",
+      "title": "Apollo program",
+      "description": "1961–1972 American crewed lunar exploration program",
+      "year": 1961
+     }
+    ]
+   },
+   {
+    "id": "toy-story#1",
+    "section": "Writing",
+    "text": "Woody was inspired by a Casper the Friendly Ghost doll that Lasseter had when he was a child; he was a ventriloquist's dummy with a pull-string (hence the name \"Woody\").",
+    "links": [
+     {
+      "qid": "Q1442531",
+      "title": "Casper the Friendly Ghost",
+      "description": "Fictional cartoon ghost",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "toy-story#2",
+    "section": "Writing",
+    "text": "However, they kept the name \"Woody\" to pay homage to the Western actor Woody Strode.",
+    "links": [
+     {
+      "qid": "Q609860",
+      "title": "Woody Strode",
+      "description": "American athlete and actor (1914–1994)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "toy-story#3",
+    "section": "Writing",
+    "text": "The story department drew inspiration from films such as Midnight Run and The Odd Couple.",
+    "links": [
+     {
+      "qid": "Q847802",
+      "title": "Midnight Run",
+      "description": "1988 film by Martin Brest",
+      "year": 1988
+     },
+     {
+      "qid": "Q1077690",
+      "title": "The Odd Couple (film)",
+      "description": "1968 film based on the play of the same name directed by Gene Saks",
+      "year": 1968
+     }
+    ]
+   },
+   {
+    "id": "toy-story#4",
+    "section": "Writing",
+    "text": "They were inspired by his guidance, based on Aristotle's Poetics, that the main character in a story should be defined by how they react to the obstacles they face, and that it is those obstacles that make characters interesting.",
+    "links": [
+     {
+      "qid": "Q868",
+      "title": "Aristotle",
+      "description": "Ancient Greek philosopher and polymath (384–322 BC)",
+      "year": null
+     },
+     {
+      "qid": "Q264714",
+      "title": "Poetics (Aristotle)",
+      "description": "Work of dramatic theory by Aristotle",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "toy-story#5",
+    "section": "Animation",
+    "text": "The animation department, led by Rich Quade and Ash Brannon, used Pixar's Menv software to hand pose the characters at key frames based on videotape of the actors recording their lines, and let the software do the inbetweening.",
+    "links": [
+     {
+      "qid": "Q732529",
+      "title": "Ash Brannon",
+      "description": "American writer, director, and animator",
+      "year": null
+     },
+     {
+      "qid": "Q388105",
+      "title": "Presto (animation software)",
+      "description": "Proprietary animation software",
+      "year": null
+     },
+     {
+      "qid": "Q1493902",
+      "title": "Key frame",
+      "description": "Drawing that defines the starting and ending points of any smooth transition",
+      "year": null
+     },
+     {
+      "qid": "Q2002674",
+      "title": "Inbetweening",
+      "description": "Animation technique that creates intermediate frames",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "toy-story#6",
+    "section": "Critical response",
+    "text": "The film earned a rare approval rating of 100% based on 163 professional reviews on the review aggregator website Rotten Tomatoes, with an average rating of 9.4/10.",
+    "links": [
+     {
+      "qid": "Q15298003",
+      "title": "List of films with a 100% rating on Rotten Tomatoes",
+      "description": "A list of 100% rated films from the Rotten Tomatoes website",
+      "year": null
+     },
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "toy-story#7",
+    "section": "Critical response",
+    "text": "Metacritic (which uses a weighted average) assigned Toy Story a score of 96 out of 100 based on 26 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "toy-story#8",
+    "section": "Critical response",
+    "text": "In 2007, the Visual Effects Society named the film 22nd in its list of the \"Top 50 Most Influential Visual Effects Films of All Time\".",
+    "links": [
+     {
+      "qid": "Q8381",
+      "title": "Visual Effects Society",
+      "description": "Organization for visual effects practitioners",
+      "year": 1997
+     }
+    ]
+   },
+   {
+    "id": "toy-story#9",
+    "section": "Accolades",
+    "text": "John Lasseter received a Special Achievement Academy Award in 1996 \"for the development and inspired application of techniques that have made possible the first feature-length computer-animated film\".",
+    "links": [
+     {
+      "qid": "Q2032630",
+      "title": "Special Achievement Academy Award",
+      "description": "Academy Award",
+      "year": 1972
+     }
+    ]
+   },
+   {
+    "id": "toy-story#10",
+    "section": "\"To Infinity... and Beyond!\"",
+    "text": "In 2012, the late Capital STEEZ released a song titled \"Infinity and Beyond\" in reference to the phrase as part of his AmeriKKKan Korruption mixtape.",
+    "links": [
+     {
+      "qid": "Q15122641",
+      "title": "Capital Steez",
+      "description": "American rapper (1993–2012)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "toy-story#11",
+    "section": "Other influences",
+    "text": "In 2013, Pixar designed a \"Gromit Lightyear\" sculpture based on the Aardman Animations character Gromit for Gromit Unleashed, which sold for £65,000.",
+    "links": [
+     {
+      "qid": "Q301092",
+      "title": "Aardman Animations",
+      "description": "British animation studio and production company",
+      "year": 1972
+     },
+     {
+      "qid": "Q691528",
+      "title": "Wallace & Gromit",
+      "description": "British claymation comedy franchise",
+      "year": null
+     },
+     {
+      "qid": "Q15222173",
+      "title": "Gromit Unleashed",
+      "description": "Public charity art trail",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q847638",
+   "title": "Planescape: Torment",
+   "year": 1999,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "planescape-torment#0",
+    "section": "Lead",
+    "text": "It is commonly cited as one of the greatest video games of all time.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#1",
+    "section": "Gameplay",
+    "text": "The game's role-playing ruleset is based on that of Advanced Dungeons & Dragons 2nd Edition.",
+    "links": [
+     {
+      "qid": "Q5338719",
+      "title": "Editions of Dungeons & Dragons",
+      "description": "Fantasy role-playing game history",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#2",
+    "section": "Development",
+    "text": "It was released for Windows on December 10, 1999, in the United States and on January 7, 2000 in the United Kingdom, as one of three Planescape games being developed by Black Isle at the time, along with a PlayStation game by Colin McComb based on FromSoftware's King's Field, and a PC game by Zeb Cook; the other two were canceled, and only Last Rites was released as Torment.",
+    "links": [
+     {
+      "qid": "Q1406",
+      "title": "Microsoft Windows",
+      "description": "Computer operating system",
+      "year": 1985
+     },
+     {
+      "qid": "Q10677",
+      "title": "PlayStation (console)",
+      "description": "Home video game console by Sony",
+      "year": 1994
+     },
+     {
+      "qid": "Q5145353",
+      "title": "Colin McComb",
+      "description": "American writer and game designer",
+      "year": null
+     },
+     {
+      "qid": "Q2414469",
+      "title": "FromSoftware",
+      "description": "Japanese video game developer",
+      "year": 1986
+     },
+     {
+      "qid": "Q3775962",
+      "title": "King's Field",
+      "description": "Action role-playing game series",
+      "year": null
+     },
+     {
+      "qid": "Q4485157",
+      "title": "PC game",
+      "description": "Video game for a personal computer",
+      "year": null
+     },
+     {
+      "qid": "Q5232538",
+      "title": "David Cook (game designer)",
+      "description": "American game designer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#3",
+    "section": "Development",
+    "text": "According to lead designer and writer Chris Avellone, Planescape: Torment was inspired by books, comics, and games, including Archie Comics, The Chronicles of Amber, The Elementals, and Shadowrun.",
+    "links": [
+     {
+      "qid": "Q520809",
+      "title": "Chris Avellone",
+      "description": "American video game designer",
+      "year": null
+     },
+     {
+      "qid": "Q633812",
+      "title": "Archie Comics",
+      "description": "American comic book publisher",
+      "year": 1939
+     },
+     {
+      "qid": "Q1053330",
+      "title": "The Chronicles of Amber",
+      "description": "Fantasy book series",
+      "year": 1970
+     },
+     {
+      "qid": "Q5358871",
+      "title": "Elementals (Comico Comics)",
+      "description": "Comic book superhero team",
+      "year": null
+     },
+     {
+      "qid": "Q1042442",
+      "title": "Shadowrun",
+      "description": "1989 Tabletop science fantasy role-playing game",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#4",
+    "section": "Development",
+    "text": "The game's 1997 outline also makes references to The Lord of the Rings to describe some characters.",
+    "links": [
+     {
+      "qid": "Q15228",
+      "title": "The Lord of the Rings",
+      "description": "1954–1955 fantasy novel by J. R. R. Tolkien",
+      "year": 1954
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#5",
+    "section": "Development",
+    "text": "The game's credits also cite Final Fantasy VII as an inspiration.",
+    "links": [
+     {
+      "qid": "Q214232",
+      "title": "Final Fantasy VII",
+      "description": "1997 video game",
+      "year": 1997
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#6",
+    "section": "Adaptations",
+    "text": "For the game's 2010 re-release on GOG.com, a second, more accurate, novelization produced by Rhyss Hess was bundled with it, based on the game script by Chris Avellone and Colin McComb.",
+    "links": [
+     {
+      "qid": "Q1486288",
+      "title": "GOG.com",
+      "description": "Digital video game distribution platform",
+      "year": 2008
+     },
+     {
+      "qid": "Q5145353",
+      "title": "Colin McComb",
+      "description": "American writer and game designer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#7",
+    "section": "Reception",
+    "text": "Allgame's Derek Williams considered the game's combat simplistic (with a comparison to Diablo), which made the game too easy.",
+    "links": [
+     {
+      "qid": "Q4118540",
+      "title": "RhythmOne",
+      "description": "American digital advertising technology company",
+      "year": 2004
+     },
+     {
+      "qid": "Q220960",
+      "title": "Diablo (video game)",
+      "description": "1997 video game developed by Blizzard North",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#8",
+    "section": "Awards",
+    "text": "Planescape: Torment is commonly cited to as one of the greatest video games of all time and has attracted a cult following.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q209672",
+      "title": "Cult following",
+      "description": "Group of fans who are highly dedicated to a specific area of culture",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "planescape-torment#9",
+    "section": "Legacy",
+    "text": "In January 2013, Brian Fargo announced that the spiritual successor, titled Torment: Tides of Numenera, was in production and would be set in the Numenera universe created by Monte Cook.",
+    "links": [
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     },
+     {
+      "qid": "Q6568802",
+      "title": "Torment: Tides of Numenera",
+      "description": "Role-playing video game",
+      "year": 2013
+     },
+     {
+      "qid": "Q17155477",
+      "title": "Numenera",
+      "description": "2013 Science fantasy tabletop role-playing game",
+      "year": 2013
+     },
+     {
+      "qid": "Q1945820",
+      "title": "Monte Cook",
+      "description": "American writer and game designer",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q1166232",
+   "title": "Dark Souls (video game)",
+   "year": 2011,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "dark-souls-video-game#0",
+    "section": "Lead",
+    "text": "It is the first game in the Dark Souls series and a spiritual successor to FromSoftware's Demon's Souls.",
+    "links": [
+     {
+      "qid": "Q99431276",
+      "title": "Dark Souls",
+      "description": "Video game series",
+      "year": null
+     },
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     },
+     {
+      "qid": "Q1153708",
+      "title": "Demon's Souls",
+      "description": "2009 video game",
+      "year": 2009
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#1",
+    "section": "Lead",
+    "text": "Dark Souls has been cited as one of the greatest video games ever made.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#2",
+    "section": "Development",
+    "text": "Namco Bandai producers Daisuke Uchiyama and Kei Hirono similarly described it as a spiritual successor rather than a direct sequel, while noting that it shared much of the same development team and gameplay concept.",
+    "links": [
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#3",
+    "section": "Development",
+    "text": "Some locations drew on real-world architecture; a designer cited Milan Cathedral as a reference for Anor Londo's buttresses, while Miyazaki said that New Londo Ruins was based partly on Mont-Saint-Michel in Normandy, France.",
+    "links": [
+     {
+      "qid": "Q18068",
+      "title": "Milan Cathedral",
+      "description": "Cathedral church of Milan, Italy",
+      "year": 1386
+     },
+     {
+      "qid": "Q20892",
+      "title": "Mont-Saint-Michel",
+      "description": "Tidal island in Normandy, France",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#4",
+    "section": "Development",
+    "text": "Miyazaki later said that the manga series Berserk had influenced Dark Souls, although he said gameplay remained his first priority during the design process.",
+    "links": [
+     {
+      "qid": "Q18558978",
+      "title": "Berserk (manga)",
+      "description": "Japanese manga series by Kentaro Miura",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#5",
+    "section": "Legacy",
+    "text": "Dark Souls has been cited as one of the greatest video games of all time.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#6",
+    "section": "Legacy",
+    "text": "Due to its design and philosophy, it is often cited as an essential instance of video games as an art form.",
+    "links": [
+     {
+      "qid": "Q14930380",
+      "title": "Video games as an art form",
+      "description": "Artistic value of video games",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#7",
+    "section": "Legacy",
+    "text": "Games cited to have been influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War, as well as features used on the PlayStation 4 console.",
+    "links": [
+     {
+      "qid": "Q210275",
+      "title": "Destiny (video game)",
+      "description": "2014 video game",
+      "year": 2014
+     },
+     {
+      "qid": "Q24192183",
+      "title": "Alienation (video game)",
+      "description": "Shooter video game",
+      "year": 2016
+     },
+     {
+      "qid": "Q108371155",
+      "title": "Lords of the Fallen",
+      "description": "Action role-playing video game series",
+      "year": null
+     },
+     {
+      "qid": "Q29257518",
+      "title": "The Surge",
+      "description": "2017 video game",
+      "year": 2017
+     },
+     {
+      "qid": "Q19658419",
+      "title": "Salt and Sanctuary",
+      "description": "2016 video game",
+      "year": 2016
+     },
+     {
+      "qid": "Q13427374",
+      "title": "Shovel Knight",
+      "description": "2014 video game",
+      "year": 2014
+     },
+     {
+      "qid": "Q19896736",
+      "title": "Titan Souls",
+      "description": "2015 action-adventure game",
+      "year": 2015
+     },
+     {
+      "qid": "Q23759338",
+      "title": "Enter the Gungeon",
+      "description": "2016 video game",
+      "year": 2016
+     },
+     {
+      "qid": "Q4267401",
+      "title": "The Witcher 3: Wild Hunt",
+      "description": "2015 video game",
+      "year": 2015
+     },
+     {
+      "qid": "Q7023416",
+      "title": "Nioh",
+      "description": "2017 video game",
+      "year": 2017
+     },
+     {
+      "qid": "Q18345138",
+      "title": "God of War (2018 video game)",
+      "description": "Action-adventure game",
+      "year": 2018
+     }
+    ]
+   },
+   {
+    "id": "dark-souls-video-game#8",
+    "section": "Legacy",
+    "text": "Dark Souls was also cited as an inspiration for the television show Stranger Things.",
+    "links": [
+     {
+      "qid": "Q19798734",
+      "title": "Stranger Things",
+      "description": "American television series (2016–2025)",
+      "year": 2016
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q49740",
+   "title": "Minecraft",
+   "year": 2009,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "minecraft#0",
+    "section": "Lead",
+    "text": "Minecraft has received critical acclaim, winning several awards and being cited as one of the most influential and best video games ever made.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "minecraft#1",
+    "section": "Development",
+    "text": "During his free time, he prototyped his own games, often drawing inspiration from other titles, and was an active participant on the TIGSource forums for independent developers.",
+    "links": [
+     {
+      "qid": "Q107657488",
+      "title": "TIGSource",
+      "description": "Indie game blog and online community",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "minecraft#2",
+    "section": "Development",
+    "text": "One such project was RubyDung, a base-building game inspired by Dwarf Fortress, but with an isometric, three-dimensional perspective similar to RollerCoaster Tycoon.",
+    "links": [
+     {
+      "qid": "Q248810",
+      "title": "Dwarf Fortress",
+      "description": "2006 management simulation game",
+      "year": 2006
+     },
+     {
+      "qid": "Q828749",
+      "title": "RollerCoaster Tycoon",
+      "description": "Video game series",
+      "year": 1999
+     }
+    ]
+   },
+   {
+    "id": "minecraft#3",
+    "section": "Development",
+    "text": "Infiniminer, a block-based open-ended mining game first released in April 2009, inspired Persson's vision for RubyDung's future direction.",
+    "links": [
+     {
+      "qid": "Q18202464",
+      "title": "Infiniminer",
+      "description": "2009 video game",
+      "year": 2009
+     }
+    ]
+   },
+   {
+    "id": "minecraft#4",
+    "section": "Pocket Edition and Bedrock Edition",
+    "text": "During a Nintendo Direct presentation on 13 September 2017, Nintendo announced that Minecraft: New Nintendo 3DS Edition, based on the Pocket Edition, would be available for download immediately after the livestream, and a physical copy available on a later date.",
+    "links": [
+     {
+      "qid": "Q1190246",
+      "title": "Nintendo Direct",
+      "description": "Series of online presentations by Nintendo",
+      "year": 2011
+     }
+    ]
+   },
+   {
+    "id": "minecraft#5",
+    "section": "Controversies",
+    "text": "Others took issue to what they saw as Microsoft increasing control over its player base and exercising censorship, leading some to start a hashtag #saveminecraft and dub the version \"1.19.84\", a reference to the dystopian novel Nineteen Eighty-Four.",
+    "links": [
+     {
+      "qid": "Q208460",
+      "title": "Nineteen Eighty-Four",
+      "description": "1949 dystopian novel by George Orwell",
+      "year": 1949
+     }
+    ]
+   },
+   {
+    "id": "minecraft#6",
+    "section": "Mob Vote",
+    "text": "The petition received approximately 445,000 signatures by 13 October and was joined by calls to boycott the Mob Vote, as well as a partially tongue-in-cheek \"revolutionary\" propaganda campaign in which sympathizers created anti-Mojang and pro-boycott posters in the vein of real 20th century propaganda posters.",
+    "links": [
+     {
+      "qid": "Q429785",
+      "title": "Poster",
+      "description": "Type of graphic advertisement",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "minecraft#7",
+    "section": "Sales",
+    "text": "Minecraft surpassed over a million purchases less than a month after entering its beta phase in December 2010, despite having no publisher backing or commercial advertisement except through word of mouth and unpaid references in popular media such as the Penny Arcade webcomic.",
+    "links": [
+     {
+      "qid": "Q1137109",
+      "title": "Video game publisher",
+      "description": "Company that publishes video games",
+      "year": null
+     },
+     {
+      "qid": "Q15737157",
+      "title": "Word of mouth",
+      "description": "Passing information orally from person to person",
+      "year": null
+     },
+     {
+      "qid": "Q2069159",
+      "title": "Penny Arcade",
+      "description": "Webcomic by Holkins and Krahulik and its related products",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "minecraft#8",
+    "section": "Clones",
+    "text": "Following the surge in Minecraft's popularity from 2010 onward, numerous other games were characterized as \"clones\" of it, whether due to direct inspiration or superficial visual similarity.",
+    "links": [
+     {
+      "qid": "Q3288281",
+      "title": "Video game clone",
+      "description": "Video game that resembles another video game",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q259667",
+   "title": "The Velvet Underground & Nico",
+   "year": 1967,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "the-velvet-underground-nico#0",
+    "section": "Lead",
+    "text": "It has been characterized as the original art-rock record, influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock.",
+    "links": [
+     {
+      "qid": "Q217467",
+      "title": "Art rock",
+      "description": "Subgenre of rock music",
+      "year": 1968
+     },
+     {
+      "qid": "Q11366",
+      "title": "Alternative rock",
+      "description": "Music genre",
+      "year": 1978
+     },
+     {
+      "qid": "Q3071",
+      "title": "Punk rock",
+      "description": "Music genre",
+      "year": 1975
+     },
+     {
+      "qid": "Q211573",
+      "title": "Garage rock",
+      "description": "Genre of rock music",
+      "year": 1960
+     },
+     {
+      "qid": "Q320592",
+      "title": "Krautrock",
+      "description": "Music genre that originated in Germany in the late 1960s",
+      "year": 1967
+     },
+     {
+      "qid": "Q598929",
+      "title": "Post-punk",
+      "description": "Subgenre and period of rock music",
+      "year": 1978
+     },
+     {
+      "qid": "Q209137",
+      "title": "Post-rock",
+      "description": "Rock music genre",
+      "year": 1995
+     },
+     {
+      "qid": "Q181861",
+      "title": "Noise rock",
+      "description": "Experimental rock music mixed with noise",
+      "year": 1977
+     },
+     {
+      "qid": "Q272167",
+      "title": "Shoegaze",
+      "description": "Genre of alternative rock music",
+      "year": 1987
+     },
+     {
+      "qid": "Q485395",
+      "title": "Gothic rock",
+      "description": "Genre of rock music",
+      "year": 1979
+     },
+     {
+      "qid": "Q659599",
+      "title": "Art punk",
+      "description": "Experimental punk rock genre",
+      "year": 1979
+     },
+     {
+      "qid": "Q183504",
+      "title": "Indie rock",
+      "description": "Genre of rock music",
+      "year": 1981
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#1",
+    "section": "Production",
+    "text": "Although Andy Warhol is the only formally credited producer on the album, he had little influence beyond paying for the recording sessions.",
+    "links": [
+     {
+      "qid": "Q5603",
+      "title": "Andy Warhol",
+      "description": "American artist and filmmaker (1928–1987)",
+      "year": null
+     },
+     {
+      "qid": "Q183945",
+      "title": "Record producer",
+      "description": "Supervisor of a music-creating project",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#2",
+    "section": "Production",
+    "text": "However, Sterling Morrison and Lou Reed both cited Warhol's approach as a legitimate method of production.",
+    "links": [
+     {
+      "qid": "Q503886",
+      "title": "Sterling Morrison",
+      "description": "American musician (1942–1995)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#3",
+    "section": "Lyrics",
+    "text": "\"I'll Be Your Mirror\", inspired by Nico, is a tender and affectionate song, in stark contrast to a song like \"Heroin\".",
+    "links": [
+     {
+      "qid": "Q5965745",
+      "title": "I'll Be Your Mirror",
+      "description": "1966 single by the Velvet Underground and Nico",
+      "year": 1967
+     },
+     {
+      "qid": "Q44634",
+      "title": "Nico",
+      "description": "German singer and actress (1938–1988)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#4",
+    "section": "Instrumentation and performance",
+    "text": "He was influenced greatly by his work with minimalist composer La Monte Young in the Theatre of Eternal Music, John Cage, and the Fluxus arts movement, and encouraged the use of alternative ways of producing sound.",
+    "links": [
+     {
+      "qid": "Q572901",
+      "title": "Minimal music",
+      "description": "Music using limited or minimal materials",
+      "year": 1964
+     },
+     {
+      "qid": "Q432822",
+      "title": "La Monte Young",
+      "description": "American avant-garde composer (born 1935)",
+      "year": null
+     },
+     {
+      "qid": "Q3496301",
+      "title": "Theatre of Eternal Music",
+      "description": "American musical group",
+      "year": null
+     },
+     {
+      "qid": "Q180727",
+      "title": "John Cage",
+      "description": "American avant-garde composer (1912–1992)",
+      "year": null
+     },
+     {
+      "qid": "Q108908",
+      "title": "Fluxus",
+      "description": "International network of artists, composers and designers",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#5",
+    "section": "Instrumentation and performance",
+    "text": "Tucker's predecessor Angus MacLise had informed her style, influencing her into playing \"pounding\" rhythms that fit with, in her words, \"the ominous mood\" of several of the album's songs.",
+    "links": [
+     {
+      "qid": "Q544508",
+      "title": "Angus MacLise",
+      "description": "American musician and poet",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#6",
+    "section": "Artwork",
+    "text": "Sources have often cited the cover art as a phallic symbol.",
+    "links": [
+     {
+      "qid": "Q168552",
+      "title": "Phallus",
+      "description": "Penis-like object",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#7",
+    "section": "Reappraisal",
+    "text": "In April 2003, Spin led their \"Top Fifteen Most Influential Albums of All Time\" list with the album.",
+    "links": [
+     {
+      "qid": "Q1025912",
+      "title": "Spin (magazine)",
+      "description": "American music magazine",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "the-velvet-underground-nico#8",
+    "section": "Cover versions",
+    "text": "In 2021, Verve Records released the tribute album I'll Be Your Mirror: A Tribute to The Velvet Underground & Nico, a track-by-track cover of the album with performances by St.",
+    "links": [
+     {
+      "qid": "Q1124849",
+      "title": "Verve Records",
+      "description": "American record label (founded 1956)",
+      "year": 1956
+     },
+     {
+      "qid": "Q108857403",
+      "title": "I'll Be Your Mirror: A Tribute to The Velvet Underground & Nico",
+      "description": "2021 compilation album by various artists",
+      "year": 2021
+     },
+     {
+      "qid": "Q238795",
+      "title": "St. Vincent (musician)",
+      "description": "American musician (born 1982)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q216006",
+   "title": "Pan's Labyrinth",
+   "year": 2006,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "pan-s-labyrinth#0",
+    "section": "Lead",
+    "text": "Del Toro stated that he considers the story to be a parable, influenced by fairy tales.",
+    "links": [
+     {
+      "qid": "Q208555",
+      "title": "Parable",
+      "description": "Short didactic story which illustrates one or more instructive lessons or principles",
+      "year": null
+     },
+     {
+      "qid": "Q699",
+      "title": "Fairy tale",
+      "description": "Fictional story typically featuring folkloric fantasy characters and magic",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pan-s-labyrinth#1",
+    "section": "Lead",
+    "text": "It addresses and continues themes related to his 2001 film The Devil's Backbone, to which Pan's Labyrinth is a spiritual successor, according to del Toro in his director's DVD commentary.",
+    "links": [
+     {
+      "qid": "Q1350521",
+      "title": "The Devil's Backbone",
+      "description": "2001 film by Guillermo del Toro",
+      "year": 2001
+     },
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     },
+     {
+      "qid": "Q440991",
+      "title": "Audio commentary",
+      "description": "Additional audio track that plays in real time with a video",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pan-s-labyrinth#2",
+    "section": "Influences",
+    "text": "Some of the other works he drew on for inspiration include Lewis Carroll's Alice books, Jorge Luis Borges' Ficciones, Arthur Machen's The Great God Pan and The White People, Lord Dunsany's The Blessing of Pan, Algernon Blackwood's Pan's Garden and Francisco Goya's works.",
+    "links": [
+     {
+      "qid": "Q38082",
+      "title": "Lewis Carroll",
+      "description": "British author and scholar (1832–1898)",
+      "year": null
+     },
+     {
+      "qid": "Q909",
+      "title": "Jorge Luis Borges",
+      "description": "Argentine writer (1899–1986)",
+      "year": null
+     },
+     {
+      "qid": "Q2483432",
+      "title": "Ficciones",
+      "description": "Book by Jorge Luis Borges",
+      "year": 1944
+     },
+     {
+      "qid": "Q540166",
+      "title": "Arthur Machen",
+      "description": "Welsh author and mystic (1863–1947)",
+      "year": null
+     },
+     {
+      "qid": "Q1394704",
+      "title": "The Great God Pan",
+      "description": "1894 novella by Arthur Machen",
+      "year": 1894
+     },
+     {
+      "qid": "Q19102231",
+      "title": "The White People",
+      "description": "Short story by Arthur Machen",
+      "year": 1904
+     },
+     {
+      "qid": "Q458658",
+      "title": "Lord Dunsany",
+      "description": "Anglo-Irish writer and dramatist (1878–1957)",
+      "year": null
+     },
+     {
+      "qid": "Q507991",
+      "title": "Algernon Blackwood",
+      "description": "English journalist and author (1869–1951)",
+      "year": null
+     },
+     {
+      "qid": "Q5432",
+      "title": "Francisco Goya",
+      "description": "Spanish painter and printmaker (1746–1828)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pan-s-labyrinth#3",
+    "section": "Influences",
+    "text": "It was also influenced by the illustrations of Arthur Rackham.",
+    "links": [
+     {
+      "qid": "Q314938",
+      "title": "Arthur Rackham",
+      "description": "English book illustrator (1867–1939)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pan-s-labyrinth#4",
+    "section": "Effects",
+    "text": "The giant toad was inspired by The Maze.",
+    "links": [
+     {
+      "qid": "Q2002745",
+      "title": "The Maze (1953 film)",
+      "description": "1953 film by William Cameron Menzies",
+      "year": 1953
+     }
+    ]
+   },
+   {
+    "id": "pan-s-labyrinth#5",
+    "section": "Distribution",
+    "text": "In October 2016, The Criterion Collection re-released the film on Blu-ray in the US, based on a newly graded 2K digital master supervised by del Toro.",
+    "links": [
+     {
+      "qid": "Q1204187",
+      "title": "The Criterion Collection",
+      "description": "American home video distribution company",
+      "year": 1984
+     }
+    ]
+   },
+   {
+    "id": "pan-s-labyrinth#6",
+    "section": "Critical response",
+    "text": "Rotten Tomatoes gives the film a score of 95% based on 240 reviews and an average rating of 8.9/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "pan-s-labyrinth#7",
+    "section": "Critical response",
+    "text": "Based on reviews from 37 critics, it received a 98/100 score at Metacritic, indicating \"universal acclaim\", making it Metacritic's best-reviewed film of the 2000s decade.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q3269330",
+      "title": "2000s in film",
+      "description": "",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q478360",
+   "title": "The Wire",
+   "year": 2002,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "the-wire#0",
+    "section": "Lead",
+    "text": "The idea for the show started out as a police drama loosely based on the experiences of Simon's writing partner Ed Burns, a former homicide detective and public school teacher.",
+    "links": [
+     {
+      "qid": "Q3047160",
+      "title": "Ed Burns",
+      "description": "American screenwriter (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q131412178",
+      "title": "Homicide investigator",
+      "description": "Detective investigating suspicious deaths",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-wire#1",
+    "section": "Conception",
+    "text": "Simon has stated that he originally set out to create a police drama loosely based on the experiences of his writing partner Ed Burns, a former homicide detective and public school teacher who had worked with Simon on projects including The Corner (2000).",
+    "links": [
+     {
+      "qid": "Q3047160",
+      "title": "Ed Burns",
+      "description": "American screenwriter (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q149086",
+      "title": "Homicide",
+      "description": "Killing of a human by another human",
+      "year": null
+     },
+     {
+      "qid": "Q842782",
+      "title": "Detective",
+      "description": "Investigator in law enforcement",
+      "year": null
+     },
+     {
+      "qid": "Q1634701",
+      "title": "The Corner",
+      "description": "American television series",
+      "year": 2000
+     }
+    ]
+   },
+   {
+    "id": "the-wire#2",
+    "section": "Conception",
+    "text": "During his time as a writer and producer for the NBC program Homicide: Life on the Street, based on his book Homicide: A Year on the Killing Streets (1991), also set in Baltimore, Simon had come into conflict with NBC network executives who were displeased by the show's pessimism.",
+    "links": [
+     {
+      "qid": "Q13974",
+      "title": "NBC",
+      "description": "American broadcast television network",
+      "year": 1926
+     },
+     {
+      "qid": "Q1247158",
+      "title": "Homicide: Life on the Street",
+      "description": "American police drama series (1993–1999)",
+      "year": 1993
+     },
+     {
+      "qid": "Q1387845",
+      "title": "Homicide: A Year on the Killing Streets",
+      "description": "1991 book by David Simon",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "the-wire#3",
+    "section": "Music",
+    "text": "The opening theme is \"Way Down in the Hole,\" a gospel-and-blues-inspired song, written by Tom Waits for his 1987 album Franks Wild Years.",
+    "links": [
+     {
+      "qid": "Q3566786",
+      "title": "Way Down in the Hole",
+      "description": "Song by Tom Waits",
+      "year": 1987
+     },
+     {
+      "qid": "Q180268",
+      "title": "Gospel music",
+      "description": "Genre of music emphasizing Christian lyrics",
+      "year": 1600
+     },
+     {
+      "qid": "Q9759",
+      "title": "Blues",
+      "description": "Music genre originating in 1860s",
+      "year": 1890
+     },
+     {
+      "qid": "Q184805",
+      "title": "Tom Waits",
+      "description": "American musician and actor (born 1949)",
+      "year": null
+     },
+     {
+      "qid": "Q1711253",
+      "title": "Franks Wild Years",
+      "description": "1987 studio album by Tom Waits",
+      "year": 1987
+     }
+    ]
+   },
+   {
+    "id": "the-wire#4",
+    "section": "Realism",
+    "text": "For instance, Donnie Andrews served as the main inspiration of Omar Little.",
+    "links": [
+     {
+      "qid": "Q5296634",
+      "title": "Donnie Andrews",
+      "description": "Former criminal, turned anti-crime advocate (1954–2012)",
+      "year": null
+     },
+     {
+      "qid": "Q7089745",
+      "title": "Omar Little",
+      "description": "Character from The Wire",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-wire#5",
+    "section": "Realism",
+    "text": "Martin O'Malley served as \"one of the inspirations\" for Tommy Carcetti.",
+    "links": [
+     {
+      "qid": "Q120260",
+      "title": "Martin O'Malley",
+      "description": "American politician (born 1963)",
+      "year": null
+     },
+     {
+      "qid": "Q16385218",
+      "title": "Tommy Carcetti",
+      "description": "Character from The Wire",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-wire#6",
+    "section": "Critical response",
+    "text": "On the review aggregator Metacritic, the first season scored 79 out of 100 based on 22 reviews.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "the-wire#7",
+    "section": "Awards",
+    "text": "According to a report by Variety, anonymous Emmy voters cited reasons such as the series' dense and multilayered plot, the grim subject matter, and the series' lack of connection with California, as it is set and filmed in Baltimore.",
+    "links": [
+     {
+      "qid": "Q471728",
+      "title": "Variety (magazine)",
+      "description": "American entertainment trade magazine",
+      "year": 1905
+     },
+     {
+      "qid": "Q99",
+      "title": "California",
+      "description": "U.S. state",
+      "year": 1850
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q845040",
+   "title": "Songs in the Key of Life",
+   "year": 1976,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "songs-in-the-key-of-life#0",
+    "section": "Composition",
+    "text": "\"Sir Duke\" is a tribute to jazz musician Duke Ellington and also pays homage to jazz musicians Count Basie, Louis Armstrong. and Ella Fitzgerald.",
+    "links": [
+     {
+      "qid": "Q2165252",
+      "title": "Sir Duke",
+      "description": "1977 single by Stevie Wonder",
+      "year": 1977
+     },
+     {
+      "qid": "Q4030",
+      "title": "Duke Ellington",
+      "description": "American jazz pianist and composer (1899–1974)",
+      "year": null
+     },
+     {
+      "qid": "Q107008",
+      "title": "Count Basie",
+      "description": "American jazz musician and composer (1904–1984)",
+      "year": null
+     },
+     {
+      "qid": "Q1779",
+      "title": "Louis Armstrong",
+      "description": "American jazz trumpeter and singer (1901–1971)",
+      "year": null
+     },
+     {
+      "qid": "Q1768",
+      "title": "Ella Fitzgerald",
+      "description": "American jazz singer (1917–1996)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "songs-in-the-key-of-life#1",
+    "section": "Composition",
+    "text": "Wonder references the contributions of people of color in American history, including figures such as Harriet Tubman and Lau Sing Kee.",
+    "links": [
+     {
+      "qid": "Q102870",
+      "title": "Harriet Tubman",
+      "description": "American abolitionist (1822–1913)",
+      "year": null
+     },
+     {
+      "qid": "Q107490615",
+      "title": "Lau Sing Kee",
+      "description": "American soldier and businessman (1896–1967)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "songs-in-the-key-of-life#2",
+    "section": "Legacy and influence",
+    "text": "George Michael cited the album as his favorite of all time.",
+    "links": [
+     {
+      "qid": "Q130311",
+      "title": "George Michael",
+      "description": "English singer-songwriter (1963–2016)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "songs-in-the-key-of-life#3",
+    "section": "Legacy and influence",
+    "text": "He released a live recording of \"Love's in Need of Love Today\" as a B-side to \"Father Figure\" in 1987 and performed the song on his Faith tour the next year, performed \"Village Ghetto Land\" at the Nelson Mandela 70th Birthday Tribute in 1988, covered \"Pastime Paradise\" and \"Knocks Me Off My Feet\" on his 1991 Cover to Cover tour, and (with Mary J.",
+    "links": [
+     {
+      "qid": "Q122834928",
+      "title": "Love's in Need of Love Today",
+      "description": "1976 song by Stevie Wonder",
+      "year": null
+     },
+     {
+      "qid": "Q1398028",
+      "title": "Father Figure (George Michael song)",
+      "description": "1987 single by George Michael",
+      "year": 1988
+     },
+     {
+      "qid": "Q568555",
+      "title": "Faith (George Michael album)",
+      "description": "1987 studio album by George Michael",
+      "year": 1987
+     },
+     {
+      "qid": "Q454858",
+      "title": "Nelson Mandela 70th Birthday Tribute",
+      "description": "1988 popular-music concert in London",
+      "year": null
+     },
+     {
+      "qid": "Q7143012",
+      "title": "Pastime Paradise",
+      "description": "1976 song performed by Stevie Wonder",
+      "year": 1976
+     },
+     {
+      "qid": "Q5179209",
+      "title": "Cover to Cover tour",
+      "description": "1991 concert tour by George Michael",
+      "year": 1991
+     },
+     {
+      "qid": "Q228909",
+      "title": "Mary J. Blige",
+      "description": "American singer and actress (born 1971)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "songs-in-the-key-of-life#4",
+    "section": "Legacy and influence",
+    "text": "Many R&B singers have praised the album: Mariah Carey generally names it as one of her favorites, and Whitney Houston remarked on its influence on her singing (at Houston's request, the album was played throughout the photo sessions for her compilation album Whitney: The Greatest Hits, as can be seen on the home video release that accompanied that album).",
+    "links": [
+     {
+      "qid": "Q41076",
+      "title": "Mariah Carey",
+      "description": "American singer-songwriter (born 1969)",
+      "year": null
+     },
+     {
+      "qid": "Q34389",
+      "title": "Whitney Houston",
+      "description": "American singer and actress (1963–2012)",
+      "year": null
+     },
+     {
+      "qid": "Q510933",
+      "title": "Whitney: The Greatest Hits",
+      "description": "2000 compilation album by Whitney Houston",
+      "year": 2000
+     },
+     {
+      "qid": "Q2561317",
+      "title": "Home video",
+      "description": "Physical media for home viewings",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "songs-in-the-key-of-life#5",
+    "section": "Legacy and influence",
+    "text": "Its influence has even been felt by heavy metal musicians.",
+    "links": [
+     {
+      "qid": "Q38848",
+      "title": "Heavy metal music",
+      "description": "Genre of rock music",
+      "year": 1970
+     }
+    ]
+   },
+   {
+    "id": "songs-in-the-key-of-life#6",
+    "section": "Legacy and influence",
+    "text": "Gene Hoglan, drummer for Dark Angel, has credited Stevie Wonder with creating the blast beat, while Mastodon drummer Brann Dalor has cited Wonder has a major influence on him.",
+    "links": [
+     {
+      "qid": "Q1362401",
+      "title": "Dark Angel (band)",
+      "description": "American thrash metal band",
+      "year": 1983
+     },
+     {
+      "qid": "Q548844",
+      "title": "Mastodon (band)",
+      "description": "American heavy metal band",
+      "year": 2000
+     },
+     {
+      "qid": "Q45122",
+      "title": "Brann Dailor",
+      "description": "American drummer and singer",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q217182",
+   "title": "Edward Scissorhands",
+   "year": 1990,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "edward-scissorhands#0",
+    "section": "Plot",
+    "text": "At Christmas, Edward carves an ice sculpture modeled after Kim; the ice shavings fall like snow, something that has never happened before in the town.",
+    "links": [
+     {
+      "qid": "Q19809",
+      "title": "Christmas",
+      "description": "Christian holiday usually on December 25",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "edward-scissorhands#1",
+    "section": "Development",
+    "text": "When writing the storyline, Burton and Thompson were influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954), as well as King Kong (1933) and various fairy tales.",
+    "links": [
+     {
+      "qid": "Q2037884",
+      "title": "Universal Monsters",
+      "description": "Horror and science fiction franchise",
+      "year": null
+     },
+     {
+      "qid": "Q288425",
+      "title": "The Hunchback of Notre Dame (1923 film)",
+      "description": "1923 film by Wallace Worsley",
+      "year": 1923
+     },
+     {
+      "qid": "Q927919",
+      "title": "The Phantom of the Opera (1925 film)",
+      "description": "American silent horror film",
+      "year": 1925
+     },
+     {
+      "qid": "Q546829",
+      "title": "Frankenstein (1931 film)",
+      "description": "1931 film by James Whale",
+      "year": 1931
+     },
+     {
+      "qid": "Q124612",
+      "title": "Creature from the Black Lagoon",
+      "description": "1954 film by William Alland",
+      "year": 1954
+     },
+     {
+      "qid": "Q309048",
+      "title": "King Kong (1933 film)",
+      "description": "American adventure horror monster film",
+      "year": 1933
+     },
+     {
+      "qid": "Q699",
+      "title": "Fairy tale",
+      "description": "Fictional story typically featuring folkloric fantasy characters and magic",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "edward-scissorhands#2",
+    "section": "Themes",
+    "text": "With Edward unable to consummate his love for Kim because of his appearance, the film can also be seen as being influenced by Beauty and the Beast.",
+    "links": [
+     {
+      "qid": "Q495442",
+      "title": "Beauty and the Beast",
+      "description": "French fairy tale",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "edward-scissorhands#3",
+    "section": "Critical response",
+    "text": "Metacritic, which uses a weighted average, assigned the film a score of 74 out of 100, based on 19 critics, indicating \"generally favorable\" reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q729113",
+      "title": "Weighted arithmetic mean",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "edward-scissorhands#4",
+    "section": "Legacy",
+    "text": "Metal band Motionless in White have a song entitled \"Scissorhands (The Last Snow)\", with its lyrics written about the film in homage to its legacy and impact on the gothic subculture.",
+    "links": [
+     {
+      "qid": "Q38848",
+      "title": "Heavy metal music",
+      "description": "Genre of rock music",
+      "year": 1970
+     },
+     {
+      "qid": "Q1583306",
+      "title": "Motionless in White",
+      "description": "American metalcore band",
+      "year": 2005
+     },
+     {
+      "qid": "Q212954",
+      "title": "Goth subculture",
+      "description": "Contemporary musical subculture",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "edward-scissorhands#5",
+    "section": "Legacy",
+    "text": "In 2021, an ad for the Cadillac Lyriq, an electric car with hands-free driving features, premiered during Super Bowl LV and is based on the film; it features Ryder reprising her role as Kim, now mother to Edward's son Edgar (played by Timothée Chalamet).",
+    "links": [
+     {
+      "qid": "Q96417982",
+      "title": "Cadillac Lyriq",
+      "description": "Battery electric mid-size luxury crossover SUV",
+      "year": null
+     },
+     {
+      "qid": "Q24233824",
+      "title": "Super Bowl LV",
+      "description": "2021 National Football League championship game",
+      "year": null
+     },
+     {
+      "qid": "Q19877770",
+      "title": "Timothée Chalamet",
+      "description": "American and French actor (born 1995)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q14565978",
+   "title": "Papers, Please",
+   "year": 2013,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "papers-please#0",
+    "section": "Development",
+    "text": "Inspiration came from films like Argo and the Bourne series, which feature characters infiltrating or escaping countries using forged documents.",
+    "links": [
+     {
+      "qid": "Q59653",
+      "title": "Argo (2012 film)",
+      "description": "American thriller film by Ben Affleck",
+      "year": 2012
+     },
+     {
+      "qid": "Q868683",
+      "title": "Bourne (franchise)",
+      "description": "Series of German/American action films",
+      "year": 2002
+     }
+    ]
+   },
+   {
+    "id": "papers-please#1",
+    "section": "Development",
+    "text": "Arstotzka drew partial inspiration from Pope's earlier game The Republia Times, where players act as a newspaper editor in a totalitarian state.",
+    "links": [
+     {
+      "qid": "Q22908270",
+      "title": "The Republia Times",
+      "description": "2012 video game",
+      "year": 2012
+     }
+    ]
+   },
+   {
+    "id": "papers-please#2",
+    "section": "Development",
+    "text": "He also incorporated elements inspired by the Berlin Wall and the division between East and West Germany, admitting he was \"naturally attracted to Orwellian communist bureaucracy.\"",
+    "links": [
+     {
+      "qid": "Q16957",
+      "title": "East Germany",
+      "description": "Country in Central Europe (1949–1990)",
+      "year": 1949
+     },
+     {
+      "qid": "Q713750",
+      "title": "West Germany",
+      "description": "Federal Republic of Germany (1949–1990)",
+      "year": 1949
+     },
+     {
+      "qid": "Q2156379",
+      "title": "Orwellian",
+      "description": "Adjective derived from the author George Orwell",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "papers-please#3",
+    "section": "Development",
+    "text": "The game's \"clunky\" user interface was a deliberate design choice, inspired by Pope's earlier experiences with visual programming tools like HyperCard.",
+    "links": [
+     {
+      "qid": "Q1053749",
+      "title": "HyperCard",
+      "description": "Hypermedia system for Apple Macintosh and Apple IIGS computers",
+      "year": 1987
+     }
+    ]
+   },
+   {
+    "id": "papers-please#4",
+    "section": "Reception",
+    "text": "Some critics received the story very well: Ben \"Yahtzee\" Croshaw of The Escapist's series Zero Punctuation lauded the game for being a truly unique entry for 2013 and even made it one of his top five games for that year; he cited the game's morality as his reasoning by explaining that \"[Papers, Please] presents us constant moral choices, but makes it really hard to be a good person... while you could waive the rules to reunite a couple [...] you do it at the expense of your own family...",
+    "links": [
+     {
+      "qid": "Q730941",
+      "title": "Yahtzee Croshaw",
+      "description": "British video game journalist and author (born 1983)",
+      "year": null
+     },
+     {
+      "qid": "Q3520773",
+      "title": "The Escapist (magazine)",
+      "description": "American video game magazine",
+      "year": 2005
+     },
+     {
+      "qid": "Q8069547",
+      "title": "Zero Punctuation",
+      "description": "Video-game comedy-review series",
+      "year": 2007
+     }
+    ]
+   },
+   {
+    "id": "papers-please#5",
+    "section": "Short film adaptation",
+    "text": "Two Russian filmmakers, Liliya Tkach and Nikita Ordynskiy of Kinodom Productions, developed an 11-minute live-action film based on Papers, Please, entitled Papers, Please: The Short Film, starring Igor Savochkin as the passport inspector.",
+    "links": [
+     {
+      "qid": "Q3148282",
+      "title": "Igor Savochkin",
+      "description": "Russian Actor (1963-2021)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q21500755",
+   "title": "Blade Runner 2049",
+   "year": 2017,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "blade-runner-2049#0",
+    "section": "Lead",
+    "text": "Blade Runner 2049 is a 2017 American science fiction thriller film directed by Denis Villeneuve from a screenplay by Hampton Fancher and Michael Green, based on a story by Fancher.",
+    "links": [
+     {
+      "qid": "Q25712076",
+      "title": "List of science fiction thriller films",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q548823",
+      "title": "Denis Villeneuve",
+      "description": "Canadian filmmaker (born 1967)",
+      "year": null
+     },
+     {
+      "qid": "Q1372703",
+      "title": "Hampton Fancher",
+      "description": "American actor and director (born 1938)",
+      "year": null
+     },
+     {
+      "qid": "Q6830765",
+      "title": "Michael Green (writer)",
+      "description": "American television and film writer, as well as a comic book scripter",
+      "year": null
+     },
+     {
+      "qid": "Q1372703",
+      "title": "Hampton Fancher",
+      "description": "American actor and director (born 1938)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "blade-runner-2049#1",
+    "section": "Development",
+    "text": "Consequently, Spielberg opted to replace the scene for one based on The Shining (1980) owing to his friendship with Stanley Kubrick.",
+    "links": [
+     {
+      "qid": "Q186341",
+      "title": "The Shining (film)",
+      "description": "1980 film by Stanley Kubrick",
+      "year": 1980
+     },
+     {
+      "qid": "Q2001",
+      "title": "Stanley Kubrick",
+      "description": "American filmmaker and photographer (1928–1999)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "blade-runner-2049#2",
+    "section": "Cinematography",
+    "text": "The two were inspired by the architecture of several global cities to develop a hostile, imposing brutalist style for their fictionalized Los Angeles, among them the appearance of Beijing's cityscape in dense smog, the foothills of southern Spain, Bangladeshi shipyards, and certain mid-twentieth-century landmarks in London (such as the Barbican Estate and Trellick Tower).",
+    "links": [
+     {
+      "qid": "Q994776",
+      "title": "Brutalist architecture",
+      "description": "Architectural style",
+      "year": 1950
+     },
+     {
+      "qid": "Q2319878",
+      "title": "Barbican Estate",
+      "description": "Residential complex in London, England",
+      "year": 1982
+     },
+     {
+      "qid": "Q1571416",
+      "title": "Trellick Tower",
+      "description": "Brutalist tower block in Kensal Town, London",
+      "year": 1972
+     }
+    ]
+   },
+   {
+    "id": "blade-runner-2049#3",
+    "section": "Costumes",
+    "text": "April initially researched the fashion styles of the 1960s and 1970s, but elected to research various decades for influence as well as both Eastern and Western culture.",
+    "links": [
+     {
+      "qid": "Q149806",
+      "title": "Culture of Asia",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q478958",
+      "title": "Western culture",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "blade-runner-2049#4",
+    "section": "Critical response",
+    "text": "Metacritic, which uses a weighted average, assigned the film a score of 81 out of 100, based on 54 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q729113",
+      "title": "Weighted arithmetic mean",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q174163",
+   "title": "Loveless (album)",
+   "year": 1991,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "loveless-album#0",
+    "section": "Lead",
+    "text": "Since its release, Loveless has been widely cited by critics as one of the greatest albums of all time, a landmark work of the shoegaze subgenre, and a significant influence on various subsequent artists.",
+    "links": [
+     {
+      "qid": "Q272167",
+      "title": "Shoegaze",
+      "description": "Genre of alternative rock music",
+      "year": 1987
+     }
+    ]
+   },
+   {
+    "id": "loveless-album#1",
+    "section": "Aftermath",
+    "text": "According to sources, some of the music was possibly influenced by jungle music.",
+    "links": [
+     {
+      "qid": "Q1102161",
+      "title": "Jungle music",
+      "description": "Genre of electronic music",
+      "year": 1987
+     }
+    ]
+   },
+   {
+    "id": "loveless-album#2",
+    "section": "Aftermath",
+    "text": "He told Magnet of his certainty in recording another My Bloody Valentine album, and attributed the sparse output to a lack of inspiration.",
+    "links": [
+     {
+      "qid": "Q15864914",
+      "title": "Magnet (magazine)",
+      "description": "American independent music magazine",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "loveless-album#3",
+    "section": "Legacy",
+    "text": "Critic Jim DeRogatis wrote that \"the forward-looking sounds of this unique disc have positioned the band as one of the most influential and inspiring bands since the Velvet Underground.\"",
+    "links": [
+     {
+      "qid": "Q723229",
+      "title": "Jim DeRogatis",
+      "description": "American music critic and podcast host (born 1964)",
+      "year": null
+     },
+     {
+      "qid": "Q103550",
+      "title": "The Velvet Underground",
+      "description": "American rock band",
+      "year": 1965
+     }
+    ]
+   },
+   {
+    "id": "loveless-album#4",
+    "section": "Legacy",
+    "text": "Also appearing on the album are musician Jeff Kazor of The Crooked Jades and engineer Bruce Kaphan who helped Feinstein create an \"acoustic wall of sound\" that emulates the original album's distorted layers.",
+    "links": [
+     {
+      "qid": "Q4977770",
+      "title": "Bruce Kaphan",
+      "description": "",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q59756366",
+   "title": "Hades (video game)",
+   "year": 2018,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "hades-video-game#0",
+    "section": "Lead",
+    "text": "Hades has been cited among the greatest video games of all time, with critics praising its narrative, gameplay, art style, music, and voice acting.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "hades-video-game#1",
+    "section": "Gameplay",
+    "text": "The Boons are themed based on the Olympian; for example, Zeus's Boons provide lightning damage effects and Poseidon's provide push-back wave effects.",
+    "links": [
+     {
+      "qid": "Q34201",
+      "title": "Zeus",
+      "description": "Greek god of the sky and king of the gods",
+      "year": null
+     },
+     {
+      "qid": "Q41127",
+      "title": "Poseidon",
+      "description": "Ancient Greek god of the sea, earthquakes, and horses",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "hades-video-game#2",
+    "section": "Development",
+    "text": "The game's art, primarily by in-house artist Jen Zee, show all of the Olympians as attractive with tasteful homage to the \"heroic nudity\" of ancient Greek art, according to Kasavin.",
+    "links": [
+     {
+      "qid": "Q117188298",
+      "title": "Jen Zee",
+      "description": "American artist and game developer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "hades-video-game#3",
+    "section": "Development",
+    "text": "While making Hades, due to the technical limitations and difficulties of hardware porting and other performance aspects, Supergiant decided to rewrite their engine using C++ based on the framework The Forge to benefit from the increased performance that native code provides.",
+    "links": [
+     {
+      "qid": "Q2407",
+      "title": "C++",
+      "description": "General-purpose programming language",
+      "year": 1983
+     },
+     {
+      "qid": "Q558937",
+      "title": "Low-level programming language",
+      "description": "Programming language close to hardware",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q484048",
+   "title": "Amélie",
+   "year": 2001,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "ame-lie#0",
+    "section": "Critical response",
+    "text": "On the review aggregator website Rotten Tomatoes, the film holds a 90% approval rating based on 234 reviews, with an average rating of 8.2/10.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "ame-lie#1",
+    "section": "Critical response",
+    "text": "Metacritic, which uses a weighted average, assigned the film a score of 69 out of 100, based on 31 critics, indicating \"generally favorable\" reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q729113",
+      "title": "Weighted arithmetic mean",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ame-lie#2",
+    "section": "Legacy",
+    "text": "The New York Times' review of Pushing Daisies reported \"the Amélie influence on Pushing Daisies is everywhere\".",
+    "links": [
+     {
+      "qid": "Q9684",
+      "title": "The New York Times",
+      "description": "American daily newspaper",
+      "year": 1851
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q275960",
+   "title": "Mass Effect (video game)",
+   "year": 2007,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "mass-effect-video-game#0",
+    "section": "Development",
+    "text": "Classic space exploration games such as Starflight and Star Control were cited as a major inspiration.",
+    "links": [
+     {
+      "qid": "Q1462499",
+      "title": "Starflight",
+      "description": "1986 video game",
+      "year": 1986
+     },
+     {
+      "qid": "Q614831",
+      "title": "Star Control",
+      "description": "1990 video game",
+      "year": 1990
+     }
+    ]
+   },
+   {
+    "id": "mass-effect-video-game#1",
+    "section": "Development",
+    "text": "Star Control II would also be an inspiration for their writing and character design.",
+    "links": [
+     {
+      "qid": "Q3968290",
+      "title": "Star Control II",
+      "description": "1992 video game",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "mass-effect-video-game#2",
+    "section": "Development",
+    "text": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences on the atmosphere and artistic qualities of the game.",
+    "links": [
+     {
+      "qid": "Q17738",
+      "title": "Star Wars (film)",
+      "description": "1977 film by George Lucas",
+      "year": 1977
+     },
+     {
+      "qid": "Q103569",
+      "title": "Alien (film)",
+      "description": "1979 film by Ridley Scott",
+      "year": 1979
+     },
+     {
+      "qid": "Q465478",
+      "title": "Star Trek II: The Wrath of Khan",
+      "description": "1982 US science fiction film by Nicholas Meyer",
+      "year": 1982
+     },
+     {
+      "qid": "Q184843",
+      "title": "Blade Runner",
+      "description": "1982 film by Ridley Scott",
+      "year": 1982
+     },
+     {
+      "qid": "Q478626",
+      "title": "Starship Troopers (film)",
+      "description": "1997 film by Paul Verhoeven",
+      "year": 1997
+     },
+     {
+      "qid": "Q752541",
+      "title": "Final Fantasy: The Spirits Within",
+      "description": "2001 American-Japanese animated science fiction film",
+      "year": 2001
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q742103",
+   "title": "The Twilight Zone",
+   "year": 1959,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "the-twilight-zone-1959-tv-series#0",
+    "section": "Season 5 (1963–1964)",
+    "text": "It was based on the short story of the same name by Ambrose Bierce; Serling introduces it as \"a haunting study of the incredible from the past master of the incredible.\"",
+    "links": [
+     {
+      "qid": "Q2943621",
+      "title": "An Occurrence at Owl Creek Bridge",
+      "description": "1890 short story by Ambrose Bierce",
+      "year": 1890
+     },
+     {
+      "qid": "Q191050",
+      "title": "Ambrose Bierce",
+      "description": "American writer (1842 – c. 1914)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-twilight-zone-1959-tv-series#1",
+    "section": "Legacy",
+    "text": "In 2024, Boston Globe television critic Matthew Gilbert stated that the show \"is still TV’s most influential series six decades after it ended\".",
+    "links": [
+     {
+      "qid": "Q824451",
+      "title": "The Boston Globe",
+      "description": "American daily newspaper",
+      "year": 1872
+     }
+    ]
+   }
+  ]
+ }
+]

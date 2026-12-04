@@ -1,0 +1,355 @@
+{
+ "work": {
+  "title": "Breaking Bad",
+  "qid": "Q1079",
+  "description": "American crime drama TV series",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2008,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q4500",
+    "Q3440795",
+    "Q6196851",
+    "Q7841104",
+    "Q4974114",
+    "Q548834",
+    "Q23547",
+    "Q1279422",
+    "Q7704779",
+    "Q1699742",
+    "Q1373742",
+    "Q724100",
+    "Q462727",
+    "Q127800",
+    "Q7181639",
+    "Q5144932",
+    "Q3952882",
+    "Q10307893",
+    "Q6834453",
+    "Q621818",
+    "Q371455",
+    "Q7174311",
+    "Q5542223",
+    "Q15042700",
+    "Q7407299"
+   ],
+   "screenwriter": [
+    "Q4500",
+    "Q7174311",
+    "Q5542223",
+    "Q7407299",
+    "Q10307893",
+    "Q15042700"
+   ],
+   "composer": [
+    "Q16734639"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q4500"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "breaking-bad#0",
+   "section": "Main characters",
+   "text": "Odenkirk drew inspiration for Saul Goodman's vocal delivery from film producer Robert Evans.",
+   "links": [
+    {
+     "text": "Robert Evans",
+     "title": "Robert Evans",
+     "qid": "Q1826885",
+     "description": "American film producer (1930–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#1",
+   "section": "Music",
+   "text": "He connected this to Gilligan's references to the use of sound in films such as Once Upon a Time in the West, as well as to sparse orchestration, short solo motifs, deliberate tempos, and the desert landscape.",
+   "links": [
+    {
+     "text": "Once Upon a Time in the West",
+     "title": "Once Upon a Time in the West",
+     "qid": "Q168154",
+     "description": "1968 film by Sergio Leone",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#2",
+   "section": "Music",
+   "text": "Golubić cited TV on the Radio's \"DLZ\", used during Walter's confrontation with another methamphetamine dealer, as a song choice that helped mark a turning point in Walter's transformation.",
+   "links": [
+    {
+     "text": "TV on the Radio",
+     "title": "TV on the Radio",
+     "qid": "Q829138",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#3",
+   "section": "Technical aspects",
+   "text": "Gilligan cited Sergio Leone's Westerns as a reference for the visual style he wanted for the series.",
+   "links": [
+    {
+     "text": "Sergio Leone",
+     "title": "Sergio Leone",
+     "qid": "Q164562",
+     "description": "Italian filmmaker (1929–1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#4",
+   "section": "Season 3 (2010)",
+   "text": "Walt dismisses it as being a reference to author Walt Whitman, being one of Gale's favorite authors.",
+   "links": [
+    {
+     "text": "Walt Whitman",
+     "title": "Walt Whitman",
+     "qid": "Q81438",
+     "description": "American poet, essayist and journalist (1819–1892)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#5",
+   "section": "Western influences",
+   "text": "Scholar Amanda Knopf argues that the series draws on Western motifs while reworking the genre through Walter White's transformation into a violent antihero and through the show's use of desert landscapes, moral ambiguity, and masculine identity.",
+   "links": [
+    {
+     "text": "Walter White",
+     "title": "Walter White (Breaking Bad)",
+     "qid": "Q23554",
+     "description": "Breaking Bad character",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317",
+      "Q15773347"
+     ],
+     "year": null
+    },
+    {
+     "text": "antihero",
+     "title": "Antihero",
+     "qid": "Q110910",
+     "description": "Type of fictional character",
+     "instanceOf": [
+      "Q636497",
+      "Q1707847",
+      "Q109682310"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#6",
+   "section": "Pride",
+   "text": "The critically acclaimed episode \"Ozymandias\" references Percy Bysshe Shelley's sonnet of the same name, which depicts the remnants of an ancient king's prideful legacy lying broken in the desert.",
+   "links": [
+    {
+     "text": "Ozymandias",
+     "title": "Ozymandias (Breaking Bad)",
+     "qid": "Q15015260",
+     "description": "14th episode of the 5th season of Breaking Bad",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Percy Bysshe Shelley",
+     "title": "Percy Bysshe Shelley",
+     "qid": "Q93343",
+     "description": "English poet (1792–1822)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "sonnet of the same name",
+     "title": "Ozymandias",
+     "qid": "Q662166",
+     "description": "1818 sonnet by Percy Shelley",
+     "instanceOf": [
+      "Q7725634",
+      "Q17776219"
+     ],
+     "year": 1818
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#7",
+   "section": "Pink teddy bear",
+   "text": "The flashforwards are shot in black and white (a practice that is continued in Better Call Saul), with the sole exception of the pink teddy bear, which is an homage to the film Schindler's List, where the color red is used to distinguish the coat of a very young girl.",
+   "links": [
+    {
+     "text": "Better Call Saul",
+     "title": "Better Call Saul",
+     "qid": "Q14925221",
+     "description": "American legal crime drama television series (2015–2022)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "Schindler's List",
+     "title": "Schindler's List",
+     "qid": "Q483941",
+     "description": "1993 film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#8",
+   "section": "Walt Whitman",
+   "text": "The name \"Walter White\" is heavily reminiscent of the American poet Walt Whitman.",
+   "links": [
+    {
+     "text": "Walt Whitman",
+     "title": "Walt Whitman",
+     "qid": "Q81438",
+     "description": "American poet, essayist and journalist (1819–1892)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#9",
+   "section": "Home media",
+   "text": "The set contains various features, including a two-hour documentary and a humorous alternative ending that features Cranston and his Malcolm in the Middle co-star Jane Kaczmarek playing their characters Hal and Lois, in a nod to the final scene from Newhart.",
+   "links": [
+    {
+     "text": "humorous alternative ending",
+     "title": "Malcolm in the Middle",
+     "qid": "Q242596",
+     "description": "American television sitcom (2000–2006)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Jane Kaczmarek",
+     "title": "Jane Kaczmarek",
+     "qid": "Q235214",
+     "description": "American actress (born 1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lois",
+     "title": "List of Malcolm in the Middle characters",
+     "qid": "Q290272",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Newhart",
+     "title": "Newhart",
+     "qid": "Q3643961",
+     "description": "American television sitcom (1982–1990)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "breaking-bad#10",
+   "section": "Audience response to Skyler",
+   "text": "She compared Skyler to similar television wives who seemed to inspire venom from audience members that their respective husbands did not, in particular Carmela Soprano from The Sopranos and Betty Draper from Mad Men.",
+   "links": [
+    {
+     "text": "Carmela Soprano",
+     "title": "Carmela Soprano",
+     "qid": "Q2463185",
+     "description": "Fictional character on the TV series The Sopranos",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Sopranos",
+     "title": "The Sopranos",
+     "qid": "Q23628",
+     "description": "American crime drama television series by David Chase",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Betty Draper",
+     "title": "Betty Draper",
+     "qid": "Q3639189",
+     "description": "Fictional character on American TV series \"Mad Men\"",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mad Men",
+     "title": "Mad Men",
+     "qid": "Q223977",
+     "description": "American period drama television series (2007–2015)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2007
+    }
+   ]
+  }
+ ]
+}

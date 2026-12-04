@@ -1,0 +1,416 @@
+{
+ "work": {
+  "title": "Super Mario Bros.",
+  "qid": "Q11168",
+  "description": "1985 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1985,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q12382"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q356782"
+   ],
+   "developer": [
+    "Q170420"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q509121",
+    "Q12382"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "super-mario-bros#0",
+   "section": "Lead",
+   "text": "Super Mario Bros. is frequently cited as one of the greatest and most influential video games of all time, and is particularly admired for its precise controls.",
+   "links": [
+    {
+     "text": "greatest and most influential video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#1",
+   "section": "Development",
+   "text": "Pac-Man creator Toru Iwatani has stated that Miyamoto had told him personally that an earlier scrolling platformer using Iwatani's character, Pac-Land, was an influence on Super Mario Bros.",
+   "links": [
+    {
+     "text": "Pac-Man",
+     "title": "Pac-Man",
+     "qid": "Q173626",
+     "description": "1980 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Toru Iwatani",
+     "title": "Tōru Iwatani",
+     "qid": "Q956020",
+     "description": "Japanese video game designer (born 1955)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pac-Land",
+     "title": "Pac-Land",
+     "qid": "Q2752616",
+     "description": "1984 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#2",
+   "section": "Development",
+   "text": "Miyamoto initially imagined Bowser as an ox, inspired by the Ox King from the Toei Animation film Alakazam the Great (1960).",
+   "links": [
+    {
+     "text": "Bowser",
+     "title": "Bowser",
+     "qid": "Q845864",
+     "description": "Video game character",
+     "instanceOf": [
+      "Q1569167",
+      "Q24886755",
+      "Q33095807"
+     ],
+     "year": null
+    },
+    {
+     "text": "ox",
+     "title": "Ox",
+     "qid": "Q473194",
+     "description": "Common bovine draft and riding animal",
+     "instanceOf": [
+      "Q116742203",
+      "Q55983715"
+     ],
+     "year": null
+    },
+    {
+     "text": "Toei Animation",
+     "title": "Toei Animation",
+     "qid": "Q730179",
+     "description": "Japanese animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q891723"
+     ],
+     "year": 1948
+    },
+    {
+     "text": "Alakazam the Great",
+     "title": "Alakazam the Great",
+     "qid": "Q2626114",
+     "description": "1960 Japanese anime musical film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#3",
+   "section": "Development",
+   "text": "The use of mushrooms to change size was influenced by Japanese folktales in which people wander into forests and eat magical mushrooms; this also resulted in the game world being named the \"Mushroom Kingdom\".",
+   "links": [
+    {
+     "text": "Japanese folktales",
+     "title": "Japanese folktales",
+     "qid": "Q2349495",
+     "description": "Classic Japanese tales",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#4",
+   "section": "Music",
+   "text": "The music was further adjusted based on the expectations and feedback of Nintendo's playtesters.",
+   "links": [
+    {
+     "text": "playtesters",
+     "title": "Playtest",
+     "qid": "Q7203549",
+     "description": "Process of testing in game design",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#5",
+   "section": "VS. Super Mario Bros.",
+   "text": "The arcade version was re-released in emulation for the Nintendo Switch by Hamster Corporation via its Arcade Archives collection on December 22, 2017.",
+   "links": [
+    {
+     "text": "Nintendo Switch",
+     "title": "Nintendo Switch",
+     "qid": "Q19610114",
+     "description": "Hybrid video game console",
+     "instanceOf": [
+      "Q10929058"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "Hamster Corporation",
+     "title": "Hamster Corporation",
+     "qid": "Q11326720",
+     "description": "Japanese video game publisher",
+     "instanceOf": [
+      "Q4830453",
+      "Q1137109",
+      "Q210167"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Arcade Archives",
+     "title": "Arcade Archives",
+     "qid": "Q16485509",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673",
+      "Q63183159",
+      "Q1002697"
+     ],
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#6",
+   "section": "Super Mario Bros. Special",
+   "text": "Though featuring similar controls and graphics, the game lacks screen scrolling due to hardware limitations, has different level designs and new items, and new enemies based on Mario Bros. and Donkey Kong.",
+   "links": [
+    {
+     "text": "Mario Bros.",
+     "title": "Mario Bros.",
+     "qid": "Q610968",
+     "description": "1983 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Donkey Kong",
+     "title": "Donkey Kong (1981 video game)",
+     "qid": "Q12384",
+     "description": "1981 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#7",
+   "section": "Modified versions",
+   "text": "Super Luigi Bros. is a redux of the game featured within NES Remix 2, based on a mission in NES Remix.",
+   "links": [
+    {
+     "text": "NES Remix 2",
+     "title": "NES Remix",
+     "qid": "Q15381821",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q16070115"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "NES Remix",
+     "title": "NES Remix",
+     "qid": "Q15381821",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q16070115"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#8",
+   "section": "Super Mario Bros. Deluxe",
+   "text": "Based on the original Super Mario Bros., it features an overworld level map, simultaneous multiplayer, a Challenge mode in which the player finds hidden objects and achieves a certain score in addition to normally completing the level, and eight additional worlds based on the main worlds of the Japanese 1986 game Super Mario Bros. 2.",
+   "links": [
+    {
+     "text": "overworld",
+     "title": "Overworld",
+     "qid": "Q860310",
+     "description": "Multilevel area in video game design",
+     "instanceOf": [
+      "Q55070019"
+     ],
+     "year": null
+    },
+    {
+     "text": "Super Mario Bros. 2",
+     "title": "Super Mario Bros.: The Lost Levels",
+     "qid": "Q631331",
+     "description": "1986 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#9",
+   "section": "Virtual Console",
+   "text": "The game has been re-released for several of Nintendo's game systems as a part of their Virtual Console line of emulated classic video game releases.",
+   "links": [
+    {
+     "text": "Virtual Console",
+     "title": "Virtual Console",
+     "qid": "Q821067",
+     "description": "Line of downloadable video games for several Nintendo platforms",
+     "instanceOf": [
+      "Q4382945",
+      "Q81989119"
+     ],
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#10",
+   "section": "Legacy",
+   "text": "The brief cited social research that declared several games, including Super Mario Bros., to contain cartoon violence similar to that of children's programs such as Mighty Mouse and Road Runner that garnered little negative reaction from the public.",
+   "links": [
+    {
+     "text": "Mighty Mouse",
+     "title": "Mighty Mouse",
+     "qid": "Q49677",
+     "description": "American animated anthropomorphic superhero mouse",
+     "instanceOf": [
+      "Q119228985",
+      "Q15711870"
+     ],
+     "year": 1942
+    },
+    {
+     "text": "Road Runner",
+     "title": "Wile E. Coyote and the Road Runner",
+     "qid": "Q141823267",
+     "description": "Warner Bros. cartoon characters",
+     "instanceOf": [
+      "Q14514600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#11",
+   "section": "Legacy",
+   "text": "Video game developer Yuji Naka has cited Super Mario Bros. as a large inspiration toward the concept for the immensely successful 1991 Genesis game, Sonic the Hedgehog; according to Naka, the game was conceived when he was speedrunning World 1-1 of Super Mario Bros., and considered a platformer based on moving as fast as possible.",
+   "links": [
+    {
+     "text": "Yuji Naka",
+     "title": "Yuji Naka",
+     "qid": "Q726119",
+     "description": "Japanese video game designer (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Genesis",
+     "title": "Sega Genesis",
+     "qid": "Q10676",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Sonic the Hedgehog",
+     "title": "Sonic the Hedgehog (1991 video game)",
+     "qid": "Q37123",
+     "description": "1991 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "World 1-1",
+     "title": "World 1-1",
+     "qid": "Q23868766",
+     "description": "Video game level",
+     "instanceOf": [
+      "Q104536806"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#12",
+   "section": "Fan games",
+   "text": "Super Mario Bros. inspired several fangames.",
+   "links": [
+    {
+     "text": "fangames",
+     "title": "Fan game",
+     "qid": "Q1395577",
+     "description": "Video game created by fans of a franchise",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "super-mario-bros#13",
+   "section": "Other media",
+   "text": "Movie, an animated feature film based on the series and created by Illumination Entertainment, was released.",
+   "links": [
+    {
+     "text": "Illumination Entertainment",
+     "title": "Illumination (company)",
+     "qid": "Q1189512",
+     "description": "American computer animation studio",
+     "instanceOf": [
+      "Q1762059"
+     ],
+     "year": 2007
+    }
+   ]
+  }
+ ]
+}

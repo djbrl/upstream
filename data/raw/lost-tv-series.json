@@ -1,0 +1,488 @@
+{
+ "work": {
+  "title": "Lost (TV series)",
+  "qid": "Q23567",
+  "description": "American television series (2004–2010)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2004,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q362793",
+    "Q3073488",
+    "Q188137"
+   ],
+   "screenwriter": [
+    "Q310556",
+    "Q443440",
+    "Q713912",
+    "Q2395333",
+    "Q1134799",
+    "Q849628"
+   ],
+   "composer": [
+    "Q155124"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q310556",
+    "Q188137",
+    "Q376260"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "lost-tv-series#0",
+   "section": "Lead",
+   "text": "Inspired by the 2000 film Cast Away, the show is told in a heavily serialized manner.",
+   "links": [
+    {
+     "text": "Cast Away",
+     "title": "Cast Away",
+     "qid": "Q213411",
+     "description": "2000 film by Robert Zemeckis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#1",
+   "section": "Mythology and interpretations",
+   "text": "Lindelof rejected speculation that spaceships or aliens influenced the events on the island or that everything seen was a fictional reality taking place in someone's mind.",
+   "links": [
+    {
+     "text": "spaceships",
+     "title": "Spacecraft",
+     "qid": "Q40218",
+     "description": "Vehicle or machine designed to fly in space",
+     "instanceOf": [
+      "Q140424465",
+      "Q140172580"
+     ],
+     "year": null
+    },
+    {
+     "text": "aliens",
+     "title": "Extraterrestrials in fiction",
+     "qid": "Q1307329",
+     "description": "Fictional depictions of extraterrestrial life",
+     "instanceOf": [
+      "Q15831596"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#2",
+   "section": "Recurring elements",
+   "text": "These elements include frequent appearances of black and white, which reflect the dualism within characters and situations; as well as rebellion in almost all characters, especially Kate; dysfunctional family situations (especially ones that revolve around the fathers of many characters), as portrayed in the lives of nearly all the main characters; apocalyptic references, including Desmond's pushing the button to forestall the end of the world; coincidence versus fate, revealed most apparently through the juxtaposition of the characters Locke and Mr.",
+   "links": [
+    {
+     "text": "dysfunctional family",
+     "title": "Dysfunctional family",
+     "qid": "Q906343",
+     "description": "Family dynamic",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#3",
+   "section": "Recurring elements",
+   "text": "Eko; conflict between science and faith, embodied by the leadership tug-of-war between Jack and Locke and their stark disagreements on subjects such as the hatch, the button, and leaving the island; the struggle between good and evil, shown by the relationship between Jacob and the Man in Black, several times by Locke using symbols such as his backgammon set, also the white and black rocks that the Man in Black referred to as an \"inside joke\"; and references to numerous works of literature, including mentions and discussions of particular novels.",
+   "links": [
+    {
+     "text": "backgammon",
+     "title": "Backgammon",
+     "qid": "Q11411",
+     "description": "Board and dice game for two players",
+     "instanceOf": [
+      "Q131436",
+      "Q1515156",
+      "Q17351672",
+      "Q47728"
+     ],
+     "year": null
+    },
+    {
+     "text": "Man in Black",
+     "title": "Man in Black (Lost)",
+     "qid": "Q51403",
+     "description": "Character from the American mystery fiction television series Lost",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#4",
+   "section": "Recurring elements",
+   "text": "One notable reference to a novel is John Steinbeck's Of Mice and Men, usually when Sawyer is seen reading it or referencing it.",
+   "links": [
+    {
+     "text": "John Steinbeck",
+     "title": "John Steinbeck",
+     "qid": "Q39212",
+     "description": "American writer and novelist (1902–1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Of Mice and Men",
+     "title": "Of Mice and Men",
+     "qid": "Q457977",
+     "description": "1937 novella by John Steinbeck",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#5",
+   "section": "Conception",
+   "text": "The idea of a story arc spanning several years was inspired by Babylon 5.",
+   "links": [
+    {
+     "text": "Babylon 5",
+     "title": "Babylon 5",
+     "qid": "Q210146",
+     "description": "American space opera television series (1994–1998)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#6",
+   "section": "Conception",
+   "text": "Lindelof has stated that the video game Myst influenced Lost.",
+   "links": [
+    {
+     "text": "Myst",
+     "title": "Myst",
+     "qid": "Q6497116",
+     "description": "1993 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#7",
+   "section": "Conception",
+   "text": "Abrams created the sound opening of the show and its title card, which were inspired by The Twilight Zone.",
+   "links": [
+    {
+     "text": "The Twilight Zone",
+     "title": "The Twilight Zone",
+     "qid": "Q742103",
+     "description": "American TV anthology series (1959–1964)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1959
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#8",
+   "section": "Filming",
+   "text": "Several scenes in the Season 3 finale, \"Through the Looking Glass\", were shot in Los Angeles, including a hospital set borrowed from Grey's Anatomy.",
+   "links": [
+    {
+     "text": "Through the Looking Glass",
+     "title": "Through the Looking Glass (Lost)",
+     "qid": "Q1328911",
+     "description": "22nd and 23rd episodes of the 3rd season of Lost",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#9",
+   "section": "Allegations of toxic work environment",
+   "text": "In May 2023, Maureen Ryan's book Burn It Down: Power, Complicity and a Call For Change in Hollywood cited claims made by cast member Harold Perrineau and writers Monica Owusu-Breen and Melinda Hsu Taylor of an alleged toxic and racist environment fostered by Lindelof and Cuse.",
+   "links": [
+    {
+     "text": "Maureen Ryan",
+     "title": "Maureen Ryan",
+     "qid": "Q47460009",
+     "description": "American film and television critic, writer, and reporter (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Harold Perrineau",
+     "title": "Harold Perrineau",
+     "qid": "Q310551",
+     "description": "American actor (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Monica Owusu-Breen",
+     "title": "Monica Owusu-Breen",
+     "qid": "Q6899915",
+     "description": "American television producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Melinda Hsu Taylor",
+     "title": "Melinda Hsu Taylor",
+     "qid": "Q6812475",
+     "description": "American television writer and producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#10",
+   "section": "Season 4",
+   "text": "Metacritic gave season four a weighted average of 87 based on 12 critical reviews, For the first time since season one, Lost received an Emmy nomination for 'Outstanding Drama Series'.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#11",
+   "section": "Series finale",
+   "text": "Hal Boedeker of Orlando Sentinel cited the finale being \"a stunner.\"",
+   "links": [
+    {
+     "text": "Orlando Sentinel",
+     "title": "Orlando Sentinel",
+     "qid": "Q746424",
+     "description": "Newspaper in Orlando, Florida, US",
+     "instanceOf": [
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1876
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#12",
+   "section": "Fandom and popular culture",
+   "text": "Due to the show's popularity, references to it and elements from its story have appeared in parody and popular culture usage.",
+   "links": [
+    {
+     "text": "parody",
+     "title": "Parody",
+     "qid": "Q170539",
+     "description": "Imitative work created humorously from original work",
+     "instanceOf": [
+      "Q483394"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#13",
+   "section": "Fandom and popular culture",
+   "text": "Similarly, several songs have been published whose themes and titles were derived from the series, such as Moneen (\"Don't Ever Tell Locke What He Can't Do\"), Veil of Maya (\"Namaste\"), Cosmo Jarvis (\"Lost\"), Senses Fail (\"Lost and Found\" and \"All the Best Cowboys Have Daddy Issues\"), Gatsbys American Dream (\"You All Everybody\" and \"Station 5: The Pearl\"), and Punchline (\"Roller Coaster Smoke\").",
+   "links": [
+    {
+     "text": "Moneen",
+     "title": "Moneen",
+     "qid": "Q1232702",
+     "description": "Canadian indie rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Veil of Maya",
+     "title": "Veil of Maya",
+     "qid": "Q1573029",
+     "description": "American metalcore band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Cosmo Jarvis",
+     "title": "Cosmo Jarvis",
+     "qid": "Q1136149",
+     "description": "British actor (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Senses Fail",
+     "title": "Senses Fail",
+     "qid": "Q1474339",
+     "description": "American post-hardcore band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Gatsbys American Dream",
+     "title": "Gatsbys American Dream",
+     "qid": "Q4809531",
+     "description": "American indie rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Punchline",
+     "title": "Punchline (band)",
+     "qid": "Q7260004",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#14",
+   "section": "Influence",
+   "text": "The NBC series Heroes drew comparisons to Lost during its run, because of some similarities such as its ensemble cast.",
+   "links": [
+    {
+     "text": "NBC",
+     "title": "NBC",
+     "qid": "Q13974",
+     "description": "American broadcast television network",
+     "instanceOf": [
+      "Q1254874",
+      "Q1061197",
+      "Q11396960"
+     ],
+     "year": 1926
+    },
+    {
+     "text": "Heroes",
+     "title": "Heroes (American TV series)",
+     "qid": "Q83401",
+     "description": "American television series (2006–2010)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "ensemble cast",
+     "title": "Ensemble cast",
+     "qid": "Q1154757",
+     "description": "Cast with many actors given similar standing",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#15",
+   "section": "Influence",
+   "text": "The TBS comedy Wrecked has been defined as a parody of Lost, because of its very similar premise and multiple references to the drama.",
+   "links": [
+    {
+     "text": "TBS",
+     "title": "TBS (American TV channel)",
+     "qid": "Q543534",
+     "description": "American basic cable television channel",
+     "instanceOf": [
+      "Q561068"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Wrecked",
+     "title": "Wrecked (TV series)",
+     "qid": "Q24259207",
+     "description": "American TV series (2016–18)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "parody",
+     "title": "Parody",
+     "qid": "Q170539",
+     "description": "Imitative work created humorously from original work",
+     "instanceOf": [
+      "Q483394"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lost-tv-series#16",
+   "section": "Influence",
+   "text": "As a nod to the ties between the production teams of Once Upon a Time and Lost, the former show contains allusions to Lost.",
+   "links": [
+    {
+     "text": "allusions to Lost",
+     "title": "Mythology of Lost",
+     "qid": "Q51674",
+     "description": "Lore of American TV series",
+     "instanceOf": [
+      "Q9134"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

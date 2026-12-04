@@ -1,0 +1,258 @@
+{
+ "work": {
+  "title": "Edward Scissorhands",
+  "qid": "Q217182",
+  "description": "1990 film by Tim Burton",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1990,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q56008"
+   ],
+   "screenwriter": [
+    "Q273712",
+    "Q56008"
+   ],
+   "composer": [
+    "Q193338"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q56008"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "edward-scissorhands#0",
+   "section": "Plot",
+   "text": "At Christmas, Edward carves an ice sculpture modeled after Kim; the ice shavings fall like snow, something that has never happened before in the town.",
+   "links": [
+    {
+     "text": "Christmas",
+     "title": "Christmas",
+     "qid": "Q19809",
+     "description": "Christian holiday usually on December 25",
+     "instanceOf": [
+      "Q60075825",
+      "Q1197685",
+      "Q5440532"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "edward-scissorhands#1",
+   "section": "Development",
+   "text": "When writing the storyline, Burton and Thompson were influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954), as well as King Kong (1933) and various fairy tales.",
+   "links": [
+    {
+     "text": "Universal Horror",
+     "title": "Universal Monsters",
+     "qid": "Q2037884",
+     "description": "Horror and science fiction franchise",
+     "instanceOf": [
+      "Q24856",
+      "Q1969448",
+      "Q14514600",
+      "Q2561317"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Hunchback of Notre Dame",
+     "title": "The Hunchback of Notre Dame (1923 film)",
+     "qid": "Q288425",
+     "description": "1923 film by Wallace Worsley",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "The Phantom of the Opera",
+     "title": "The Phantom of the Opera (1925 film)",
+     "qid": "Q927919",
+     "description": "American silent horror film",
+     "instanceOf": [
+      "Q11424",
+      "Q14946528"
+     ],
+     "year": 1925
+    },
+    {
+     "text": "Frankenstein",
+     "title": "Frankenstein (1931 film)",
+     "qid": "Q546829",
+     "description": "1931 film by James Whale",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1931
+    },
+    {
+     "text": "Creature from the Black Lagoon",
+     "title": "Creature from the Black Lagoon",
+     "qid": "Q124612",
+     "description": "1954 film by William Alland",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "King Kong",
+     "title": "King Kong (1933 film)",
+     "qid": "Q309048",
+     "description": "American adventure horror monster film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1933
+    },
+    {
+     "text": "fairy tales",
+     "title": "Fairy tale",
+     "qid": "Q699",
+     "description": "Fictional story typically featuring folkloric fantasy characters and magic",
+     "instanceOf": [
+      "Q223393",
+      "Q110452794"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "edward-scissorhands#2",
+   "section": "Themes",
+   "text": "With Edward unable to consummate his love for Kim because of his appearance, the film can also be seen as being influenced by Beauty and the Beast.",
+   "links": [
+    {
+     "text": "Beauty and the Beast",
+     "title": "Beauty and the Beast",
+     "qid": "Q495442",
+     "description": "French fairy tale",
+     "instanceOf": [
+      "Q47451145",
+      "Q699",
+      "Q1221280"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "edward-scissorhands#3",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 74 out of 100, based on 19 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "edward-scissorhands#4",
+   "section": "Legacy",
+   "text": "Metal band Motionless in White have a song entitled \"Scissorhands (The Last Snow)\", with its lyrics written about the film in homage to its legacy and impact on the gothic subculture.",
+   "links": [
+    {
+     "text": "Metal",
+     "title": "Heavy metal music",
+     "qid": "Q38848",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451",
+      "Q14946528"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Motionless in White",
+     "title": "Motionless in White",
+     "qid": "Q1583306",
+     "description": "American metalcore band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "gothic subculture",
+     "title": "Goth subculture",
+     "qid": "Q212954",
+     "description": "Contemporary musical subculture",
+     "instanceOf": [
+      "Q264965"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "edward-scissorhands#5",
+   "section": "Legacy",
+   "text": "In 2021, an ad for the Cadillac Lyriq, an electric car with hands-free driving features, premiered during Super Bowl LV and is based on the film; it features Ryder reprising her role as Kim, now mother to Edward's son Edgar (played by Timothée Chalamet).",
+   "links": [
+    {
+     "text": "Cadillac Lyriq",
+     "title": "Cadillac Lyriq",
+     "qid": "Q96417982",
+     "description": "Battery electric mid-size luxury crossover SUV",
+     "instanceOf": [
+      "Q3231690"
+     ],
+     "year": null
+    },
+    {
+     "text": "Super Bowl LV",
+     "title": "Super Bowl LV",
+     "qid": "Q24233824",
+     "description": "2021 National Football League championship game",
+     "instanceOf": [
+      "Q32096"
+     ],
+     "year": null
+    },
+    {
+     "text": "Timothée Chalamet",
+     "title": "Timothée Chalamet",
+     "qid": "Q19877770",
+     "description": "American and French actor (born 1995)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

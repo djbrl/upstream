@@ -1,0 +1,851 @@
+{
+ "work": {
+  "title": "The Miseducation of Lauryn Hill",
+  "qid": "Q945926",
+  "description": "1998 studio album by Lauryn Hill",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1998,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q214226"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-miseducation-of-lauryn-hill#0",
+   "section": "Background and development",
+   "text": "While inspired, Hill wrote over 30 songs in her attic studio in South Orange, New Jersey.",
+   "links": [
+    {
+     "text": "South Orange, New Jersey",
+     "title": "South Orange, New Jersey",
+     "qid": "Q656185",
+     "description": "Village in Essex County, New Jersey, US",
+     "instanceOf": [
+      "Q7930612"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#1",
+   "section": "Background and development",
+   "text": "Having written songs for artists in gospel, hip-hop, and R&B, she drew on these influences and experiences to record The Miseducation of Lauryn Hill.",
+   "links": [
+    {
+     "text": "hip-hop",
+     "title": "Hip-hop",
+     "qid": "Q11401",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "R&B",
+     "title": "Contemporary R&B",
+     "qid": "Q850412",
+     "description": "Rhythm and blues music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#2",
+   "section": "Musical style",
+   "text": "She did not intend for the record's sound to be commercially appealing or overproduced, shunning Billboard chart trends in favor of 1960s–1970s influences from Aretha Franklin, Al Green, and Sam Cooke.",
+   "links": [
+    {
+     "text": "Billboard chart",
+     "title": "Billboard charts",
+     "qid": "Q19754079",
+     "description": "Music sales rankings by the trade magazine Billboard",
+     "instanceOf": [
+      "Q21484471"
+     ],
+     "year": null
+    },
+    {
+     "text": "Al Green",
+     "title": "Al Green",
+     "qid": "Q313260",
+     "description": "American soul singer, songwriter and pastor (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sam Cooke",
+     "title": "Sam Cooke",
+     "qid": "Q295919",
+     "description": "American singer and songwriter (1931–1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#3",
+   "section": "Musical style",
+   "text": "Its hook interpolates Sister Nancy's \"Bam Bam\". 1960s-influenced soul track \"Ex-Factor\" received comparisons to Minnie Riperton and Aretha Franklin.",
+   "links": [
+    {
+     "text": "hook",
+     "title": "Hook (music)",
+     "qid": "Q127124",
+     "description": "Musical idea used to add appeal",
+     "instanceOf": [
+      "Q862597",
+      "Q40686289"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sister Nancy",
+     "title": "Sister Nancy",
+     "qid": "Q439040",
+     "description": "Jamaican dancehall DJ and singer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bam Bam",
+     "title": "Bam Bam (Sister Nancy song)",
+     "qid": "Q39069690",
+     "description": "1982 single by Sister Nancy",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Minnie Riperton",
+     "title": "Minnie Riperton",
+     "qid": "Q232176",
+     "description": "American soul singer (1947–1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Aretha Franklin",
+     "title": "Aretha Franklin",
+     "qid": "Q125121",
+     "description": "American soul singer (1942–2018)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#4",
+   "section": "Musical style",
+   "text": "Another roots reggae-influenced track, \"Forgive Them Father\" is an interpretation of \"Concrete Jungle\" by Bob Marley and the Wailers.",
+   "links": [
+    {
+     "text": "Bob Marley and the Wailers",
+     "title": "Bob Marley and the Wailers",
+     "qid": "Q2525354",
+     "description": "Jamaican reggae band (1963–1981)",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#5",
+   "section": "Lyrical themes",
+   "text": "In reference to the theme, Hill originally wanted to title the album after Sonny Carson's autobiographical novel The Education of Sonny Carson and its 1974 film adaptation.",
+   "links": [
+    {
+     "text": "Sonny Carson",
+     "title": "Robert \"Sonny\" Carson",
+     "qid": "Q4670478",
+     "description": "Civil rights and community activist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "1974 film adaptation",
+     "title": "The Education of Sonny Carson",
+     "qid": "Q7731603",
+     "description": "1974 film directed by Michael Campus",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#6",
+   "section": "Lyrical themes",
+   "text": "However, her collaborators urged a more \"self-deprecating\" title, inspired by Carter G.",
+   "links": [
+    {
+     "text": "Carter G. Woodson",
+     "title": "Carter G. Woodson",
+     "qid": "Q5047158",
+     "description": "African-American historian, writer, and journalist (1875–1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#7",
+   "section": "Imagery",
+   "text": "\"Doo Wop (That Thing)\" featured a split screen showing a block party in Washington Heights; the left side displayed the party set in 1967, with Hill wearing a 1960s-inspired wig and a zebra-striped dress, while the right side showed the party set in 1998.",
+   "links": [
+    {
+     "text": "split screen",
+     "title": "Split screen effect",
+     "qid": "Q20819854",
+     "description": "Filmmaking technique",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Washington Heights",
+     "title": "Washington Heights, Manhattan",
+     "qid": "Q1370292",
+     "description": "Neighborhood in New York City",
+     "instanceOf": [
+      "Q61297932"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#8",
+   "section": "Awards and honors",
+   "text": "At the 1998 Billboard Music Awards, the album won R&B Album of the Year, based on its performance on the Billboard charts.",
+   "links": [
+    {
+     "text": "R&B Album of the Year",
+     "title": "Billboard Music Award for Top R&B Album",
+     "qid": "Q28454240",
+     "description": "Annual American music award",
+     "instanceOf": [
+      "Q38033430"
+     ],
+     "year": null
+    },
+    {
+     "text": "Billboard charts",
+     "title": "Billboard charts",
+     "qid": "Q19754079",
+     "description": "Music sales rankings by the trade magazine Billboard",
+     "instanceOf": [
+      "Q21484471"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#9",
+   "section": "Influence",
+   "text": "Chris Mench of Complex wrote that the album set a new creative standard for female rappers, and for hip-hop artists altogether, while David Opie of Highsnobiety declared that it had \"educated pretty much everyone\" who has recorded music since its release; both critics noted its influence extending beyond the context of hip-hop.",
+   "links": [
+    {
+     "text": "Complex",
+     "title": "Complex Networks",
+     "qid": "Q5156550",
+     "description": "American media and entertainment company",
+     "instanceOf": [
+      "Q4830453",
+      "Q41298"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Highsnobiety",
+     "title": "Highsnobiety",
+     "qid": "Q39047811",
+     "description": "Online music magazine",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#10",
+   "section": "Influence",
+   "text": "MTV's Kyle Anderson reflected on the album's influence on subsequent efforts from neo soul artists such as Erykah Badu, Alicia Keys, and Jill Scott, while journalist Emil Wilbekin attributed the broad utilization of live instruments in contemporary R&B to the album.",
+   "links": [
+    {
+     "text": "MTV",
+     "title": "MTV",
+     "qid": "Q43359",
+     "description": "American cable television channel",
+     "instanceOf": [
+      "Q5009242",
+      "Q561068"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Alicia Keys",
+     "title": "Alicia Keys",
+     "qid": "Q121507",
+     "description": "American singer and songwriter (born 1981)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jill Scott",
+     "title": "Jill Scott (singer)",
+     "qid": "Q232592",
+     "description": "American singer-songwriter (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Emil Wilbekin",
+     "title": "Emil Wilbekin",
+     "qid": "Q104417506",
+     "description": "American journalist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#11",
+   "section": "Influence",
+   "text": "Its feminist themes and autobiographical songwriting have been acknowledged as the herald of Lemonade (2016) by Beyoncé, Ctrl (2017) by SZA, and Dirty Computer (2018) by Janelle Monáe, while its lyrical honesty and vulnerability went on to inspire Confessions (2004) by Usher.",
+   "links": [
+    {
+     "text": "Lemonade",
+     "title": "Lemonade (album)",
+     "qid": "Q23905116",
+     "description": "2016 studio album by Beyoncé",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Beyoncé",
+     "title": "Beyoncé",
+     "qid": "Q36153",
+     "description": "American singer and songwriter (born 1981)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ctrl",
+     "title": "Ctrl (SZA album)",
+     "qid": "Q30598066",
+     "description": "2017 studio album by SZA",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "SZA",
+     "title": "SZA",
+     "qid": "Q16210722",
+     "description": "American singer-songwriter (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dirty Computer",
+     "title": "Dirty Computer",
+     "qid": "Q52213432",
+     "description": "2018 studio album by Janelle Monáe",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Janelle Monáe",
+     "title": "Janelle Monáe",
+     "qid": "Q234356",
+     "description": "American musician and actor (born 1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Confessions",
+     "title": "Confessions (Usher album)",
+     "qid": "Q1125266",
+     "description": "2004 studio album by Usher",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Usher",
+     "title": "Usher (musician)",
+     "qid": "Q165911",
+     "description": "American singer (born 1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#12",
+   "section": "Influence",
+   "text": "Influences of The Miseducation's musical style have been noted on Black Diamond (1999) by Angie Stone, Who Is Jill Scott?: Words and Sounds Vol. 1 (2000) by Jill Scott, 4 (2011) by Beyoncé, and Ivory (2022) by Omar Apollo.",
+   "links": [
+    {
+     "text": "Black Diamond",
+     "title": "Black Diamond (Angie Stone album)",
+     "qid": "Q4035151",
+     "description": "1999 studio album by Angie Stone",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Angie Stone",
+     "title": "Angie Stone",
+     "qid": "Q241660",
+     "description": "American singer and actress (1961–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Who Is Jill Scott?: Words and Sounds Vol. 1",
+     "title": "Who Is Jill Scott?: Words and Sounds Vol. 1",
+     "qid": "Q7582447",
+     "description": "2000 studio album by Jill Scott",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Jill Scott",
+     "title": "Jill Scott (singer)",
+     "qid": "Q232592",
+     "description": "American singer-songwriter (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "4",
+     "title": "4 (Beyoncé album)",
+     "qid": "Q238235",
+     "description": "2011 studio album by Beyoncé",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Ivory",
+     "title": "Ivory (Omar Apollo album)",
+     "qid": "Q112323577",
+     "description": "2022 studio album by Omar Apollo",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2022
+    },
+    {
+     "text": "Omar Apollo",
+     "title": "Omar Apollo",
+     "qid": "Q65675682",
+     "description": "American singer (born 1997)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#13",
+   "section": "Influence",
+   "text": "Rappers Kanye West and Pusha T have credited The Miseducation of Lauryn Hill for influencing their albums The College Dropout (2004) and Daytona (2018), respectively, while Lizzo employed Hill's rap-singing style and political themes on her debut studio album Lizzobangers (2013).",
+   "links": [
+    {
+     "text": "Pusha T",
+     "title": "Pusha T",
+     "qid": "Q2329709",
+     "description": "American rapper (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The College Dropout",
+     "title": "The College Dropout",
+     "qid": "Q747526",
+     "description": "2004 studio album by Kanye West",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Daytona",
+     "title": "Daytona (album)",
+     "qid": "Q54171177",
+     "description": "2018 studio album by Pusha T",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Lizzo",
+     "title": "Lizzo",
+     "qid": "Q16232225",
+     "description": "American singer and rapper (born 1988)",
+     "instanceOf": [
+      "Q5",
+      "Q167270"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lizzobangers",
+     "title": "Lizzobangers",
+     "qid": "Q20813664",
+     "description": "2013 studio album by Lizzo",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#14",
+   "section": "Influence",
+   "text": "Some hip-hop artists have titled their recordings after the album, such as Freddie Gibbs with his mixtape The Miseducation of Freddie Gibbs (2009), whose cover artwork also imitates Hill's, Lil' Kim with her 2007 track \"Mis-education of Lil' Kim\", which heavily samples and interpolates \"Lost Ones\", Teyana Taylor with her mixtape The Misunderstanding of Teyana Taylor (2012), and Calboy and Lil Wayne with their 2021 single \"Miseducation\".",
+   "links": [
+    {
+     "text": "Freddie Gibbs",
+     "title": "Freddie Gibbs",
+     "qid": "Q1246237",
+     "description": "American rapper (born 1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lil' Kim",
+     "title": "Lil' Kim",
+     "qid": "Q229379",
+     "description": "American rapper (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mis-education of Lil' Kim",
+     "title": "Ms. G.O.A.T.",
+     "qid": "Q10332952",
+     "description": "2008 mixtape by Lil' Kim",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Teyana Taylor",
+     "title": "Teyana Taylor",
+     "qid": "Q7708542",
+     "description": "American singer and actress (born 1990)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Calboy",
+     "title": "Calboy",
+     "qid": "Q66085272",
+     "description": "American rapper (born 1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lil Wayne",
+     "title": "Lil Wayne",
+     "qid": "Q15615",
+     "description": "American rapper (born 1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#15",
+   "section": "Influence",
+   "text": "Jesse Carmichael of the pop rock band Maroon 5 credited it with determining the sound of the band's debut studio album Songs About Jane (2002), with Hill's \"Tell Him\" influencing Maroon 5's \"Sweetest Goodbye\".",
+   "links": [
+    {
+     "text": "Jesse Carmichael",
+     "title": "Jesse Carmichael",
+     "qid": "Q459375",
+     "description": "American musician (born 1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "pop rock",
+     "title": "Pop rock",
+     "qid": "Q484641",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "Maroon 5",
+     "title": "Maroon 5",
+     "qid": "Q182223",
+     "description": "American pop rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Songs About Jane",
+     "title": "Songs About Jane",
+     "qid": "Q217268",
+     "description": "2002 studio album by Maroon 5",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#16",
+   "section": "Influence",
+   "text": "Americana-folk rock singer-songwriter Lucinda Williams drew on The Miseducation of Lauryn Hill to incorporate soul stylings to her album World Without Tears (2003), particularly on its track \"Righteously\".",
+   "links": [
+    {
+     "text": "Americana",
+     "title": "Americana music",
+     "qid": "Q2407862",
+     "description": "Genre of music and radio format",
+     "instanceOf": [
+      "Q188451",
+      "Q589183"
+     ],
+     "year": null
+    },
+    {
+     "text": "folk rock",
+     "title": "Folk rock",
+     "qid": "Q186472",
+     "description": "Fusion genre of rock and folk music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "Lucinda Williams",
+     "title": "Lucinda Williams",
+     "qid": "Q256813",
+     "description": "American musician (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "World Without Tears",
+     "title": "World Without Tears",
+     "qid": "Q8036516",
+     "description": "2003 studio album by Lucinda Williams",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Righteously",
+     "title": "Righteously (song)",
+     "qid": "Q113504877",
+     "description": "2003 single by Lucinda Williams",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#17",
+   "section": "Influence",
+   "text": "Sweetener (2018) by the pop singer Ariana Grande was also influenced by The Miseducation of Lauryn Hill, principally through chord changes on \"No Tears Left to Cry\".",
+   "links": [
+    {
+     "text": "Sweetener",
+     "title": "Sweetener (album)",
+     "qid": "Q52477911",
+     "description": "2018 studio album by Ariana Grande",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Ariana Grande",
+     "title": "Ariana Grande",
+     "qid": "Q151892",
+     "description": "American musician and actress (b. 1993)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "No Tears Left to Cry",
+     "title": "No Tears Left to Cry",
+     "qid": "Q52003303",
+     "description": "2018 single by Ariana Grande",
+     "instanceOf": [
+      "Q134556",
+      "Q7366"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#18",
+   "section": "Tributes",
+   "text": "In 2015, Marvel Comics released a series of variant comic book covers inspired by influential contemporary rap albums, which included a reimagined The Miseducation of Lauryn Hill-themed Ms.",
+   "links": [
+    {
+     "text": "Marvel Comics",
+     "title": "Marvel Comics",
+     "qid": "Q173496",
+     "description": "American comic book publisher",
+     "instanceOf": [
+      "Q1114515",
+      "Q2085381"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "Ms. Marvel",
+     "title": "Ms. Marvel",
+     "qid": "Q3316552",
+     "description": "Comic book superhero created in 1977",
+     "instanceOf": [
+      "Q65048168"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#19",
+   "section": "Tributes",
+   "text": "Yerba Buena Center for the Arts music collective UnderCover Presents released the tribute album UnderCover Presents: A Tribute to The Miseducation of Lauryn Hill in 2017.",
+   "links": [
+    {
+     "text": "Yerba Buena Center for the Arts",
+     "title": "Yerba Buena Center for the Arts",
+     "qid": "Q1884883",
+     "description": "Art museum and event venue in California",
+     "instanceOf": [
+      "Q811979",
+      "Q41253",
+      "Q33506",
+      "Q163740"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-miseducation-of-lauryn-hill#20",
+   "section": "Tributes",
+   "text": "To further commemorate the anniversary, Hill collaborated with American clothing company Woolrich to design The Miseducation of Lauryn Hill-inspired pieces for their collection \"American Soul Since 1830\", and starred in its accompanying advertising campaign.",
+   "links": [
+    {
+     "text": "Woolrich",
+     "title": "Woolrich",
+     "qid": "Q2593287",
+     "description": "American outdoor clothing company",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1830
+    }
+   ]
+  }
+ ]
+}

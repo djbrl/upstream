@@ -1,0 +1,333 @@
+{
+ "work": {
+  "title": "Stand by Me (film)",
+  "qid": "Q494722",
+  "description": "1986 American coming-of-age film directed by Rob Reiner",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1986,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q287607"
+   ],
+   "screenwriter": [
+    "Q4977028",
+    "Q39829",
+    "Q19404856"
+   ],
+   "composer": [
+    "Q709857"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "stand-by-me-film#0",
+   "section": "Lead",
+   "text": "Based on Stephen King's 1982 novella The Body, the film is set in the fictional town of Castle Rock, Oregon, in 1959.",
+   "links": [
+    {
+     "text": "Stephen King",
+     "title": "Stephen King",
+     "qid": "Q39829",
+     "description": "American author (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Body",
+     "title": "The Body (King novella)",
+     "qid": "Q1214391",
+     "description": "1982 coming-of-age story novella by Stephen King",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Castle Rock",
+     "title": "Castle Rock (Stephen King)",
+     "qid": "Q858993",
+     "description": "Part of Stephen King's fictional Maine",
+     "instanceOf": [
+      "Q1964689"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#1",
+   "section": "Lead",
+   "text": "The film's title is derived from the 1961 song of the same name by Ben E.",
+   "links": [
+    {
+     "text": "song of the same name",
+     "title": "Stand by Me (Ben E. King song)",
+     "qid": "Q1513654",
+     "description": "1961 single by Ben E. King",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "Ben E. King",
+     "title": "Ben E. King",
+     "qid": "Q356140",
+     "description": "American singer (1938–2015)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#2",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has a weighted average score of 75 out of 100 based on 20 critics, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average score",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#3",
+   "section": "Film",
+   "text": "The Oscar-nominated urban drama Boyz n the Hood has several direct references to Stand by Me, including a trip by four young children to see a dead body, and the closing fade-out of one of the main characters.",
+   "links": [
+    {
+     "text": "Boyz n the Hood",
+     "title": "Boyz n the Hood",
+     "qid": "Q896103",
+     "description": "1991 film directed by John Singleton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#4",
+   "section": "Film",
+   "text": "Director John Singleton stated that he included the references because he was a fan of the movie.",
+   "links": [
+    {
+     "text": "John Singleton",
+     "title": "John Singleton",
+     "qid": "Q363005",
+     "description": "American filmmaker (1968–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#5",
+   "section": "Film",
+   "text": "The 1995 coming-of-age film Now and Then is often cited as the \"female alternative\" to Stand by Me.",
+   "links": [
+    {
+     "text": "Now and Then",
+     "title": "Now and Then (film)",
+     "qid": "Q614966",
+     "description": "1995 film by Lesli Linka Glatter",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#6",
+   "section": "Film",
+   "text": "Reviewers have seen an influence from Stand by Me in the 2011 movie Attack the Block, directed by Joe Cornish.",
+   "links": [
+    {
+     "text": "Attack the Block",
+     "title": "Attack the Block",
+     "qid": "Q757865",
+     "description": "2011 British film directed by Joe Cornish",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Joe Cornish",
+     "title": "Joe Cornish",
+     "qid": "Q2070525",
+     "description": "English comedian and filmmaker",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#7",
+   "section": "Film",
+   "text": "The Kings of Summer, a 2013 coming-of-age film by Jordan Vogt-Roberts, has been reviewed as being inspired by Stand by Me.",
+   "links": [
+    {
+     "text": "The Kings of Summer",
+     "title": "The Kings of Summer",
+     "qid": "Q13423400",
+     "description": "2013 American film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Jordan Vogt-Roberts",
+     "title": "Jordan Vogt-Roberts",
+     "qid": "Q17091099",
+     "description": "American film director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#8",
+   "section": "Music",
+   "text": "Dan Mangan's song \"Rows of Houses\" (2011) is based on the film and takes the perspective of Gordie Lachance.",
+   "links": [
+    {
+     "text": "Dan Mangan",
+     "title": "Dan Mangan",
+     "qid": "Q5213928",
+     "description": "Canadian musician (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#9",
+   "section": "Television",
+   "text": "The Rick and Morty episode \"The Ricklantis Mixup\" makes references to the film with four multi-verse Mortys, and another reference during a campfire.",
+   "links": [
+    {
+     "text": "Rick and Morty",
+     "title": "Rick and Morty",
+     "qid": "Q15659308",
+     "description": "American adult animated science fiction sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "The Ricklantis Mixup",
+     "title": "The Ricklantis Mixup",
+     "qid": "Q47508623",
+     "description": "7th episode of the 3rd season of Rick and Morty",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#10",
+   "section": "Television",
+   "text": "The web television series Do You Want to See a Dead Body? is inspired by the film, and named after a quote from it.",
+   "links": [
+    {
+     "text": "Do You Want to See a Dead Body?",
+     "title": "Do You Want to See a Dead Body?",
+     "qid": "Q48806055",
+     "description": "American surreal comedy web television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "stand-by-me-film#11",
+   "section": "Television",
+   "text": "The 2023 Netflix animated series Gamera Rebirth, which was subsequently broadcast on NHK General TV, took inspirations from Stand by Me for the depictions of protagonist children and their summer adventures.",
+   "links": [
+    {
+     "text": "Netflix",
+     "title": "Netflix",
+     "qid": "Q907311",
+     "description": "American video streaming service",
+     "instanceOf": [
+      "Q620615",
+      "Q59152282",
+      "Q723685",
+      "Q35127",
+      "Q7397"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Gamera Rebirth",
+     "title": "Gamera Rebirth",
+     "qid": "Q117310079",
+     "description": "Japanese streaming television series",
+     "instanceOf": [
+      "Q113671041"
+     ],
+     "year": 2023
+    },
+    {
+     "text": "NHK General TV",
+     "title": "NHK General TV",
+     "qid": "Q909336",
+     "description": "Main television service of NHK",
+     "instanceOf": [
+      "Q1616075"
+     ],
+     "year": 1953
+    }
+   ]
+  }
+ ]
+}

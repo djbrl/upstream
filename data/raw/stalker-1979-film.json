@@ -1,0 +1,539 @@
+{
+ "work": {
+  "title": "Stalker (1979 film)",
+  "qid": "Q200437",
+  "description": "1979 Soviet epic science fantasy film by Andrei Tarkovsky",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1979,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q853"
+   ],
+   "screenwriter": [
+    "Q853",
+    "Q61699",
+    "Q59054"
+   ],
+   "composer": [
+    "Q706995"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "stalker-1979-film#0",
+   "section": "Lead",
+   "text": "Stalker (Russian: Сталкер, IPA: [ˈstaɫkʲɪr]) is a 1979 Soviet post-apocalyptic drama film directed by Andrei Tarkovsky with a screenplay written by Arkady and Boris Strugatsky, loosely based on their 1972 novel Roadside Picnic.",
+   "links": [
+    {
+     "text": "post-apocalyptic",
+     "title": "Apocalyptic and post-apocalyptic fiction",
+     "qid": "Q197949",
+     "description": "Genre of fiction",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "drama",
+     "title": "Drama",
+     "qid": "Q25372",
+     "description": "Artwork intended for performance; formal type of literature",
+     "instanceOf": [
+      "Q621993",
+      "Q4263830",
+      "Q11862829",
+      "Q1047113"
+     ],
+     "year": null
+    },
+    {
+     "text": "Andrei Tarkovsky",
+     "title": "Andrei Tarkovsky",
+     "qid": "Q853",
+     "description": "Soviet filmmaker (1932–1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Arkady and Boris Strugatsky",
+     "title": "Arkady and Boris Strugatsky",
+     "qid": "Q153796",
+     "description": "Soviet and Russian brothers, writer duo",
+     "instanceOf": [
+      "Q125258836",
+      "Q16684349"
+     ],
+     "year": null
+    },
+    {
+     "text": "Roadside Picnic",
+     "title": "Roadside Picnic",
+     "qid": "Q848517",
+     "description": "1972 novel by Arkady and Boris Strugatsky",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#1",
+   "section": "Plot",
+   "text": "The three men discuss their reasons for wanting to visit the Room as they travel: the Writer fears losing his inspiration, the calm Professor hopes to analyze the Zone in order to win a Nobel Prize, and the Stalker insists he has no motive beyond the altruistic aim of aiding the desperate to their desires.",
+   "links": [
+    {
+     "text": "Nobel Prize",
+     "title": "Nobel Prize",
+     "qid": "Q7191",
+     "description": "Prizes established by Alfred Nobel in 1895",
+     "instanceOf": [
+      "Q107655869"
+     ],
+     "year": 1901
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#2",
+   "section": "Title",
+   "text": "The meaning of the word \"stalker\" was derived from its use by the Strugatsky brothers in their novel Roadside Picnic, upon which the movie is based.",
+   "links": [
+    {
+     "text": "Strugatsky brothers",
+     "title": "Arkady and Boris Strugatsky",
+     "qid": "Q153796",
+     "description": "Soviet and Russian brothers, writer duo",
+     "instanceOf": [
+      "Q125258836",
+      "Q16684349"
+     ],
+     "year": null
+    },
+    {
+     "text": "Roadside Picnic",
+     "title": "Roadside Picnic",
+     "qid": "Q848517",
+     "description": "1972 novel by Arkady and Boris Strugatsky",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#3",
+   "section": "Title",
+   "text": "According to Boris Strugatsky, \"prospectors\" and \"trappers\" were potential word choices before \"stalker\" was decided on, which was at least partially inspired by Rudyard Kipling's character \"Stalky\" in his Stalky & Co. stories, of which both authors were fans.",
+   "links": [
+    {
+     "text": "Rudyard Kipling",
+     "title": "Rudyard Kipling",
+     "qid": "Q34743",
+     "description": "English writer and poet (1865–1936)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stalky & Co.",
+     "title": "Stalky & Co.",
+     "qid": "Q4439259",
+     "description": "1899 novel by Rudyard Kipling",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1899
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#4",
+   "section": "Film score",
+   "text": "A musician was invited from Azerbaijan who played the main melody on a tar based on mugham, accompanied by orchestral background music written by Artemyev.",
+   "links": [
+    {
+     "text": "tar",
+     "title": "Tar (string instrument)",
+     "qid": "Q546936",
+     "description": "Iranian string instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    },
+    {
+     "text": "mugham",
+     "title": "Mugham",
+     "qid": "Q1474372",
+     "description": "Folk musical composition from Azerbaijan",
+     "instanceOf": [
+      "Q188451",
+      "Q862597",
+      "Q110407926"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#5",
+   "section": "Sound design",
+   "text": "While the camera still shows a pool of water inside the Zone, the audience begins to hear the sound of a train and Ravel's Boléro, reminiscent of the opening scene.",
+   "links": [
+    {
+     "text": "Ravel",
+     "title": "Maurice Ravel",
+     "qid": "Q1178",
+     "description": "French composer (1875–1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Boléro",
+     "title": "Boléro",
+     "qid": "Q327331",
+     "description": "1928 orchestral composition by Maurice Ravel",
+     "instanceOf": [
+      "Q15079786",
+      "Q105543609",
+      "Q17537576"
+     ],
+     "year": 1929
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#6",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, Stalker is rated at 100% based on 46 reviews with an average rating of 8.8/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "rated at 100%",
+     "title": "List of films with a 100% rating on Rotten Tomatoes",
+     "qid": "Q15298003",
+     "description": "A list of 100% rated films from the Rotten Tomatoes website",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#7",
+   "section": "Critical response",
+   "text": "Metacritic assigned the film a weighted average score of 85 out of 100, based on 17 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#8",
+   "section": "Cultural events",
+   "text": "The film heavily influenced the Cacophony Society, which began in 1986 in the San Francisco Bay Area and which organized \"Zone Trips\" for participants.",
+   "links": [
+    {
+     "text": "Cacophony Society",
+     "title": "Cacophony Society",
+     "qid": "Q5016070",
+     "description": "American counterculture organization",
+     "instanceOf": [
+      "Q43229"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "San Francisco Bay Area",
+     "title": "San Francisco Bay Area",
+     "qid": "Q213205",
+     "description": "Region in California, United States",
+     "instanceOf": [
+      "Q1907114",
+      "Q2221906"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#9",
+   "section": "Film and television",
+   "text": "Jonathan Nolan, co-creator of Westworld (2016–2022), cites Stalker as an influence on his work for the HBO series.",
+   "links": [
+    {
+     "text": "Jonathan Nolan",
+     "title": "Jonathan Nolan",
+     "qid": "Q372788",
+     "description": "British and American screenwriter (born 1976)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Westworld",
+     "title": "Westworld (TV series)",
+     "qid": "Q17572811",
+     "description": "American dystopian science fiction Western television series (2016–2022)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#10",
+   "section": "Film and television",
+   "text": "Annihilation (2018), a science fiction psychological horror film written and directed by Alex Garland, although based on the eponymous novel by Jeff VanderMeer, for some critics seems to have obvious similarities with the Roadside Picnic and Stalker.",
+   "links": [
+    {
+     "text": "Annihilation",
+     "title": "Annihilation (film)",
+     "qid": "Q25136228",
+     "description": "2018 science fiction cosmic horror film by Alex Garland",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Alex Garland",
+     "title": "Alex Garland",
+     "qid": "Q542634",
+     "description": "British writer and director (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "eponymous novel",
+     "title": "Annihilation (VanderMeer novel)",
+     "qid": "Q16961640",
+     "description": "2014 novel by Jeff VanderMeer",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Jeff VanderMeer",
+     "title": "Jeff VanderMeer",
+     "qid": "Q1038440",
+     "description": "American writer (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#11",
+   "section": "Film and television",
+   "text": "The documentary film Shadowland (2024) portrays an esoteric Pyrenean community led by Richard Stanley, who borrows the Zone concept both as a personal interpretation of the supernatural and as a tool of manipulation.",
+   "links": [
+    {
+     "text": "Shadowland",
+     "title": "Shadowland (film)",
+     "qid": "Q131840094",
+     "description": "2024 Finnish documentary film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2024
+    },
+    {
+     "text": "Pyrenean",
+     "title": "Pyrenees",
+     "qid": "Q12431",
+     "description": "Range of mountains in southwest Europe",
+     "instanceOf": [
+      "Q46831"
+     ],
+     "year": null
+    },
+    {
+     "text": "Richard Stanley",
+     "title": "Richard Stanley (director)",
+     "qid": "Q323285",
+     "description": "South African filmmaker",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#12",
+   "section": "Music",
+   "text": "Stalker was the inspiration for the 1995 album of the same title by Robert Rich and B.",
+   "links": [
+    {
+     "text": "album of the same title",
+     "title": "Stalker (album)",
+     "qid": "Q7597278",
+     "description": "1995 studio album by Robert Rich and B. Lustmord",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Robert Rich",
+     "title": "Robert Rich (musician)",
+     "qid": "Q1976619",
+     "description": "American ambient musician and composer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "B. Lustmord",
+     "title": "Lustmord",
+     "qid": "Q913245",
+     "description": "Welsh musician and composer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#13",
+   "section": "Music",
+   "text": "The lyrics of the 2013 album Pelagial by the progressive metal band The Ocean are inspired by the film.",
+   "links": [
+    {
+     "text": "Pelagial",
+     "title": "Pelagial",
+     "qid": "Q14777519",
+     "description": "2013 studio album by the Ocean",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "The Ocean",
+     "title": "The Ocean (band)",
+     "qid": "Q669745",
+     "description": "German post-metal band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#14",
+   "section": "Video games",
+   "text": "In 2007, the Ukrainian video-game developer GSC Game World published S.T.A.L.K.E.R.: Shadow of Chernobyl, an open-world, first-person shooter very loosely based on the film, the original novel, and the real-life Chernobyl disaster.",
+   "links": [
+    {
+     "text": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+     "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+     "qid": "Q215861",
+     "description": "2007 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "first-person shooter",
+     "title": "First-person shooter",
+     "qid": "Q185029",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Chernobyl disaster",
+     "title": "Chernobyl disaster",
+     "qid": "Q486",
+     "description": "1986 nuclear accident in the Soviet Union",
+     "instanceOf": [
+      "Q15725976",
+      "Q3193890"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "stalker-1979-film#15",
+   "section": "Video games",
+   "text": "Pacific Drive is inspired by the novel Roadside Picnic, on which the film was based.",
+   "links": [
+    {
+     "text": "Pacific Drive",
+     "title": "Pacific Drive (video game)",
+     "qid": "Q113959701",
+     "description": "2024 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2024
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,965 @@
+{
+ "work": {
+  "title": "Blade Runner",
+  "qid": "Q184843",
+  "description": "1982 film by Ridley Scott",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1982,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q56005"
+   ],
+   "screenwriter": [
+    "Q1372703",
+    "Q1177114"
+   ],
+   "composer": [
+    "Q153172"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "blade-runner#0",
+   "section": "Lead",
+   "text": "It has influenced many science fiction films, video games, anime, and television series.",
+   "links": [
+    {
+     "text": "video games",
+     "title": "Blade Runner (franchise)",
+     "qid": "Q48724847",
+     "description": "American science fiction media franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q867335"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#1",
+   "section": "Design",
+   "text": "He also drew on the landscape of \"Hong Kong on a very bad day\" and the industrial landscape of his one-time home in northeast England.",
+   "links": [
+    {
+     "text": "Hong Kong",
+     "title": "Hong Kong",
+     "qid": "Q8646",
+     "description": "Special administrative region of China",
+     "instanceOf": [
+      "Q779415",
+      "Q515",
+      "Q1549591",
+      "Q200250",
+      "Q208511",
+      "Q161243",
+      "Q133442",
+      "Q125470455",
+      "Q3337001"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#2",
+   "section": "Design",
+   "text": "The visual style of the movie is influenced by the work of futurist Italian architect Antonio Sant'Elia.",
+   "links": [
+    {
+     "text": "Antonio Sant'Elia",
+     "title": "Antonio Sant'Elia",
+     "qid": "Q382053",
+     "description": "Italian architect (1888–1916)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#3",
+   "section": "Design",
+   "text": "Scott hired Syd Mead as his concept artist; like Scott, he was influenced by Métal Hurlant.",
+   "links": [
+    {
+     "text": "Syd Mead",
+     "title": "Syd Mead",
+     "qid": "Q940474",
+     "description": "American concept artist (1933–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "concept artist",
+     "title": "Concept art",
+     "qid": "Q1123841",
+     "description": "Special type of art that conceptualizes a subject",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#4",
+   "section": "Critical response",
+   "text": "On Rotten Tomatoes, the film holds an 89% approval rating based on 132 reviews, with an average rating of 8.50/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#5",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 84 out of 100 based on 15 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#6",
+   "section": "Cultural analysis",
+   "text": "Chris Rodley and Janet Maslin thought that Blade Runner changed cinematic and social discourse through its image repertoire and influence on films.",
+   "links": [
+    {
+     "text": "Janet Maslin",
+     "title": "Janet Maslin",
+     "qid": "Q509946",
+     "description": "American journalist and critic (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#7",
+   "section": "Cultural analysis",
+   "text": "Denis Villeneuve, who directed the sequel, Blade Runner 2049, cites the film as a huge influence for him and many others.",
+   "links": [
+    {
+     "text": "Denis Villeneuve",
+     "title": "Denis Villeneuve",
+     "qid": "Q548823",
+     "description": "Canadian filmmaker (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Blade Runner 2049",
+     "title": "Blade Runner 2049",
+     "qid": "Q21500755",
+     "description": "2017 film by Denis Villeneuve",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#8",
+   "section": "Themes",
+   "text": "It also draws on Biblical images, such as Noah's flood, and literary sources, such as Frankenstein and William Blake.",
+   "links": [
+    {
+     "text": "Noah's flood",
+     "title": "Genesis flood narrative",
+     "qid": "Q5532837",
+     "description": "Biblical flood myth",
+     "instanceOf": [
+      "Q134052",
+      "Q856663",
+      "Q1406161"
+     ],
+     "year": null
+    },
+    {
+     "text": "Frankenstein",
+     "title": "Frankenstein",
+     "qid": "Q150827",
+     "description": "1818 novel by Mary Shelley",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1818
+    },
+    {
+     "text": "William Blake",
+     "title": "William Blake",
+     "qid": "Q41513",
+     "description": "English poet and artist (1757–1827)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#9",
+   "section": "Themes",
+   "text": "Although Scott said any similarity was merely coincidental, fans claimed that the chess game between Sebastian and Tyrell was based on the Immortal Game of 1851.",
+   "links": [
+    {
+     "text": "Immortal Game",
+     "title": "Immortal Game",
+     "qid": "Q723704",
+     "description": "Chess game played in London in 1851",
+     "instanceOf": [
+      "Q2683596"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#10",
+   "section": "Cultural impact",
+   "text": "The film's dark style and futuristic designs have served as a benchmark and its influence can be seen in many subsequent science fiction films, video games, anime, and television programs.",
+   "links": [
+    {
+     "text": "video games",
+     "title": "Video game",
+     "qid": "Q7889",
+     "description": "Electronic game with user interface and visual feedback",
+     "instanceOf": [
+      "Q56055944",
+      "Q17155032"
+     ],
+     "year": null
+    },
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#11",
+   "section": "Cultural impact",
+   "text": "Moore and David Eick have all cited it as an influence.",
+   "links": [
+    {
+     "text": "David Eick",
+     "title": "David Eick",
+     "qid": "Q3017834",
+     "description": "American writer and producer (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#12",
+   "section": "Cultural impact",
+   "text": "Oren Soffer, who worked with Edwards as co-cinematographer on The Creator, cited the film as \"the most visually stunning of all time\" and as an influence on his work.",
+   "links": [
+    {
+     "text": "Oren Soffer",
+     "title": "Oren Soffer",
+     "qid": "Q119809480",
+     "description": "Israeli-American cinematographer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Creator",
+     "title": "The Creator (2023 film)",
+     "qid": "Q110617876",
+     "description": "Sci-fi film by Gareth Edwards",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#13",
+   "section": "Cultural impact",
+   "text": "In 2007, it was named the second-most visually influential film of all time by the Visual Effects Society.",
+   "links": [
+    {
+     "text": "Visual Effects Society",
+     "title": "Visual Effects Society",
+     "qid": "Q8381",
+     "description": "Organization for visual effects practitioners",
+     "instanceOf": [
+      "Q43229",
+      "Q15911314"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#14",
+   "section": "Cultural impact",
+   "text": "The anime series Psycho-Pass by Production I.G was also highly influenced by the film.",
+   "links": [
+    {
+     "text": "Psycho-Pass",
+     "title": "Psycho-Pass",
+     "qid": "Q1315951",
+     "description": "Japanese cyberpunk anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Production I.G",
+     "title": "Production I.G",
+     "qid": "Q735670",
+     "description": "Japanese animation studio",
+     "instanceOf": [
+      "Q1107679"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#15",
+   "section": "Cultural impact",
+   "text": "Blade Runner is also cited as an important influence to both the style and story of the Ghost in the Shell franchise, which itself has been highly influential to the future-noir genre.",
+   "links": [
+    {
+     "text": "Ghost in the Shell",
+     "title": "Ghost in the Shell",
+     "qid": "Q92580",
+     "description": "Japanese cyberpunk media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#16",
+   "section": "Cultural impact",
+   "text": "Blade Runner has been very influential to the cyberpunk movement.",
+   "links": [
+    {
+     "text": "cyberpunk",
+     "title": "Cyberpunk",
+     "qid": "Q174526",
+     "description": "Science fiction subgenre in a futuristic dystopian setting",
+     "instanceOf": [
+      "Q1194240",
+      "Q1406161",
+      "Q11796169"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#17",
+   "section": "Cultural impact",
+   "text": "It also influenced the cyberpunk derivative biopunk, which revolves around biotechnology and genetic engineering.",
+   "links": [
+    {
+     "text": "cyberpunk derivative",
+     "title": "Cyberpunk derivatives",
+     "qid": "Q5484828",
+     "description": "Subgenres of the science fiction genre",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "biopunk",
+     "title": "Biopunk",
+     "qid": "Q1077883",
+     "description": "Science fiction genre that focuses on technological use of life studies",
+     "instanceOf": [
+      "Q1194240",
+      "Q5484828"
+     ],
+     "year": null
+    },
+    {
+     "text": "biotechnology",
+     "title": "Biotechnology",
+     "qid": "Q7108",
+     "description": "Field of science that uses cells for the creation of products",
+     "instanceOf": [
+      "Q1665984",
+      "Q28797",
+      "Q11862829",
+      "Q112057532",
+      "Q268592"
+     ],
+     "year": null
+    },
+    {
+     "text": "genetic engineering",
+     "title": "Genetic engineering",
+     "qid": "Q159236",
+     "description": "Manipulation of an organism's genome",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#18",
+   "section": "Cultural impact",
+   "text": "The 2009 album I, Human by Singaporean band Deus Ex Machina makes numerous references to the genetic engineering and cloning themes from the film, and even features a track titled \"Replicant\".",
+   "links": [
+    {
+     "text": "I, Human",
+     "title": "I, Human",
+     "qid": "Q5967420",
+     "description": "2009 studio album by Deus Ex Machina",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Deus Ex Machina",
+     "title": "Deus Ex Machina (heavy metal band)",
+     "qid": "Q5266184",
+     "description": "Singaporean band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#19",
+   "section": "Cultural impact",
+   "text": "Blade Runner is cited as a major influence on Warren Spector, designer of the video game Deus Ex, which displays evidence of the film's influence in both its visual rendering and plot.",
+   "links": [
+    {
+     "text": "Warren Spector",
+     "title": "Warren Spector",
+     "qid": "Q964255",
+     "description": "American game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Deus Ex",
+     "title": "Deus Ex (video game)",
+     "qid": "Q644793",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#20",
+   "section": "Cultural impact",
+   "text": "It has influenced adventure games such as the 2012 graphical text adventure Cypher, Rise of the Dragon, Snatcher, the Tex Murphy series, Beneath a Steel Sky, Flashback: The Quest for Identity, Bubblegum Crisis video games (and their original anime), the role-playing game Shadowrun, the first-person shooter Perfect Dark, the shooter game Skyhammer, and the Syndicate series of video games.",
+   "links": [
+    {
+     "text": "adventure games",
+     "title": "Adventure game",
+     "qid": "Q23916",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "text adventure",
+     "title": "Interactive fiction",
+     "qid": "Q1143118",
+     "description": "Software genre",
+     "instanceOf": [
+      "Q659563",
+      "Q108465955"
+     ],
+     "year": null
+    },
+    {
+     "text": "Cypher",
+     "title": "Cypher (video game)",
+     "qid": "Q13512079",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Rise of the Dragon",
+     "title": "Rise of the Dragon",
+     "qid": "Q2319072",
+     "description": "1990 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Snatcher",
+     "title": "Snatcher (video game)",
+     "qid": "Q1288651",
+     "description": "1988 adventure game directed by Hideo Kojima",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Tex Murphy",
+     "title": "Tex Murphy",
+     "qid": "Q1470832",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673",
+      "Q277759"
+     ],
+     "year": null
+    },
+    {
+     "text": "Beneath a Steel Sky",
+     "title": "Beneath a Steel Sky",
+     "qid": "Q816823",
+     "description": "Cyberpunk science-fiction point-and-click adventure from 1994",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Flashback: The Quest for Identity",
+     "title": "Flashback (1992 video game)",
+     "qid": "Q1001925",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Bubblegum Crisis video games",
+     "title": "Bubblegum Crisis",
+     "qid": "Q997465",
+     "description": "1987-91 original video animation series",
+     "instanceOf": [
+      "Q220898"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "original anime",
+     "title": "Bubblegum Crisis",
+     "qid": "Q997465",
+     "description": "1987-91 original video animation series",
+     "instanceOf": [
+      "Q220898"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "role-playing game",
+     "title": "Role-playing game",
+     "qid": "Q160738",
+     "description": "Game in which players assume the roles of characters in a fictional setting",
+     "instanceOf": [
+      "Q107551175",
+      "Q66467327",
+      "Q47728"
+     ],
+     "year": null
+    },
+    {
+     "text": "Shadowrun",
+     "title": "Shadowrun",
+     "qid": "Q1042442",
+     "description": "1989 Tabletop science fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q136384529"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "first-person shooter",
+     "title": "First-person shooter",
+     "qid": "Q185029",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Perfect Dark",
+     "title": "Perfect Dark",
+     "qid": "Q1408723",
+     "description": "2000 Nintendo 64 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "shooter game",
+     "title": "Shooter game",
+     "qid": "Q4282636",
+     "description": "Action video game genre",
+     "instanceOf": [
+      "Q659563",
+      "Q1331296"
+     ],
+     "year": null
+    },
+    {
+     "text": "Skyhammer",
+     "title": "Skyhammer",
+     "qid": "Q3486451",
+     "description": "2000 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Syndicate",
+     "title": "Syndicate (series)",
+     "qid": "Q3979131",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#21",
+   "section": "Cultural impact",
+   "text": "The design of Tesla's Cybertruck was inspired by the film.",
+   "links": [
+    {
+     "text": "Tesla's",
+     "title": "Tesla, Inc.",
+     "qid": "Q478214",
+     "description": "American electric vehicle and clean energy company",
+     "instanceOf": [
+      "Q167037",
+      "Q6881511",
+      "Q4830453"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Cybertruck",
+     "title": "Tesla Cybertruck",
+     "qid": "Q66311587",
+     "description": "Electric pickup truck",
+     "instanceOf": [
+      "Q3231690"
+     ],
+     "year": 2019
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#22",
+   "section": "Cultural impact",
+   "text": "The film's art designer Syd Mead praised the truck and said he was \"flattered\" by the homage to Blade Runner.",
+   "links": [
+    {
+     "text": "Syd Mead",
+     "title": "Syd Mead",
+     "qid": "Q940474",
+     "description": "American concept artist (1933–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#23",
+   "section": "In other media",
+   "text": "There are two video games based on the film, both titled Blade Runner: one from 1985, a side-scrolling video game for Commodore 64, ZX Spectrum, and Amstrad CPC by CRL Group PLC, which is marked as \"a video game interpretation of the film score by Vangelis\" rather than of the film itself (due to licensing issues); and another from 1997, a point-and-click adventure for PC by Westwood Studios.",
+   "links": [
+    {
+     "text": "video games",
+     "title": "Video game",
+     "qid": "Q7889",
+     "description": "Electronic game with user interface and visual feedback",
+     "instanceOf": [
+      "Q56055944",
+      "Q17155032"
+     ],
+     "year": null
+    },
+    {
+     "text": "one from 1985",
+     "title": "Blade Runner (1985 video game)",
+     "qid": "Q4923701",
+     "description": "1985 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "side-scrolling video game",
+     "title": "Side-scrolling video game",
+     "qid": "Q1223895",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Commodore 64",
+     "title": "Commodore 64",
+     "qid": "Q99775",
+     "description": "8-bit home computer introduced in 1982",
+     "instanceOf": [
+      "Q55990535"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "ZX Spectrum",
+     "title": "ZX Spectrum",
+     "qid": "Q23882",
+     "description": "1982 home computer",
+     "instanceOf": [
+      "Q60484681"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Amstrad CPC",
+     "title": "Amstrad CPC",
+     "qid": "Q478829",
+     "description": "Home computers produced by Amstrad",
+     "instanceOf": [
+      "Q60484681"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "another from 1997",
+     "title": "Blade Runner (1997 video game)",
+     "qid": "Q881018",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Westwood Studios",
+     "title": "Westwood Studios",
+     "qid": "Q267949",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167",
+      "Q4830453"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#24",
+   "section": "In other media",
+   "text": "The television film (and later series) Total Recall 2070 was initially planned as a spin-off of the film Total Recall (based on Philip K.",
+   "links": [
+    {
+     "text": "Total Recall 2070",
+     "title": "Total Recall 2070",
+     "qid": "Q2638002",
+     "description": "1999 science fiction television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "spin-off",
+     "title": "Spin-off (media)",
+     "qid": "Q1186399",
+     "description": "Narrative work derived from existing works",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Total Recall",
+     "title": "Total Recall (1990 film)",
+     "qid": "Q222018",
+     "description": "1990 film by Paul Verhoeven",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#25",
+   "section": "In other media",
+   "text": "Many similarities between Total Recall 2070 and Blade Runner were noted, as well as apparent influences on the show from Isaac Asimov's The Caves of Steel and the TV series Holmes & Yoyo.",
+   "links": [
+    {
+     "text": "Isaac Asimov",
+     "title": "Isaac Asimov",
+     "qid": "Q34981",
+     "description": "American writer and biochemist (1920–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Caves of Steel",
+     "title": "The Caves of Steel",
+     "qid": "Q482085",
+     "description": "1954 novel by Isaac Asimov",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "Holmes & Yoyo",
+     "title": "Holmes & Yoyo",
+     "qid": "Q1625014",
+     "description": "1976 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "blade-runner#26",
+   "section": "Sequel and related media",
+   "text": "Blade Runner co-writer David Peoples wrote the 1998 action film Soldier, which he referred to as a \"sidequel\" or spiritual successor to the original film; the two are set in a shared universe.",
+   "links": [
+    {
+     "text": "David Peoples",
+     "title": "David Webb Peoples",
+     "qid": "Q1177114",
+     "description": "American screenwriter (born 1940)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Soldier",
+     "title": "Soldier (1998 American film)",
+     "qid": "Q1138936",
+     "description": "1998 film by Paul Anderson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "sidequel",
+     "title": "Spin-off (media)",
+     "qid": "Q1186399",
+     "description": "Narrative work derived from existing works",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "shared universe",
+     "title": "Shared universe",
+     "qid": "Q3275581",
+     "description": "Type of universe in which works written by multiple writers are set",
+     "instanceOf": [
+      "Q15831596"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

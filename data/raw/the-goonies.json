@@ -1,0 +1,178 @@
+{
+ "work": {
+  "title": "The Goonies",
+  "qid": "Q636043",
+  "description": "1985 film by Richard Donner",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1985,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q262130"
+   ],
+   "screenwriter": [
+    "Q75079",
+    "Q8877"
+   ],
+   "composer": [
+    "Q502923"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-goonies#0",
+   "section": "Lead",
+   "text": "The Goonies is a 1985 American adventure comedy film directed by Richard Donner from a screenplay by Chris Columbus based on a story by Steven Spielberg.",
+   "links": [
+    {
+     "text": "adventure",
+     "title": "Adventure film",
+     "qid": "Q319221",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "comedy film",
+     "title": "Comedy film",
+     "qid": "Q157443",
+     "description": "Genre of film that emphasizes humour",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Richard Donner",
+     "title": "Richard Donner",
+     "qid": "Q262130",
+     "description": "American filmmaker (1930–2021)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chris Columbus",
+     "title": "Chris Columbus (filmmaker)",
+     "qid": "Q75079",
+     "description": "American filmmaker (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-goonies#1",
+   "section": "Critical response",
+   "text": "Review aggregator Rotten Tomatoes reports that 77% of critics have given the film a positive review based on 65 reviews, with an average rating of 6.7/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "the-goonies#2",
+   "section": "Critical response",
+   "text": "At Metacritic it has a rating score of 62 based on 13 reviews, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-goonies#3",
+   "section": "Influenced works",
+   "text": "The 2024 Star Wars franchise television series Star Wars: Skeleton Crew was inspired by The Goonies with Lucasfilm president Kathleen Kennedy saying, \"[Show director] Jon Watts came to me, very much wanting to do a sort of Goonies in Star Wars.\"",
+   "links": [
+    {
+     "text": "Star Wars",
+     "title": "Star Wars",
+     "qid": "Q462",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q431289",
+      "Q130371093"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Star Wars: Skeleton Crew",
+     "title": "Star Wars: Skeleton Crew",
+     "qid": "Q113275091",
+     "description": "American science fiction adventure television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2024
+    },
+    {
+     "text": "Lucasfilm",
+     "title": "Lucasfilm",
+     "qid": "Q242446",
+     "description": "American film and TV production company",
+     "instanceOf": [
+      "Q658255",
+      "Q1762059",
+      "Q10689397"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "Kathleen Kennedy",
+     "title": "Kathleen Kennedy (producer)",
+     "qid": "Q237207",
+     "description": "American film producer (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "work": {
+  "title": "The Big Lebowski",
+  "qid": "Q337078",
+  "description": "1998 film by Joel and Ethan Coen",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1998,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q13595311",
+    "Q13595531"
+   ],
+   "screenwriter": [
+    "Q13595311",
+    "Q13595531"
+   ],
+   "composer": [
+    "Q374754"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-big-lebowski#0",
+   "section": "Lead",
+   "text": "The neo-noir film is loosely inspired by the work of Raymond Chandler.",
+   "links": [
+    {
+     "text": "neo-noir",
+     "title": "Neo-noir",
+     "qid": "Q2421031",
+     "description": "Film genre; modern form of film noir",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Raymond Chandler",
+     "title": "Raymond Chandler",
+     "qid": "Q180377",
+     "description": "American novelist and screenwriter (1888–1959)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#1",
+   "section": "Development",
+   "text": "The Dude is mostly inspired by Jeff Dowd, an American film producer and political activist the Coen brothers met while they were trying to find distribution for their first feature, Blood Simple.",
+   "links": [
+    {
+     "text": "Jeff Dowd",
+     "title": "Jeff Dowd",
+     "qid": "Q671050",
+     "description": "American film producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Blood Simple",
+     "title": "Blood Simple",
+     "qid": "Q237222",
+     "description": "1984 film by Joel and Ethan Coen",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#2",
+   "section": "Development",
+   "text": "The Dude was also partly based on a friend of the Coen brothers, Peter Exline (now a member of the faculty at USC's School of Cinematic Arts), a Vietnam War veteran who reportedly lived in a dump of an apartment and was proud of a little rug that \"tied the room together\".",
+   "links": [
+    {
+     "text": "USC",
+     "title": "University of Southern California",
+     "qid": "Q4614",
+     "description": "Private university in Los Angeles, California, US",
+     "instanceOf": [
+      "Q902104",
+      "Q15936437",
+      "Q23002054",
+      "Q45400320"
+     ],
+     "year": 1880
+    },
+    {
+     "text": "Vietnam War",
+     "title": "Vietnam War",
+     "qid": "Q8740",
+     "description": "1955–1975 war in Southeast Asia",
+     "instanceOf": [
+      "Q864113",
+      "Q8465"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#3",
+   "section": "Development",
+   "text": "Also known as The Dude, Ganzer and his gang, typical Malibu surfers, also served as inspiration for Milius's film Big Wednesday.",
+   "links": [
+    {
+     "text": "Big Wednesday",
+     "title": "Big Wednesday",
+     "qid": "Q2140490",
+     "description": "1978 film directed by John Milius",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#4",
+   "section": "Development",
+   "text": "According to Julianne Moore, the character of Maude was based on artist Carolee Schneemann, \"who worked naked from a swing\", and on Yoko Ono.",
+   "links": [
+    {
+     "text": "Carolee Schneemann",
+     "title": "Carolee Schneemann",
+     "qid": "Q299662",
+     "description": "American visual experimental artist (1939–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yoko Ono",
+     "title": "Yoko Ono",
+     "qid": "Q117012",
+     "description": "Japanese artist and activist (born 1933)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#5",
+   "section": "Development",
+   "text": "The character of Jesus, a bowling opponent of The Dude's team, was inspired in part by a performance the Coens had seen John Turturro give in 1988 at the Public Theater in a play called Mi Puta Vida in which he played a pederast-type character, \"so we thought, let's make Turturro a pederast.",
+   "links": [
+    {
+     "text": "pederast",
+     "title": "Pederasty",
+     "qid": "Q211354",
+     "description": "Male adult–male adolescent sexual behavior",
+     "instanceOf": [
+      "Q223642"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#6",
+   "section": "Development",
+   "text": "The film's overall structure was influenced by the detective fiction of Raymond Chandler.",
+   "links": [
+    {
+     "text": "Raymond Chandler",
+     "title": "Raymond Chandler",
+     "qid": "Q180377",
+     "description": "American novelist and screenwriter (1888–1959)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#7",
+   "section": "Screenplay",
+   "text": "Joel Coen cites Robert Altman's The Long Goodbye as a primary influence on their film, in the sense that The Big Lebowski \"is just kind of informed by Chandler around the edges\".",
+   "links": [
+    {
+     "text": "Robert Altman",
+     "title": "Robert Altman",
+     "qid": "Q55163",
+     "description": "American filmmaker (1925–2006)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Long Goodbye",
+     "title": "The Long Goodbye (film)",
+     "qid": "Q1197489",
+     "description": "1973 film by Robert Altman",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#8",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, the film holds an approval rating of 80% based on 191 reviews, with an average score of 7.40/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#9",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, has assigned the film a score of 71 out of 100 based on reviews from 46 critics, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#10",
+   "section": "Critical response",
+   "text": "In his review for The Washington Post, Desson Howe praised the Coens and \"their inspired, absurdist taste for weird, peculiar Americana—but a sort of neo-Americana that is entirely invented—the Coens have defined and mastered their own bizarre subgenre.",
+   "links": [
+    {
+     "text": "The Washington Post",
+     "title": "The Washington Post",
+     "qid": "Q166032",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1877
+    },
+    {
+     "text": "Desson Howe",
+     "title": "Desson Thomson",
+     "qid": "Q3024639",
+     "description": "American journalist (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#11",
+   "section": "Spin-off",
+   "text": "In August 2016, it was reported that Turturro would reprise his role as Jesus Quintana in The Jesus Rolls, a spin-off of The Big Lebowski, based on the 1974 French film Going Places, with Turturro starring, writing, and directing.",
+   "links": [
+    {
+     "text": "The Jesus Rolls",
+     "title": "The Jesus Rolls",
+     "qid": "Q26714982",
+     "description": "2019 film directed by John Turturro",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2019
+    },
+    {
+     "text": "Going Places",
+     "title": "Going Places (1974 film)",
+     "qid": "Q1211174",
+     "description": "1974 French film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "the-big-lebowski#12",
+   "section": "Use as social and political analysis",
+   "text": "The center piece of this viewpoint was that Walter Sobchak is \"a neocon,\" citing the film's references to then President George H.",
+   "links": [
+    {
+     "text": "neocon",
+     "title": "Neoconservatism",
+     "qid": "Q192139",
+     "description": "Political movement of former liberals that combines political and social conservatism",
+     "instanceOf": [
+      "Q12909644"
+     ],
+     "year": null
+    },
+    {
+     "text": "George H. W. Bush",
+     "title": "George H. W. Bush",
+     "qid": "Q23505",
+     "description": "President of the United States from 1989 to 1993",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

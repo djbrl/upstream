@@ -1,0 +1,372 @@
+{
+ "work": {
+  "title": "The Velvet Underground & Nico",
+  "qid": "Q259667",
+  "description": "1967 studio album by the Velvet Underground and Nico",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1967,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q103550",
+    "Q44634"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-velvet-underground-nico#0",
+   "section": "Lead",
+   "text": "It has been characterized as the original art-rock record, influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock.",
+   "links": [
+    {
+     "text": "art-rock",
+     "title": "Art rock",
+     "qid": "Q217467",
+     "description": "Subgenre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "alternative music",
+     "title": "Alternative rock",
+     "qid": "Q11366",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q589183"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "punk",
+     "title": "Punk rock",
+     "qid": "Q3071",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "garage rock",
+     "title": "Garage rock",
+     "qid": "Q211573",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "krautrock",
+     "title": "Krautrock",
+     "qid": "Q320592",
+     "description": "Music genre that originated in Germany in the late 1960s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "post-punk",
+     "title": "Post-punk",
+     "qid": "Q598929",
+     "description": "Subgenre and period of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "post-rock",
+     "title": "Post-rock",
+     "qid": "Q209137",
+     "description": "Rock music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "noise rock",
+     "title": "Noise rock",
+     "qid": "Q181861",
+     "description": "Experimental rock music mixed with noise",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "shoegaze",
+     "title": "Shoegaze",
+     "qid": "Q272167",
+     "description": "Genre of alternative rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "gothic rock",
+     "title": "Gothic rock",
+     "qid": "Q485395",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "art punk",
+     "title": "Art punk",
+     "qid": "Q659599",
+     "description": "Experimental punk rock genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "indie rock",
+     "title": "Indie rock",
+     "qid": "Q183504",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1981
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#1",
+   "section": "Production",
+   "text": "Although Andy Warhol is the only formally credited producer on the album, he had little influence beyond paying for the recording sessions.",
+   "links": [
+    {
+     "text": "Andy Warhol",
+     "title": "Andy Warhol",
+     "qid": "Q5603",
+     "description": "American artist and filmmaker (1928–1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "producer",
+     "title": "Record producer",
+     "qid": "Q183945",
+     "description": "Supervisor of a music-creating project",
+     "instanceOf": [
+      "Q66715801",
+      "Q135106813"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#2",
+   "section": "Production",
+   "text": "However, Sterling Morrison and Lou Reed both cited Warhol's approach as a legitimate method of production.",
+   "links": [
+    {
+     "text": "Sterling Morrison",
+     "title": "Sterling Morrison",
+     "qid": "Q503886",
+     "description": "American musician (1942–1995)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#3",
+   "section": "Lyrics",
+   "text": "\"I'll Be Your Mirror\", inspired by Nico, is a tender and affectionate song, in stark contrast to a song like \"Heroin\".",
+   "links": [
+    {
+     "text": "I'll Be Your Mirror",
+     "title": "I'll Be Your Mirror",
+     "qid": "Q5965745",
+     "description": "1966 single by the Velvet Underground and Nico",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Nico",
+     "title": "Nico",
+     "qid": "Q44634",
+     "description": "German singer and actress (1938–1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#4",
+   "section": "Instrumentation and performance",
+   "text": "He was influenced greatly by his work with minimalist composer La Monte Young in the Theatre of Eternal Music, John Cage, and the Fluxus arts movement, and encouraged the use of alternative ways of producing sound.",
+   "links": [
+    {
+     "text": "minimalist",
+     "title": "Minimal music",
+     "qid": "Q572901",
+     "description": "Music using limited or minimal materials",
+     "instanceOf": [
+      "Q188451",
+      "Q12020884"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "La Monte Young",
+     "title": "La Monte Young",
+     "qid": "Q432822",
+     "description": "American avant-garde composer (born 1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Theatre of Eternal Music",
+     "title": "Theatre of Eternal Music",
+     "qid": "Q3496301",
+     "description": "American musical group",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": null
+    },
+    {
+     "text": "John Cage",
+     "title": "John Cage",
+     "qid": "Q180727",
+     "description": "American avant-garde composer (1912–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fluxus",
+     "title": "Fluxus",
+     "qid": "Q108908",
+     "description": "International network of artists, composers and designers",
+     "instanceOf": [
+      "Q4502119",
+      "Q968159"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#5",
+   "section": "Instrumentation and performance",
+   "text": "Tucker's predecessor Angus MacLise had informed her style, influencing her into playing \"pounding\" rhythms that fit with, in her words, \"the ominous mood\" of several of the album's songs.",
+   "links": [
+    {
+     "text": "Angus MacLise",
+     "title": "Angus MacLise",
+     "qid": "Q544508",
+     "description": "American musician and poet",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#6",
+   "section": "Artwork",
+   "text": "Sources have often cited the cover art as a phallic symbol.",
+   "links": [
+    {
+     "text": "phallic",
+     "title": "Phallus",
+     "qid": "Q168552",
+     "description": "Penis-like object",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#7",
+   "section": "Reappraisal",
+   "text": "In April 2003, Spin led their \"Top Fifteen Most Influential Albums of All Time\" list with the album.",
+   "links": [
+    {
+     "text": "Spin",
+     "title": "Spin (magazine)",
+     "qid": "Q1025912",
+     "description": "American music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "the-velvet-underground-nico#8",
+   "section": "Cover versions",
+   "text": "In 2021, Verve Records released the tribute album I'll Be Your Mirror: A Tribute to The Velvet Underground & Nico, a track-by-track cover of the album with performances by St.",
+   "links": [
+    {
+     "text": "Verve Records",
+     "title": "Verve Records",
+     "qid": "Q1124849",
+     "description": "American record label (founded 1956)",
+     "instanceOf": [
+      "Q18127"
+     ],
+     "year": 1956
+    },
+    {
+     "text": "I'll Be Your Mirror: A Tribute to The Velvet Underground & Nico",
+     "title": "I'll Be Your Mirror: A Tribute to The Velvet Underground & Nico",
+     "qid": "Q108857403",
+     "description": "2021 compilation album by various artists",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2021
+    },
+    {
+     "text": "St. Vincent",
+     "title": "St. Vincent (musician)",
+     "qid": "Q238795",
+     "description": "American musician (born 1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

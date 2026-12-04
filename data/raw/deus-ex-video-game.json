@@ -1,0 +1,363 @@
+{
+ "work": {
+  "title": "Deus Ex (video game)",
+  "qid": "Q644793",
+  "description": "2000 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2000,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q964255"
+   ],
+   "screenwriter": [
+    "Q781094"
+   ],
+   "composer": [
+    "Q1399435",
+    "Q1650748",
+    "Q2662821"
+   ],
+   "developer": [
+    "Q1070755"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [
+    "Q781094"
+   ],
+   "designer": [
+    "Q279217"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "deus-ex-video-game#0",
+   "section": "Lead",
+   "text": "The story is inspired by popular conspiracy theory motifs, incorporating groups including the Illuminati and Majestic 12.",
+   "links": [
+    {
+     "text": "conspiracy theory",
+     "title": "Conspiracy theory",
+     "qid": "Q159535",
+     "description": "Attributing events to an improbable conspiracy",
+     "instanceOf": [
+      "Q545779"
+     ],
+     "year": null
+    },
+    {
+     "text": "Illuminati",
+     "title": "Illuminati in popular culture",
+     "qid": "Q2496456",
+     "description": "",
+     "instanceOf": [
+      "Q20742825"
+     ],
+     "year": null
+    },
+    {
+     "text": "Majestic 12",
+     "title": "Majestic 12",
+     "qid": "Q959796",
+     "description": "Purported organization that appears in UFO conspiracy theories",
+     "instanceOf": [
+      "Q14623646",
+      "Q590490",
+      "Q159535",
+      "Q93465857"
+     ],
+     "year": 1947
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#1",
+   "section": "Lead",
+   "text": "It has also been cited as a prominent example of the \"immersive sim\" genre.",
+   "links": [
+    {
+     "text": "immersive sim",
+     "title": "Immersive sim",
+     "qid": "Q30680823",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#2",
+   "section": "Game design",
+   "text": "The original design document cited the gameplay inspirations as Half-Life, Fallout, Thief: The Dark Project, and GoldenEye 007; the game as a whole was meant to be \"genre-busting\" with combined elements of role-playing, first-person shooter, adventure and stealth.",
+   "links": [
+    {
+     "text": "Half-Life",
+     "title": "Half-Life (video game)",
+     "qid": "Q279744",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Fallout",
+     "title": "Fallout (video game)",
+     "qid": "Q60102",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "GoldenEye 007",
+     "title": "GoldenEye 007",
+     "qid": "Q369086",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#3",
+   "section": "Game design",
+   "text": "Spector later cited the limited choices available in the first Suikoden game as an inspiration for the broad range of story and gameplay options in Deus Ex.",
+   "links": [
+    {
+     "text": "first Suikoden game",
+     "title": "Suikoden (video game)",
+     "qid": "Q3091499",
+     "description": "1995 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#4",
+   "section": "Scenario",
+   "text": "The storyline drew from multiple sources, including The X-Files, Colossus: The Forbin Project, The Manchurian Candidate, RoboCop, and Men in Black.",
+   "links": [
+    {
+     "text": "The X-Files",
+     "title": "The X-Files",
+     "qid": "Q2744",
+     "description": "American television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Colossus: The Forbin Project",
+     "title": "Colossus: The Forbin Project",
+     "qid": "Q1111873",
+     "description": "1970 film by Joseph Sargent",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "The Manchurian Candidate",
+     "title": "The Manchurian Candidate",
+     "qid": "Q3278431",
+     "description": "1959 novel by Richard Condon",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 1959
+    },
+    {
+     "text": "RoboCop",
+     "title": "RoboCop",
+     "qid": "Q372514",
+     "description": "1987 film by Paul Verhoeven",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Men in Black",
+     "title": "The Men in Black (comics)",
+     "qid": "Q2759785",
+     "description": "Comic book",
+     "instanceOf": [
+      "Q14406742"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#5",
+   "section": "Scenario",
+   "text": "The approach towards a player-driven storyline was inspired by a Dungeons & Dragons session he was part of in 1978 with science fiction author Bruce Sterling, one of the credited originators of the cyberpunk genre.",
+   "links": [
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    },
+    {
+     "text": "Bruce Sterling",
+     "title": "Bruce Sterling",
+     "qid": "Q312995",
+     "description": "American author, speaker and futurist (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#6",
+   "section": "Scenario",
+   "text": "The game's content, which included terrorism and cybernetically-enhanced soldiers, was also directly inspired by news stories that were starting to appear regularly in 1997.",
+   "links": [
+    {
+     "text": "cybernetically",
+     "title": "Cybernetics",
+     "qid": "Q123637",
+     "description": "Study of circular causal processes",
+     "instanceOf": [
+      "Q11862829"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#7",
+   "section": "Scenario",
+   "text": "Some of the plot's references were described as being \"literally ripped from the headlines\" such as references to the Trilateral Commission and modern protest groups.",
+   "links": [
+    {
+     "text": "Trilateral Commission",
+     "title": "Trilateral Commission",
+     "qid": "Q218868",
+     "description": "International political and economic discussion group",
+     "instanceOf": [
+      "Q155271",
+      "Q484652",
+      "Q79913",
+      "Q29430681"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#8",
+   "section": "Release",
+   "text": "Eidos Interactive published Deus Ex for Microsoft Windows in 2000, with the final release date varying based on location: June 23 in North America, July 27 in Australia, and August 4 in the United Kingdom.",
+   "links": [
+    {
+     "text": "Microsoft Windows",
+     "title": "Microsoft Windows",
+     "qid": "Q1406",
+     "description": "Computer operating system",
+     "instanceOf": [
+      "Q137396449",
+      "Q241317",
+      "Q431289",
+      "Q131406845"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#9",
+   "section": "Deus Ex: Remastered",
+   "text": "It includes updated graphics, adjustments to the gameplay including autosave, and controller support inspired by later Deus Ex titles.",
+   "links": [
+    {
+     "text": "autosave",
+     "title": "Autosave",
+     "qid": "Q2872501",
+     "description": "Automatic saving function",
+     "instanceOf": [
+      "Q4485156"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#10",
+   "section": "Critical response",
+   "text": "Deus Ex met with very positive reception, with review aggregation website Metacritic giving it a score of 90 out of 100 based on 28 critic reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#11",
+   "section": "Legacy",
+   "text": "The game has also ranked high in lists of the best video games of all time compiled by various publications. 1UP.com listed it as one of the most important games of all time, calling its influence \"too massive to properly gauge\".",
+   "links": [
+    {
+     "text": "1UP.com",
+     "title": "1Up Network",
+     "qid": "Q4595902",
+     "description": "American entertainment network",
+     "instanceOf": [
+      "Q526877",
+      "Q2668072"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "deus-ex-video-game#12",
+   "section": "Legacy",
+   "text": "Several articles and retrospectives have cited Deus Ex as a prominent example of the \"immersive sim\", a type of video game that promotes realism and freedom of player choice.",
+   "links": [
+    {
+     "text": "immersive sim",
+     "title": "Immersive sim",
+     "qid": "Q30680823",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

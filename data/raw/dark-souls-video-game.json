@@ -1,0 +1,313 @@
+{
+ "work": {
+  "title": "Dark Souls (video game)",
+  "qid": "Q1166232",
+  "description": "2011 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2011,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q11454590"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q1192606"
+   ],
+   "developer": [
+    "Q2414469"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "dark-souls-video-game#0",
+   "section": "Lead",
+   "text": "It is the first game in the Dark Souls series and a spiritual successor to FromSoftware's Demon's Souls.",
+   "links": [
+    {
+     "text": "Dark Souls",
+     "title": "Dark Souls",
+     "qid": "Q99431276",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673",
+      "Q559618"
+     ],
+     "year": null
+    },
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Demon's Souls",
+     "title": "Demon's Souls",
+     "qid": "Q1153708",
+     "description": "2009 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#1",
+   "section": "Lead",
+   "text": "Dark Souls has been cited as one of the greatest video games ever made.",
+   "links": [
+    {
+     "text": "greatest video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#2",
+   "section": "Development",
+   "text": "Namco Bandai producers Daisuke Uchiyama and Kei Hirono similarly described it as a spiritual successor rather than a direct sequel, while noting that it shared much of the same development team and gameplay concept.",
+   "links": [
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#3",
+   "section": "Development",
+   "text": "Some locations drew on real-world architecture; a designer cited Milan Cathedral as a reference for Anor Londo's buttresses, while Miyazaki said that New Londo Ruins was based partly on Mont-Saint-Michel in Normandy, France.",
+   "links": [
+    {
+     "text": "Milan Cathedral",
+     "title": "Milan Cathedral",
+     "qid": "Q18068",
+     "description": "Cathedral church of Milan, Italy",
+     "instanceOf": [
+      "Q56242215",
+      "Q1200957",
+      "Q16970",
+      "Q1497375",
+      "Q16966"
+     ],
+     "year": 1386
+    },
+    {
+     "text": "Mont-Saint-Michel",
+     "title": "Mont-Saint-Michel",
+     "qid": "Q20892",
+     "description": "Tidal island in Normandy, France",
+     "instanceOf": [
+      "Q484170",
+      "Q64953083"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#4",
+   "section": "Development",
+   "text": "Miyazaki later said that the manga series Berserk had influenced Dark Souls, although he said gameplay remained his first priority during the design process.",
+   "links": [
+    {
+     "text": "Berserk",
+     "title": "Berserk (manga)",
+     "qid": "Q18558978",
+     "description": "Japanese manga series by Kentaro Miura",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#5",
+   "section": "Legacy",
+   "text": "Dark Souls has been cited as one of the greatest video games of all time.",
+   "links": [
+    {
+     "text": "greatest video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#6",
+   "section": "Legacy",
+   "text": "Due to its design and philosophy, it is often cited as an essential instance of video games as an art form.",
+   "links": [
+    {
+     "text": "video games as an art form",
+     "title": "Video games as an art form",
+     "qid": "Q14930380",
+     "description": "Artistic value of video games",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#7",
+   "section": "Legacy",
+   "text": "Games cited to have been influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War, as well as features used on the PlayStation 4 console.",
+   "links": [
+    {
+     "text": "Destiny",
+     "title": "Destiny (video game)",
+     "qid": "Q210275",
+     "description": "2014 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Alienation",
+     "title": "Alienation (video game)",
+     "qid": "Q24192183",
+     "description": "Shooter video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Lords of the Fallen",
+     "title": "Lords of the Fallen",
+     "qid": "Q108371155",
+     "description": "Action role-playing video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Surge",
+     "title": "The Surge",
+     "qid": "Q29257518",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "Salt and Sanctuary",
+     "title": "Salt and Sanctuary",
+     "qid": "Q19658419",
+     "description": "2016 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Shovel Knight",
+     "title": "Shovel Knight",
+     "qid": "Q13427374",
+     "description": "2014 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Titan Souls",
+     "title": "Titan Souls",
+     "qid": "Q19896736",
+     "description": "2015 action-adventure game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "Enter the Gungeon",
+     "title": "Enter the Gungeon",
+     "qid": "Q23759338",
+     "description": "2016 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "The Witcher 3: Wild Hunt",
+     "title": "The Witcher 3: Wild Hunt",
+     "qid": "Q4267401",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "Nioh",
+     "title": "Nioh",
+     "qid": "Q7023416",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "God of War",
+     "title": "God of War (2018 video game)",
+     "qid": "Q18345138",
+     "description": "Action-adventure game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "dark-souls-video-game#8",
+   "section": "Legacy",
+   "text": "Dark Souls was also cited as an inspiration for the television show Stranger Things.",
+   "links": [
+    {
+     "text": "Stranger Things",
+     "title": "Stranger Things",
+     "qid": "Q19798734",
+     "description": "American television series (2016–2025)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2016
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "work": {
+  "title": "Oldboy (2003 film)",
+  "qid": "Q475693",
+  "description": "2003 South Korean film by Park Chan-wook",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2004,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q315484"
+   ],
+   "screenwriter": [
+    "Q315484",
+    "Q12625905",
+    "Q107804331",
+    "Q2077268",
+    "Q7046116"
+   ],
+   "composer": [
+    "Q3179426"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "oldboy-2003-film#0",
+   "section": "Critical response",
+   "text": "Oldboy received critical acclaim, and is considered an influential cult classic.",
+   "links": [
+    {
+     "text": "cult classic",
+     "title": "Cult following",
+     "qid": "Q209672",
+     "description": "Group of fans who are highly dedicated to a specific area of culture",
+     "instanceOf": [
+      "Q3769299"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "oldboy-2003-film#1",
+   "section": "Critical response",
+   "text": "On the review aggregator website Rotten Tomatoes, the film has an approval rating of 82% based on 160 reviews.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "oldboy-2003-film#2",
+   "section": "Critical response",
+   "text": "On Metacritic, the film has a weighted average score of 78 out of 100 based on 33 critics, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "oldboy-2003-film#3",
+   "section": "Park Chan-wook's focus on the irrational",
+   "text": "Park Chan-wook has said there is a deep influence from author Franz Kafka in this movie, and that this provides the absurdity and surrealism.",
+   "links": [
+    {
+     "text": "Franz Kafka",
+     "title": "Franz Kafka",
+     "qid": "Q905",
+     "description": "German-language writer from Prague (1883–1924)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,213 @@
+{
+ "work": {
+  "title": "Spelunky",
+  "qid": "Q2700296",
+  "description": "2008 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2008,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q123071946"
+   ],
+   "developer": [
+    "Q3023787"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "spelunky#0",
+   "section": "Lead",
+   "text": "Spelunky was one of the first games to borrow concepts from roguelikes and combine them with real-time side-scrolling platformer elements.",
+   "links": [
+    {
+     "text": "roguelikes",
+     "title": "Roguelike",
+     "qid": "Q1143132",
+     "description": "Subgenre of role-playing video games",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "side-scrolling",
+     "title": "Side-scrolling video game",
+     "qid": "Q1223895",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "platformer",
+     "title": "Platformer",
+     "qid": "Q828322",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spelunky#1",
+   "section": "Lead",
+   "text": "Due to its popularity, it was the influence for many later \"roguelite\" games.",
+   "links": [
+    {
+     "text": "roguelite",
+     "title": "Roguelike",
+     "qid": "Q1143132",
+     "description": "Subgenre of role-playing video games",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spelunky#2",
+   "section": "Development",
+   "text": "Based on this source code the game community created a community patch which added support for Mac OS X.",
+   "links": [
+    {
+     "text": "community patch",
+     "title": "Unofficial patch",
+     "qid": "Q1645952",
+     "description": "Software update created by a third party",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Mac OS X",
+     "title": "MacOS",
+     "qid": "Q14116",
+     "description": "Operating system for Apple computers",
+     "instanceOf": [
+      "Q137396449",
+      "Q811701",
+      "Q11368",
+      "Q43627",
+      "Q105989562",
+      "Q241317"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "spelunky#3",
+   "section": "Influences",
+   "text": "Spelunky draws from La-Mulana, Rick Dangerous, and Spelunker for its visual styling, character design, gameplay elements and general mechanics.",
+   "links": [
+    {
+     "text": "La-Mulana",
+     "title": "La-Mulana",
+     "qid": "Q3206240",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Rick Dangerous",
+     "title": "Rick Dangerous",
+     "qid": "Q1872394",
+     "description": "1989 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Spelunker",
+     "title": "Spelunker (video game)",
+     "qid": "Q1184959",
+     "description": "1983 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "spelunky#4",
+   "section": "Influences",
+   "text": "According to Yu, the Super Mario series of video games was one of the game's biggest inspirations, especially in \"feel and physics\".",
+   "links": [
+    {
+     "text": "Super Mario",
+     "title": "Super Mario",
+     "qid": "Q4802838",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "spelunky#5",
+   "section": "Influences",
+   "text": "Aztec, Balding's Quest, Kagirinaki Tatakai, NetHack, Indiana Jones, and Cave Story have also been credited as influences.",
+   "links": [
+    {
+     "text": "Aztec",
+     "title": "Aztec (video game)",
+     "qid": "Q4832931",
+     "description": "1982 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Kagirinaki Tatakai",
+     "title": "Kagirinaki Tatakai",
+     "qid": "Q126176172",
+     "description": "Sharp X1 platformer/shooter game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "NetHack",
+     "title": "NetHack",
+     "qid": "Q856904",
+     "description": "1987 text-based roguelike video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Cave Story",
+     "title": "Cave Story",
+     "qid": "Q1051853",
+     "description": "2004 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2004
+    }
+   ]
+  }
+ ]
+}

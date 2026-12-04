@@ -1,0 +1,2370 @@
+[
+ {
+  "sentence": "lemonade-beyonce-album#0",
+  "from": "Q23905116",
+  "to": "Q1267167",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "structured as a song cycle based on the Kübler-Ross model"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#2",
+  "from": "Q23905116",
+  "to": "Q93349",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The music draws inspiration from Black female blues musicians such as Shug Avery, Bessie Smith and Sister Rosetta Tharpe"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#2",
+  "from": "Q23905116",
+  "to": "Q438106",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The music draws inspiration from Black female blues musicians such as Shug Avery, Bessie Smith and Sister Rosetta Tharpe"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#2",
+  "from": "Q23905116",
+  "to": "Q464728",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "samples songs originally recorded by Black women, namely Memphis Minnie and Dionne Warwick"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#2",
+  "from": "Q23905116",
+  "to": "Q234695",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "samples songs originally recorded by Black women, namely Memphis Minnie and Dionne Warwick"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#3",
+  "from": "Q23905116",
+  "to": "Q3285003",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The visuals drew inspiration from works by Black feminists such as Julie Dash's Daughters Of The Dust, Alice Walker's In Search Of Our Mothers' Gardens, and Toni Morrison's The Bluest Eye"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#3",
+  "from": "Q23905116",
+  "to": "Q6010686",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The visuals drew inspiration from works by Black feminists such as Julie Dash's Daughters Of The Dust, Alice Walker's In Search Of Our Mothers' Gardens, and Toni Morrison's The Bluest Eye"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#3",
+  "from": "Q23905116",
+  "to": "Q1069956",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The visuals drew inspiration from works by Black feminists such as Julie Dash's Daughters Of The Dust, Alice Walker's In Search Of Our Mothers' Gardens, and Toni Morrison's The Bluest Eye"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#4",
+  "from": "Q23905116",
+  "to": "Q1476619",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other influences for Lemonade include literary work by Black women"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#4",
+  "from": "Q23905116",
+  "to": "Q6410642",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other influences for Lemonade include literary work by Black women"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#4",
+  "from": "Q23905116",
+  "to": "Q4689640",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other influences for Lemonade include literary work by Black women"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#4",
+  "from": "Q23905116",
+  "to": "Q3362516",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other influences for Lemonade include literary work by Black women"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#5",
+  "from": "Q23905116",
+  "to": "Q105616584",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "in reference to Louisiana's tignon laws"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#6",
+  "from": "Q23905116",
+  "to": "Q1359465",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "allusions to the loa Erzulie Red-Eyes"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#6",
+  "from": "Q23905116",
+  "to": "Q1851943",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "embodiment of the Yoruba orisha Oshun"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#6",
+  "from": "Q23905116",
+  "to": "Q7102200",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Yoruba ori body paint"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#7",
+  "from": "Q23905116",
+  "to": "Q4526104",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "possibly inspired by artist Yinka Shonibare"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#12",
+  "from": "Q23905116",
+  "to": "Q388170",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Lemonade draws from the prolific literary, musical, cinematic, and aesthetic sensibilities of black cultural producers"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#12",
+  "from": "Q23905116",
+  "to": "Q6942343",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Lemonade draws from the prolific literary, musical, cinematic, and aesthetic sensibilities of black cultural producers"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#12",
+  "from": "Q23905116",
+  "to": "Q48816645",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Lemonade draws from the prolific literary, musical, cinematic, and aesthetic sensibilities of black cultural producers"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#12",
+  "from": "Q23905116",
+  "to": "Q4689680",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Lemonade draws from the prolific literary, musical, cinematic, and aesthetic sensibilities of black cultural producers"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#13",
+  "from": "Q25351647",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "projects inspired by Lemonade"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#14",
+  "from": "Q7396400",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "credited Lemonade with inspiring her to not limit herself"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#15",
+  "from": "Q135035860",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by Lemonade for Am I the Drama?"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#16",
+  "from": "Q27541557",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "she was inspired by Lemonade to create a visual counterpart for her album Double Dutchess"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#17",
+  "from": "Q27465906",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Lemonade as an inspiration for their album Glory Days"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#18",
+  "from": "Q19864989",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Lemonade as an inspiration for her work"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#19",
+  "from": "Q83688411",
+  "to": "Q23905116",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "released a visual album entitled Limeade in homage to Lemonade"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#20",
+  "from": "Q27805295",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was also inspired by Lemonade for his 2016 EP W.A.R."
+ },
+ {
+  "sentence": "lemonade-beyonce-album#21",
+  "from": "Q228968",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Fiona Apple was influenced by Lemonade"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#22",
+  "from": "Q31202701",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Lemonade inspired the direction and flow of the show's score"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#23",
+  "from": "Q361336",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the visuals of Lemonade inspired him"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#25",
+  "from": "Q60752083",
+  "to": "Q23905116",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by \"Lemonade-era Beyoncé\""
+ },
+ {
+  "sentence": "lemonade-beyonce-album#29",
+  "from": "Q886",
+  "to": "Q23905116",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The \"Hold Up\" music video was also paid homage to in The Simpsons, Making a Scene with James Franco, The Ellen DeGeneres Show, The Late Show with Stephen Colbert, and The Daily Show"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#29",
+  "from": "Q839150",
+  "to": "Q23905116",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The \"Hold Up\" music video was also paid homage to in The Simpsons, Making a Scene with James Franco, The Ellen DeGeneres Show, The Late Show with Stephen Colbert, and The Daily Show"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#29",
+  "from": "Q18151598",
+  "to": "Q23905116",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The \"Hold Up\" music video was also paid homage to in The Simpsons, Making a Scene with James Franco, The Ellen DeGeneres Show, The Late Show with Stephen Colbert, and The Daily Show"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#29",
+  "from": "Q824192",
+  "to": "Q23905116",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The \"Hold Up\" music video was also paid homage to in The Simpsons, Making a Scene with James Franco, The Ellen DeGeneres Show, The Late Show with Stephen Colbert, and The Daily Show"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#30",
+  "from": "Q15274593",
+  "to": "Q23905116",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "paid homage to the visuals, costumes, songs and poetry featured in the film"
+ },
+ {
+  "sentence": "lemonade-beyonce-album#31",
+  "from": "Q19863017",
+  "to": "Q23905116",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "featured a musical number that was an homage to Lemonade"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#0",
+  "from": "Q662",
+  "to": "Q812767",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "archetypal imagery derived from Shinto cosmology and mystical Judeo-Christian religions and traditions, including Midrashic tales and Kabbalah"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#0",
+  "from": "Q662",
+  "to": "Q2297875",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "archetypal imagery derived from Shinto cosmology and mystical Judeo-Christian religions and traditions, including Midrashic tales and Kabbalah"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#0",
+  "from": "Q662",
+  "to": "Q202344",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "archetypal imagery derived from Shinto cosmology and mystical Judeo-Christian religions and traditions, including Midrashic tales and Kabbalah"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#0",
+  "from": "Q662",
+  "to": "Q123006",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "archetypal imagery derived from Shinto cosmology and mystical Judeo-Christian religions and traditions, including Midrashic tales and Kabbalah"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#1",
+  "from": "Q662",
+  "to": "Q696455",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Their relationship was initially modeled on the one between Jean and Nadia in the earlier anime series Nadia"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#2",
+  "from": "Q662",
+  "to": "Q940655",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the characters of Gendo and Fuyutsuki are based on Ed Straker and Alec Freeman of the television series UFO"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#3",
+  "from": "Q662",
+  "to": "Q1196284",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Evangelion borrowed certain scenarios and the use of introspection as a narrative device from a previous Anno project"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#4",
+  "from": "Q662",
+  "to": "Q8885676",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "took inspiration from Hayao Miyazaki's movie Nausicaä of the Valley of the Wind"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#5",
+  "from": "Q662",
+  "to": "Q95047",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "mentioned the manga as a significant influence on Neon Genesis Evangelion"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#6",
+  "from": "Q662",
+  "to": "Q121814633",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the creators instead drew inspiration from Fight!"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#10",
+  "from": "Q662",
+  "to": "Q70899",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#10",
+  "from": "Q662",
+  "to": "Q180627",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#10",
+  "from": "Q662",
+  "to": "Q830183",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#10",
+  "from": "Q662",
+  "to": "Q478195",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#10",
+  "from": "Q662",
+  "to": "Q145780",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#10",
+  "from": "Q662",
+  "to": "Q350669",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#10",
+  "from": "Q662",
+  "to": "Q4746743",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#11",
+  "from": "Q662",
+  "to": "Q38193",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including elements of the works of Sigmund Freud, Arthur Schopenhauer, and Søren Kierkegaard"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#11",
+  "from": "Q662",
+  "to": "Q6512",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "including elements of the works of Sigmund Freud, Arthur Schopenhauer, and Søren Kierkegaard"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#13",
+  "from": "Q13471331",
+  "to": "Q662",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "two of which inspired the romance and comedy-focused manga series Angelic Days and Shinji Ikari Raising Project"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#13",
+  "from": "Q4045192",
+  "to": "Q662",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "two of which inspired the romance and comedy-focused manga series Angelic Days and Shinji Ikari Raising Project"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q858387",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q95072",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q777898",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q1495051",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q494610",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q2140751",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q885903",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q701317",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q1105802",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q4277",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#15",
+  "from": "Q1171190",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have noted Evangelion's influence on subsequent anime series"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q2465820",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q1314517",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q116122",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q483263",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q82617",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q5415",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q550555",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#16",
+  "from": "Q582630",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "References, homages and tributes to the series are also featured in Japanese and Western media"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#17",
+  "from": "Q583360",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The show's mixture of religion and mecha also influenced Japanese video games"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#17",
+  "from": "Q1324610",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The show's mixture of religion and mecha also influenced Japanese video games"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#18",
+  "from": "Q7499489",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The design and personality traits of the character Rei Ayanami were emulated for many anime and manga characters"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#18",
+  "from": "Q696377",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The design and personality traits of the character Rei Ayanami were emulated for many anime and manga characters"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#19",
+  "from": "Q216439",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Nobuhiro Watsuki designed several characters in Rurouni Kenshin based on characters from Neon Genesis Evangelion"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#20",
+  "from": "Q335080",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Other artists have cited the series as an inspiration"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#20",
+  "from": "Q3533342",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Other artists have cited the series as an inspiration"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#20",
+  "from": "Q55522899",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Other artists have cited the series as an inspiration"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#21",
+  "from": "Q1357682",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Neon Genesis Evangelion also influenced music artists, such as the British band Fightstar"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#21",
+  "from": "Q1758626",
+  "to": "Q662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Neon Genesis Evangelion also influenced music artists, such as the British band Fightstar"
+ },
+ {
+  "sentence": "neon-genesis-evangelion#21",
+  "from": "Q7319394",
+  "to": "Q662",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the Japanese band Rey, which derived its name from Rei Ayanami"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#1",
+  "from": "Q29588607",
+  "to": "Q6392527",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "hand-drawn comic techniques inspired by the work of Miles Morales co-creator Sara Pichelli"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#6",
+  "from": "Q29588607",
+  "to": "Q55400",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "drew influence from Japanese anime and manga works such as Hayao Miyazaki films and Akira (1988)"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#6",
+  "from": "Q29588607",
+  "to": "Q1905968",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "drew influence from Japanese anime and manga works such as Hayao Miyazaki films and Akira (1988)"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#7",
+  "from": "Q29588607",
+  "to": "Q1643098",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Peni Parker being based on Japanese anime and manga such as Sailor Moon"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#8",
+  "from": "Q29588607",
+  "to": "Q4773906",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "as well as a scene from the Community episode \"Anthropology 101\""
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#13",
+  "from": "Q54021143",
+  "to": "Q29588607",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The animation techniques created for Into the Spider-Verse were notably reused for The Mitchells vs. the Machines (2021)"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#13",
+  "from": "Q124707250",
+  "to": "Q29588607",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "similarly influenced the animation style for DreamWorks Animation's The Bad Guys franchise (2022–present) and Puss in Boots: The Last Wish (2022)"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#13",
+  "from": "Q31271384",
+  "to": "Q29588607",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "similarly influenced the animation style for DreamWorks Animation's The Bad Guys franchise (2022–present) and Puss in Boots: The Last Wish (2022)"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#14",
+  "from": "Q84712813",
+  "to": "Q29588607",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "said Spider-Verse inspired them to create the hand-drawn style of visual effects"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#15",
+  "from": "Q110271518",
+  "to": "Q29588607",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "also cited the film as a major influence for his directorial debut Teenage Mutant Ninja Turtles: Mutant Mayhem"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#16",
+  "from": "Q105562871",
+  "to": "Q29588607",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The film was similarly cited as an inspiration for the animation of the Marvel/Disney series Moon Girl and Devil Dinosaur and Netflix Special Entergalactic"
+ },
+ {
+  "sentence": "spider-man-into-the-spider-verse#16",
+  "from": "Q109524352",
+  "to": "Q29588607",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The film was similarly cited as an inspiration for the animation of the Marvel/Disney series Moon Girl and Devil Dinosaur and Netflix Special Entergalactic"
+ },
+ {
+  "sentence": "pac-man#3",
+  "from": "Q173626",
+  "to": "Q199796",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The idea for energizers was a concept that Iwatani borrowed from Popeye"
+ },
+ {
+  "sentence": "pac-man#4",
+  "from": "Q173626",
+  "to": "Q1592239",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the maze-chase gameplay of Pac-Man was inspired by Sega's Head On (1979)"
+ },
+ {
+  "sentence": "pac-man#5",
+  "from": "Q173626",
+  "to": "Q1442531",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He was inspired by the television series Casper the Friendly Ghost and the manga series Obake no Q-Taro"
+ },
+ {
+  "sentence": "pac-man#5",
+  "from": "Q173626",
+  "to": "Q2723478",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He was inspired by the television series Casper the Friendly Ghost and the manga series Obake no Q-Taro"
+ },
+ {
+  "sentence": "pac-man#8",
+  "from": "Q104841422",
+  "to": "Q173626",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Pac-Man inspired 3D variants of the concept, such as Monster Maze (1982), Spectre (1982), and early first-person shooters such as MIDI Maze (1987"
+ },
+ {
+  "sentence": "pac-man#8",
+  "from": "Q7575223",
+  "to": "Q173626",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Pac-Man inspired 3D variants of the concept, such as Monster Maze (1982), Spectre (1982), and early first-person shooters such as MIDI Maze (1987"
+ },
+ {
+  "sentence": "pac-man#8",
+  "from": "Q335946",
+  "to": "Q173626",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Pac-Man inspired 3D variants of the concept, such as Monster Maze (1982), Spectre (1982), and early first-person shooters such as MIDI Maze (1987"
+ },
+ {
+  "sentence": "pac-man#9",
+  "from": "Q280045",
+  "to": "Q173626",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "credited Pac-Man as the game that had the biggest influence on his career"
+ },
+ {
+  "sentence": "pac-man#9",
+  "from": "Q18940",
+  "to": "Q173626",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Wolfenstein 3D includes a Pac-Man level from a first-person perspective"
+ },
+ {
+  "sentence": "pac-man#12",
+  "from": "Q24238538",
+  "to": "Q21061092",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "a virtual reality game called PAC-Man 2026, which is loosely based on Pac-Man 256"
+ },
+ {
+  "sentence": "pac-man#13",
+  "from": "Q753899",
+  "to": "Q173626",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the titular character makes reference to the original Japanese name"
+ },
+ {
+  "sentence": "pac-man#16",
+  "from": "Q2734604",
+  "to": "Q173626",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "the Hanna-Barbera animated series Pac-Man aired on ABC, a Saturday-morning cartoon based on a video game"
+ },
+ {
+  "sentence": "pac-man#17",
+  "from": "Q3282014",
+  "to": "Q173626",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Pac-Man inspired its own line of remakes, including Ms"
+ },
+ {
+  "sentence": "jaws-film#0",
+  "from": "Q189505",
+  "to": "Q1322449",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on the 1974 novel by Peter Benchley"
+ },
+ {
+  "sentence": "jaws-film#2",
+  "from": "Q189505",
+  "to": "Q1423235",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "introduces Quint watching the film version of Moby-Dick"
+ },
+ {
+  "sentence": "jaws-film#4",
+  "from": "Q189505",
+  "to": "Q1138425",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Gottlieb named two science fiction productions from the same era as influences on how the shark was depicted"
+ },
+ {
+  "sentence": "jaws-film#4",
+  "from": "Q189505",
+  "to": "Q781980",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Gottlieb named two science fiction productions from the same era as influences on how the shark was depicted"
+ },
+ {
+  "sentence": "jaws-film#5",
+  "from": "Q189505",
+  "to": "Q309048",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "citing the influence of earlier monster films such as King Kong and Godzilla"
+ },
+ {
+  "sentence": "jaws-film#5",
+  "from": "Q189505",
+  "to": "Q28859760",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "citing the influence of earlier monster films such as King Kong and Godzilla"
+ },
+ {
+  "sentence": "jaws-film#6",
+  "from": "Q189505",
+  "to": "Q3179062",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "and Spielberg cited Godzilla, King of the Monsters!"
+ },
+ {
+  "sentence": "jaws-film#9",
+  "from": "Q1620043",
+  "to": "Q189505",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Among the various foreign mockbusters based on Jaws, three came from Italy: Great White"
+ },
+ {
+  "sentence": "jaws-film#9",
+  "from": "Q2267587",
+  "to": "Q189505",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Among the various foreign mockbusters based on Jaws, three came from Italy: Great White"
+ },
+ {
+  "sentence": "jaws-film#9",
+  "from": "Q5250084",
+  "to": "Q189505",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Among the various foreign mockbusters based on Jaws, three came from Italy: Great White"
+ },
+ {
+  "sentence": "jaws-film#10",
+  "from": "Q115053037",
+  "to": "Q189505",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Jaws and Spielberg as an influence for his 2023 Japanese kaiju film Godzilla Minus One"
+ },
+ {
+  "sentence": "jaws-film#11",
+  "from": "Q60834962",
+  "to": "Q189505",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "citing it as among his influences for his 2021 adaptation of Dune"
+ },
+ {
+  "sentence": "jaws-film#14",
+  "from": "Q6166234",
+  "to": "Q189505",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The film has inspired two theme park rides"
+ },
+ {
+  "sentence": "jaws-film#15",
+  "from": "Q333477",
+  "to": "Q189505",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Several video games have been based on the film"
+ },
+ {
+  "sentence": "jaws-film#15",
+  "from": "Q2328562",
+  "to": "Q189505",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Several video games have been based on the film"
+ },
+ {
+  "sentence": "doom-1993-video-game#2",
+  "from": "Q189784",
+  "to": "Q1375",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by a Dungeons & Dragons campaign the team played"
+ },
+ {
+  "sentence": "doom-1993-video-game#4",
+  "from": "Q189784",
+  "to": "Q470916",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Carmack renamed it Doom based on a line from the 1986 film The Color of Money"
+ },
+ {
+  "sentence": "doom-1993-video-game#5",
+  "from": "Q189784",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "According to Romero, the deathmatch mode was inspired by fighting games such as Street Fighter II, Fatal Fury, and Art of Fighting"
+ },
+ {
+  "sentence": "doom-1993-video-game#5",
+  "from": "Q189784",
+  "to": "Q257233",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "According to Romero, the deathmatch mode was inspired by fighting games such as Street Fighter II, Fatal Fury, and Art of Fighting"
+ },
+ {
+  "sentence": "doom-1993-video-game#5",
+  "from": "Q189784",
+  "to": "Q705837",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "According to Romero, the deathmatch mode was inspired by fighting games such as Street Fighter II, Fatal Fury, and Art of Fighting"
+ },
+ {
+  "sentence": "doom-1993-video-game#8",
+  "from": "Q189784",
+  "to": "Q484255",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Many tracks were directly inspired by songs by metal bands such as Alice in Chains and Pantera"
+ },
+ {
+  "sentence": "doom-1993-video-game#8",
+  "from": "Q189784",
+  "to": "Q180880",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Many tracks were directly inspired by songs by metal bands such as Alice in Chains and Pantera"
+ },
+ {
+  "sentence": "doom-1993-video-game#11",
+  "from": "Q55287",
+  "to": "Q189784",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other games were inspired by Doom"
+ },
+ {
+  "sentence": "doom-1993-video-game#12",
+  "from": "Q1383776",
+  "to": "Q189784",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several other games termed Doom clones, such as PowerSlave (1996) and Duke Nukem 3D (1996)"
+ },
+ {
+  "sentence": "doom-1993-video-game#12",
+  "from": "Q728061",
+  "to": "Q189784",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Several other games termed Doom clones, such as PowerSlave (1996) and Duke Nukem 3D (1996)"
+ },
+ {
+  "sentence": "doom-1993-video-game#12",
+  "from": "Q1003003",
+  "to": "Q189784",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a 2.5D engine inspired by Doom created by Ken Silverman"
+ },
+ {
+  "sentence": "okami#0",
+  "from": "Q385184",
+  "to": "Q756712",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "sumi-e-inspired cel-shaded visual style"
+ },
+ {
+  "sentence": "okami#1",
+  "from": "Q385184",
+  "to": "Q12393",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The gameplay is modeled on The Legend of Zelda"
+ },
+ {
+  "sentence": "okami#2",
+  "from": "Q1054901",
+  "to": "Q385184",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "A spiritual successor on the Nintendo DS, Ōkamiden"
+ },
+ {
+  "sentence": "okami#3",
+  "from": "Q385184",
+  "to": "Q12393",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "an inspiration that director Hideki Kamiya, a self-proclaimed Zelda fan, has admitted has influenced his general game design"
+ },
+ {
+  "sentence": "okami#4",
+  "from": "Q385184",
+  "to": "Q327465",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Weapons inspired by the Imperial Regalia of Japan (the Reflector, the Rosaries, and the Glaive)"
+ },
+ {
+  "sentence": "okami#4",
+  "from": "Q385184",
+  "to": "Q2610017",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Weapons inspired by the Imperial Regalia of Japan (the Reflector, the Rosaries, and the Glaive)"
+ },
+ {
+  "sentence": "okami#4",
+  "from": "Q385184",
+  "to": "Q334232",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Weapons inspired by the Imperial Regalia of Japan (the Reflector, the Rosaries, and the Glaive)"
+ },
+ {
+  "sentence": "okami#4",
+  "from": "Q385184",
+  "to": "Q14944",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Weapons inspired by the Imperial Regalia of Japan (the Reflector, the Rosaries, and the Glaive)"
+ },
+ {
+  "sentence": "okami#5",
+  "from": "Q385184",
+  "to": "Q1976204",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "(inspired by the Chinese zodiac)"
+ },
+ {
+  "sentence": "okami#6",
+  "from": "Q385184",
+  "to": "Q1150151",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Abe and Kamo are based on two famous onmyōji: Abe no Seimei and Kamo no Yasunori"
+ },
+ {
+  "sentence": "okami#6",
+  "from": "Q385184",
+  "to": "Q6358935",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Abe and Kamo are based on two famous onmyōji: Abe no Seimei and Kamo no Yasunori"
+ },
+ {
+  "sentence": "okami#7",
+  "from": "Q385184",
+  "to": "Q185905",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired Kamiya and other leads to adopt the Ukiyo-e and sumi-e style"
+ },
+ {
+  "sentence": "okami#7",
+  "from": "Q385184",
+  "to": "Q756712",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired Kamiya and other leads to adopt the Ukiyo-e and sumi-e style"
+ },
+ {
+  "sentence": "okami#8",
+  "from": "Q385184",
+  "to": "Q1323459",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Waka's character was aimed to be a Tatsunoko-like character"
+ },
+ {
+  "sentence": "okami#8",
+  "from": "Q385184",
+  "to": "Q700127",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "with the hood designed to be reminiscent of those worn by the Gatchaman"
+ },
+ {
+  "sentence": "okami#10",
+  "from": "Q385184",
+  "to": "Q1886410",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "includes several references (in visual effects, animation, or dialogue) to other Capcom games such as Viewtiful Joe"
+ },
+ {
+  "sentence": "okami#11",
+  "from": "Q852583",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ōkami, Ico, and Shadow of the Colossus as influences on the gameplay and artwork for the game"
+ },
+ {
+  "sentence": "okami#11",
+  "from": "Q852583",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ōkami, Ico, and Shadow of the Colossus as influences on the gameplay and artwork for the game"
+ },
+ {
+  "sentence": "okami#11",
+  "from": "Q852583",
+  "to": "Q385184",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ōkami, Ico, and Shadow of the Colossus as influences on the gameplay and artwork for the game"
+ },
+ {
+  "sentence": "okami#12",
+  "from": "Q914286",
+  "to": "Q385184",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Street Fighter IV is stated to have character designs influenced by Ōkami"
+ },
+ {
+  "sentence": "okami#13",
+  "from": "Q791569",
+  "to": "Q385184",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "contains several references to Ōkami"
+ },
+ {
+  "sentence": "mad-men#1",
+  "from": "Q223977",
+  "to": "Q7374",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Weiner cited Alfred Hitchcock as a major influence on the series' visual style, especially the film North by Northwest"
+ },
+ {
+  "sentence": "mad-men#1",
+  "from": "Q223977",
+  "to": "Q223139",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Weiner cited Alfred Hitchcock as a major influence on the series' visual style, especially the film North by Northwest"
+ },
+ {
+  "sentence": "mad-men#2",
+  "from": "Q223977",
+  "to": "Q55431",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He was also influenced by director Wong Kar-wai in the music, mise en scène, and editorial style"
+ },
+ {
+  "sentence": "mad-men#4",
+  "from": "Q223977",
+  "to": "Q536884",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "pay homage to graphic designer Saul Bass's skyscraper-filled opening titles for Alfred Hitchcock's North by Northwest (1959) and falling man movie poster for Vertigo (1958)"
+ },
+ {
+  "sentence": "mad-men#4",
+  "from": "Q223977",
+  "to": "Q202548",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "pay homage to graphic designer Saul Bass's skyscraper-filled opening titles for Alfred Hitchcock's North by Northwest (1959) and falling man movie poster for Vertigo (1958)"
+ },
+ {
+  "sentence": "mad-men#7",
+  "from": "Q888831",
+  "to": "Q223977",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "both set in 1963, were frequently referred to as imitations of Mad Men"
+ },
+ {
+  "sentence": "mad-men#7",
+  "from": "Q1337217",
+  "to": "Q223977",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "both set in 1963, were frequently referred to as imitations of Mad Men"
+ },
+ {
+  "sentence": "mad-men#8",
+  "from": "Q1893509",
+  "to": "Q223977",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "was also described as influenced by Mad Men"
+ },
+ {
+  "sentence": "mad-men#9",
+  "from": "Q498438",
+  "to": "Q223977",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Several other shows have been compared to and said to have been influenced by Mad Men as well"
+ },
+ {
+  "sentence": "mad-men#9",
+  "from": "Q15072819",
+  "to": "Q223977",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Several other shows have been compared to and said to have been influenced by Mad Men as well"
+ },
+ {
+  "sentence": "mad-men#9",
+  "from": "Q30634329",
+  "to": "Q223977",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Several other shows have been compared to and said to have been influenced by Mad Men as well"
+ },
+ {
+  "sentence": "back-to-the-future#0",
+  "from": "Q91540",
+  "to": "Q1425534",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired by the documentary The Atomic Cafe"
+ },
+ {
+  "sentence": "back-to-the-future#1",
+  "from": "Q91540",
+  "to": "Q51492",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by the All-American aesthetic of films by Frank Capra"
+ },
+ {
+  "sentence": "back-to-the-future#1",
+  "from": "Q91540",
+  "to": "Q742103",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "exaggerated characters similar to Biff, The Twilight Zone, science fiction films, and books by Robert Silverberg and Robert Heinlein"
+ },
+ {
+  "sentence": "back-to-the-future#1",
+  "from": "Q91540",
+  "to": "Q314553",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "exaggerated characters similar to Biff, The Twilight Zone, science fiction films, and books by Robert Silverberg and Robert Heinlein"
+ },
+ {
+  "sentence": "back-to-the-future#1",
+  "from": "Q91540",
+  "to": "Q123078",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "exaggerated characters similar to Biff, The Twilight Zone, science fiction films, and books by Robert Silverberg and Robert Heinlein"
+ },
+ {
+  "sentence": "back-to-the-future#2",
+  "from": "Q91540",
+  "to": "Q266942",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "a tribute to his wife Lorraine Gary"
+ },
+ {
+  "sentence": "back-to-the-future#5",
+  "from": "Q91540",
+  "to": "Q555226",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "a tribute to mad scientist characters, portrayed by the likes of Sid Caesar and John Belushi"
+ },
+ {
+  "sentence": "back-to-the-future#5",
+  "from": "Q91540",
+  "to": "Q23858",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "a tribute to mad scientist characters, portrayed by the likes of Sid Caesar and John Belushi"
+ },
+ {
+  "sentence": "back-to-the-future#6",
+  "from": "Q19789277",
+  "to": "Q91540",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "An area in Lego Dimensions is based on Back to the Future"
+ },
+ {
+  "sentence": "back-to-the-future#8",
+  "from": "Q91540",
+  "to": "Q193695",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "There are references to The Wizard of Oz (1939), The Shaggy Dog (1959), Dr"
+ },
+ {
+  "sentence": "back-to-the-future#8",
+  "from": "Q91540",
+  "to": "Q1608728",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "There are references to The Wizard of Oz (1939), The Shaggy Dog (1959), Dr"
+ },
+ {
+  "sentence": "back-to-the-future#8",
+  "from": "Q91540",
+  "to": "Q105702",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "There are references to The Wizard of Oz (1939), The Shaggy Dog (1959), Dr"
+ },
+ {
+  "sentence": "back-to-the-future#9",
+  "from": "Q91540",
+  "to": "Q1217787",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "There are also allusions to 1960's The Time Machine"
+ },
+ {
+  "sentence": "back-to-the-future#10",
+  "from": "Q15659308",
+  "to": "Q91540",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired the eponymous characters of the 2013 animated television show Rick and Morty"
+ },
+ {
+  "sentence": "earthbound#1",
+  "from": "Q2529000",
+  "to": "Q6391332",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was based on Itoi's recollections of a traumatic scene from the Shintoho film The Military Policeman and the Dismembered Beauty"
+ },
+ {
+  "sentence": "earthbound#2",
+  "from": "Q2529000",
+  "to": "Q9326242",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "was based on the Beach Boys' albums Smile (unreleased) and Smiley Smile (1967)"
+ },
+ {
+  "sentence": "earthbound#2",
+  "from": "Q2529000",
+  "to": "Q745000",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "was based on the Beach Boys' albums Smile (unreleased) and Smiley Smile (1967)"
+ },
+ {
+  "sentence": "earthbound#3",
+  "from": "Q2529000",
+  "to": "Q318475",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Tanaka recalls Randy Newman being the first quintessentially American composer he could think of, and that his albums Little Criminals (1977) and Land of Dreams (1988) were influential"
+ },
+ {
+  "sentence": "earthbound#3",
+  "from": "Q2529000",
+  "to": "Q2316859",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Tanaka recalls Randy Newman being the first quintessentially American composer he could think of, and that his albums Little Criminals (1977) and Land of Dreams (1988) were influential"
+ },
+ {
+  "sentence": "earthbound#3",
+  "from": "Q2529000",
+  "to": "Q11057232",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Tanaka recalls Randy Newman being the first quintessentially American composer he could think of, and that his albums Little Criminals (1977) and Land of Dreams (1988) were influential"
+ },
+ {
+  "sentence": "earthbound#4",
+  "from": "Q2529000",
+  "to": "Q7037469",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "While Suzuki corroborated with his own affinity for Harry Nilsson's Nilsson Sings Newman (1970)"
+ },
+ {
+  "sentence": "earthbound#4",
+  "from": "Q2529000",
+  "to": "Q1203",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "he also cited John Lennon as a strong influence due to the common theme of love in his music"
+ },
+ {
+  "sentence": "earthbound#4",
+  "from": "Q2529000",
+  "to": "Q603000",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "his album John Lennon/Plastic Ono Band (1970) helped him to avoid excessive instrumentation"
+ },
+ {
+  "sentence": "earthbound#5",
+  "from": "Q2529000",
+  "to": "Q208239",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The texture of the work was partially influenced by some salsa, reggae, and dub music"
+ },
+ {
+  "sentence": "earthbound#5",
+  "from": "Q2529000",
+  "to": "Q9794",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The texture of the work was partially influenced by some salsa, reggae, and dub music"
+ },
+ {
+  "sentence": "earthbound#5",
+  "from": "Q2529000",
+  "to": "Q212688",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The texture of the work was partially influenced by some salsa, reggae, and dub music"
+ },
+ {
+  "sentence": "earthbound#7",
+  "from": "Q2529000",
+  "to": "Q313639",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influences on Suzuki and Tanaka for EarthBound include the music of Michael Nyman, Miklós Rózsa's film score for The Lost Weekend (1945)"
+ },
+ {
+  "sentence": "earthbound#7",
+  "from": "Q2529000",
+  "to": "Q319396",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influences on Suzuki and Tanaka for EarthBound include the music of Michael Nyman, Miklós Rózsa's film score for The Lost Weekend (1945)"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q302120",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q1707918",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q21039924",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q623083",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q105618699",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q22019728",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q20647048",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q28127420",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "earthbound#9",
+  "from": "Q2618713",
+  "to": "Q2529000",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was cited as an influence on video games including Costume Quest"
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#2",
+  "from": "Q41483",
+  "to": "Q187850",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Many shots in the film were influenced by archival Civil War photographs taken by Mathew Brady and Alexander Gardner"
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#2",
+  "from": "Q41483",
+  "to": "Q661176",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Many shots in the film were influenced by archival Civil War photographs taken by Mathew Brady and Alexander Gardner"
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#3",
+  "from": "Q41483",
+  "to": "Q157678",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "may have been inspired by rumors surrounding the anti-Communist Gladio organization"
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#5",
+  "from": "Q41483",
+  "to": "Q850159",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Leone said that this scene was, in part, inspired by Buster Keaton's film The General (1926)"
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#7",
+  "from": "Q770786",
+  "to": "Q41483",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the opening vocal motif is referenced in the video for the Gorillaz song \"Clint Eastwood\""
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#9",
+  "from": "Q72962",
+  "to": "Q41483",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Quentin Tarantino paid homage to the film's climactic stand-off scene in his 1992 film Reservoir Dogs"
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#10",
+  "from": "Q488947",
+  "to": "Q41483",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "is inspired by the film, with much of its plot and character elements borrowed from Leone's film"
+ },
+ {
+  "sentence": "the-good-the-bad-and-the-ugly#11",
+  "from": "Q1422318",
+  "to": "Q41483",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Stephen King said the film was a primary influence for the Dark Tower series"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#2",
+  "from": "Q168154",
+  "to": "Q245208",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "numerous classic Westerns, such as High Noon, The Iron Horse, The Comancheros and The Searchers at Leone's house, and constructed a story made up almost entirely of references to American Westerns"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#2",
+  "from": "Q168154",
+  "to": "Q477852",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "numerous classic Westerns, such as High Noon, The Iron Horse, The Comancheros and The Searchers at Leone's house, and constructed a story made up almost entirely of references to American Westerns"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#2",
+  "from": "Q168154",
+  "to": "Q1211898",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "numerous classic Westerns, such as High Noon, The Iron Horse, The Comancheros and The Searchers at Leone's house, and constructed a story made up almost entirely of references to American Westerns"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#2",
+  "from": "Q168154",
+  "to": "Q276769",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "numerous classic Westerns, such as High Noon, The Iron Horse, The Comancheros and The Searchers at Leone's house, and constructed a story made up almost entirely of references to American Westerns"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#3",
+  "from": "Q168154",
+  "to": "Q1077915",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Leone's distinctive style, which is very different from, but very much influenced by, Akira Kurosawa's Sanshiro Sugata (1943)"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#4",
+  "from": "Q41148",
+  "to": "Q168154",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "have cited the film as an influence on their work"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#4",
+  "from": "Q38222",
+  "to": "Q168154",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "have cited the film as an influence on their work"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#4",
+  "from": "Q3772",
+  "to": "Q168154",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "have cited the film as an influence on their work"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#4",
+  "from": "Q4500",
+  "to": "Q168154",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "have cited the film as an influence on their work"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#7",
+  "from": "Q168154",
+  "to": "Q477852",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "West may contain several subtle references to this film"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#8",
+  "from": "Q168154",
+  "to": "Q1425480",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "The scenes in West at the trading post are claimed to be based on those in Winchester '73"
+ },
+ {
+  "sentence": "once-upon-a-time-in-the-west#9",
+  "from": "Q168154",
+  "to": "Q1263918",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The character of Morton, the crippled railroad baron in West, was based on the character played by Lionel Barrymore in this film"
+ },
+ {
+  "sentence": "celeste-video-game#0",
+  "from": "Q28451532",
+  "to": "Q639619",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired in part by Super Mario Bros. 3 (1988) and Thorson's own TowerFall (2013)"
+ },
+ {
+  "sentence": "celeste-video-game#0",
+  "from": "Q28451532",
+  "to": "Q16267679",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired in part by Super Mario Bros. 3 (1988) and Thorson's own TowerFall (2013)"
+ },
+ {
+  "sentence": "celeste-video-game#1",
+  "from": "Q28451532",
+  "to": "Q2530723",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Thorson and Berry cited multiple games as influencing Celeste's gameplay, including Metroid (1986), Donkey Kong Country 2 (1995), and Kero Blaster (2014)"
+ },
+ {
+  "sentence": "celeste-video-game#1",
+  "from": "Q28451532",
+  "to": "Q1072051",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Thorson and Berry cited multiple games as influencing Celeste's gameplay, including Metroid (1986), Donkey Kong Country 2 (1995), and Kero Blaster (2014)"
+ },
+ {
+  "sentence": "celeste-video-game#1",
+  "from": "Q28451532",
+  "to": "Q18928705",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Thorson and Berry cited multiple games as influencing Celeste's gameplay, including Metroid (1986), Donkey Kong Country 2 (1995), and Kero Blaster (2014)"
+ },
+ {
+  "sentence": "celeste-video-game#2",
+  "from": "Q28451532",
+  "to": "Q639619",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Thorson said Super Mario Bros. 3 (1988) was the game that most inspired Celeste"
+ },
+ {
+  "sentence": "celeste-video-game#3",
+  "from": "Q28451532",
+  "to": "Q17164955",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Celeste's level design was reminiscent of levels created by Thorson in Super Mario Maker (2015)"
+ },
+ {
+  "sentence": "celeste-video-game#4",
+  "from": "Q28451532",
+  "to": "Q852989",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Thorson wanted Madeline's moveset to be minimal while emulating the feeling of bouldering"
+ },
+ {
+  "sentence": "celeste-video-game#6",
+  "from": "Q28451532",
+  "to": "Q182950",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "were inspired by Studio Ghibli films such as Spirited Away (2001)"
+ },
+ {
+  "sentence": "celeste-video-game#6",
+  "from": "Q28451532",
+  "to": "Q155653",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "were inspired by Studio Ghibli films such as Spirited Away (2001)"
+ },
+ {
+  "sentence": "celeste-video-game#7",
+  "from": "Q28451532",
+  "to": "Q153172",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "noted by Raine to be reminiscent of Vangelis and Blade Runner (1982)"
+ },
+ {
+  "sentence": "celeste-video-game#7",
+  "from": "Q28451532",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "noted by Raine to be reminiscent of Vangelis and Blade Runner (1982)"
+ },
+ {
+  "sentence": "celeste-video-game#8",
+  "from": "Q124380466",
+  "to": "Q28451532",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "the game's developers released Celeste 64: Fragments of the Mountain, a short three-dimensional platform game"
+ },
+ {
+  "sentence": "metal-gear-solid-1998-video-game#0",
+  "from": "Q6582527",
+  "to": "Q308840",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Solid Snake, who was physically based on Jean-Claude Van Damme and Christopher Walken"
+ },
+ {
+  "sentence": "metal-gear-solid-1998-video-game#4",
+  "from": "Q6582527",
+  "to": "Q308840",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "According to Shinkawa, Solid Snake's physique in this particular installment was based on Jean-Claude Van Damme, while his facial appearance was based on Christopher Walken"
+ },
+ {
+  "sentence": "metal-gear-solid-1998-video-game#0",
+  "from": "Q6582527",
+  "to": "Q185051",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Solid Snake, who was physically based on Jean-Claude Van Damme and Christopher Walken"
+ },
+ {
+  "sentence": "metal-gear-solid-1998-video-game#4",
+  "from": "Q6582527",
+  "to": "Q185051",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "According to Shinkawa, Solid Snake's physique in this particular installment was based on Jean-Claude Van Damme, while his facial appearance was based on Christopher Walken"
+ },
+ {
+  "sentence": "metal-gear-solid-1998-video-game#7",
+  "from": "Q420292",
+  "to": "Q6582527",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "citing its influence on \"such stealthy titles as Assassin's Creed and Splinter Cell.\""
+ },
+ {
+  "sentence": "metal-gear-solid-1998-video-game#7",
+  "from": "Q2514735",
+  "to": "Q6582527",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "citing its influence on \"such stealthy titles as Assassin's Creed and Splinter Cell.\""
+ },
+ {
+  "sentence": "metal-gear-solid-1998-video-game#8",
+  "from": "Q192156",
+  "to": "Q6582527",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Metal Gear Solid's cinematic style continues to influence modern action games such as Call of Duty"
+ },
+ {
+  "sentence": "tetris#4",
+  "from": "Q71910",
+  "to": "Q193705",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The NES version uses Tchaikovsky's \"Dance of the Sugar Plum Fairy\" from The Nutcracker as Music A"
+ },
+ {
+  "sentence": "tetris#8",
+  "from": "Q1198580",
+  "to": "Q71910",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Video games influenced by Tetris include Nintendo's Dr"
+ },
+ {
+  "sentence": "mr-robot#1",
+  "from": "Q18844729",
+  "to": "Q33761",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Another inspiration for Esmail, who is of Egyptian descent, was the 2011 Arab Spring, mainly the Egyptian Revolution"
+ },
+ {
+  "sentence": "mr-robot#1",
+  "from": "Q18844729",
+  "to": "Q29198",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Another inspiration for Esmail, who is of Egyptian descent, was the 2011 Arab Spring, mainly the Egyptian Revolution"
+ },
+ {
+  "sentence": "mr-robot#2",
+  "from": "Q18844729",
+  "to": "Q1405126",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Sam Esmail has acknowledged several major influences on the show, such as American Psycho, Taxi Driver, A Clockwork Orange, and The Matrix"
+ },
+ {
+  "sentence": "mr-robot#2",
+  "from": "Q18844729",
+  "to": "Q47221",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Sam Esmail has acknowledged several major influences on the show, such as American Psycho, Taxi Driver, A Clockwork Orange, and The Matrix"
+ },
+ {
+  "sentence": "mr-robot#2",
+  "from": "Q18844729",
+  "to": "Q181086",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Sam Esmail has acknowledged several major influences on the show, such as American Psycho, Taxi Driver, A Clockwork Orange, and The Matrix"
+ },
+ {
+  "sentence": "mr-robot#2",
+  "from": "Q18844729",
+  "to": "Q83495",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Sam Esmail has acknowledged several major influences on the show, such as American Psycho, Taxi Driver, A Clockwork Orange, and The Matrix"
+ },
+ {
+  "sentence": "mr-robot#3",
+  "from": "Q18844729",
+  "to": "Q190050",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Esmail credited Fight Club as the inspiration for a main character who has dissociative identity disorder"
+ },
+ {
+  "sentence": "mr-robot#4",
+  "from": "Q18844729",
+  "to": "Q2475144",
+  "kind": "REFERENCES",
+  "evidence": "creator",
+  "quote": "the song that David Fincher used to underscore the climax of Fight Club (\"Where Is My Mind?\")"
+ },
+ {
+  "sentence": "mr-robot#5",
+  "from": "Q18844729",
+  "to": "Q1325589",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "other influences mentioned included Risky Business for its music score, Blade Runner for the character development, and the television series Breaking Bad for the story arc"
+ },
+ {
+  "sentence": "mr-robot#5",
+  "from": "Q18844729",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "other influences mentioned included Risky Business for its music score, Blade Runner for the character development, and the television series Breaking Bad for the story arc"
+ },
+ {
+  "sentence": "mr-robot#5",
+  "from": "Q18844729",
+  "to": "Q1079",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "other influences mentioned included Risky Business for its music score, Blade Runner for the character development, and the television series Breaking Bad for the story arc"
+ },
+ {
+  "sentence": "the-fifth-element#0",
+  "from": "Q106506",
+  "to": "Q309240",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "whose books inspired parts of the film"
+ },
+ {
+  "sentence": "the-fifth-element#0",
+  "from": "Q106506",
+  "to": "Q1375144",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "whose books inspired parts of the film"
+ },
+ {
+  "sentence": "the-fifth-element#1",
+  "from": "Q106506",
+  "to": "Q7202888",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "was likely derived from the Plava Laguna resort in Poreč, Croatia"
+ },
+ {
+  "sentence": "the-fifth-element#2",
+  "from": "Q106506",
+  "to": "Q1503425",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The New York designs were derived from both metabolist-inspired masses of modular apartments from the 1960s and the futuristic designs of architect Antonio Sant'Elia in the 1910s"
+ },
+ {
+  "sentence": "the-fifth-element#2",
+  "from": "Q106506",
+  "to": "Q382053",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The New York designs were derived from both metabolist-inspired masses of modular apartments from the 1960s and the futuristic designs of architect Antonio Sant'Elia in the 1910s"
+ },
+ {
+  "sentence": "the-fifth-element#4",
+  "from": "Q106506",
+  "to": "Q179121",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Serra also used many non-French influences, such as the Stalinist fanfare heard before the spaceport sequence, the reggae piece played in preparation for the flight, and the hula music"
+ },
+ {
+  "sentence": "the-fifth-element#4",
+  "from": "Q106506",
+  "to": "Q9794",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Serra also used many non-French influences, such as the Stalinist fanfare heard before the spaceport sequence, the reggae piece played in preparation for the flight, and the hula music"
+ },
+ {
+  "sentence": "the-fifth-element#4",
+  "from": "Q106506",
+  "to": "Q866636",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Serra also used many non-French influences, such as the Stalinist fanfare heard before the spaceport sequence, the reggae piece played in preparation for the flight, and the hula music"
+ },
+ {
+  "sentence": "the-fifth-element#6",
+  "from": "Q3334615",
+  "to": "Q106506",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "A racing game based on the film, New York Race"
+ },
+ {
+  "sentence": "discovery-daft-punk-album#0",
+  "from": "Q1901313",
+  "to": "Q58339",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a house style inspired by disco, post-disco, garage house, and R&B"
+ },
+ {
+  "sentence": "discovery-daft-punk-album#0",
+  "from": "Q1901313",
+  "to": "Q1190485",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a house style inspired by disco, post-disco, garage house, and R&B"
+ },
+ {
+  "sentence": "discovery-daft-punk-album#0",
+  "from": "Q1901313",
+  "to": "Q928825",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a house style inspired by disco, post-disco, garage house, and R&B"
+ },
+ {
+  "sentence": "discovery-daft-punk-album#0",
+  "from": "Q1901313",
+  "to": "Q850412",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a house style inspired by disco, post-disco, garage house, and R&B"
+ },
+ {
+  "sentence": "discovery-daft-punk-album#1",
+  "from": "Q1901313",
+  "to": "Q1107",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspired by their childhood love for Japanese anime"
+ },
+ {
+  "sentence": "discovery-daft-punk-album#2",
+  "from": "Q1901313",
+  "to": "Q1970645",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by Aphex Twin's \"Windowlicker\""
+ },
+ {
+  "sentence": "no-country-for-old-men-film#0",
+  "from": "Q183081",
+  "to": "Q611689",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on Cormac McCarthy's 2005 novel"
+ },
+ {
+  "sentence": "no-country-for-old-men-film#1",
+  "from": "Q183081",
+  "to": "Q269975",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "their feel for a landscape-based Western classicism reminiscent of Anthony Mann and Sam Peckinpah"
+ },
+ {
+  "sentence": "no-country-for-old-men-film#1",
+  "from": "Q183081",
+  "to": "Q51461",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "their feel for a landscape-based Western classicism reminiscent of Anthony Mann and Sam Peckinpah"
+ },
+ {
+  "sentence": "what-s-going-on-marvin-gaye-album#3",
+  "from": "Q901648",
+  "to": "Q835891",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a seven-minute jam influenced by funk rock and Latin soul rhythms"
+ },
+ {
+  "sentence": "what-s-going-on-marvin-gaye-album#3",
+  "from": "Q901648",
+  "to": "Q6496549",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a seven-minute jam influenced by funk rock and Latin soul rhythms"
+ },
+ {
+  "sentence": "chungking-express#0",
+  "from": "Q766263",
+  "to": "Q134798",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Wong has said he is inspired by the works of Haruki Murakami"
+ },
+ {
+  "sentence": "chungking-express#3",
+  "from": "Q26821227",
+  "to": "Q766263",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "is said to be influenced by this film"
+ },
+ {
+  "sentence": "firewatch#0",
+  "from": "Q19627426",
+  "to": "Q186356",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The design draws inspiration from New Deal advertisements by the National Park Service and field research conducted in Yosemite National Park"
+ },
+ {
+  "sentence": "firewatch#0",
+  "from": "Q19627426",
+  "to": "Q308439",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The design draws inspiration from New Deal advertisements by the National Park Service and field research conducted in Yosemite National Park"
+ },
+ {
+  "sentence": "firewatch#0",
+  "from": "Q19627426",
+  "to": "Q180402",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The design draws inspiration from New Deal advertisements by the National Park Service and field research conducted in Yosemite National Park"
+ },
+ {
+  "sentence": "firewatch#1",
+  "from": "Q19627426",
+  "to": "Q308439",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Moss emulated National Park Service posters from the New Deal era"
+ },
+ {
+  "sentence": "firewatch#1",
+  "from": "Q19627426",
+  "to": "Q186356",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Moss emulated National Park Service posters from the New Deal era"
+ },
+ {
+  "sentence": "firewatch#2",
+  "from": "Q19627426",
+  "to": "Q180402",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "went on a camping trip to Yosemite National Park to find inspiration for the game"
+ },
+ {
+  "sentence": "firewatch#3",
+  "from": "Q19627426",
+  "to": "Q57270",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The walkie-talkie interaction in Firewatch is inspired by the relationship in BioShock between the player character and Atlas"
+ },
+ {
+  "sentence": "succession-tv-series#0",
+  "from": "Q30599007",
+  "to": "Q725940",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "characters loosely inspired by various powerful media families such as the Murdochs, the Redstones, the Maxwells, and the Sulzbergers"
+ },
+ {
+  "sentence": "succession-tv-series#0",
+  "from": "Q30599007",
+  "to": "Q333468",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "characters loosely inspired by various powerful media families such as the Murdochs, the Redstones, the Maxwells, and the Sulzbergers"
+ },
+ {
+  "sentence": "succession-tv-series#0",
+  "from": "Q30599007",
+  "to": "Q323342",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "characters loosely inspired by various powerful media families such as the Murdochs, the Redstones, the Maxwells, and the Sulzbergers"
+ },
+ {
+  "sentence": "succession-tv-series#1",
+  "from": "Q30599007",
+  "to": "Q211481",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "which was inspired by the Dogme 95 movement"
+ }
+]

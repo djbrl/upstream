@@ -1,0 +1,99 @@
+{
+ "work": {
+  "title": "Atlanta (TV series)",
+  "qid": "Q23016639",
+  "description": "American surrealist comedy television series",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2016,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q1239933",
+    "Q28154065"
+   ],
+   "screenwriter": [
+    "Q1239933"
+   ],
+   "composer": [
+    "Q1358202"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q1239933"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "atlanta-tv-series#0",
+   "section": "Production",
+   "text": "Glover revealed that the second season takes inspiration from Tiny Toon Adventures, specifically How I Spent My Vacation.",
+   "links": [
+    {
+     "text": "Tiny Toon Adventures",
+     "title": "Tiny Toon Adventures",
+     "qid": "Q387943",
+     "description": "American animated television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "How I Spent My Vacation",
+     "title": "Tiny Toon Adventures: How I Spent My Vacation",
+     "qid": "Q1315247",
+     "description": "1992 American animated film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "atlanta-tv-series#1",
+   "section": "Critical response",
+   "text": "The review aggregation website Rotten Tomatoes gives the first season an approval rating of 98% based on 141 reviews, with an average rating of 8.6/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "atlanta-tv-series#2",
+   "section": "Critical response",
+   "text": "On Metacritic, the first season has a score of 90 out of 100, based on reviews from 37 critics.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

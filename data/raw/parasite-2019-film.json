@@ -1,0 +1,229 @@
+{
+ "work": {
+  "title": "Parasite (2019 film)",
+  "qid": "Q61448040",
+  "description": "2019 South Korean film by Bong Joon Ho",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2019,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q495980"
+   ],
+   "screenwriter": [
+    "Q495980",
+    "Q81911860"
+   ],
+   "composer": [
+    "Q19941076"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "parasite-2019-film#0",
+   "section": "Lead",
+   "text": "Bong said he was inspired by the Korean film The Housemaid (1960) and the 1930s Christine and Léa Papin incident.",
+   "links": [
+    {
+     "text": "The Housemaid",
+     "title": "The Housemaid (1960 film)",
+     "qid": "Q49729",
+     "description": "1960 film by Kim Ki-young",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "Christine and Léa Papin",
+     "title": "Christine and Léa Papin",
+     "qid": "Q771306",
+     "description": "French sisters sentenced for a February 1933 murder",
+     "instanceOf": [
+      "Q125258812"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "parasite-2019-film#1",
+   "section": "Lead",
+   "text": "In 2025, The New York Times ranked it as the best movie of the 21st century so far in a list based on a vote by readers, actors, and directors.",
+   "links": [
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    },
+    {
+     "text": "best movie of the 21st century so far",
+     "title": "NYT's 100 Best Movies of the 21st Century (June 2025)",
+     "qid": "Q135428108",
+     "description": "2025 list of films voted to be the best of the 21st century",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "parasite-2019-film#2",
+   "section": "Lead",
+   "text": "As of February 2025, an HBO limited television series based on the film is in early development.",
+   "links": [
+    {
+     "text": "HBO",
+     "title": "HBO",
+     "qid": "Q23633",
+     "description": "American pay television network",
+     "instanceOf": [
+      "Q1762059",
+      "Q92483361"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "parasite-2019-film#3",
+   "section": "Writing",
+   "text": "Bong said the film was influenced by the 1960 Korean \"domestic Gothic\" film The Housemaid, in which a middle-class family's stability is threatened by a disruptive interloper in the form of household help.",
+   "links": [
+    {
+     "text": "The Housemaid",
+     "title": "The Housemaid (1960 film)",
+     "qid": "Q49729",
+     "description": "1960 film by Kim Ki-young",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "parasite-2019-film#4",
+   "section": "Writing",
+   "text": "Bong further referenced the design of the wealthy protagonist's house in Kurosawa's 1963 film High and Low as an important visual influence, as was the incident of Christine and Léa Papin to the story—an event wherein two live-in maids murdered their employers in 1930s France.",
+   "links": [
+    {
+     "text": "Kurosawa",
+     "title": "Akira Kurosawa",
+     "qid": "Q8006",
+     "description": "Japanese filmmaker (1910–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "High and Low",
+     "title": "High and Low (1963 film)",
+     "qid": "Q244878",
+     "description": "1963 Japanese police procedural film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "Christine and Léa Papin",
+     "title": "Christine and Léa Papin",
+     "qid": "Q771306",
+     "description": "French sisters sentenced for a February 1933 murder",
+     "instanceOf": [
+      "Q125258812"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "parasite-2019-film#5",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, Parasite has an approval rating of 99% based on 485 reviews, with an average rating of 9.40/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "parasite-2019-film#6",
+   "section": "Spin-off television series",
+   "text": "A six-hour HBO limited series based on the film, with Bong and Adam McKay as executive producers, was announced to be in early development in January 2020.",
+   "links": [
+    {
+     "text": "HBO",
+     "title": "HBO",
+     "qid": "Q23633",
+     "description": "American pay television network",
+     "instanceOf": [
+      "Q1762059",
+      "Q92483361"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "Adam McKay",
+     "title": "Adam McKay",
+     "qid": "Q350405",
+     "description": "American filmmaker (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "parasite-2019-film#7",
+   "section": "City tourism and food",
+   "text": "The Justice Party claims that it became famous due to the universal recognition of global inequality, but sees the development of a tourist attraction based on the film in Seoul as further exploitation of poverty.",
+   "links": [
+    {
+     "text": "The Justice Party",
+     "title": "Justice Party (South Korea)",
+     "qid": "Q487520",
+     "description": "South Korean political party",
+     "instanceOf": [
+      "Q7278"
+     ],
+     "year": 2012
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,431 @@
+{
+ "work": {
+  "title": "The Legend of Zelda: Breath of the Wild",
+  "qid": "Q17185964",
+  "description": "2017 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2017,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q556257"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q90154191",
+    "Q90154001"
+   ],
+   "developer": [
+    "Q20972825",
+    "Q1239326"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#0",
+   "section": "Lead",
+   "text": "EPD drew inspiration from the original Legend of Zelda (1986), Shadow of the Colossus (2005) and The Elder Scrolls V: Skyrim (2011).",
+   "links": [
+    {
+     "text": "Legend of Zelda",
+     "title": "The Legend of Zelda (video game)",
+     "qid": "Q12395",
+     "description": "1986 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Shadow of the Colossus",
+     "title": "Shadow of the Colossus",
+     "qid": "Q846051",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "The Elder Scrolls V: Skyrim",
+     "title": "The Elder Scrolls V: Skyrim",
+     "qid": "Q323862",
+     "description": "2011 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#1",
+   "section": "Development",
+   "text": "For the art style, the team drew inspiration from various Japanese anime which they had grown up watching.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#2",
+   "section": "Development",
+   "text": "Aonuma said the art design was inspired by gouache and en plein air art to help identify the vast world.",
+   "links": [
+    {
+     "text": "gouache",
+     "title": "Gouache",
+     "qid": "Q204330",
+     "description": "Type of paint",
+     "instanceOf": [
+      "Q3300034"
+     ],
+     "year": null
+    },
+    {
+     "text": "en plein air",
+     "title": "En plein air",
+     "qid": "Q829298",
+     "description": "Act of painting outdoors",
+     "instanceOf": [
+      "Q968159",
+      "Q1231896"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#3",
+   "section": "Development",
+   "text": "Takizawa has also cited the Jōmon period as an inspiration for the ancient Sheikah technology and architecture, due to the mystery surrounding the period.",
+   "links": [
+    {
+     "text": "Jōmon period",
+     "title": "Jōmon period",
+     "qid": "Q52824",
+     "description": "Japanese prehistorical period",
+     "instanceOf": [
+      "Q465299",
+      "Q15401633"
+     ],
+     "year": 1300
+    },
+    {
+     "text": "Sheikah",
+     "title": "Universe of The Legend of Zelda",
+     "qid": "Q1399781",
+     "description": "Fictional universe",
+     "instanceOf": [
+      "Q559618"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#4",
+   "section": "Development",
+   "text": "The landscape was based on locations in and around Kyoto, the hometown of the director, Hidemaro Fujibayashi, and was partially designed by Monolith Soft, who assisted with topographical level design.",
+   "links": [
+    {
+     "text": "Kyoto",
+     "title": "Kyoto",
+     "qid": "Q34600",
+     "description": "City in the Kansai region of Japan",
+     "instanceOf": [
+      "Q1749269",
+      "Q65589340",
+      "Q1549591",
+      "Q494721",
+      "Q1200957",
+      "Q129268952",
+      "Q1187811",
+      "Q11422368"
+     ],
+     "year": 1889
+    },
+    {
+     "text": "Hidemaro Fujibayashi",
+     "title": "Hidemaro Fujibayashi",
+     "qid": "Q556257",
+     "description": "Japanese video game designer (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Monolith Soft",
+     "title": "Monolith Soft",
+     "qid": "Q1239326",
+     "description": "Japanese video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#5",
+   "section": "Reception",
+   "text": "According to Kyle Orland of Ars Technica, the open-world design reinvented Zelda formula, in comparison to other entries of the franchise.",
+   "links": [
+    {
+     "text": "Ars Technica",
+     "title": "Ars Technica",
+     "qid": "Q584152",
+     "description": "Technology news website owned by Condé Nast",
+     "instanceOf": [
+      "Q17232649"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#6",
+   "section": "Reception",
+   "text": "Chris Plante of The Verge predicted that whereas prior open-world games tended to feature prescribed challenges, Zelda would influence a new generation of games with open-ended problem-solving.",
+   "links": [
+    {
+     "text": "The Verge",
+     "title": "The Verge",
+     "qid": "Q2155442",
+     "description": "American technology news and media website",
+     "instanceOf": [
+      "Q17232649",
+      "Q72398691"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#7",
+   "section": "Reception",
+   "text": "A tribute to former Nintendo president Satoru Iwata, who died during development, also attracted praise.",
+   "links": [
+    {
+     "text": "Satoru Iwata",
+     "title": "Satoru Iwata",
+     "qid": "Q316013",
+     "description": "Japanese video game executive (1959–2015)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#8",
+   "section": "Gaming influence",
+   "text": "Benjamin Plich, designer of Assassin's Creed Unity and For Honor, believed developers would take inspiration from its focus on experimental and emergent gameplay, such as \"the ability to experiment with things more freely, in an open way\" and having a sense of autonomy and experimentation with the environment and the tools at their disposal.",
+   "links": [
+    {
+     "text": "Assassin's Creed Unity",
+     "title": "Assassin's Creed Unity",
+     "qid": "Q15983778",
+     "description": "2014 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "For Honor",
+     "title": "For Honor",
+     "qid": "Q20671114",
+     "description": "2017 MOBA video game by Ubisoft",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "emergent gameplay",
+     "title": "Emergent gameplay",
+     "qid": "Q5370763",
+     "description": "Aspect of gameplay",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#9",
+   "section": "Gaming influence",
+   "text": "Multiple games and developers have cited Breath of the Wild as an inspiration, including Genshin Impact, Ghost of Tsushima, Eternal Strands, Immortals Fenyx Rising, Telling Lies, Halo Infinite, Elden Ring, Forspoken, Final Fantasy VII Rebirth, and Clair Obscur: Expedition 33.",
+   "links": [
+    {
+     "text": "Genshin Impact",
+     "title": "Genshin Impact",
+     "qid": "Q65059474",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "Ghost of Tsushima",
+     "title": "Ghost of Tsushima",
+     "qid": "Q42564798",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "Eternal Strands",
+     "title": "Eternal Strands",
+     "qid": "Q125341756",
+     "description": "2025 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2025
+    },
+    {
+     "text": "Immortals Fenyx Rising",
+     "title": "Immortals Fenyx Rising",
+     "qid": "Q64549401",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "Telling Lies",
+     "title": "Telling Lies (video game)",
+     "qid": "Q62529754",
+     "description": "2019 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2019
+    },
+    {
+     "text": "Halo Infinite",
+     "title": "Halo Infinite",
+     "qid": "Q54913666",
+     "description": "2021 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2021
+    },
+    {
+     "text": "Elden Ring",
+     "title": "Elden Ring",
+     "qid": "Q64826862",
+     "description": "2022 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2022
+    },
+    {
+     "text": "Forspoken",
+     "title": "Forspoken",
+     "qid": "Q96240948",
+     "description": "2023 action role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2022
+    },
+    {
+     "text": "Final Fantasy VII Rebirth",
+     "title": "Final Fantasy VII Rebirth",
+     "qid": "Q112617712",
+     "description": "2024 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2024
+    },
+    {
+     "text": "Clair Obscur: Expedition 33",
+     "title": "Clair Obscur: Expedition 33",
+     "qid": "Q126462072",
+     "description": "2025 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#10",
+   "section": "Gaming influence",
+   "text": "The success sparked increased interest in the Wii U emulator Cemu, as the Cemu developers rapidly updated the software to run Breath of the Wild at a steady frame rate within weeks of release.",
+   "links": [
+    {
+     "text": "Cemu",
+     "title": "Cemu",
+     "qid": "Q24565490",
+     "description": "Emulator for Wii U software",
+     "instanceOf": [
+      "Q1196126",
+      "Q506883"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#11",
+   "section": "Gaming influence",
+   "text": "The ability to run the game in an emulator led to a thriving modding scene.",
+   "links": [
+    {
+     "text": "modding",
+     "title": "Video game modding",
+     "qid": "Q865493",
+     "description": "Modification of video games by fans",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-legend-of-zelda-breath-of-the-wild#12",
+   "section": "Subsequent games",
+   "text": "The sequel builds on the original's world with a new story and gameplay elements, and is inspired in part by Red Dead Redemption 2.",
+   "links": [
+    {
+     "text": "Red Dead Redemption 2",
+     "title": "Red Dead Redemption 2",
+     "qid": "Q27438121",
+     "description": "2018 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2018
+    }
+   ]
+  }
+ ]
+}

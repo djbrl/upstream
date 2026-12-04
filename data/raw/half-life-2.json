@@ -1,0 +1,67 @@
+{
+ "work": {
+  "title": "Half-Life 2",
+  "qid": "Q193581",
+  "description": "2004 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2004,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q2521946"
+   ],
+   "composer": [
+    "Q3194883"
+   ],
+   "developer": [
+    "Q193559"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "half-life-2#0",
+   "section": "Lead",
+   "text": "Like its predecessor, it has been cited as one of the most influential FPS games and among the greatest video games.",
+   "links": [
+    {
+     "text": "greatest video games",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "half-life-2#1",
+   "section": "Reception",
+   "text": "Half-Life 2 has an aggregate score of 96/100 on Metacritic based on 81 reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

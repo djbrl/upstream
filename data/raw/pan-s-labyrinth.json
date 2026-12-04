@@ -1,0 +1,292 @@
+{
+ "work": {
+  "title": "Pan's Labyrinth",
+  "qid": "Q216006",
+  "description": "2006 film by Guillermo del Toro",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2006,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q219124"
+   ],
+   "screenwriter": [
+    "Q219124"
+   ],
+   "composer": [
+    "Q982952"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "pan-s-labyrinth#0",
+   "section": "Lead",
+   "text": "Del Toro stated that he considers the story to be a parable, influenced by fairy tales.",
+   "links": [
+    {
+     "text": "parable",
+     "title": "Parable",
+     "qid": "Q208555",
+     "description": "Short didactic story which illustrates one or more instructive lessons or principles",
+     "instanceOf": [
+      "Q223393"
+     ],
+     "year": null
+    },
+    {
+     "text": "fairy tales",
+     "title": "Fairy tale",
+     "qid": "Q699",
+     "description": "Fictional story typically featuring folkloric fantasy characters and magic",
+     "instanceOf": [
+      "Q223393",
+      "Q110452794"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pan-s-labyrinth#1",
+   "section": "Lead",
+   "text": "It addresses and continues themes related to his 2001 film The Devil's Backbone, to which Pan's Labyrinth is a spiritual successor, according to del Toro in his director's DVD commentary.",
+   "links": [
+    {
+     "text": "The Devil's Backbone",
+     "title": "The Devil's Backbone",
+     "qid": "Q1350521",
+     "description": "2001 film by Guillermo del Toro",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "director's DVD commentary",
+     "title": "Audio commentary",
+     "qid": "Q440991",
+     "description": "Additional audio track that plays in real time with a video",
+     "instanceOf": [
+      "Q3302947"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pan-s-labyrinth#2",
+   "section": "Influences",
+   "text": "Some of the other works he drew on for inspiration include Lewis Carroll's Alice books, Jorge Luis Borges' Ficciones, Arthur Machen's The Great God Pan and The White People, Lord Dunsany's The Blessing of Pan, Algernon Blackwood's Pan's Garden and Francisco Goya's works.",
+   "links": [
+    {
+     "text": "Lewis Carroll",
+     "title": "Lewis Carroll",
+     "qid": "Q38082",
+     "description": "British author and scholar (1832–1898)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jorge Luis Borges",
+     "title": "Jorge Luis Borges",
+     "qid": "Q909",
+     "description": "Argentine writer (1899–1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ficciones",
+     "title": "Ficciones",
+     "qid": "Q2483432",
+     "description": "Book by Jorge Luis Borges",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1944
+    },
+    {
+     "text": "Arthur Machen",
+     "title": "Arthur Machen",
+     "qid": "Q540166",
+     "description": "Welsh author and mystic (1863–1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Great God Pan",
+     "title": "The Great God Pan",
+     "qid": "Q1394704",
+     "description": "1894 novella by Arthur Machen",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1894
+    },
+    {
+     "text": "The White People",
+     "title": "The White People",
+     "qid": "Q19102231",
+     "description": "Short story by Arthur Machen",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1904
+    },
+    {
+     "text": "Lord Dunsany",
+     "title": "Lord Dunsany",
+     "qid": "Q458658",
+     "description": "Anglo-Irish writer and dramatist (1878–1957)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Algernon Blackwood",
+     "title": "Algernon Blackwood",
+     "qid": "Q507991",
+     "description": "English journalist and author (1869–1951)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Francisco Goya",
+     "title": "Francisco Goya",
+     "qid": "Q5432",
+     "description": "Spanish painter and printmaker (1746–1828)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pan-s-labyrinth#3",
+   "section": "Influences",
+   "text": "It was also influenced by the illustrations of Arthur Rackham.",
+   "links": [
+    {
+     "text": "Arthur Rackham",
+     "title": "Arthur Rackham",
+     "qid": "Q314938",
+     "description": "English book illustrator (1867–1939)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pan-s-labyrinth#4",
+   "section": "Effects",
+   "text": "The giant toad was inspired by The Maze.",
+   "links": [
+    {
+     "text": "The Maze",
+     "title": "The Maze (1953 film)",
+     "qid": "Q2002745",
+     "description": "1953 film by William Cameron Menzies",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1953
+    }
+   ]
+  },
+  {
+   "id": "pan-s-labyrinth#5",
+   "section": "Distribution",
+   "text": "In October 2016, The Criterion Collection re-released the film on Blu-ray in the US, based on a newly graded 2K digital master supervised by del Toro.",
+   "links": [
+    {
+     "text": "The Criterion Collection",
+     "title": "The Criterion Collection",
+     "qid": "Q1204187",
+     "description": "American home video distribution company",
+     "instanceOf": [
+      "Q1331793",
+      "Q35127",
+      "Q130735522"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "pan-s-labyrinth#6",
+   "section": "Critical response",
+   "text": "Rotten Tomatoes gives the film a score of 95% based on 240 reviews and an average rating of 8.9/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "pan-s-labyrinth#7",
+   "section": "Critical response",
+   "text": "Based on reviews from 37 critics, it received a 98/100 score at Metacritic, indicating \"universal acclaim\", making it Metacritic's best-reviewed film of the 2000s decade.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "2000s decade",
+     "title": "2000s in film",
+     "qid": "Q3269330",
+     "description": "",
+     "instanceOf": [
+      "Q18340514"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,405 @@
+{
+ "work": {
+  "title": "The Godfather",
+  "qid": "Q47703",
+  "description": "1972 film by Francis Ford Coppola",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1972,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q56094"
+   ],
+   "screenwriter": [
+    "Q182870",
+    "Q56094"
+   ],
+   "composer": [
+    "Q214665"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-godfather#0",
+   "section": "Lead",
+   "text": "The Godfather is a 1972 American epic gangster film directed by Francis Ford Coppola, who co-wrote the screenplay with Mario Puzo based on Puzo's best-selling 1969 novel.",
+   "links": [
+    {
+     "text": "gangster film",
+     "title": "Gangster film",
+     "qid": "Q7444356",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Francis Ford Coppola",
+     "title": "Francis Ford Coppola",
+     "qid": "Q56094",
+     "description": "American filmmaker (born 1939)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mario Puzo",
+     "title": "Mario Puzo",
+     "qid": "Q182870",
+     "description": "American author and screenwriter (1920–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "1969 novel",
+     "title": "The Godfather (novel)",
+     "qid": "Q243556",
+     "description": "1969 novel by Mario Puzo",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#1",
+   "section": "Lead",
+   "text": "The Godfather is regarded as one of the greatest and most influential films ever made, as well as a landmark of the gangster genre.",
+   "links": [
+    {
+     "text": "greatest and most influential films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#2",
+   "section": "Development",
+   "text": "The film is based on Mario Puzo's The Godfather, which remained on The New York Times Best Seller list for 67 weeks and sold over nine million copies in two years.",
+   "links": [
+    {
+     "text": "Mario Puzo",
+     "title": "Mario Puzo",
+     "qid": "Q182870",
+     "description": "American author and screenwriter (1920–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Godfather",
+     "title": "The Godfather (novel)",
+     "qid": "Q243556",
+     "description": "1969 novel by Mario Puzo",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "The New York Times Best Seller list",
+     "title": "The New York Times Best Seller list",
+     "qid": "Q578913",
+     "description": "List of best-selling books in the United States",
+     "instanceOf": [
+      "Q830658",
+      "Q618779"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#3",
+   "section": "Critical response",
+   "text": "The Godfather has received widespread critical acclaim and is seen as one of the greatest and most influential films of all time, particularly of the gangster genre.",
+   "links": [
+    {
+     "text": "greatest and most influential films of all time",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "gangster",
+     "title": "Gangster film",
+     "qid": "Q7444356",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#4",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, the film holds an approval rating of 97% based on 155 reviews, with an average rating of 9.8/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#5",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, has assigned the film a score of 100 out of 100 based on 16 critic reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#6",
+   "section": "Accolades",
+   "text": "Brando sent American Indian Rights activist Sacheen Littlefeather in his place, to announce at the awards podium Brando's reasons for declining the award, which were based on his objection to the depiction of American Indians by Hollywood and television.",
+   "links": [
+    {
+     "text": "Sacheen Littlefeather",
+     "title": "Sacheen Littlefeather",
+     "qid": "Q462050",
+     "description": "American actress and activist (1946–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "announce at the awards podium Brando's reasons for declining the award",
+     "title": "Sacheen Littlefeather",
+     "qid": "Q462050",
+     "description": "American actress and activist (1946–2022)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "depiction of American Indians by Hollywood and television",
+     "title": "Native Americans in film",
+     "qid": "Q7232372",
+     "description": "Depiction of Native Americans",
+     "instanceOf": [
+      "Q17524420"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#7",
+   "section": "Others",
+   "text": "The Village Voice ranked The Godfather at number 12 in its Top 250 \"Best Films of the Century\" list in 1999, based on a poll of critics.",
+   "links": [
+    {
+     "text": "The Village Voice",
+     "title": "The Village Voice",
+     "qid": "Q876158",
+     "description": "American weekly newspaper",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#8",
+   "section": "Others",
+   "text": "2012 The Motion Picture Editors Guild listed The Godfather as the sixth best-edited film of all time based on a survey of its membership.",
+   "links": [
+    {
+     "text": "Motion Picture Editors Guild",
+     "title": "Motion Picture Editors Guild",
+     "qid": "Q6917753",
+     "description": "American guild for film editors and others",
+     "instanceOf": [
+      "Q178790",
+      "Q829080",
+      "Q104649845"
+     ],
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#9",
+   "section": "Cultural influence and legacy",
+   "text": "According to Anthony Fiato, after seeing the film, Patriarca crime family members Paulie Intiso and Nicky Giso altered their speech patterns to imitate that of Vito Corleone.",
+   "links": [
+    {
+     "text": "Anthony Fiato",
+     "title": "Anthony Fiato",
+     "qid": "Q4772505",
+     "description": "American mobster",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Patriarca crime family",
+     "title": "Patriarca crime family",
+     "qid": "Q2348115",
+     "description": "Italian-American organized crime group",
+     "instanceOf": [
+      "Q8436",
+      "Q4335775"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#10",
+   "section": "Representation in other media",
+   "text": "The crime drama television show The Sopranos has many film references.",
+   "links": [
+    {
+     "text": "The Sopranos",
+     "title": "The Sopranos",
+     "qid": "Q23628",
+     "description": "American crime drama television series by David Chase",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#11",
+   "section": "Representation in other media",
+   "text": "In the animated television series The Simpsons, there have been many references to the film.",
+   "links": [
+    {
+     "text": "animated television series",
+     "title": "Animated series",
+     "qid": "Q581714",
+     "description": "Set of animated works with a common series title",
+     "instanceOf": [
+      "Q124027012",
+      "Q140354053"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Simpsons",
+     "title": "The Simpsons",
+     "qid": "Q886",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#12",
+   "section": "Representation in other media",
+   "text": "For instance, in the season 3 episode \"Lisa's Pony\", Lisa wakes up to find a horse in her bed and starts screaming, a reference to Jack Woltz finding his prize racehorse's head in his bed.",
+   "links": [
+    {
+     "text": "season 3",
+     "title": "The Simpsons season 3",
+     "qid": "Q1341352",
+     "description": "Season of television series",
+     "instanceOf": [
+      "Q125354488"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Lisa's Pony",
+     "title": "Lisa's Pony",
+     "qid": "Q1827874",
+     "description": "8th episode of the 3rd season of The Simpsons",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "the-godfather#13",
+   "section": "Representation in other media",
+   "text": "The 2006 video game The Godfather is based upon this film and tells the story of Aldo Trapani, whose rise through the ranks of the Corleone family intersects with the plot of the film on numerous occasions.",
+   "links": [
+    {
+     "text": "The Godfather",
+     "title": "The Godfather (2006 video game)",
+     "qid": "Q1139696",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    }
+   ]
+  }
+ ]
+}

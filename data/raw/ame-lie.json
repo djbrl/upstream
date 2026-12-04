@@ -1,0 +1,108 @@
+{
+ "work": {
+  "title": "Amélie",
+  "qid": "Q484048",
+  "description": "2001 film by Jean-Pierre Jeunet",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2001,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q217324"
+   ],
+   "screenwriter": [
+    "Q217324",
+    "Q1915951",
+    "Q2978450"
+   ],
+   "composer": [
+    "Q157256"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "ame-lie#0",
+   "section": "Critical response",
+   "text": "On the review aggregator website Rotten Tomatoes, the film holds a 90% approval rating based on 234 reviews, with an average rating of 8.2/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "ame-lie#1",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 69 out of 100, based on 31 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ame-lie#2",
+   "section": "Legacy",
+   "text": "The New York Times' review of Pushing Daisies reported \"the Amélie influence on Pushing Daisies is everywhere\".",
+   "links": [
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    }
+   ]
+  }
+ ]
+}

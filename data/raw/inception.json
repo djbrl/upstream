@@ -1,0 +1,622 @@
+{
+ "work": {
+  "title": "Inception",
+  "qid": "Q25188",
+  "description": "2010 film by Christopher Nolan",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2010,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q25191"
+   ],
+   "screenwriter": [
+    "Q25191"
+   ],
+   "composer": [
+    "Q76364"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "inception#0",
+   "section": "Lead",
+   "text": "After the completion of Insomnia in 2002, Nolan presented to Warner Bros. a written 80-page treatment for a horror film envisioning \"dream stealers\", based on lucid dreaming.",
+   "links": [
+    {
+     "text": "Insomnia",
+     "title": "Insomnia (2002 film)",
+     "qid": "Q429969",
+     "description": "2002 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Warner Bros.",
+     "title": "Warner Bros. Pictures",
+     "qid": "Q8016302",
+     "description": "American film studio",
+     "instanceOf": [
+      "Q4830453",
+      "Q375336",
+      "Q783794"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "treatment",
+     "title": "Film treatment",
+     "qid": "Q2345947",
+     "description": "Prose summary of a planned screenplay or script",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "horror film",
+     "title": "Horror film",
+     "qid": "Q200092",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "lucid dreaming",
+     "title": "Lucid dream",
+     "qid": "Q181078",
+     "description": "Dream where one is aware that one is dreaming",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inception#1",
+   "section": "Development",
+   "text": "When he first started thinking about making the film, Nolan was influenced by \"that era of movies where you had The Matrix (1999), you had Dark City (1998), you had The Thirteenth Floor (1999) and, to a certain extent, you had Memento (2000), too.",
+   "links": [
+    {
+     "text": "The Matrix",
+     "title": "The Matrix",
+     "qid": "Q83495",
+     "description": "1999 film by the Wachowskis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Dark City",
+     "title": "Dark City (1998 film)",
+     "qid": "Q1127281",
+     "description": "1998 film by Alex Proyas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "The Thirteenth Floor",
+     "title": "The Thirteenth Floor",
+     "qid": "Q630289",
+     "description": "1999 film by Josef Rusnak",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Memento",
+     "title": "Memento (film)",
+     "qid": "Q190525",
+     "description": "2000 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "inception#2",
+   "section": "Locations and sets",
+   "text": "The idea was inspired by a technique used in Stanley Kubrick's 2001: A Space Odyssey (1968).",
+   "links": [
+    {
+     "text": "Stanley Kubrick",
+     "title": "Stanley Kubrick",
+     "qid": "Q2001",
+     "description": "American filmmaker and photographer (1928–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "inception#3",
+   "section": "Locations and sets",
+   "text": "The dining room was inspired by the historic Nijō Castle, built around 1603.",
+   "links": [
+    {
+     "text": "Nijō Castle",
+     "title": "Nijō Castle",
+     "qid": "Q1013399",
+     "description": "Castle in Kyoto, Japan",
+     "instanceOf": [
+      "Q92026",
+      "Q11482300"
+     ],
+     "year": 1601
+    }
+   ]
+  },
+  {
+   "id": "inception#4",
+   "section": "Locations and sets",
+   "text": "These sets were inspired by a mix of Japanese architecture and Western influences.",
+   "links": [
+    {
+     "text": "Japanese architecture",
+     "title": "Japanese architecture",
+     "qid": "Q1422874",
+     "description": "",
+     "instanceOf": [
+      "Q32880",
+      "Q99527323"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inception#5",
+   "section": "Locations and sets",
+   "text": "The ski-chase sequence was inspired by Nolan's favorite James Bond film, On Her Majesty's Secret Service (1969): \"What I liked about it that we've tried to emulate in this film is there's a tremendous balance in that movie of action and scale and romanticism and tragedy and emotion.\"",
+   "links": [
+    {
+     "text": "James Bond",
+     "title": "James Bond",
+     "qid": "Q844",
+     "description": "Media franchise about a British spy",
+     "instanceOf": [
+      "Q277759",
+      "Q106974458"
+     ],
+     "year": 1953
+    },
+    {
+     "text": "On Her Majesty's Secret Service",
+     "title": "On Her Majesty's Secret Service (film)",
+     "qid": "Q107894",
+     "description": "1969 James Bond film by Peter R. Hunt",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "inception#6",
+   "section": "Music",
+   "text": "The music was written simultaneously to filming, and features a guitar sound reminiscent of Ennio Morricone, played by Johnny Marr, former guitarist of the Smiths. Édith Piaf's \"Non, je ne regrette rien\" (\"No, I Regret Nothing\") appears throughout the film, used to accurately time the dreams, and Zimmer reworked pieces of the song into cues of the score.",
+   "links": [
+    {
+     "text": "Ennio Morricone",
+     "title": "Ennio Morricone",
+     "qid": "Q23848",
+     "description": "Italian composer and conductor (1928–2020)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Johnny Marr",
+     "title": "Johnny Marr",
+     "qid": "Q317742",
+     "description": "English-born Irish musician (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Smiths",
+     "title": "The Smiths",
+     "qid": "Q180598",
+     "description": "English rock band (1982–1987)",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Édith Piaf",
+     "title": "Édith Piaf",
+     "qid": "Q1631",
+     "description": "French singer (1915–1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Non, je ne regrette rien",
+     "title": "Non, je ne regrette rien",
+     "qid": "Q11988",
+     "description": "1960 song performed by Édith Piaf",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "inception#7",
+   "section": "Genre",
+   "text": "Nolan drew inspiration from the works of Jorge Luis Borges, including \"The Secret Miracle\" and \"The Circular Ruins\", and from the films Blade Runner (1982) and The Matrix (1999).",
+   "links": [
+    {
+     "text": "Jorge Luis Borges",
+     "title": "Jorge Luis Borges",
+     "qid": "Q909",
+     "description": "Argentine writer (1899–1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Secret Miracle",
+     "title": "The Secret Miracle",
+     "qid": "Q7763057",
+     "description": "1943 short story by Jorge Luis Borges",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Circular Ruins",
+     "title": "The Circular Ruins",
+     "qid": "Q2135787",
+     "description": "Short story by Jorge Luis Borges",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    },
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "The Matrix",
+     "title": "The Matrix",
+     "qid": "Q83495",
+     "description": "1999 film by the Wachowskis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "inception#8",
+   "section": "Genre",
+   "text": "While Nolan has not confirmed this, it has also been suggested by many observers that the movie draws heavy inspiration from the 2006 animated film Paprika.",
+   "links": [
+    {
+     "text": "Paprika",
+     "title": "Paprika (2006 film)",
+     "qid": "Q578595",
+     "description": "2006 Japanese anime film",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "inception#9",
+   "section": "Critical response",
+   "text": "On Rotten Tomatoes, Inception holds an approval rating of 87% based on 363 reviews, with an average rating of 8.40/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "inception#10",
+   "section": "Critical response",
+   "text": "Metacritic, another review aggregator, assigned the film a weighted average score of 74 out of 100, based on 42 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "inception#11",
+   "section": "Critical response",
+   "text": "Several critics and scholars have noted the film has many striking similarities to the 2006 anime film Paprika by Satoshi Kon (and Yasutaka Tsutsui's 1993 novel of the same name), including plot similarities, similar scenes, and similar characters, arguing that Inception was influenced by Paprika.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Paprika",
+     "title": "Paprika (2006 film)",
+     "qid": "Q578595",
+     "description": "2006 Japanese anime film",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Satoshi Kon",
+     "title": "Satoshi Kon",
+     "qid": "Q333643",
+     "description": "Japanese anime director and manga artist (1963–2010)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yasutaka Tsutsui",
+     "title": "Yasutaka Tsutsui",
+     "qid": "Q719250",
+     "description": "Japanese writer (born 1934)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "novel of the same name",
+     "title": "Paprika (novel)",
+     "qid": "Q7133130",
+     "description": "1993 novel by Yasutaka Tsutsui",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "inception#12",
+   "section": "Critical response",
+   "text": "The influence of Andrei Tarkovsky's Solaris on Inception was noted as well.",
+   "links": [
+    {
+     "text": "Andrei Tarkovsky",
+     "title": "Andrei Tarkovsky",
+     "qid": "Q853",
+     "description": "Soviet filmmaker (1932–1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Solaris",
+     "title": "Solaris (1972 film)",
+     "qid": "Q125772",
+     "description": "1972 science fiction film by Andrei Tarkovsky",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "inception#13",
+   "section": "Year-end and all-time lists",
+   "text": "Film maker Denis Villeneuve cited it as among his favorite films of all time.",
+   "links": [
+    {
+     "text": "Denis Villeneuve",
+     "title": "Denis Villeneuve",
+     "qid": "Q548823",
+     "description": "Canadian filmmaker (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inception#14",
+   "section": "Top ten lists",
+   "text": "Producer Roger Corman cited Inception as an example of \"great imagination and originality\".",
+   "links": [
+    {
+     "text": "Roger Corman",
+     "title": "Roger Corman",
+     "qid": "Q318292",
+     "description": "American film director and producer (1926–2024)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inception#15",
+   "section": "Top ten lists",
+   "text": "The film was included in the Visual Effects Society's list of \"The Most Influential Visual Effects Films of All Time\".",
+   "links": [
+    {
+     "text": "Visual Effects Society",
+     "title": "Visual Effects Society",
+     "qid": "Q8381",
+     "description": "Organization for visual effects practitioners",
+     "instanceOf": [
+      "Q43229",
+      "Q15911314"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "inception#16",
+   "section": "In popular culture",
+   "text": "The film was also an influence for Ariana Grande's video for \"No Tears Left to Cry\".",
+   "links": [
+    {
+     "text": "Ariana Grande",
+     "title": "Ariana Grande",
+     "qid": "Q151892",
+     "description": "American musician and actress (b. 1993)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "No Tears Left to Cry",
+     "title": "No Tears Left to Cry",
+     "qid": "Q52003303",
+     "description": "2018 single by Ariana Grande",
+     "instanceOf": [
+      "Q134556",
+      "Q7366"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "inception#17",
+   "section": "In popular culture",
+   "text": "The showrunners of the television series The Flash said its season 4 finale was inspired by Inception.",
+   "links": [
+    {
+     "text": "The Flash",
+     "title": "The Flash (2014 TV series)",
+     "qid": "Q15711398",
+     "description": "American superhero television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "inception#18",
+   "section": "In popular culture",
+   "text": "The film's title has been colloquialized as the word inception and the splinter suffix -ception, which refer to layering, nesting, or recursion, in reference to the movie's key element of a \"dream within a dream\".",
+   "links": [
+    {
+     "text": "colloquialized",
+     "title": "Colloquialism",
+     "qid": "Q901711",
+     "description": "Linguistic style used for casual communication",
+     "instanceOf": [
+      "Q2313235",
+      "Q286576"
+     ],
+     "year": null
+    },
+    {
+     "text": "splinter",
+     "title": "Portmanteau",
+     "qid": "Q208674",
+     "description": "Word consisting of two words",
+     "instanceOf": [
+      "Q135929641"
+     ],
+     "year": null
+    },
+    {
+     "text": "nesting",
+     "title": "Nesting (computing)",
+     "qid": "Q3618086",
+     "description": "Organization of information or objects into (usually self-similar) layers",
+     "instanceOf": [
+      "Q151885"
+     ],
+     "year": null
+    },
+    {
+     "text": "recursion",
+     "title": "Recursion",
+     "qid": "Q179976",
+     "description": "Process of repeating items in a self-similar way",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

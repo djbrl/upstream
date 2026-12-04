@@ -1,0 +1,606 @@
+{
+ "work": {
+  "title": "Ico",
+  "qid": "Q1324448",
+  "description": "2001 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2001,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q2524011"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q2745564",
+    "Q11468195"
+   ],
+   "developer": [
+    "Q932631"
+   ],
+   "performer": [
+    "Q2745564"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q2524011",
+    "Q10314180"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "ico-video-game#0",
+   "section": "Lead",
+   "text": "It was first re-released in Europe with its spiritual successor, Shadow of the Colossus, in 2006.",
+   "links": [
+    {
+     "text": "Shadow of the Colossus",
+     "title": "Shadow of the Colossus",
+     "qid": "Q846051",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#1",
+   "section": "Lead",
+   "text": "It was designed and directed by Fumito Ueda, who wanted to create a minimalist game based on a \"boy meets girl\" concept.",
+   "links": [
+    {
+     "text": "Fumito Ueda",
+     "title": "Fumito Ueda",
+     "qid": "Q2524011",
+     "description": "Japanese video game designer (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#2",
+   "section": "Lead",
+   "text": "Ico introduced several design and technical elements that have influenced subsequent games, including a story told with minimal dialogue, bloom lighting, and key frame animation.",
+   "links": [
+    {
+     "text": "bloom lighting",
+     "title": "Bloom (shader effect)",
+     "qid": "Q2987425",
+     "description": "Computer graphics effect",
+     "instanceOf": [
+      "Q5255461"
+     ],
+     "year": null
+    },
+    {
+     "text": "key frame",
+     "title": "Key frame",
+     "qid": "Q1493902",
+     "description": "Drawing that defines the starting and ending points of any smooth transition",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#3",
+   "section": "Development",
+   "text": "He was also inspired by the manga series Galaxy Express 999, where a woman protects a young boy as they travel through the galaxy, which he considered adapting into a new idea for video games.",
+   "links": [
+    {
+     "text": "manga",
+     "title": "Manga",
+     "qid": "Q8274",
+     "description": "Japanese comics or graphic novels",
+     "instanceOf": [
+      "Q26971562",
+      "Q20087698",
+      "Q627436"
+     ],
+     "year": null
+    },
+    {
+     "text": "Galaxy Express 999",
+     "title": "Galaxy Express 999",
+     "qid": "Q92576",
+     "description": "1978 manga series and its adaptations",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#4",
+   "section": "Development",
+   "text": "He also cited his work as an animator on Kenji Eno's Sega Saturn game Enemy Zero, which influenced Ico's animation, cutscenes, lighting effects, sound design, and mature appeal.",
+   "links": [
+    {
+     "text": "Kenji Eno",
+     "title": "Kenji Eno",
+     "qid": "Q3791180",
+     "description": "Japanese musician and video game designer (1970–2013)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sega Saturn",
+     "title": "Sega Saturn",
+     "qid": "Q200912",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q10929058",
+      "Q115187350"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Enemy Zero",
+     "title": "Enemy Zero",
+     "qid": "Q2182389",
+     "description": "1996 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "cutscenes",
+     "title": "Cutscene",
+     "qid": "Q245056",
+     "description": "Sequence in a video game that is not interactive, breaking up the gameplay",
+     "instanceOf": [
+      "Q55070019"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#5",
+   "section": "Development",
+   "text": "Ueda was also inspired by the video game Another World (Outer World in Japan), which used cinematic cutscenes, lacked any head-up display elements as to play like a movie, and also featured an emotional connection between two characters despite the use of minimal dialog.",
+   "links": [
+    {
+     "text": "Another World",
+     "title": "Another World (video game)",
+     "qid": "Q257469",
+     "description": "Action-adventure video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "head-up display",
+     "title": "Head-up display",
+     "qid": "Q518461",
+     "description": "Transparent display presenting data within normal sight lines of the user",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#6",
+   "section": "Development",
+   "text": "He also cited Sega Mega Drive games, Virtua Fighter, Lemmings, Flashback, and the original Prince of Persia games as influences, specifically regarding animation and gameplay style.",
+   "links": [
+    {
+     "text": "Sega Mega Drive",
+     "title": "Sega Genesis",
+     "qid": "Q10676",
+     "description": "Home video game console",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Virtua Fighter",
+     "title": "Virtua Fighter",
+     "qid": "Q2415274",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lemmings",
+     "title": "Lemmings (video game)",
+     "qid": "Q864177",
+     "description": "1991 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Flashback",
+     "title": "Flashback (1992 video game)",
+     "qid": "Q1001925",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Prince of Persia",
+     "title": "Prince of Persia",
+     "qid": "Q157387",
+     "description": "Video game franchise",
+     "instanceOf": [
+      "Q141546978"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#7",
+   "section": "Release",
+   "text": "The cover is inspired by the Italian artist Giorgio de Chirico and his work The Nostalgia of the Infinite; Ueda believed that \"the surrealistic world of de Chirico matched the allegoric world of Ico\".",
+   "links": [
+    {
+     "text": "Giorgio de Chirico",
+     "title": "Giorgio de Chirico",
+     "qid": "Q156622",
+     "description": "Italian artist (1888–1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Nostalgia of the Infinite",
+     "title": "The Nostalgia of the Infinite",
+     "qid": "Q3798257",
+     "description": "Painting by Giorgio de Chirico",
+     "instanceOf": [
+      "Q3305213"
+     ],
+     "year": 1912
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#8",
+   "section": "Legacy",
+   "text": "Several game designers, such as Eiji Aonuma, Hideo Kojima, and Jordan Mechner, have cited Ico as having influenced the visual appearance of their games, including The Legend of Zelda: Twilight Princess, Metal Gear Solid 3: Snake Eater, and Prince of Persia: The Sands of Time, respectively.",
+   "links": [
+    {
+     "text": "Eiji Aonuma",
+     "title": "Eiji Aonuma",
+     "qid": "Q731575",
+     "description": "Japanese video game designer and producer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hideo Kojima",
+     "title": "Hideo Kojima",
+     "qid": "Q315577",
+     "description": "Japanese video game designer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jordan Mechner",
+     "title": "Jordan Mechner",
+     "qid": "Q263175",
+     "description": "American video game designer (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Legend of Zelda: Twilight Princess",
+     "title": "The Legend of Zelda: Twilight Princess",
+     "qid": "Q735613",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Metal Gear Solid 3: Snake Eater",
+     "title": "Metal Gear Solid 3: Snake Eater",
+     "qid": "Q247935",
+     "description": "2004 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Prince of Persia: The Sands of Time",
+     "title": "Prince of Persia: The Sands of Time",
+     "qid": "Q715292",
+     "description": "2003 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#9",
+   "section": "Legacy",
+   "text": "Other games inspired by Ico include Papo & Yo, Uncharted 3, Fez, Brothers: A Tale of Two Sons, and Rime.",
+   "links": [
+    {
+     "text": "Papo & Yo",
+     "title": "Papo & Yo",
+     "qid": "Q3894893",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Uncharted 3",
+     "title": "Uncharted 3: Drake's Deception",
+     "qid": "Q17138",
+     "description": "2011 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Fez",
+     "title": "Fez (video game)",
+     "qid": "Q2581523",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Brothers: A Tale of Two Sons",
+     "title": "Brothers: A Tale of Two Sons",
+     "qid": "Q4975646",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Rime",
+     "title": "Rime (video game)",
+     "qid": "Q16742875",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#10",
+   "section": "Legacy",
+   "text": "Hidetaka Miyazaki, creator and director of the Dark Souls series, cited Ico as a key influence to him becoming involved in game development, stating that Ico \"awoke [him] to the possibilities of the medium\".",
+   "links": [
+    {
+     "text": "Hidetaka Miyazaki",
+     "title": "Hidetaka Miyazaki",
+     "qid": "Q11454590",
+     "description": "Japanese video game director (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dark Souls",
+     "title": "Dark Souls",
+     "qid": "Q99431276",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673",
+      "Q559618"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#11",
+   "section": "Legacy",
+   "text": "Goichi Suda said that Ico's saving method, where the player has Ico and Yorda sit on a bench to save the game, inspired the saving method in No More Heroes where the player sits on a toilet to save the game.",
+   "links": [
+    {
+     "text": "Goichi Suda",
+     "title": "Goichi Suda",
+     "qid": "Q920630",
+     "description": "Japanese video game designer (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "No More Heroes",
+     "title": "No More Heroes (video game)",
+     "qid": "Q1071092",
+     "description": "2007 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#12",
+   "section": "Legacy",
+   "text": "Patrice Désilets, director of Prince of Persia: The Sands of Time, cited Ico as an influence on its game design.",
+   "links": [
+    {
+     "text": "Patrice Désilets",
+     "title": "Patrice Désilets",
+     "qid": "Q604942",
+     "description": "Canadian game designer (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#13",
+   "section": "Legacy",
+   "text": "Jenova Chen, creator of art games such as Flower and Journey, cited Ico as one of his biggest influences.",
+   "links": [
+    {
+     "text": "Jenova Chen",
+     "title": "Jenova Chen",
+     "qid": "Q710724",
+     "description": "Chinese video game designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "art games",
+     "title": "Art game",
+     "qid": "Q3739535",
+     "description": "Genre of electronic structured play intended primarily as creative expression",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Flower",
+     "title": "Flower (video game)",
+     "qid": "Q1825218",
+     "description": "2009 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "Journey",
+     "title": "Journey (2012 video game)",
+     "qid": "Q677274",
+     "description": "Adventure game by Thatgamecompany",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#14",
+   "section": "Legacy",
+   "text": "Ico was also cited as an influence by Halo 4 creative director Josh Holmes.",
+   "links": [
+    {
+     "text": "Halo 4",
+     "title": "Halo 4",
+     "qid": "Q45028",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Josh Holmes",
+     "title": "Josh Holmes (video game designer)",
+     "qid": "Q16214449",
+     "description": "Canadian video game designer (born 1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#15",
+   "section": "Legacy",
+   "text": "Naughty Dog said The Last of Us was influenced by Ico, particularly in terms of character building and interaction; additionally, Neil Druckmann credited Ico's gameplay as a key inspiration when developing the game's story.",
+   "links": [
+    {
+     "text": "Naughty Dog",
+     "title": "Naughty Dog",
+     "qid": "Q720871",
+     "description": "American video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "The Last of Us",
+     "title": "The Last of Us (video game)",
+     "qid": "Q1986744",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Neil Druckmann",
+     "title": "Neil Druckmann",
+     "qid": "Q13655731",
+     "description": "American video game designer (born 1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ico-video-game#16",
+   "section": "Legacy",
+   "text": "Film director Guillermo del Toro cited both Ico and Shadow of the Colossus as \"masterpieces\" and part of his directorial influence.",
+   "links": [
+    {
+     "text": "Guillermo del Toro",
+     "title": "Guillermo del Toro",
+     "qid": "Q219124",
+     "description": "Mexican filmmaker (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

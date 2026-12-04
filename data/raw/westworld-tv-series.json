@@ -1,0 +1,342 @@
+{
+ "work": {
+  "title": "Westworld (TV series)",
+  "qid": "Q17572811",
+  "description": "American dystopian science fiction Western television series (2016–2022)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2016,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q57577"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q372788",
+    "Q27663202"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "westworld-tv-series#0",
+   "section": "Lead",
+   "text": "It is based upon the 1973 film written and directed by Michael Crichton and loosely upon its 1976 sequel, Futureworld.",
+   "links": [
+    {
+     "text": "the 1973 film",
+     "title": "Westworld (film)",
+     "qid": "Q503343",
+     "description": "1973 science fiction film directed by Michael Crichton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Michael Crichton",
+     "title": "Michael Crichton",
+     "qid": "Q172140",
+     "description": "American author and filmmaker (1942–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "sequel",
+     "title": "Sequel",
+     "qid": "Q261636",
+     "description": "Continuation of a previous work",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Futureworld",
+     "title": "Futureworld",
+     "qid": "Q1475648",
+     "description": "1976 film by Richard T. Heffron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#1",
+   "section": "Development",
+   "text": "The series is based on the 1973 film of the same name (which was written and directed by Michael Crichton) and to a lesser extent on its 1976 sequel, Futureworld.",
+   "links": [
+    {
+     "text": "1973 film of the same name",
+     "title": "Westworld (film)",
+     "qid": "Q503343",
+     "description": "1973 science fiction film directed by Michael Crichton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Michael Crichton",
+     "title": "Michael Crichton",
+     "qid": "Q172140",
+     "description": "American author and filmmaker (1942–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Futureworld",
+     "title": "Futureworld",
+     "qid": "Q1475648",
+     "description": "1976 film by Richard T. Heffron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#2",
+   "section": "Development",
+   "text": "It is the second series based on Crichton's original story after Beyond Westworld (1980), which aired on CBS for only three episodes before being cancelled.",
+   "links": [
+    {
+     "text": "Beyond Westworld",
+     "title": "Beyond Westworld",
+     "qid": "Q853301",
+     "description": "Television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "CBS",
+     "title": "CBS",
+     "qid": "Q43380",
+     "description": "American broadcast television and radio network",
+     "instanceOf": [
+      "Q1254874",
+      "Q1061197"
+     ],
+     "year": 1927
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#3",
+   "section": "Development",
+   "text": "Crichton received a \"based on\" credit, which his estate took issue with in a 2024 lawsuit against Warner Bros. concerning a different project (The Pitt), arguing his contributions warranted a \"created by\" credit for the Westworld series.",
+   "links": [
+    {
+     "text": "The Pitt",
+     "title": "The Pitt",
+     "qid": "Q131431817",
+     "description": "American medical television drama series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#4",
+   "section": "Writing and themes",
+   "text": "Nolan took inspiration from video games like BioShock Infinite, Red Dead Redemption and The Elder Scrolls V: Skyrim where the writer must create a narrative 'in which the hero's moral component exists on a spectrum.' During research, the films of Sergio Leone provided the writers with reference points for the characters and visuals, and novels by Philip K.",
+   "links": [
+    {
+     "text": "BioShock Infinite",
+     "title": "BioShock Infinite",
+     "qid": "Q2074746",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Red Dead Redemption",
+     "title": "Red Dead Redemption",
+     "qid": "Q548203",
+     "description": "2010 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "The Elder Scrolls V: Skyrim",
+     "title": "The Elder Scrolls V: Skyrim",
+     "qid": "Q323862",
+     "description": "2011 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Sergio Leone",
+     "title": "Sergio Leone",
+     "qid": "Q164562",
+     "description": "Italian filmmaker (1929–1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Philip K. Dick",
+     "title": "Philip K. Dick",
+     "qid": "Q171091",
+     "description": "American science fiction author (1928–1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#5",
+   "section": "Writing and themes",
+   "text": "The autonomous existence of non-player characters in video games influenced the approach to the individual storylines in Westworld that are reset in a continuous loop.",
+   "links": [
+    {
+     "text": "non-player characters",
+     "title": "Non-player character",
+     "qid": "Q466466",
+     "description": "Tabletop and video game character not controlled by a player",
+     "instanceOf": [
+      "Q55070019",
+      "Q109682310"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#6",
+   "section": "Filming",
+   "text": "For the series' large-scale exterior look, the producers drew inspiration from the work of John Ford, who shot four of his Western films in Castle Valley, east of Moab.",
+   "links": [
+    {
+     "text": "John Ford",
+     "title": "John Ford",
+     "qid": "Q51114",
+     "description": "American film director (1894–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Castle Valley",
+     "title": "Castle Valley, Utah",
+     "qid": "Q482882",
+     "description": "Unincorporated community in Utah, United States",
+     "instanceOf": [
+      "Q15127012"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#7",
+   "section": "Costumes",
+   "text": "Costume designer Ane Crabtree approached her work by taking as inspiration the historical attire of the Wild West from the 1850s to the 1890s, as opposed to looking purely at Western films.",
+   "links": [
+    {
+     "text": "Western films",
+     "title": "Western (genre)",
+     "qid": "Q21590660",
+     "description": "Multimedia genre",
+     "instanceOf": [
+      "Q108465955",
+      "Q1406161"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#8",
+   "section": "Title sequence",
+   "text": "Nolan also applied the self-playing instrument as a reference to Kurt Vonnegut's first novel, Player Piano.",
+   "links": [
+    {
+     "text": "Kurt Vonnegut",
+     "title": "Kurt Vonnegut",
+     "qid": "Q49074",
+     "description": "American author (1922–2007)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Player Piano",
+     "title": "Player Piano (novel)",
+     "qid": "Q649267",
+     "description": "First novel published by Kurt Vonnegut in 1952",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#9",
+   "section": "Season 1",
+   "text": "On review aggregation website Rotten Tomatoes, the first season has an approval rating of 87% based on 384 reviews, with an average rating of 8.15/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "westworld-tv-series#10",
+   "section": "Season 1",
+   "text": "On Metacritic, the first season has a score of 74 out of 100, based on reviews from 43 critics, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

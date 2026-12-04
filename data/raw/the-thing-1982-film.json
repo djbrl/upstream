@@ -1,0 +1,400 @@
+{
+ "work": {
+  "title": "The Thing (1982 film)",
+  "qid": "Q210756",
+  "description": "1982 film directed by John Carpenter",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1982,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q95008"
+   ],
+   "screenwriter": [
+    "Q707079",
+    "Q435056"
+   ],
+   "composer": [
+    "Q23848"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-thing-1982-film#0",
+   "section": "Lead",
+   "text": "Based on the 1938 John W.",
+   "links": [
+    {
+     "text": "John W. Campbell Jr.",
+     "title": "John W. Campbell",
+     "qid": "Q435056",
+     "description": "American science fiction writer and editor (1910–1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#1",
+   "section": "Lead",
+   "text": "Campbell Jr. novella Who Goes There?, it tells the story of a group of American researchers in Antarctica who encounter the eponymous \"Thing\", an extraterrestrial life-form that assimilates, then imitates, other organisms.",
+   "links": [
+    {
+     "text": "Who Goes There?",
+     "title": "Who Goes There?",
+     "qid": "Q7617836",
+     "description": "1938 American science fiction novella",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1938
+    },
+    {
+     "text": "Antarctica",
+     "title": "Antarctica",
+     "qid": "Q51",
+     "description": "Earth's southernmost continent",
+     "instanceOf": [
+      "Q5107",
+      "Q82794",
+      "Q312461",
+      "Q2418896",
+      "Q2221906"
+     ],
+     "year": null
+    },
+    {
+     "text": "Thing",
+     "title": "Thing (The Thing)",
+     "qid": "Q121833080",
+     "description": "Fictional character",
+     "instanceOf": [
+      "Q3658341",
+      "Q15773347",
+      "Q1307329",
+      "Q116310240",
+      "Q30174902"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#2",
+   "section": "Lead",
+   "text": "Many reasons have been cited for its failure to impress audiences: competition from films such as Universal's own E.T. the Extra-Terrestrial, which offered an optimistic view of alien visitation; a summer that had been filled with successful science fiction and fantasy films; and an audience living through a recession, diametrically opposed to The Thing's nihilistic and bleak tone.",
+   "links": [
+    {
+     "text": "E.T. the Extra-Terrestrial",
+     "title": "E.T. the Extra-Terrestrial",
+     "qid": "Q11621",
+     "description": "1982 film by Steven Spielberg",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "a recession",
+     "title": "Early 1980s recession",
+     "qid": "Q5326569",
+     "description": "Global economic recession",
+     "instanceOf": [
+      "Q290178"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#3",
+   "section": "Plot",
+   "text": "Blair autopsies the Dog-Thing and surmises that it is an organism that can perfectly imitate other life forms.",
+   "links": [
+    {
+     "text": "Dog-Thing",
+     "title": "Thing (The Thing)",
+     "qid": "Q121833080",
+     "description": "Fictional character",
+     "instanceOf": [
+      "Q3658341",
+      "Q15773347",
+      "Q1307329",
+      "Q116310240",
+      "Q30174902"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#4",
+   "section": "Development",
+   "text": "Even so, the success of Ridley Scott's 1979 science fiction horror film Alien helped revitalize the project, at which point Carpenter became loosely attached following his success with his influential slasher film Halloween (1978).",
+   "links": [
+    {
+     "text": "Ridley Scott",
+     "title": "Ridley Scott",
+     "qid": "Q56005",
+     "description": "English filmmaker (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alien",
+     "title": "Alien (film)",
+     "qid": "Q103569",
+     "description": "1979 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    },
+    {
+     "text": "slasher film",
+     "title": "Slasher film",
+     "qid": "Q853630",
+     "description": "Horror film subgenre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Halloween",
+     "title": "Halloween (1978 film)",
+     "qid": "Q221103",
+     "description": "Film by John Carpenter",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#5",
+   "section": "Other media",
+   "text": "A pinball table based on The Thing is featured in Pinball M (2023), including R.",
+   "links": [
+    {
+     "text": "Pinball M",
+     "title": "Pinball FX (2023 video game)",
+     "qid": "Q120802737",
+     "description": "2023 pinball video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#6",
+   "section": "Other media",
+   "text": "Characters from, and an area based on The Thing appear in the 2024 video game Funko Fusion.",
+   "links": [
+    {
+     "text": "Funko Fusion",
+     "title": "Funko Fusion",
+     "qid": "Q125706527",
+     "description": "2024 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#7",
+   "section": "Retrospective reassessment",
+   "text": "On Metacritic, a similar website that aggregates both past and present reviews, the film has a weighted average score of 57 out of 100 based on 13 critics, indicating \"mixed or average reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#8",
+   "section": "Cultural influence",
+   "text": "It is listed in the film reference book 1001 Movies You Must See Before You Die, which says \"one of the most influential horror movies of the 1980s, much imitated but rarely bettered ...",
+   "links": [
+    {
+     "text": "1001 Movies You Must See Before You Die",
+     "title": "1001 Movies You Must See Before You Die",
+     "qid": "Q929091",
+     "description": "2003 book edited by Steven Jay Schneider",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#9",
+   "section": "Cultural influence",
+   "text": "Several filmmakers have spoken of their appreciation for The Thing or cited its influence on their own work, including Guillermo del Toro, James DeMonaco, J.",
+   "links": [
+    {
+     "text": "Guillermo del Toro",
+     "title": "Guillermo del Toro",
+     "qid": "Q219124",
+     "description": "Mexican filmmaker (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "James DeMonaco",
+     "title": "James DeMonaco",
+     "qid": "Q3161013",
+     "description": "American filmmaker (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "J. J. Abrams",
+     "title": "J. J. Abrams",
+     "qid": "Q188137",
+     "description": "American filmmaker (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#10",
+   "section": "Cultural influence",
+   "text": "In 2011, The New York Times asked prominent horror filmmakers what film they had found the scariest; John Sayles and Edgar Wright cited The Thing.",
+   "links": [
+    {
+     "text": "John Sayles",
+     "title": "John Sayles",
+     "qid": "Q2141212",
+     "description": "American film director, screenwriter and novelist (born 1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Edgar Wright",
+     "title": "Edgar Wright",
+     "qid": "Q522057",
+     "description": "English filmmaker (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#11",
+   "section": "Cultural influence",
+   "text": "Tarantino also cited The Thing as an inspiration for his 1992 film Reservoir Dogs.",
+   "links": [
+    {
+     "text": "Reservoir Dogs",
+     "title": "Reservoir Dogs",
+     "qid": "Q72962",
+     "description": "1992 American crime film by Quentin Tarantino",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#12",
+   "section": "Cultural influence",
+   "text": "In 2017, a 400-page art book was released featuring art inspired by The Thing, with contributions from 350 artists, a foreword by director Eli Roth, and an afterword by Carpenter.",
+   "links": [
+    {
+     "text": "Eli Roth",
+     "title": "Eli Roth",
+     "qid": "Q358714",
+     "description": "American film director and screenwriter (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#13",
+   "section": "Cultural influence",
+   "text": "The 2007 Halloween Horror Nights event at Universal Studios in Orlando, Florida, featured \"The Thing: Assimilation\", a haunted attraction based on the film.",
+   "links": [
+    {
+     "text": "Halloween Horror Nights",
+     "title": "Universal's Halloween Horror Nights",
+     "qid": "Q5643104",
+     "description": "Annual Halloween event at Universal Studios theme parks",
+     "instanceOf": [
+      "Q11483816"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "haunted attraction",
+     "title": "Haunted attraction",
+     "qid": "Q1139917",
+     "description": "Horror-themed recreational venue",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-thing-1982-film#14",
+   "section": "Works cited",
+   "text": "\"Even Shape-Shifting Aliens Will Love This Gorgeous Art Inspired by John Carpenter's The Thing\". io9.",
+   "links": [
+    {
+     "text": "io9",
+     "title": "Io9",
+     "qid": "Q575871",
+     "description": "Blog",
+     "instanceOf": [
+      "Q35127",
+      "Q30849"
+     ],
+     "year": 2008
+    }
+   ]
+  }
+ ]
+}

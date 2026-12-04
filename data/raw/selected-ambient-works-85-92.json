@@ -1,0 +1,108 @@
+{
+ "work": {
+  "title": "Selected Ambient Works 85–92",
+  "qid": "Q970352",
+  "description": "1992 studio album by Aphex Twin",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1992,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q223161"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "selected-ambient-works-85-92#0",
+   "section": "Background",
+   "text": "It was played on the influential London radio station Kiss FM, giving it wide exposure in the dance music scene.",
+   "links": [
+    {
+     "text": "Kiss FM",
+     "title": "Kiss (UK radio station)",
+     "qid": "Q6416895",
+     "description": "British radio station based in London",
+     "instanceOf": [
+      "Q14350"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "selected-ambient-works-85-92#1",
+   "section": "Composition",
+   "text": "According to The Independent, it pays homage to the \"refracted minimalism\" of the composers Philip Glass and Karlheinz Stockhausen.",
+   "links": [
+    {
+     "text": "Philip Glass",
+     "title": "Philip Glass",
+     "qid": "Q189729",
+     "description": "American composer (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Karlheinz Stockhausen",
+     "title": "Karlheinz Stockhausen",
+     "qid": "Q154556",
+     "description": "German composer (1928–2007)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "selected-ambient-works-85-92#2",
+   "section": "Composition",
+   "text": "According to AllMusic's Anthony Tognazzini, the album draws from the club rhythms of techno and acid house, but adds melodic elements \"of great subtlety, beauty, and atmospheric texture\".",
+   "links": [
+    {
+     "text": "AllMusic",
+     "title": "AllMusic",
+     "qid": "Q31181",
+     "description": "American online music database",
+     "instanceOf": [
+      "Q59825643",
+      "Q35127"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "club rhythms",
+     "title": "Electronic dance music",
+     "qid": "Q851213",
+     "description": "Broad category of electronic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "acid house",
+     "title": "Acid house",
+     "qid": "Q341364",
+     "description": "Subgenre of house music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1987
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,598 @@
+{
+ "work": {
+  "title": "Adventure Time",
+  "qid": "Q53093",
+  "description": "American animated television series",
+  "instanceOf": [
+   "Q117467246"
+  ],
+  "year": 2010,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q16731373",
+    "Q16875275",
+    "Q16733076",
+    "Q17386526",
+    "Q3336504",
+    "Q3195292"
+   ],
+   "screenwriter": [
+    "Q3246742",
+    "Q16733076",
+    "Q3195292",
+    "Q16875275",
+    "Q12569944",
+    "Q16875276"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q3246742"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "adventure-time#0",
+   "section": "Lead",
+   "text": "Ward's creation is based on his 2007 short film that aired on Nicktoons as a pilot on Frederator's Random!",
+   "links": [
+    {
+     "text": "short film",
+     "title": "Adventure Time (2007 TV film)",
+     "qid": "Q7194327",
+     "description": "2007 TV series or program",
+     "instanceOf": [
+      "Q17517379",
+      "Q653916"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Nicktoons",
+     "title": "Nicktoons (American TV channel)",
+     "qid": "Q18878",
+     "description": "American kids channel",
+     "instanceOf": [
+      "Q1254874",
+      "Q561068"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "pilot",
+     "title": "Television pilot",
+     "qid": "Q653916",
+     "description": "Trial episode made to sell a television series",
+     "instanceOf": [
+      "Q110562117"
+     ],
+     "year": null
+    },
+    {
+     "text": "Random! Cartoons",
+     "title": "Random! Cartoons",
+     "qid": "Q15711109",
+     "description": "Television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#1",
+   "section": "Lead",
+   "text": "The series drew inspiration from a variety of sources, including the fantasy role-playing game Dungeons & Dragons and video games.",
+   "links": [
+    {
+     "text": "role-playing game",
+     "title": "Role-playing game",
+     "qid": "Q160738",
+     "description": "Game in which players assume the roles of characters in a fictional setting",
+     "instanceOf": [
+      "Q107551175",
+      "Q66467327",
+      "Q47728"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#2",
+   "section": "Lead",
+   "text": "It was produced using hand-drawn animation; action and dialogue for episodes were decided by storyboard artists based on rough outlines.",
+   "links": [
+    {
+     "text": "episodes",
+     "title": "List of Adventure Time episodes",
+     "qid": "Q2505082",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "storyboard artists",
+     "title": "Storyboard artist",
+     "qid": "Q5762300",
+     "description": "Person who creates storyboards for advertising agencies and film productions",
+     "instanceOf": [
+      "Q28640"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#3",
+   "section": "Lead",
+   "text": "Of the many comic book spin-offs based on the series, one received an Eisner Award and two Harvey Awards.",
+   "links": [
+    {
+     "text": "Eisner Award",
+     "title": "Eisner Awards",
+     "qid": "Q842614",
+     "description": "American comic book award",
+     "instanceOf": [
+      "Q107655869",
+      "Q28869447"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Harvey Awards",
+     "title": "Harvey Awards",
+     "qid": "Q512814",
+     "description": "American comic book award",
+     "instanceOf": [
+      "Q28869447",
+      "Q107655869",
+      "Q618779"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#4",
+   "section": "Premise",
+   "text": "Jake, on the other hand, is based on Tripper Harrison, Bill Murray's character in Meatballs.",
+   "links": [
+    {
+     "text": "Bill Murray",
+     "title": "Bill Murray",
+     "qid": "Q29250",
+     "description": "American actor and comedian (born 1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Meatballs",
+     "title": "Meatballs (film)",
+     "qid": "Q2601425",
+     "description": "1979 comedy film by Ivan Reitman",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#5",
+   "section": "Concept and creation",
+   "text": "According to series creator Pendleton Ward, the show's style was influenced by his time attending the California Institute of the Arts (CalArts) and his experiences working as a writer and storyboard artist on The Marvelous Misadventures of Flapjack, a series that ran on Cartoon Network from 2008 until 2010.",
+   "links": [
+    {
+     "text": "California Institute of the Arts",
+     "title": "California Institute of the Arts",
+     "qid": "Q1026827",
+     "description": "American private art school",
+     "instanceOf": [
+      "Q383092",
+      "Q380093",
+      "Q23002054",
+      "Q902104"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "storyboard",
+     "title": "Storyboard",
+     "qid": "Q334667",
+     "description": "Use of graphics to plan a film or story",
+     "instanceOf": [
+      "Q88789639"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Marvelous Misadventures of Flapjack",
+     "title": "The Marvelous Misadventures of Flapjack",
+     "qid": "Q367313",
+     "description": "American animated television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#6",
+   "section": "Concept and creation",
+   "text": "In an interview with Animation World Network, Ward said he strove to combine Adventure Time's subversive humor with \"beautiful\" moments, using Hayao Miyazaki's film My Neighbor Totoro as inspiration for the latter.",
+   "links": [
+    {
+     "text": "Animation World Network",
+     "title": "Animation World Network",
+     "qid": "Q2850045",
+     "description": "Online publishing agency dedicated to animation",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Hayao Miyazaki",
+     "title": "Hayao Miyazaki",
+     "qid": "Q55400",
+     "description": "Japanese animator and artist (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "My Neighbor Totoro",
+     "title": "My Neighbor Totoro",
+     "qid": "Q39571",
+     "description": "1988 film by Hayao Miyazaki",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#7",
+   "section": "Concept and creation",
+   "text": "Rob Sorcher, the chief content officer at Cartoon Network, was influential in getting the network to take a chance on the show; he recognized the series as \"something that felt really indie ... comic book-y [and] new\".",
+   "links": [
+    {
+     "text": "Rob Sorcher",
+     "title": "Rob Sorcher",
+     "qid": "Q24007487",
+     "description": "American television producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#8",
+   "section": "Concept and creation",
+   "text": "After Cartoon Network rejected the initial story, Ward, McHale, and Muto storyboarded \"The Enchiridion!\" to emulate the original Nicktoons short.",
+   "links": [
+    {
+     "text": "The Enchiridion!",
+     "title": "The Enchiridion!",
+     "qid": "Q17060457",
+     "description": "5th episode of the 1st season of Adventure Time",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#9",
+   "section": "Writing and storyboarding",
+   "text": "He has also cited the fantasy role-playing game Dungeons & Dragons—of which many of the show's writers are devotees—as an inspiration for the show.",
+   "links": [
+    {
+     "text": "role-playing game",
+     "title": "Role-playing game",
+     "qid": "Q160738",
+     "description": "Game in which players assume the roles of characters in a fictional setting",
+     "instanceOf": [
+      "Q107551175",
+      "Q66467327",
+      "Q47728"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#10",
+   "section": "Writing and storyboarding",
+   "text": "Former storyboard artist and creative director Cole Sanchez said episode scripts are either created by expanding the good ideas produced by these writing games, or are based on an idea proposed by a storyboard artist in the hope it can be developed into an episode.",
+   "links": [
+    {
+     "text": "Cole Sanchez",
+     "title": "Cole Sanchez",
+     "qid": "Q16875275",
+     "description": "American artist and voice actor",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#11",
+   "section": "Writing and storyboarding",
+   "text": "While many cartoons are based on script pitches to network executives, Cartoon Network allowed Adventure Time to \"build their own teams organically\" and communicate using storyboards and animatics.",
+   "links": [
+    {
+     "text": "animatics",
+     "title": "Storyboard",
+     "qid": "Q334667",
+     "description": "Use of graphics to plan a film or story",
+     "instanceOf": [
+      "Q88789639"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#12",
+   "section": "Animation",
+   "text": "Executive producer Fred Seibert compared the show's animation style to that of Felix the Cat and various Max Fleischer cartoons, but said its world was equally inspired by \"the world of videogames [sic]\".",
+   "links": [
+    {
+     "text": "Fred Seibert",
+     "title": "Fred Seibert",
+     "qid": "Q3086955",
+     "description": "American television producer and media proprietor",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Felix the Cat",
+     "title": "Felix the Cat (TV series)",
+     "qid": "Q5442384",
+     "description": "American animated television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Max Fleischer",
+     "title": "Max Fleischer",
+     "qid": "Q93788",
+     "description": "American animator and inventor (1883–1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "sic",
+     "title": "Sic",
+     "qid": "Q192003",
+     "description": "Indicates an intentional reproduction in quotation",
+     "instanceOf": [
+      "Q3062294",
+      "Q8171"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#13",
+   "section": "Animation",
+   "text": "For instance, the second-season episode \"Guardians of Sunshine\" was partly rendered in 3D to emulate the style of a video game.",
+   "links": [
+    {
+     "text": "second-season",
+     "title": "Adventure Time season 2",
+     "qid": "Q4686549",
+     "description": "Season of television series",
+     "instanceOf": [
+      "Q3464665"
+     ],
+     "year": null
+    },
+    {
+     "text": "Guardians of Sunshine",
+     "title": "Guardians of Sunshine",
+     "qid": "Q21006941",
+     "description": "16th episode of the 2nd season of Adventure Time",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#14",
+   "section": "Title sequence and music",
+   "text": "Inspired by the title sequences of The Simpsons and Pee-wee's Playhouse, Ward developed a new title sequence featuring a panning sweep of the Land of Ooo while a synthesizer note rose slowly until the main theme was played.",
+   "links": [
+    {
+     "text": "The Simpsons",
+     "title": "The Simpsons",
+     "qid": "Q886",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Pee-wee's Playhouse",
+     "title": "Pee-wee's Playhouse",
+     "qid": "Q7160103",
+     "description": "American television series (1986–1990)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#15",
+   "section": "Title sequence and music",
+   "text": "For this part of the sequence, Ward was inspired by the \"simple\" aspects of the introduction to the 2007 comedy film Superbad.",
+   "links": [
+    {
+     "text": "Superbad",
+     "title": "Superbad",
+     "qid": "Q679611",
+     "description": "2007 film by Greg Mottola",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#16",
+   "section": "Setting and mythology",
+   "text": "Ward has said the series' post-apocalyptic elements were influenced by the 1979 film Mad Max.",
+   "links": [
+    {
+     "text": "Mad Max",
+     "title": "Mad Max (film)",
+     "qid": "Q248775",
+     "description": "1979 Australian dystopian action film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#17",
+   "section": "Critical reception",
+   "text": "The newspaper Metro cited the show's frightening situations, occasional adult themes, and use of innuendo as reasons why parents might not want their young children watching it.",
+   "links": [
+    {
+     "text": "Metro",
+     "title": "Metro (British newspaper)",
+     "qid": "Q3307433",
+     "description": "British tabloid newspaper",
+     "instanceOf": [
+      "Q1110794"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "innuendo",
+     "title": "Innuendo",
+     "qid": "Q1499811",
+     "description": "Suggestive remark",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#18",
+   "section": "Other literature",
+   "text": "Two volumes with collections of the show's title cards have also been released, as has a cookbook with recipes inspired by the show, and a series of prose novels published under the header \"Epic Tales from Adventure Time\" (which includes The Untamed Scoundrel, Queen of Rogues, The Lonesome Outlaw, and The Virtue of Ardor, all of which were published under the pseudonym \"T.",
+   "links": [
+    {
+     "text": "title cards",
+     "title": "Intertitle",
+     "qid": "Q245069",
+     "description": "Piece of filmed, printed text",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "pseudonym",
+     "title": "Pseudonym",
+     "qid": "Q61002",
+     "description": "Fictitious name used for a particular purpose",
+     "instanceOf": [
+      "Q27949697"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#19",
+   "section": "Video games",
+   "text": "The first game based on the series, Adventure Time: Hey Ice King!",
+   "links": [
+    {
+     "text": "Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!",
+     "title": "Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!",
+     "qid": "Q620733",
+     "description": "2012 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "adventure-time#20",
+   "section": "Other appearances",
+   "text": "A collectible card game called Card Wars, inspired by the fourth-season episode of the same name, has also been released.",
+   "links": [
+    {
+     "text": "collectible card game",
+     "title": "Collectible card game",
+     "qid": "Q734698",
+     "description": "Game played using specialized playing cards",
+     "instanceOf": [
+      "Q107551175"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

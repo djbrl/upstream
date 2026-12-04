@@ -1,0 +1,1334 @@
+{
+ "work": {
+  "title": "Lemonade (album)",
+  "qid": "Q23905116",
+  "description": "2016 studio album by Beyoncé",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2016,
+  "medium": "album",
+  "credits": {
+   "director": [
+    "Q36153",
+    "Q6347028",
+    "Q254971",
+    "Q538145"
+   ],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q36153"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "lemonade-beyonce-album#0",
+   "section": "Lead",
+   "text": "Beyoncé conceived Lemonade as a concept album that explores the historical Black female experience in the United States, allegorized as a personal journey through marital betrayal and healing, and structured as a song cycle based on the Kübler-Ross model.",
+   "links": [
+    {
+     "text": "concept album",
+     "title": "Concept album",
+     "qid": "Q207393",
+     "description": "Album that tells a self-contained story",
+     "instanceOf": [
+      "Q59913930",
+      "Q108040195",
+      "Q106043376"
+     ],
+     "year": null
+    },
+    {
+     "text": "Black female experience in the United States",
+     "title": "Black women",
+     "qid": "Q28401147",
+     "description": "Women who are of sub-Saharan African descent",
+     "instanceOf": [
+      "Q111972519"
+     ],
+     "year": null
+    },
+    {
+     "text": "song cycle",
+     "title": "Song cycle",
+     "qid": "Q893466",
+     "description": "Group of songs designed to be performed in sequence as a single entity",
+     "instanceOf": [
+      "Q107487333"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kübler-Ross model",
+     "title": "Five stages of grief",
+     "qid": "Q1267167",
+     "description": "Concept in psychology",
+     "instanceOf": [
+      "Q1979154"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#1",
+   "section": "Background",
+   "text": "The album received widespread commercial and critical success, and its innovative surprise-release and visual format influenced how music is released in the digital age.",
+   "links": [
+    {
+     "text": "surprise-release",
+     "title": "Surprise album",
+     "qid": "Q97860978",
+     "description": "Music album released with little or no prior publicity",
+     "instanceOf": [
+      "Q59913930",
+      "Q108040195"
+     ],
+     "year": null
+    },
+    {
+     "text": "visual",
+     "title": "Visual album",
+     "qid": "Q97556069",
+     "description": "Type of concept album",
+     "instanceOf": [
+      "Q108040195",
+      "Q59913930"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#2",
+   "section": "Black feminism",
+   "text": "The music draws inspiration from Black female blues musicians such as Shug Avery, Bessie Smith and Sister Rosetta Tharpe, who also used their personal trauma to empower Black women, and samples songs originally recorded by Black women, namely Memphis Minnie and Dionne Warwick, but whose most famous recordings are by male or white artists.",
+   "links": [
+    {
+     "text": "blues",
+     "title": "Blues",
+     "qid": "Q9759",
+     "description": "Music genre originating in 1860s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1890
+    },
+    {
+     "text": "Bessie Smith",
+     "title": "Bessie Smith",
+     "qid": "Q93349",
+     "description": "American blues singer (1892–1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sister Rosetta Tharpe",
+     "title": "Sister Rosetta Tharpe",
+     "qid": "Q438106",
+     "description": "American gospel and rock musician (1915–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Memphis Minnie",
+     "title": "Memphis Minnie",
+     "qid": "Q464728",
+     "description": "American blues guitarist and singer-songwriter (1897–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dionne Warwick",
+     "title": "Dionne Warwick",
+     "qid": "Q234695",
+     "description": "American singer (born 1940)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#3",
+   "section": "Black feminism",
+   "text": "The visuals drew inspiration from works by Black feminists such as Julie Dash's Daughters Of The Dust, Alice Walker's In Search Of Our Mothers' Gardens, and Toni Morrison's The Bluest Eye.",
+   "links": [
+    {
+     "text": "Julie Dash",
+     "title": "Julie Dash",
+     "qid": "Q3189195",
+     "description": "American filmmaker and author (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Daughters Of The Dust",
+     "title": "Daughters of the Dust",
+     "qid": "Q3285003",
+     "description": "1991 film by Julie Dash",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Alice Walker",
+     "title": "Alice Walker",
+     "qid": "Q215868",
+     "description": "American author and activist (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "In Search Of Our Mothers' Gardens",
+     "title": "In Search of Our Mothers' Gardens",
+     "qid": "Q6010686",
+     "description": "Book by Alice Walker",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Toni Morrison",
+     "title": "Toni Morrison",
+     "qid": "Q72334",
+     "description": "American novelist and editor (1931–2019)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Bluest Eye",
+     "title": "The Bluest Eye",
+     "qid": "Q1069956",
+     "description": "1970 novel by Toni Morrison",
+     "instanceOf": [
+      "Q7725634",
+      "Q49100005"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#4",
+   "section": "Black feminism",
+   "text": "Other influences for Lemonade include literary work by Black women focusing on themes including African-American folklore (such as Zora Neale Hurston's Their Eyes Were Watching God) and Afrofuturism (such as Octavia Butler's Kindred).",
+   "links": [
+    {
+     "text": "African-American folklore",
+     "title": "African-American folktales",
+     "qid": "Q4689640",
+     "description": "Storytelling and oral history",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Zora Neale Hurston",
+     "title": "Zora Neale Hurston",
+     "qid": "Q220480",
+     "description": "American author, anthropologist, filmmaker (1891–1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Their Eyes Were Watching God",
+     "title": "Their Eyes Were Watching God",
+     "qid": "Q1476619",
+     "description": "1937 novel by Zora Neale Hurston",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1937
+    },
+    {
+     "text": "Afrofuturism",
+     "title": "Afrofuturism",
+     "qid": "Q3362516",
+     "description": "Cultural aesthetic and philosophy",
+     "instanceOf": [
+      "Q1194240",
+      "Q2198855",
+      "Q12909644",
+      "Q223393"
+     ],
+     "year": null
+    },
+    {
+     "text": "Octavia Butler",
+     "title": "Octavia E. Butler",
+     "qid": "Q239739",
+     "description": "American science fiction writer (1947–2006)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kindred",
+     "title": "Kindred (novel)",
+     "qid": "Q6410642",
+     "description": "1979 novel by Octavia E. Butler",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#5",
+   "section": "African-American culture",
+   "text": "Beyoncé appears wearing a tignon, in reference to Louisiana's tignon laws implemented in 1786 that limited African-American women's dress in order to maintain the state's racist social hierarchies.",
+   "links": [
+    {
+     "text": "tignon",
+     "title": "Tignon",
+     "qid": "Q3528335",
+     "description": "Head scarf worn by Creole women of African descent",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "tignon laws",
+     "title": "Tignon law",
+     "qid": "Q105616584",
+     "description": "1786 Louisiana law",
+     "instanceOf": [
+      "Q820655"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#6",
+   "section": "African-American culture",
+   "text": "The film also contains references to African religion and spirituality, such as Yoruba ori body paint in \"Sorry\", allusions to the loa Erzulie Red-Eyes in \"Don't Hurt Yourself\", and Beyoncé's initiation into the Santería religion and embodiment of the Yoruba orisha Oshun in \"Hold Up\".",
+   "links": [
+    {
+     "text": "African religion and spirituality",
+     "title": "African traditional religions",
+     "qid": "Q386498",
+     "description": "Diverse traditional beliefs and practices of African people",
+     "instanceOf": [
+      "Q9174",
+      "Q110401222"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yoruba",
+     "title": "Yoruba religion",
+     "qid": "Q1086440",
+     "description": "West-African religion",
+     "instanceOf": [
+      "Q1189816"
+     ],
+     "year": null
+    },
+    {
+     "text": "ori",
+     "title": "Ori (Yoruba)",
+     "qid": "Q7102200",
+     "description": "Metaphysical concept in the Yoruba religion",
+     "instanceOf": [
+      "Q151885"
+     ],
+     "year": null
+    },
+    {
+     "text": "loa",
+     "title": "Lwa",
+     "qid": "Q752920",
+     "description": "Haitian Vodou spirits",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Erzulie",
+     "title": "Erzulie",
+     "qid": "Q1359465",
+     "description": "Family of Voodoo spirits",
+     "instanceOf": [
+      "Q752920"
+     ],
+     "year": null
+    },
+    {
+     "text": "Santería",
+     "title": "Santería",
+     "qid": "Q927277",
+     "description": "African diasporic religion from Cuba",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "orisha",
+     "title": "Orisha",
+     "qid": "Q290460",
+     "description": "Divine beings in the Yoruba religion and its derivatives in the African diaspora",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Oshun",
+     "title": "Oshun",
+     "qid": "Q1851943",
+     "description": "Yoruba orisha",
+     "instanceOf": [
+      "Q1916821",
+      "Q290460"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#7",
+   "section": "African-American culture",
+   "text": "However, on the closer \"All Night\", Beyoncé is seen above ground, walking on top of the ruins of the fort in an antebellum-style dress made in West African material, possibly inspired by artist Yinka Shonibare who is known for reclaiming \"European import — the cloth — to remake symbols of European cultural dominance in the spirit of Africa\".",
+   "links": [
+    {
+     "text": "antebellum",
+     "title": "Antebellum South",
+     "qid": "Q7201622",
+     "description": "Historical period in the Southern United States from 1815 to 1861",
+     "instanceOf": [
+      "Q11514315",
+      "Q186081"
+     ],
+     "year": 1812
+    },
+    {
+     "text": "West African",
+     "title": "West Africa",
+     "qid": "Q4412",
+     "description": "Westernmost region of the African continent",
+     "instanceOf": [
+      "Q82794",
+      "Q3502482"
+     ],
+     "year": null
+    },
+    {
+     "text": "Yinka Shonibare",
+     "title": "Yinka Shonibare",
+     "qid": "Q4526104",
+     "description": "British artist (born 1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#8",
+   "section": "African-American culture",
+   "text": "More broadly, Beyoncé reclaims genres that were influenced by African Americans that are now seen as predominantly white genres on Lemonade, such as rock in \"Don't Hurt Yourself\" and country in \"Daddy Lessons\".",
+   "links": [
+    {
+     "text": "rock",
+     "title": "Rock music",
+     "qid": "Q11399",
+     "description": "Broad genre of popular music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1948
+    },
+    {
+     "text": "country",
+     "title": "Country music",
+     "qid": "Q83440",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q589183"
+     ],
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#9",
+   "section": "Critical reception",
+   "text": "At Metacritic, which assigns a normalized rating out of 100 to reviews from mainstream publications, the album received a weighted average score of 92, based on 33 reviews, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "normalized",
+     "title": "Standard score",
+     "qid": "Q1050272",
+     "description": "How many standard deviations apart from the mean an observed datum is",
+     "instanceOf": [
+      "Q12202238"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#10",
+   "section": "Critical reception",
+   "text": "Critics described the album as sonically adventurous and experimental with its diverse musical styles and references, which Pitchfork's Jillian Mapes said positioned Beyoncé as \"a new kind of post-genre pop star\".",
+   "links": [
+    {
+     "text": "Pitchfork",
+     "title": "Pitchfork (website)",
+     "qid": "Q721140",
+     "description": "American online music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q1327300",
+      "Q35127",
+      "Q1591288"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#11",
+   "section": "Accolades",
+   "text": "The Washington Post named Lemonade one of the 25 most influential works in American culture, alongside the Star-Spangled Banner and Mickey Mouse, with writer Ashley Fetters Maloy citing its \"audacious and ambitious\" scope, popularization of visual albums and surprise albums, and impact on discussions on gender and racial equality.",
+   "links": [
+    {
+     "text": "The Washington Post",
+     "title": "The Washington Post",
+     "qid": "Q166032",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1877
+    },
+    {
+     "text": "Star-Spangled Banner",
+     "title": "Star-Spangled Banner (flag)",
+     "qid": "Q3979151",
+     "description": "Flag that flew over Fort McHenry in Baltimore during the War of 1812",
+     "instanceOf": [
+      "Q14660"
+     ],
+     "year": 1813
+    },
+    {
+     "text": "Mickey Mouse",
+     "title": "Mickey Mouse",
+     "qid": "Q11934",
+     "description": "Disney cartoon character and mascot",
+     "instanceOf": [
+      "Q119228985",
+      "Q1114461",
+      "Q15711870",
+      "Q15773317",
+      "Q15773347",
+      "Q1569167",
+      "Q112161269",
+      "Q386208"
+     ],
+     "year": 1928
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#12",
+   "section": "Awards",
+   "text": "Adroitly bringing together stories about betrayal, renewal, and hope, Lemonade draws from the prolific literary, musical, cinematic, and aesthetic sensibilities of black cultural producers to create a rich tapestry of poetic innovation.",
+   "links": [
+    {
+     "text": "literary",
+     "title": "African-American literature",
+     "qid": "Q388170",
+     "description": "Body of literature by Americans of African descent",
+     "instanceOf": [
+      "Q223393"
+     ],
+     "year": null
+    },
+    {
+     "text": "musical",
+     "title": "Music of the African diaspora",
+     "qid": "Q6942343",
+     "description": "Musical traditions of the African diaspora",
+     "instanceOf": [
+      "Q106537557",
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "cinematic",
+     "title": "Black film",
+     "qid": "Q48816645",
+     "description": "Film largely featuring or representing black people",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "aesthetic",
+     "title": "African-American art",
+     "qid": "Q4689680",
+     "description": "Visual arts of the people of African descent in the United States of America",
+     "instanceOf": [
+      "Q97219126"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#13",
+   "section": "Music films",
+   "text": "Joe Coscarelli of The New York Times describes how \"some brand-name acts are following Beyoncé's blueprint with high-concept mini-movies that can add artistic heft to projects,\" with Frank Ocean's Endless and Drake's Please Forgive Me cited as examples of artists' projects inspired by Lemonade.",
+   "links": [
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    },
+    {
+     "text": "Frank Ocean",
+     "title": "Frank Ocean",
+     "qid": "Q357645",
+     "description": "American singer (born 1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Endless",
+     "title": "Endless (Frank Ocean album)",
+     "qid": "Q25351647",
+     "description": "2016 visual album by Frank Ocean",
+     "instanceOf": [
+      "Q10590726"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Drake",
+     "title": "Drake (musician)",
+     "qid": "Q33240",
+     "description": "Canadian rapper and singer (born 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Please Forgive Me",
+     "title": "Drake (musician)",
+     "qid": "Q33240",
+     "description": "Canadian rapper and singer (born 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#14",
+   "section": "Contemporaries",
+   "text": "American singer Sabrina Carpenter credited Lemonade with inspiring her to not limit herself, explaining that the album \"really transcended every genre\" which made her \"feel like I didn't have to just stay in a box from there on out\".",
+   "links": [
+    {
+     "text": "Sabrina Carpenter",
+     "title": "Sabrina Carpenter",
+     "qid": "Q7396400",
+     "description": "American singer, songwriter and actress (born 1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#15",
+   "section": "Contemporaries",
+   "text": "American rapper Cardi B was inspired by Lemonade for Am I the Drama?",
+   "links": [
+    {
+     "text": "Cardi B",
+     "title": "Cardi B",
+     "qid": "Q29033668",
+     "description": "American rapper (born 1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Am I the Drama?",
+     "title": "Am I the Drama?",
+     "qid": "Q135035860",
+     "description": "2025 studio album by Cardi B",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2025
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#16",
+   "section": "Contemporaries",
+   "text": "American singer Fergie said that she was inspired by Lemonade to create a visual counterpart for her album Double Dutchess (2017).",
+   "links": [
+    {
+     "text": "Fergie",
+     "title": "Fergie (singer)",
+     "qid": "Q180004",
+     "description": "American singer and songwriter (born 1975)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Double Dutchess",
+     "title": "Double Dutchess",
+     "qid": "Q27541557",
+     "description": "2017 studio album by Fergie",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#17",
+   "section": "Contemporaries",
+   "text": "British girl group Little Mix cited Lemonade as an inspiration for their album Glory Days (2016).",
+   "links": [
+    {
+     "text": "Little Mix",
+     "title": "Little Mix",
+     "qid": "Q158419",
+     "description": "English girl group",
+     "instanceOf": [
+      "Q641066"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Glory Days",
+     "title": "Glory Days (Little Mix album)",
+     "qid": "Q27465906",
+     "description": "2016 studio album by Little Mix",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2016
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#18",
+   "section": "Contemporaries",
+   "text": "American singer-songwriter Victoria Monét cited Lemonade as an inspiration for her work.",
+   "links": [
+    {
+     "text": "Victoria Monét",
+     "title": "Victoria Monét",
+     "qid": "Q19864989",
+     "description": "American singer-songwriter (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#19",
+   "section": "Contemporaries",
+   "text": "American comedian Lahna Turner released a visual album entitled Limeade in homage to Lemonade.",
+   "links": [
+    {
+     "text": "Lahna Turner",
+     "title": "Lahna Turner",
+     "qid": "Q83688411",
+     "description": "American comedian",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#20",
+   "section": "Contemporaries",
+   "text": "British singer-songwriter Arrow Benjamin was also inspired by Lemonade for his 2016 EP W.A.R.",
+   "links": [
+    {
+     "text": "Arrow Benjamin",
+     "title": "Arrow Benjamin",
+     "qid": "Q27805295",
+     "description": "Musical artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#21",
+   "section": "Contemporaries",
+   "text": "Ann Powers for NPR opined that Fiona Apple was influenced by Lemonade when implementing black musical traditions on her 2020 album Fetch the Bolt Cutters, while Jenna Wortham for The New York Times drew a parallel between both albums as \"blueprints for how to take in all that emotion and kind of how to push it back out in a way that's cathartic and constructive\".",
+   "links": [
+    {
+     "text": "Ann Powers",
+     "title": "Ann Powers",
+     "qid": "Q12066347",
+     "description": "American writer and music critic (born 1964)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "NPR",
+     "title": "NPR",
+     "qid": "Q671510",
+     "description": "American nonprofit media organization",
+     "instanceOf": [
+      "Q1061197",
+      "Q17084016",
+      "Q1126006",
+      "Q163740",
+      "Q141255352"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Fiona Apple",
+     "title": "Fiona Apple",
+     "qid": "Q228968",
+     "description": "American musician (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fetch the Bolt Cutters",
+     "title": "Fetch the Bolt Cutters",
+     "qid": "Q89226844",
+     "description": "2020 studio album by Fiona Apple",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "Jenna Wortham",
+     "title": "J Wortham",
+     "qid": "Q24851866",
+     "description": "American journalist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#22",
+   "section": "Art and literature",
+   "text": "Misha Green, creator of the 2020 television series Lovecraft Country, described how Lemonade inspired the direction and flow of the show's score, saying: \"What Beyoncé did on Lemonade, with bringing in the poems and taking us on this collage of a journey, that wasn't just music and visuals; [it was] also about words and using those words as a score.\"",
+   "links": [
+    {
+     "text": "Misha Green",
+     "title": "Misha Green",
+     "qid": "Q23540987",
+     "description": "American screenwriter, director, and producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lovecraft Country",
+     "title": "Lovecraft Country (TV series)",
+     "qid": "Q31202701",
+     "description": "2020 American horror drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#23",
+   "section": "Art and literature",
+   "text": "Bill Condon, director of the film Beauty and the Beast (2017), said the visuals of Lemonade inspired him: \"You look at Beyoncé's brilliant movie Lemonade, this genre is taking on so many different forms...",
+   "links": [
+    {
+     "text": "Bill Condon",
+     "title": "Bill Condon",
+     "qid": "Q361336",
+     "description": "American screenwriter and director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Beauty and the Beast",
+     "title": "Beauty and the Beast (2017 film)",
+     "qid": "Q19946102",
+     "description": "2017 film by Bill Condon",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#24",
+   "section": "Art and literature",
+   "text": "The Royal National Theatre's 2018 production of Shakespeare's Antony and Cleopatra featured a costume inspired by Lemonade, with costume designer Evie Gurney describing how she wanted to draw a parallel between Cleopatra and Beyoncé, as the latter is \"a woman in the public eye who was subject to a lot of scrutiny [and] actually created a platform for herself to take back the narrative of her own story, and it was an extraordinary act of power.\"",
+   "links": [
+    {
+     "text": "Royal National Theatre",
+     "title": "Royal National Theatre",
+     "qid": "Q511108",
+     "description": "Theatre in London, England",
+     "instanceOf": [
+      "Q708676",
+      "Q11812394",
+      "Q1060829",
+      "Q43229"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "Shakespeare",
+     "title": "William Shakespeare",
+     "qid": "Q692",
+     "description": "English playwright and poet (1564–1616)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Antony and Cleopatra",
+     "title": "Antony and Cleopatra",
+     "qid": "Q606830",
+     "description": "Play by William Shakespeare",
+     "instanceOf": [
+      "Q116476516"
+     ],
+     "year": 1623
+    },
+    {
+     "text": "Cleopatra",
+     "title": "Cleopatra",
+     "qid": "Q635",
+     "description": "Pharaoh of Egypt from 51 to 30 BC",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#25",
+   "section": "Art and literature",
+   "text": "The character of Catherine of Aragon in the West End and Broadway musical Six was inspired by \"Lemonade-era Beyoncé\".",
+   "links": [
+    {
+     "text": "Catherine of Aragon",
+     "title": "Catherine of Aragon",
+     "qid": "Q162819",
+     "description": "Queen of England from 1509 to 1533",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "West End",
+     "title": "West End theatre",
+     "qid": "Q1359589",
+     "description": "Professional theatre staged in London, England",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Broadway",
+     "title": "Broadway theatre",
+     "qid": "Q235065",
+     "description": "Type of theatre in New York City",
+     "instanceOf": [
+      "Q7777573"
+     ],
+     "year": null
+    },
+    {
+     "text": "Six",
+     "title": "Six (musical)",
+     "qid": "Q60752083",
+     "description": "British musical comedy",
+     "instanceOf": [
+      "Q58483083"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#26",
+   "section": "Art and literature",
+   "text": "Fashion stylist Salvador Camarena paid homage to Lemonade by designing a room dedicated to the album during Modernism Week, saying \"That album is such a visually stunning album.",
+   "links": [
+    {
+     "text": "Modernism Week",
+     "title": "Modernism Week",
+     "qid": "Q55623521",
+     "description": "Mid-century architecture and design event in Palm Springs, California, United States",
+     "instanceOf": [
+      "Q43229",
+      "Q18325436"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#27",
+   "section": "Art and literature",
+   "text": "The cover of Marvel's 2017 America comic book paid homage to the \"Formation\" music video, with its illustrator saying \"America is a comic that is all about representation, feminism and fighting for what's right...",
+   "links": [
+    {
+     "text": "Marvel's",
+     "title": "Marvel Comics",
+     "qid": "Q173496",
+     "description": "American comic book publisher",
+     "instanceOf": [
+      "Q1114515",
+      "Q2085381"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "America",
+     "title": "America Chavez",
+     "qid": "Q39069648",
+     "description": "Superhero appearing in Marvel Comics",
+     "instanceOf": [
+      "Q14831768"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#28",
+   "section": "Art and literature",
+   "text": "Marie Claire named lemonade drop as one of the most influential pop culture moments of the 2010s.",
+   "links": [
+    {
+     "text": "Marie Claire",
+     "title": "Marie Claire",
+     "qid": "Q778079",
+     "description": "Monthly women's fashion magazine",
+     "instanceOf": [
+      "Q1059863"
+     ],
+     "year": 1937
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#29",
+   "section": "Parodies and homages",
+   "text": "The \"Hold Up\" music video was also paid homage to in The Simpsons, Making a Scene with James Franco, The Ellen DeGeneres Show, The Late Show with Stephen Colbert, and The Daily Show.",
+   "links": [
+    {
+     "text": "The Simpsons",
+     "title": "The Simpsons",
+     "qid": "Q886",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "James Franco",
+     "title": "James Franco",
+     "qid": "Q306403",
+     "description": "American actor and filmmaker (born 1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Ellen DeGeneres Show",
+     "title": "The Ellen DeGeneres Show",
+     "qid": "Q839150",
+     "description": "American syndicated talk show (2003–2022)",
+     "instanceOf": [
+      "Q15416"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "The Late Show with Stephen Colbert",
+     "title": "The Late Show with Stephen Colbert",
+     "qid": "Q18151598",
+     "description": "American late-night talk show (2015–2026)",
+     "instanceOf": [
+      "Q5398426",
+      "Q139850703"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "The Daily Show",
+     "title": "The Daily Show",
+     "qid": "Q824192",
+     "description": "American late-night satirical news television program",
+     "instanceOf": [
+      "Q15416",
+      "Q5398426",
+      "Q139850703"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#30",
+   "section": "Parodies and homages",
+   "text": "In a Late Night with Seth Meyers sketch titled \"Beyoncé Lemonade Late Night Aftermath\", females staffers empowered by Lemonade paid homage to the visuals, costumes, songs and poetry featured in the film.",
+   "links": [
+    {
+     "text": "Late Night with Seth Meyers",
+     "title": "Late Night with Seth Meyers",
+     "qid": "Q15274593",
+     "description": "American late-night talk show",
+     "instanceOf": [
+      "Q5398426",
+      "Q139850703"
+     ],
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#31",
+   "section": "Parodies and homages",
+   "text": "The Season 2 premiere of Crazy Ex-Girlfriend featured a musical number that was an homage to Lemonade, including parodies of \"Formation\" and \"Pray You Catch Me\".",
+   "links": [
+    {
+     "text": "Crazy Ex-Girlfriend",
+     "title": "Crazy Ex-Girlfriend",
+     "qid": "Q19863017",
+     "description": "2010s musical television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#32",
+   "section": "Intellectual response",
+   "text": "University of Albany professor Janell Hobson produced a lesson plan based on her class on Lemonade, saying \"Beyoncé's Lemonade stimulates class discussions and assignments as a highly visible pop project striving to create deeper conversations on the meanings of Blackness, womanhood, and feminism.\"",
+   "links": [
+    {
+     "text": "University of Albany",
+     "title": "University at Albany",
+     "qid": "Q1780816",
+     "description": "Public university in Albany, New York, US",
+     "instanceOf": [
+      "Q875538",
+      "Q23002039"
+     ],
+     "year": 1844
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#33",
+   "section": "Race and identity",
+   "text": "In a 2020 New York Times article titled \"The African-American Art Shaping the 21st Century\", which contained 35 prominent black artists talking about the work that inspires them most, American actress Kerry Washington relayed about Lemonade as a game changer \"visually, musically, but also sociopolitically, and anthropologically.",
+   "links": [
+    {
+     "text": "New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    },
+    {
+     "text": "African-American Art",
+     "title": "African-American art",
+     "qid": "Q4689680",
+     "description": "Visual arts of the people of African descent in the United States of America",
+     "instanceOf": [
+      "Q97219126"
+     ],
+     "year": null
+    },
+    {
+     "text": "Kerry Washington",
+     "title": "Kerry Washington",
+     "qid": "Q232104",
+     "description": "American actress (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#34",
+   "section": "Race and identity",
+   "text": "Lemonade as a whole also inspired many think pieces, particularly written by black women, that analyze the messages and significance of the album, such as Miriam Bale for Billboard who named Lemonade \"a revolutionary work of black feminism\".",
+   "links": [
+    {
+     "text": "Billboard",
+     "title": "Billboard (magazine)",
+     "qid": "Q485240",
+     "description": "American weekly music magazine",
+     "instanceOf": [
+      "Q1002697",
+      "Q12340140",
+      "Q2085381",
+      "Q35127"
+     ],
+     "year": 1894
+    },
+    {
+     "text": "black feminism",
+     "title": "Black feminism",
+     "qid": "Q2420841",
+     "description": "Black feminist identity practices",
+     "instanceOf": [
+      "Q1387659",
+      "Q2738074"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#35",
+   "section": "Academic study",
+   "text": "The University of Texas at San Antonio offered a class in the Fall of 2016 based on the album.",
+   "links": [
+    {
+     "text": "University of Texas at San Antonio",
+     "title": "University of Texas at San Antonio",
+     "qid": "Q183170",
+     "description": "Public university in San Antonio, Texas, US",
+     "instanceOf": [
+      "Q3918",
+      "Q23002039"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "lemonade-beyonce-album#36",
+   "section": "Academic study",
+   "text": "University of Arkansas offered a course that analyzed the influence of Black feminism on Beyoncé and Lemonade.",
+   "links": [
+    {
+     "text": "University of Arkansas",
+     "title": "University of Arkansas",
+     "qid": "Q1070333",
+     "description": "Public university in Fayetteville, Arkansas, US",
+     "instanceOf": [
+      "Q62078547",
+      "Q615150",
+      "Q23002039"
+     ],
+     "year": 1871
+    }
+   ]
+  }
+ ]
+}

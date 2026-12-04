@@ -1,0 +1,345 @@
+{
+ "work": {
+  "title": "Toy Story",
+  "qid": "Q171048",
+  "description": "1995 film by John Lasseter",
+  "instanceOf": [
+   "Q202866"
+  ],
+  "year": 1995,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q269214"
+   ],
+   "screenwriter": [
+    "Q298025",
+    "Q328723",
+    "Q3397612",
+    "Q3609030",
+    "Q269214",
+    "Q357627",
+    "Q453094"
+   ],
+   "composer": [
+    "Q318475"
+   ],
+   "developer": [],
+   "performer": [
+    "Q318475"
+   ],
+   "creator": [
+    "Q269214"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "toy-story#0",
+   "section": "Writing",
+   "text": "Lightyear's design was modeled on the suits worn by Apollo astronauts as well as the aforementioned G.I.",
+   "links": [
+    {
+     "text": "Apollo",
+     "title": "Apollo program",
+     "qid": "Q46611",
+     "description": "1961–1972 American crewed lunar exploration program",
+     "instanceOf": [
+      "Q13226541",
+      "Q21605492",
+      "Q170584"
+     ],
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "toy-story#1",
+   "section": "Writing",
+   "text": "Woody was inspired by a Casper the Friendly Ghost doll that Lasseter had when he was a child; he was a ventriloquist's dummy with a pull-string (hence the name \"Woody\").",
+   "links": [
+    {
+     "text": "Casper the Friendly Ghost",
+     "title": "Casper the Friendly Ghost",
+     "qid": "Q1442531",
+     "description": "Fictional cartoon ghost",
+     "instanceOf": [
+      "Q30061299",
+      "Q15711870",
+      "Q55740544",
+      "Q15773347"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "toy-story#2",
+   "section": "Writing",
+   "text": "However, they kept the name \"Woody\" to pay homage to the Western actor Woody Strode.",
+   "links": [
+    {
+     "text": "Woody Strode",
+     "title": "Woody Strode",
+     "qid": "Q609860",
+     "description": "American athlete and actor (1914–1994)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "toy-story#3",
+   "section": "Writing",
+   "text": "The story department drew inspiration from films such as Midnight Run and The Odd Couple.",
+   "links": [
+    {
+     "text": "Midnight Run",
+     "title": "Midnight Run",
+     "qid": "Q847802",
+     "description": "1988 film by Martin Brest",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "The Odd Couple",
+     "title": "The Odd Couple (film)",
+     "qid": "Q1077690",
+     "description": "1968 film based on the play of the same name directed by Gene Saks",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "toy-story#4",
+   "section": "Writing",
+   "text": "They were inspired by his guidance, based on Aristotle's Poetics, that the main character in a story should be defined by how they react to the obstacles they face, and that it is those obstacles that make characters interesting.",
+   "links": [
+    {
+     "text": "Aristotle",
+     "title": "Aristotle",
+     "qid": "Q868",
+     "description": "Ancient Greek philosopher and polymath (384–322 BC)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Poetics",
+     "title": "Poetics (Aristotle)",
+     "qid": "Q264714",
+     "description": "Work of dramatic theory by Aristotle",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "toy-story#5",
+   "section": "Animation",
+   "text": "The animation department, led by Rich Quade and Ash Brannon, used Pixar's Menv software to hand pose the characters at key frames based on videotape of the actors recording their lines, and let the software do the inbetweening.",
+   "links": [
+    {
+     "text": "Ash Brannon",
+     "title": "Ash Brannon",
+     "qid": "Q732529",
+     "description": "American writer, director, and animator",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Menv",
+     "title": "Presto (animation software)",
+     "qid": "Q388105",
+     "description": "Proprietary animation software",
+     "instanceOf": [
+      "Q7397"
+     ],
+     "year": null
+    },
+    {
+     "text": "key frames",
+     "title": "Key frame",
+     "qid": "Q1493902",
+     "description": "Drawing that defines the starting and ending points of any smooth transition",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "inbetweening",
+     "title": "Inbetweening",
+     "qid": "Q2002674",
+     "description": "Animation technique that creates intermediate frames",
+     "instanceOf": [
+      "Q3516833"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "toy-story#6",
+   "section": "Critical response",
+   "text": "The film earned a rare approval rating of 100% based on 163 professional reviews on the review aggregator website Rotten Tomatoes, with an average rating of 9.4/10.",
+   "links": [
+    {
+     "text": "a rare approval rating of 100%",
+     "title": "List of films with a 100% rating on Rotten Tomatoes",
+     "qid": "Q15298003",
+     "description": "A list of 100% rated films from the Rotten Tomatoes website",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "toy-story#7",
+   "section": "Critical response",
+   "text": "Metacritic (which uses a weighted average) assigned Toy Story a score of 96 out of 100 based on 26 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "toy-story#8",
+   "section": "Critical response",
+   "text": "In 2007, the Visual Effects Society named the film 22nd in its list of the \"Top 50 Most Influential Visual Effects Films of All Time\".",
+   "links": [
+    {
+     "text": "Visual Effects Society",
+     "title": "Visual Effects Society",
+     "qid": "Q8381",
+     "description": "Organization for visual effects practitioners",
+     "instanceOf": [
+      "Q43229",
+      "Q15911314"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "toy-story#9",
+   "section": "Accolades",
+   "text": "John Lasseter received a Special Achievement Academy Award in 1996 \"for the development and inspired application of techniques that have made possible the first feature-length computer-animated film\".",
+   "links": [
+    {
+     "text": "Special Achievement Academy Award",
+     "title": "Special Achievement Academy Award",
+     "qid": "Q2032630",
+     "description": "Academy Award",
+     "instanceOf": [
+      "Q19020",
+      "Q1305740"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "toy-story#10",
+   "section": "\"To Infinity... and Beyond!\"",
+   "text": "In 2012, the late Capital STEEZ released a song titled \"Infinity and Beyond\" in reference to the phrase as part of his AmeriKKKan Korruption mixtape.",
+   "links": [
+    {
+     "text": "Capital STEEZ",
+     "title": "Capital Steez",
+     "qid": "Q15122641",
+     "description": "American rapper (1993–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "toy-story#11",
+   "section": "Other influences",
+   "text": "In 2013, Pixar designed a \"Gromit Lightyear\" sculpture based on the Aardman Animations character Gromit for Gromit Unleashed, which sold for £65,000.",
+   "links": [
+    {
+     "text": "Aardman Animations",
+     "title": "Aardman Animations",
+     "qid": "Q301092",
+     "description": "British animation studio and production company",
+     "instanceOf": [
+      "Q1107679",
+      "Q375336",
+      "Q1762059"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "Gromit",
+     "title": "Wallace & Gromit",
+     "qid": "Q691528",
+     "description": "British claymation comedy franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q559618"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gromit Unleashed",
+     "title": "Gromit Unleashed",
+     "qid": "Q15222173",
+     "description": "Public charity art trail",
+     "instanceOf": [
+      "Q860861"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

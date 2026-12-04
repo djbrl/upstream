@@ -1,0 +1,214 @@
+{
+ "work": {
+  "title": "Street Fighter II",
+  "qid": "Q1133204",
+  "description": "1991 video game",
+  "instanceOf": [
+   "Q7889",
+   "Q112144412"
+  ],
+  "year": 1991,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q1073854"
+   ],
+   "developer": [
+    "Q14428"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q2861280"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "street-fighter-ii#0",
+   "section": "Lead",
+   "text": "It features a popular two-player mode that obligates human-to-human competitive play, inspiring grassroots tournament events, culminating in the Evolution Championship Series (EVO).",
+   "links": [
+    {
+     "text": "Evolution Championship Series",
+     "title": "Evolution Championship Series",
+     "qid": "Q1059021",
+     "description": "Annual United States fighting game tournament",
+     "instanceOf": [
+      "Q11483816",
+      "Q500834"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "street-fighter-ii#1",
+   "section": "Regional differences",
+   "text": "The boxer known as Balrog in the international versions was designed as a pastiche of real-life boxer Mike Tyson and was originally named M.",
+   "links": [
+    {
+     "text": "pastiche",
+     "title": "Pastiche",
+     "qid": "Q1128018",
+     "description": "Art genre based on imitation",
+     "instanceOf": [
+      "Q1792379"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mike Tyson",
+     "title": "Mike Tyson",
+     "qid": "Q79031",
+     "description": "American boxer and media personality (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "street-fighter-ii#2",
+   "section": "Updated versions",
+   "text": "Hyper Street Fighter II: The Anniversary Edition, released in December 2003, allowed players to choose one of five styles for the game, each based on the previous Street Fighter II iterations' unique characteristics.",
+   "links": [
+    {
+     "text": "Hyper Street Fighter II: The Anniversary Edition",
+     "title": "Hyper Street Fighter II",
+     "qid": "Q3144100",
+     "description": "2003 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "street-fighter-ii#3",
+   "section": "Impact",
+   "text": "Its success inspired a wave of other fighting games, which were initially often labeled as \"clones\" or imitators, including titles such as Guardians of the 'Hood, Art of Fighting, Time Killers, Mortal Kombat, and Killer Instinct.",
+   "links": [
+    {
+     "text": "clones",
+     "title": "Video game clone",
+     "qid": "Q3288281",
+     "description": "Video game that resembles another video game",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Guardians of the 'Hood",
+     "title": "Guardians of the 'Hood",
+     "qid": "Q16267645",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Art of Fighting",
+     "title": "Art of Fighting",
+     "qid": "Q705837",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Time Killers",
+     "title": "Time Killers",
+     "qid": "Q3007341",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Mortal Kombat",
+     "title": "Mortal Kombat",
+     "qid": "Q241163",
+     "description": "Video game series and multimedia franchise",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Killer Instinct",
+     "title": "Killer Instinct",
+     "qid": "Q3196634",
+     "description": "Series of fighting video games",
+     "instanceOf": [
+      "Q7058673",
+      "Q196600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "street-fighter-ii#4",
+   "section": "Impact",
+   "text": "Street Fighter II also influenced the development of the combat mechanics of beat 'em up game Streets of Rage 2.",
+   "links": [
+    {
+     "text": "beat 'em up",
+     "title": "Beat 'em up",
+     "qid": "Q401831",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Streets of Rage 2",
+     "title": "Streets of Rage 2",
+     "qid": "Q2569030",
+     "description": "1992 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "street-fighter-ii#5",
+   "section": "Impact",
+   "text": "John Romero, for example, cited the competitive multiplayer of Street Fighter II as an influence on the deathmatch mode of seminal first-person shooter Doom.",
+   "links": [
+    {
+     "text": "John Romero",
+     "title": "John Romero",
+     "qid": "Q280045",
+     "description": "American video game designer (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Doom",
+     "title": "Doom (1993 video game)",
+     "qid": "Q189784",
+     "description": "First-person shooter game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1993
+    }
+   ]
+  }
+ ]
+}

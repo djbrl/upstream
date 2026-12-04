@@ -1,0 +1,137 @@
+{
+ "work": {
+  "title": "Currents (album)",
+  "qid": "Q19824616",
+  "description": "2015 studio album by Tame Impala",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2015,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q9619"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "currents-tame-impala-album#0",
+   "section": "Background",
+   "text": "Parker began to feel that even songs outside the psychedelic genre could possess its qualities; he made this assumption while under the influence of psychedelic mushrooms and cocaine and listening to the Bee Gees' \"Stayin' Alive\".",
+   "links": [
+    {
+     "text": "psychedelic genre",
+     "title": "Psychedelic music",
+     "qid": "Q846119",
+     "description": "Range of popular music styles and genres",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "psychedelic mushrooms",
+     "title": "Psilocybin mushroom",
+     "qid": "Q336358",
+     "description": "Mushrooms containing psychoactive indole alkaloids",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "cocaine",
+     "title": "Cocaine",
+     "qid": "Q41576",
+     "description": "Tropane alkaloid and stimulant drug",
+     "instanceOf": [
+      "Q113145171"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bee Gees",
+     "title": "Bee Gees",
+     "qid": "Q133405",
+     "description": "British-Australian musical group, 1958–2012",
+     "instanceOf": [
+      "Q215380",
+      "Q55753593",
+      "Q281643",
+      "Q140010193"
+     ],
+     "year": 1958
+    },
+    {
+     "text": "Stayin' Alive",
+     "title": "Stayin' Alive",
+     "qid": "Q1352181",
+     "description": "1977 single by the Bee Gees",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "currents-tame-impala-album#1",
+   "section": "Background",
+   "text": "The album title Currents references the abandoned South Fremantle Power Station, where Parker found inspiration during the writing process for the album.",
+   "links": [
+    {
+     "text": "South Fremantle Power Station",
+     "title": "South Fremantle Power Station",
+     "qid": "Q63327183",
+     "description": "Former power station in Western Australia",
+     "instanceOf": [
+      "Q159719",
+      "Q358"
+     ],
+     "year": 1946
+    }
+   ]
+  },
+  {
+   "id": "currents-tame-impala-album#2",
+   "section": "Packaging",
+   "text": "Parker has said Currents' designs are based on a diagram of vortex shedding he remembered while trying to visualise the album's themes.",
+   "links": [
+    {
+     "text": "vortex shedding",
+     "title": "Vortex shedding",
+     "qid": "Q28129961",
+     "description": "Oscillating flow effect resulting from fluid passing over a blunt body",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "currents-tame-impala-album#3",
+   "section": "Critical reception",
+   "text": "On Metacritic, the album holds an average critic score of 84, based on 38 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

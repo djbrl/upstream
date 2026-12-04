@@ -1,0 +1,1011 @@
+{
+ "work": {
+  "title": "OK Computer",
+  "qid": "Q202996",
+  "description": "1997 studio album by Radiohead",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1997,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q44190"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "ok-computer#0",
+   "section": "Lead",
+   "text": "OK Computer's abstract lyrics, densely layered sound and eclectic influences laid the groundwork for Radiohead's later, more experimental work.",
+   "links": [
+    {
+     "text": "experimental",
+     "title": "Experimental rock",
+     "qid": "Q1641839",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#1",
+   "section": "Lead",
+   "text": "OK Computer received acclaim and has been cited as one of the greatest albums.",
+   "links": [
+    {
+     "text": "one of the greatest albums",
+     "title": "List of 1990s albums considered the best",
+     "qid": "Q131384581",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#2",
+   "section": "Style and influences",
+   "text": "Yorke identified \"I'll Wear It Proudly\" by Elvis Costello, \"Fall on Me\" by R.E.M., \"Dress\" by PJ Harvey and \"A Day in the Life\" by the Beatles as particularly influential.",
+   "links": [
+    {
+     "text": "Elvis Costello",
+     "title": "Elvis Costello",
+     "qid": "Q206939",
+     "description": "English singer-songwriter (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fall on Me",
+     "title": "Fall on Me (R.E.M. song)",
+     "qid": "Q1419723",
+     "description": "R.E.M. song",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "R.E.M.",
+     "title": "R.E.M.",
+     "qid": "Q134969",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Dress",
+     "title": "Dress (PJ Harvey song)",
+     "qid": "Q5307034",
+     "description": "1991 single by PJ Harvey",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "PJ Harvey",
+     "title": "PJ Harvey",
+     "qid": "Q219772",
+     "description": "English musician (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "A Day in the Life",
+     "title": "A Day in the Life",
+     "qid": "Q300385",
+     "description": "1967 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Beatles",
+     "title": "The Beatles",
+     "qid": "Q1299",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#3",
+   "section": "Style and influences",
+   "text": "Radiohead drew further inspiration from the film soundtrack composer Ennio Morricone and the krautrock band Can, musicians Yorke described as \"abusing the recording process\".",
+   "links": [
+    {
+     "text": "film soundtrack",
+     "title": "Soundtrack",
+     "qid": "Q217199",
+     "description": "Recorded sound accompanying a production such as a film",
+     "instanceOf": [
+      "Q115211517",
+      "Q483394"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ennio Morricone",
+     "title": "Ennio Morricone",
+     "qid": "Q23848",
+     "description": "Italian composer and conductor (1928–2020)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "krautrock",
+     "title": "Krautrock",
+     "qid": "Q320592",
+     "description": "Music genre that originated in Germany in the late 1960s",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Can",
+     "title": "Can (band)",
+     "qid": "Q170132",
+     "description": "German experimental rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#4",
+   "section": "Style and influences",
+   "text": "Critics suggested a stylistic debt to 1970s progressive rock, an influence Radiohead disavowed.",
+   "links": [
+    {
+     "text": "progressive rock",
+     "title": "Progressive rock",
+     "qid": "Q49451",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#5",
+   "section": "Lyrics",
+   "text": "Yorke also drew inspiration from books, including Noam Chomsky's political writing, Eric Hobsbawm's The Age of Extremes, Will Hutton's The State We're In, Jonathan Coe's What a Carve Up! and Philip K.",
+   "links": [
+    {
+     "text": "Noam Chomsky",
+     "title": "Noam Chomsky",
+     "qid": "Q9049",
+     "description": "American linguist and activist (born 1928)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eric Hobsbawm",
+     "title": "Eric Hobsbawm",
+     "qid": "Q34933",
+     "description": "British academic historian and Marxist historiographer (1917–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Age of Extremes",
+     "title": "The Age of Extremes",
+     "qid": "Q1368077",
+     "description": "1994 book by Eric Hobsbawm",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Will Hutton",
+     "title": "Will Hutton",
+     "qid": "Q1430036",
+     "description": "English journalist (born 1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jonathan Coe",
+     "title": "Jonathan Coe",
+     "qid": "Q734278",
+     "description": "English novelist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "What a Carve Up!",
+     "title": "What a Carve Up! (novel)",
+     "qid": "Q3519092",
+     "description": "1994 novel by Jonathan Coe",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Philip K. Dick",
+     "title": "Philip K. Dick",
+     "qid": "Q171091",
+     "description": "American science fiction author (1928–1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#6",
+   "section": "Tracks 1–6",
+   "text": "The band sampled the drum track with a sampler and edited it with a Macintosh computer, inspired by the music of DJ Shadow, but admitted to making approximations in emulating Shadow's style due to their programming inexperience.",
+   "links": [
+    {
+     "text": "sampler",
+     "title": "Sampler (musical instrument)",
+     "qid": "Q320002",
+     "description": "Device that records and plays back samples",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Macintosh",
+     "title": "Mac (computer)",
+     "qid": "Q75687",
+     "description": "Family of personal computers made by Apple",
+     "instanceOf": [
+      "Q128558762",
+      "Q431289"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "DJ Shadow",
+     "title": "DJ Shadow",
+     "qid": "Q217716",
+     "description": "American DJ and record producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#7",
+   "section": "Tracks 1–6",
+   "text": "The references to automobile crashes and reincarnation were inspired by a magazine article titled \"An Airbag Saved My Life\" and The Tibetan Book of the Dead.",
+   "links": [
+    {
+     "text": "reincarnation",
+     "title": "Reincarnation",
+     "qid": "Q128593",
+     "description": "Concept of rebirth in different physical form",
+     "instanceOf": [
+      "Q23847174",
+      "Q1047698"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Tibetan Book of the Dead",
+     "title": "Bardo Thodol",
+     "qid": "Q597697",
+     "description": "Tibetan Book of the Dead",
+     "instanceOf": [
+      "Q179461",
+      "Q1001051"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#8",
+   "section": "Tracks 1–6",
+   "text": "The BBC wrote about the influence of J.",
+   "links": [
+    {
+     "text": "J. G. Ballard",
+     "title": "J. G. Ballard",
+     "qid": "Q140201",
+     "description": "English writer (1930–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#9",
+   "section": "Tracks 1–6",
+   "text": "The unconventional structure was inspired by the Beatles' \"Happiness Is a Warm Gun\" and Queen's \"Bohemian Rhapsody\", which also eschew a traditional verse-chorus-verse structure.",
+   "links": [
+    {
+     "text": "Happiness Is a Warm Gun",
+     "title": "Happiness Is a Warm Gun",
+     "qid": "Q1416923",
+     "description": "1968 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Queen",
+     "title": "Queen (band)",
+     "qid": "Q15862",
+     "description": "British rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Bohemian Rhapsody",
+     "title": "Bohemian Rhapsody",
+     "qid": "Q187745",
+     "description": "1975 single by Queen",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "verse-chorus-verse",
+     "title": "Verse–chorus form",
+     "qid": "Q2616514",
+     "description": "Musical form common in popular music",
+     "instanceOf": [
+      "Q862597"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#10",
+   "section": "Tracks 1–6",
+   "text": "Its musical style was also inspired by the music of the Pixies.",
+   "links": [
+    {
+     "text": "Pixies",
+     "title": "Pixies (band)",
+     "qid": "Q188464",
+     "description": "American alternative rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#11",
+   "section": "Tracks 1–6",
+   "text": "Its title and lyrics are a reference to Marvin the Paranoid Android from Douglas Adams's The Hitchhiker's Guide to the Galaxy series.",
+   "links": [
+    {
+     "text": "Marvin the Paranoid Android",
+     "title": "Marvin the Paranoid Android",
+     "qid": "Q264685",
+     "description": "Fictional robot in The Hitchhiker's Guide to the Galaxy",
+     "instanceOf": [
+      "Q18327510",
+      "Q15773347",
+      "Q3658341"
+     ],
+     "year": null
+    },
+    {
+     "text": "Douglas Adams",
+     "title": "Douglas Adams",
+     "qid": "Q42",
+     "description": "English writer and humourist (1952–2001)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Hitchhiker's Guide to the Galaxy",
+     "title": "The Hitchhiker's Guide to the Galaxy",
+     "qid": "Q25169",
+     "description": "Science fiction series",
+     "instanceOf": [
+      "Q17710986",
+      "Q1667921"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#12",
+   "section": "Tracks 1–6",
+   "text": "Its title references the Bob Dylan song \"Subterranean Homesick Blues\", and the lyrics describe an isolated narrator who fantasises about being abducted by extraterrestrials.",
+   "links": [
+    {
+     "text": "Bob Dylan",
+     "title": "Bob Dylan",
+     "qid": "Q392",
+     "description": "American singer-songwriter (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Subterranean Homesick Blues",
+     "title": "Subterranean Homesick Blues",
+     "qid": "Q2430567",
+     "description": "1965 Bob Dylan song",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "abducted",
+     "title": "Alien abduction",
+     "qid": "Q892757",
+     "description": "Subjective experience of victimization by extraterrestrials",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "extraterrestrials",
+     "title": "Extraterrestrial life",
+     "qid": "Q181508",
+     "description": "Life that does not originate on Earth",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#13",
+   "section": "Tracks 1–6",
+   "text": "The lyrics were inspired by an assignment from Yorke's time at Abingdon School to write a piece of \"Martian poetry\", a British literary movement that humorously recontextualises mundane aspects of human life from an alien perspective.",
+   "links": [
+    {
+     "text": "Abingdon School",
+     "title": "Abingdon School",
+     "qid": "Q4667847",
+     "description": "Independent school in Oxfordshire, England",
+     "instanceOf": [
+      "Q3238833",
+      "Q269770",
+      "Q2418495",
+      "Q1713379",
+      "Q708676"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Martian poetry",
+     "title": "Martian poetry",
+     "qid": "Q6774741",
+     "description": "Movement in British poetry",
+     "instanceOf": [
+      "Q10274693"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#14",
+   "section": "Tracks 1–6",
+   "text": "William Shakespeare's Romeo and Juliet inspired the lyrics for \"Exit Music (For a Film)\".",
+   "links": [
+    {
+     "text": "William Shakespeare",
+     "title": "William Shakespeare",
+     "qid": "Q692",
+     "description": "English playwright and poet (1564–1616)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Romeo and Juliet",
+     "title": "Romeo and Juliet",
+     "qid": "Q83186",
+     "description": "Tragedy by William Shakespeare",
+     "instanceOf": [
+      "Q116476516"
+     ],
+     "year": 1597
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#15",
+   "section": "Tracks 1–6",
+   "text": "The climactic portion of the song is an attempt to emulate the sound of trip hop group Portishead, but in a style that the bassist, Colin Greenwood, called more \"stilted and leaden and mechanical\".",
+   "links": [
+    {
+     "text": "trip hop",
+     "title": "Trip hop",
+     "qid": "Q205560",
+     "description": "Genre of electronic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Portishead",
+     "title": "Portishead (band)",
+     "qid": "Q191352",
+     "description": "English band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Colin Greenwood",
+     "title": "Colin Greenwood",
+     "qid": "Q842267",
+     "description": "English bassist (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#16",
+   "section": "Tracks 1–6",
+   "text": "O'Brien said the song was influenced by Phil Spector, a producer and songwriter best known for his reverberating \"Wall of Sound\" recording techniques.",
+   "links": [
+    {
+     "text": "Phil Spector",
+     "title": "Phil Spector",
+     "qid": "Q213793",
+     "description": "American record producer and murderer (1939–2021)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wall of Sound",
+     "title": "Wall of Sound",
+     "qid": "Q1856554",
+     "description": "Production method developed by Phil Spector",
+     "instanceOf": [
+      "Q109659781"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#17",
+   "section": "Tracks 7–12",
+   "text": "The cynical \"Electioneering\" is the album's most directly political song, with lyrics inspired by the poll tax riots.",
+   "links": [
+    {
+     "text": "poll tax riots",
+     "title": "Poll tax riots",
+     "qid": "Q7225532",
+     "description": "Series of protests in Great Britain (1990s)",
+     "instanceOf": [
+      "Q124757"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#18",
+   "section": "Tracks 7–12",
+   "text": "The song was also inspired by Chomsky's Manufacturing Consent, a book analysing contemporary mass media under the propaganda model.",
+   "links": [
+    {
+     "text": "Manufacturing Consent",
+     "title": "Manufacturing Consent",
+     "qid": "Q1213103",
+     "description": "1988 book by Edward S. Herman and Noam Chomsky",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "propaganda model",
+     "title": "Propaganda model",
+     "qid": "Q1482076",
+     "description": "Conceptual model in political economy",
+     "instanceOf": [
+      "Q2623243"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#19",
+   "section": "Tracks 7–12",
+   "text": "Regarding its oblique political references, Yorke said, \"What can you say about the IMF, or politicians?",
+   "links": [
+    {
+     "text": "IMF",
+     "title": "International Monetary Fund",
+     "qid": "Q7804",
+     "description": "Financial institution and UN specialized agency",
+     "instanceOf": [
+      "Q1345691",
+      "Q15925165"
+     ],
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#20",
+   "section": "Tracks 7–12",
+   "text": "The string section, composed by Jonny Greenwood and written for 16 instruments, was inspired by modern classical composer Krzysztof Penderecki's Threnody to the Victims of Hiroshima.",
+   "links": [
+    {
+     "text": "modern classical",
+     "title": "20th-century classical music",
+     "qid": "Q1338153",
+     "description": "Art movement",
+     "instanceOf": [
+      "Q106834231",
+      "Q188451",
+      "Q12020884"
+     ],
+     "year": 1900
+    },
+    {
+     "text": "Krzysztof Penderecki",
+     "title": "Krzysztof Penderecki",
+     "qid": "Q153469",
+     "description": "Polish composer and conductor (1933–2020)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Threnody to the Victims of Hiroshima",
+     "title": "Threnody to the Victims of Hiroshima",
+     "qid": "Q2571069",
+     "description": "1961 composition by Krzysztof Penderecki",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#21",
+   "section": "Tracks 7–12",
+   "text": "For the lyrics, Yorke drew from his time as an orderly in a mental hospital during the Care in the Community policy of deinstitutionalising mental health patients, and a New York Times article about serial killers.",
+   "links": [
+    {
+     "text": "Care in the Community",
+     "title": "Care in the Community",
+     "qid": "Q1120613",
+     "description": "British health policy",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "deinstitutionalising",
+     "title": "Deinstitutionalisation",
+     "qid": "Q2657096",
+     "description": "Replacement of psychiatric hospitals",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#22",
+   "section": "Tracks 7–12",
+   "text": "\"No Surprises\", recorded in a single take, is arranged with electric guitar (inspired by the Beach Boys' \"Wouldn't It Be Nice\"), acoustic guitar, glockenspiel and vocal harmonies.",
+   "links": [
+    {
+     "text": "No Surprises",
+     "title": "No Surprises",
+     "qid": "Q1990047",
+     "description": "1998 single by Radiohead",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Wouldn't It Be Nice",
+     "title": "Wouldn't It Be Nice",
+     "qid": "Q919198",
+     "description": "1966 single by the Beach Boys",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#23",
+   "section": "Tracks 7–12",
+   "text": "\"Lucky\" was inspired by the Bosnian War.",
+   "links": [
+    {
+     "text": "Lucky",
+     "title": "Lucky (Radiohead song)",
+     "qid": "Q6697831",
+     "description": "1997 single by Radiohead",
+     "instanceOf": [
+      "Q7366",
+      "Q134556"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Bosnian War",
+     "title": "Bosnian War",
+     "qid": "Q181533",
+     "description": "1992–1995 armed conflict in Bosnia and Herzegovina",
+     "instanceOf": [
+      "Q766875",
+      "Q474138"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#24",
+   "section": "Title",
+   "text": "Wired writer Leander Kahney suggests that it is an homage to Macintosh computers, as the Mac's speech recognition software responds to the command \"OK computer\" as an alternative to clicking the \"OK\" button.",
+   "links": [
+    {
+     "text": "Wired",
+     "title": "Wired (magazine)",
+     "qid": "Q520154",
+     "description": "American technology magazine",
+     "instanceOf": [
+      "Q113772731",
+      "Q17232649"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "speech recognition",
+     "title": "Speech recognition",
+     "qid": "Q189436",
+     "description": "Automatic conversion of spoken language into text",
+     "instanceOf": [
+      "Q11862829"
+     ],
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#25",
+   "section": "Title",
+   "text": "Other titles considered were Ones and Zeroes—a reference to the binary numeral system—and Your Home May Be at Risk If You Do Not Keep Up Payments.",
+   "links": [
+    {
+     "text": "binary numeral system",
+     "title": "Binary number",
+     "qid": "Q3913",
+     "description": "Number expressed in the base-2 numeral system",
+     "instanceOf": [
+      "Q25457532"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#26",
+   "section": "Accolades",
+   "text": "Radiohead rejected links to progressive rock and art rock, despite comparisons to Pink Floyd's 1973 album The Dark Side of the Moon.",
+   "links": [
+    {
+     "text": "The Dark Side of the Moon",
+     "title": "The Dark Side of the Moon",
+     "qid": "Q150901",
+     "description": "1973 studio album by Pink Floyd",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#27",
+   "section": "Retrospective appraisal",
+   "text": "In 2019, Classic Rock named it the 47th-best rock album, writing: \"Combining prog with alternative influences, they came up with a style that was supple, subtle and sensuous.",
+   "links": [
+    {
+     "text": "Classic Rock",
+     "title": "Classic Rock (magazine)",
+     "qid": "Q509854",
+     "description": "British rock music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#28",
+   "section": "Commentary, interpretation and analysis",
+   "text": "The album inspired a radio play, also titled OK Computer, which was first broadcast on BBC Radio 4 in 2007.",
+   "links": [
+    {
+     "text": "radio play",
+     "title": "Radio drama",
+     "qid": "Q2635894",
+     "description": "Purely acoustic dramatized performance",
+     "instanceOf": [
+      "Q15961983",
+      "Q108676140",
+      "Q589183"
+     ],
+     "year": null
+    },
+    {
+     "text": "BBC Radio 4",
+     "title": "BBC Radio 4",
+     "qid": "Q795598",
+     "description": "British national radio station",
+     "instanceOf": [
+      "Q14350"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#29",
+   "section": "Influence",
+   "text": "Bloc Party and TV on the Radio listened to or were influenced by OK Computer; TV on the Radio's debut album was titled OK Calculator as a lighthearted tribute.",
+   "links": [
+    {
+     "text": "Bloc Party",
+     "title": "Bloc Party",
+     "qid": "Q205838",
+     "description": "English indie rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "TV on the Radio",
+     "title": "TV on the Radio",
+     "qid": "Q829138",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "OK Calculator",
+     "title": "TV on the Radio",
+     "qid": "Q829138",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#30",
+   "section": "Influence",
+   "text": "David Cavanagh said that most of OK Computer's purported mainstream influence more likely stemmed from the ballads on The Bends.",
+   "links": [
+    {
+     "text": "David Cavanagh",
+     "title": "David Cavanagh",
+     "qid": "Q60316017",
+     "description": "Irish writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ok-computer#31",
+   "section": "Influence",
+   "text": "In 2007, the music blog Stereogum released OKX: A Tribute to OK Computer, with covers by artists including Vampire Weekend.",
+   "links": [
+    {
+     "text": "Stereogum",
+     "title": "Stereogum",
+     "qid": "Q2532689",
+     "description": "News site and weblog for indie music",
+     "instanceOf": [
+      "Q847906"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Vampire Weekend",
+     "title": "Vampire Weekend",
+     "qid": "Q816452",
+     "description": "American indie rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2006
+    }
+   ]
+  }
+ ]
+}

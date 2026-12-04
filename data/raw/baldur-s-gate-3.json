@@ -1,0 +1,116 @@
+{
+ "work": {
+  "title": "Baldur's Gate 3",
+  "qid": "Q64441774",
+  "description": "2023 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2020,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q17125907"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q4422978"
+   ],
+   "developer": [
+    "Q4042609"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "baldur-s-gate-3#0",
+   "section": "Gameplay",
+   "text": "Based on the fifth edition rules of the tabletop game Dungeons & Dragons (D&D 5e), several mechanics are identical between the two.",
+   "links": [
+    {
+     "text": "fifth edition",
+     "title": "Editions of Dungeons & Dragons",
+     "qid": "Q5338719",
+     "description": "Fantasy role-playing game history",
+     "instanceOf": [
+      "Q277759",
+      "Q136384529",
+      "Q1643932"
+     ],
+     "year": null
+    },
+    {
+     "text": "tabletop",
+     "title": "Tabletop game",
+     "qid": "Q3244175",
+     "description": "Social activity played on a flat surface",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "baldur-s-gate-3#1",
+   "section": "Writing and motion capture",
+   "text": "Writer Adam Smith said Wizards had not documented the process of transforming into one, so Larian produced a 7-day timeline, inspired by body horror and the films of David Cronenberg.",
+   "links": [
+    {
+     "text": "body horror",
+     "title": "Body horror",
+     "qid": "Q3641550",
+     "description": "Subgenre of horror fiction",
+     "instanceOf": [
+      "Q116374620"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Cronenberg",
+     "title": "David Cronenberg",
+     "qid": "Q55422",
+     "description": "Canadian filmmaker (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "baldur-s-gate-3#2",
+   "section": "Other media",
+   "text": "In April 2026, Penguin Random House announced an upcoming publishing program based on Baldur's Gate 3.",
+   "links": [
+    {
+     "text": "Penguin Random House",
+     "title": "Penguin Random House",
+     "qid": "Q2908540",
+     "description": "British-American publishing company",
+     "instanceOf": [
+      "Q4830453",
+      "Q783794",
+      "Q1320047",
+      "Q105044823",
+      "Q43229"
+     ],
+     "year": 2013
+    }
+   ]
+  }
+ ]
+}

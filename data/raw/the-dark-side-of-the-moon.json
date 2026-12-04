@@ -1,0 +1,309 @@
+{
+ "work": {
+  "title": "The Dark Side of the Moon",
+  "qid": "Q150901",
+  "description": "1973 studio album by Pink Floyd",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1973,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q2306"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-dark-side-of-the-moon#0",
+   "section": "Background",
+   "text": "Parts of the album were taken from previously unused material; the opening line of \"Breathe\" came from an earlier work by Waters and Ron Geesin, written for the soundtrack of The Body, and the basic structure of \"Us and Them\" was borrowed from an original composition, \"The Violent Sequence\", by the keyboardist, Richard Wright, for Zabriskie Point.",
+   "links": [
+    {
+     "text": "Breathe",
+     "title": "Breathe (Pink Floyd song)",
+     "qid": "Q526812",
+     "description": "1973 song by Pink Floyd",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Ron Geesin",
+     "title": "Ron Geesin",
+     "qid": "Q725134",
+     "description": "Scottish musician and writer (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Body",
+     "title": "Music from The Body",
+     "qid": "Q280736",
+     "description": "1970 soundtrack album by Ron Geesin and Roger Waters",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Us and Them",
+     "title": "Us and Them (song)",
+     "qid": "Q660443",
+     "description": "1974 single by Pink Floyd",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "Richard Wright",
+     "title": "Richard Wright (musician)",
+     "qid": "Q190251",
+     "description": "English keyboardist and musician (1943–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Zabriskie Point",
+     "title": "Zabriskie Point (film)",
+     "qid": "Q139078",
+     "description": "1970 film by Michelangelo Antonioni",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "the-dark-side-of-the-moon#1",
+   "section": "Concept",
+   "text": "The Dark Side of the Moon's lyrical themes include conflict, greed, the passage of time, death and insanity, the last inspired in part by Barrett's deteriorating mental state.",
+   "links": [
+    {
+     "text": "conflict",
+     "title": "Emotional conflict",
+     "qid": "Q2992546",
+     "description": "Presence of different and opposing emotions relating to a situation",
+     "instanceOf": [
+      "Q125092269"
+     ],
+     "year": null
+    },
+    {
+     "text": "greed",
+     "title": "Greed",
+     "qid": "Q12819497",
+     "description": "Insatiable longing for material or immaterial gain",
+     "instanceOf": [
+      "Q2393196",
+      "Q775842",
+      "Q60227",
+      "Q241625"
+     ],
+     "year": null
+    },
+    {
+     "text": "passage of time",
+     "title": "Time",
+     "qid": "Q11471",
+     "description": "Continuous progression from past to future",
+     "instanceOf": [
+      "Q181175",
+      "Q2487752",
+      "Q58415929"
+     ],
+     "year": null
+    },
+    {
+     "text": "death",
+     "title": "Death",
+     "qid": "Q4",
+     "description": "End of an organism's life",
+     "instanceOf": [
+      "Q12769393",
+      "Q151885",
+      "Q937228",
+      "Q108586636"
+     ],
+     "year": null
+    },
+    {
+     "text": "insanity",
+     "title": "Insanity",
+     "qid": "Q505619",
+     "description": "Abnormal mental or behavioral patterns",
+     "instanceOf": [
+      "Q781413",
+      "Q12135",
+      "Q4115113"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-side-of-the-moon#2",
+   "section": "Packaging",
+   "text": "The design was inspired by a photograph of a prism with a beam of white light projected through it and emerging in the colours of the visible spectrum that Thorgerson had found in a 1963 physics textbook, as well as by an illustration by Alex Steinweiss, the inventor of album cover art, for the New York Philharmonic's 1942 performance of Ludwig van Beethoven's Emperor Concerto.",
+   "links": [
+    {
+     "text": "visible spectrum",
+     "title": "Visible spectrum",
+     "qid": "Q76299",
+     "description": "Portion of the electromagnetic spectrum that is visible to the human eye",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Alex Steinweiss",
+     "title": "Alex Steinweiss",
+     "qid": "Q738795",
+     "description": "American graphic designer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "New York Philharmonic",
+     "title": "New York Philharmonic",
+     "qid": "Q471154",
+     "description": "American symphony orchestra",
+     "instanceOf": [
+      "Q239582",
+      "Q42998",
+      "Q163740"
+     ],
+     "year": 1842
+    },
+    {
+     "text": "Ludwig van Beethoven",
+     "title": "Ludwig van Beethoven",
+     "qid": "Q255",
+     "description": "German composer (1770–1827)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Emperor Concerto",
+     "title": "Piano Concerto No. 5 (Beethoven)",
+     "qid": "Q239700",
+     "description": "Beethoven's last completed piano concerto",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1811
+    }
+   ]
+  },
+  {
+   "id": "the-dark-side-of-the-moon#3",
+   "section": "Legacy",
+   "text": "Part of the legacy of The Dark Side of the Moon is its influence on modern music and on the musicians who have performed cover versions of its songs.",
+   "links": [
+    {
+     "text": "cover versions",
+     "title": "Cover version",
+     "qid": "Q155171",
+     "description": "Later version of a song already established with an earlier performer",
+     "instanceOf": [
+      "Q59913930",
+      "Q108225947"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-side-of-the-moon#4",
+   "section": "Rankings",
+   "text": "In 2014, readers of Rhythm voted it the seventh most influential progressive drumming album.",
+   "links": [
+    {
+     "text": "Rhythm",
+     "title": "Rhythm (music magazine)",
+     "qid": "Q7321900",
+     "description": "",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "the-dark-side-of-the-moon#5",
+   "section": "Covers, tributes and samples",
+   "text": "Return to the Dark Side of the Moon: A Tribute to Pink Floyd, released in 2006, is a cover album of The Dark Side of the Moon featuring artists such as Adrian Belew, Tommy Shaw, Dweezil Zappa, and Rick Wakeman.",
+   "links": [
+    {
+     "text": "Return to the Dark Side of the Moon",
+     "title": "Return to the Dark Side of the Moon",
+     "qid": "Q3933856",
+     "description": "2006 studio album (tribute album) by Billy Sherwood",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Adrian Belew",
+     "title": "Adrian Belew",
+     "qid": "Q363019",
+     "description": "American musician, songwriter, and record producer (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tommy Shaw",
+     "title": "Tommy Shaw",
+     "qid": "Q1854719",
+     "description": "American rock musician (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dweezil Zappa",
+     "title": "Dweezil Zappa",
+     "qid": "Q127548",
+     "description": "American rock guitarist and actor (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rick Wakeman",
+     "title": "Rick Wakeman",
+     "qid": "Q312053",
+     "description": "English keyboardist (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

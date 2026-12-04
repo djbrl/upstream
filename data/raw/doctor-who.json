@@ -1,0 +1,345 @@
+{
+ "work": {
+  "title": "Doctor Who",
+  "qid": "Q34316",
+  "description": "British science fiction TV series (1963–2025)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 1963,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q957357"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q736114",
+    "Q1945715",
+    "Q1280214"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "doctor-who#0",
+   "section": "Lead",
+   "text": "The series has been listed in Guinness World Records as the longest-running science-fiction television series in the world, as well as the \"most successful\" science-fiction series of all time, based on its overall broadcast ratings, DVD and book sales.",
+   "links": [
+    {
+     "text": "Guinness World Records",
+     "title": "Guinness World Records",
+     "qid": "Q41675",
+     "description": "British reference book listing world records",
+     "instanceOf": [
+      "Q1002697",
+      "Q7725634",
+      "Q47461344",
+      "Q35127"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "DVD",
+     "title": "DVD",
+     "qid": "Q5294",
+     "description": "Digital optical disc data storage format",
+     "instanceOf": [
+      "Q82036085",
+      "Q108037652"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doctor-who#1",
+   "section": "Incidental music",
+   "text": "The BBC Philharmonic and the London Philharmonic Choir performed Murray Gold's compositions for the series, conducted by Ben Foster, as well as a selection of classics based on the theme of space and time.",
+   "links": [
+    {
+     "text": "London Philharmonic Choir",
+     "title": "London Philharmonic Choir",
+     "qid": "Q6670651",
+     "description": "London based choir",
+     "instanceOf": [
+      "Q131186"
+     ],
+     "year": 1947
+    },
+    {
+     "text": "Ben Foster",
+     "title": "Ben Foster (composer)",
+     "qid": "Q2895425",
+     "description": "British composer (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doctor-who#2",
+   "section": "Films",
+   "text": "In addition, several planned films were proposed, including a sequel, The Chase, loosely based on the original series story, for the Cushing Doctor, plus many attempted television movie and big-screen productions to revive the original Doctor Who after the original series was cancelled.",
+   "links": [
+    {
+     "text": "original series story",
+     "title": "The Chase (Doctor Who)",
+     "qid": "Q3079196",
+     "description": "1965 Doctor Who serial",
+     "instanceOf": [
+      "Q28225717"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "many attempted television movie and big-screen productions",
+     "title": "List of Doctor Who episodes",
+     "qid": "Q19838686",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "doctor-who#3",
+   "section": "Spoofs and cultural references",
+   "text": "There have also been many references to Doctor Who in popular culture and other science fiction, including Star Trek: The Next Generation (\"The Neutral Zone\") and Leverage.",
+   "links": [
+    {
+     "text": "Star Trek: The Next Generation",
+     "title": "Star Trek: The Next Generation",
+     "qid": "Q16290",
+     "description": "American science fiction television series",
+     "instanceOf": [
+      "Q5398426",
+      "Q62573441"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "The Neutral Zone",
+     "title": "The Neutral Zone (Star Trek: The Next Generation)",
+     "qid": "Q1058477",
+     "description": "26th episode of the 1st season of Star Trek: The Next Generation",
+     "instanceOf": [
+      "Q61220733"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Leverage",
+     "title": "Leverage (American TV series)",
+     "qid": "Q868835",
+     "description": "American action crime drama television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "doctor-who#4",
+   "section": "Spoofs and cultural references",
+   "text": "In the Channel 4 series Queer as Folk (created by Russell T Davies, Doctor Who executive producer from 2005–2010 and since 2023), the character of Vince was portrayed as an avid Doctor Who fan, with references appearing many times throughout in the form of clips from the programme.",
+   "links": [
+    {
+     "text": "Channel 4",
+     "title": "Channel 4",
+     "qid": "Q501070",
+     "description": "British free-to-air television channel",
+     "instanceOf": [
+      "Q1616075",
+      "Q15265344",
+      "Q2001305"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Queer as Folk",
+     "title": "Queer as Folk (British TV series)",
+     "qid": "Q23623",
+     "description": "1999 British television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "doctor-who#5",
+   "section": "Spoofs and cultural references",
+   "text": "References to Doctor Who have also appeared in the young adult fantasy novels Brisingr and High Wizardry, the video game Rock Band, the Adult Swim comedy show Robot Chicken, the Family Guy episodes \"Blue Harvest\" and \"420\", and the game RuneScape.",
+   "links": [
+    {
+     "text": "Brisingr",
+     "title": "Brisingr",
+     "qid": "Q718289",
+     "description": "2008 book by Christopher Paolini",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "High Wizardry",
+     "title": "High Wizardry",
+     "qid": "Q5757444",
+     "description": "Novel by Diane Duane",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Rock Band",
+     "title": "Rock Band (video game)",
+     "qid": "Q1195153",
+     "description": "2007 music video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Adult Swim",
+     "title": "Adult Swim",
+     "qid": "Q379052",
+     "description": "American cable network",
+     "instanceOf": [
+      "Q561068",
+      "Q2155186"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Robot Chicken",
+     "title": "Robot Chicken",
+     "qid": "Q8822",
+     "description": "American adult animated stop-motion sketch comedy television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Blue Harvest",
+     "title": "Blue Harvest",
+     "qid": "Q2723846",
+     "description": "1st episode of the 6th season of Family Guy",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "420",
+     "title": "420 (Family Guy)",
+     "qid": "Q4031363",
+     "description": "12th episode of the 7th season of Family Guy",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2009
+    },
+    {
+     "text": "RuneScape",
+     "title": "RuneScape",
+     "qid": "Q187732",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "doctor-who#6",
+   "section": "Audio",
+   "text": "Since the late 1990s, Big Finish Productions has produced audio plays based on Doctor Who and its spinoffs.",
+   "links": [
+    {
+     "text": "Big Finish Productions",
+     "title": "Big Finish Productions",
+     "qid": "Q4905688",
+     "description": "British company producing books and audio dramas",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "doctor-who#7",
+   "section": "Awards",
+   "text": "The programme is listed in Guinness World Records as the longest-running science-fiction television show in the world, as the \"most successful\" science-fiction series of all time, based on its overall broadcast ratings, DVD and book sales, and iTunes traffic, and for the largest ever simulcast of a TV drama with its 50th-anniversary special.",
+   "links": [
+    {
+     "text": "Guinness World Records",
+     "title": "Guinness World Records",
+     "qid": "Q41675",
+     "description": "British reference book listing world records",
+     "instanceOf": [
+      "Q1002697",
+      "Q7725634",
+      "Q47461344",
+      "Q35127"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "DVD",
+     "title": "DVD",
+     "qid": "Q5294",
+     "description": "Digital optical disc data storage format",
+     "instanceOf": [
+      "Q82036085",
+      "Q108037652"
+     ],
+     "year": null
+    },
+    {
+     "text": "iTunes",
+     "title": "ITunes",
+     "qid": "Q9589",
+     "description": "Apple's media library and media player software",
+     "instanceOf": [
+      "Q166142",
+      "Q210337",
+      "Q24657198",
+      "Q240795",
+      "Q24579448",
+      "Q19307174"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "50th-anniversary special",
+     "title": "The Day of the Doctor",
+     "qid": "Q5840086",
+     "description": "2013 special episode of Doctor Who",
+     "instanceOf": [
+      "Q21191270",
+      "Q1261214"
+     ],
+     "year": 2013
+    }
+   ]
+  }
+ ]
+}

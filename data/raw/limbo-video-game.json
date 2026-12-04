@@ -1,0 +1,197 @@
+{
+ "work": {
+  "title": "Limbo (video game)",
+  "qid": "Q1339030",
+  "description": "2010 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2010,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q26711847"
+   ],
+   "developer": [
+    "Q3137798"
+   ],
+   "performer": [
+    "Q26711847"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "limbo-video-game#0",
+   "section": "Lead",
+   "text": "Based on its aesthetics, reviewers classified Limbo as an example of video games as an art form.",
+   "links": [
+    {
+     "text": "video games as an art form",
+     "title": "Video games as an art form",
+     "qid": "Q14930380",
+     "description": "Artistic value of video games",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "limbo-video-game#1",
+   "section": "Story, art and music direction",
+   "text": "Jensen drew inspiration from film genres, including works of film noir, to set the art style of the game; the team's graphic artist, Morten Bramsen, is credited with recreating that art style.",
+   "links": [
+    {
+     "text": "film noir",
+     "title": "Film noir",
+     "qid": "Q185867",
+     "description": "Crime films with cynical atmosphere",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "limbo-video-game#2",
+   "section": "Release history",
+   "text": "Similarly, a possible PlayStation 3 version was projected based on the title appearing on the Korea Media Rating Board in June 2011.",
+   "links": [
+    {
+     "text": "Korea Media Rating Board",
+     "title": "Korea Media Rating Board",
+     "qid": "Q626710",
+     "description": "Motion picture rating organization",
+     "instanceOf": [
+      "Q136307427",
+      "Q125852944"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "limbo-video-game#3",
+   "section": "Release history",
+   "text": "A Linux version of the game, based on a Wine-encapsulated package prepared by CodeWeavers, premiered in the Humble Indie Bundle V charitable sales event in May 2012.",
+   "links": [
+    {
+     "text": "Wine",
+     "title": "Wine (software)",
+     "qid": "Q188558",
+     "description": "Windows compatibility software",
+     "instanceOf": [
+      "Q166142",
+      "Q907342",
+      "Q506883",
+      "Q56273712"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "CodeWeavers",
+     "title": "CodeWeavers",
+     "qid": "Q5139986",
+     "description": "American software company",
+     "instanceOf": [
+      "Q4830453"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Humble Indie Bundle V",
+     "title": "Humble Bundle",
+     "qid": "Q267427",
+     "description": "Digital storefront company selling video games and e-books",
+     "instanceOf": [
+      "Q19307174",
+      "Q1137109",
+      "Q139545768"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "limbo-video-game#4",
+   "section": "Reception",
+   "text": "Jake Gaskill of G4 TV was impressed by the complexity of the puzzles based on the two simple actions of jumping and grabbing onto objects, similar to LittleBigPlanet, with a variety of elements to assure \"you're always facing something new and challenging\" during the game.",
+   "links": [
+    {
+     "text": "G4 TV",
+     "title": "G4 (American TV network)",
+     "qid": "Q1006978",
+     "description": "American television channel",
+     "instanceOf": [
+      "Q5009242",
+      "Q561068"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "LittleBigPlanet",
+     "title": "LittleBigPlanet",
+     "qid": "Q31953",
+     "description": "Puzzle platform video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "limbo-video-game#5",
+   "section": "Presentation",
+   "text": "The art style itself was praised as minimalistic, and considered reminiscent of the art of Lotte Reiniger, Edward Gorey, Fritz Lang, and Tim Burton.",
+   "links": [
+    {
+     "text": "Lotte Reiniger",
+     "title": "Lotte Reiniger",
+     "qid": "Q444011",
+     "description": "German silhouette animator and film director (1899–1981)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Edward Gorey",
+     "title": "Edward Gorey",
+     "qid": "Q982401",
+     "description": "American writer and illustrator (1925–2000)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fritz Lang",
+     "title": "Fritz Lang",
+     "qid": "Q19504",
+     "description": "Austrian filmmaker (1890–1976)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tim Burton",
+     "title": "Tim Burton",
+     "qid": "Q56008",
+     "description": "American filmmaker (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

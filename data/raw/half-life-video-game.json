@@ -1,0 +1,264 @@
+{
+ "work": {
+  "title": "Half-Life (video game)",
+  "qid": "Q279744",
+  "description": "1998 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1998,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q2521946"
+   ],
+   "composer": [
+    "Q3194883"
+   ],
+   "developer": [
+    "Q193559",
+    "Q1046593"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "half-life-video-game#0",
+   "section": "Lead",
+   "text": "It is considered one of the most influential FPS games and one of the greatest video games.",
+   "links": [
+    {
+     "text": "greatest video games",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "half-life-video-game#1",
+   "section": "Lead",
+   "text": "Half-Life inspired numerous fan-made mods, some of which became standalone games, such as Counter-Strike (2000), Day of Defeat (2003), and Sven Co-op (1999).",
+   "links": [
+    {
+     "text": "mods",
+     "title": "Video game modding",
+     "qid": "Q865493",
+     "description": "Modification of video games by fans",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Counter-Strike",
+     "title": "Counter-Strike (video game)",
+     "qid": "Q163628",
+     "description": "2000 first-person shooter video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Day of Defeat",
+     "title": "Day of Defeat",
+     "qid": "Q771553",
+     "description": "2003 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q61456428",
+      "Q112144412"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Sven Co-op",
+     "title": "Sven Co-op",
+     "qid": "Q2668802",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "half-life-video-game#2",
+   "section": "Development",
+   "text": "Half-Life was inspired by the FPS games Doom (1993) and Quake (1996), Stephen King's 1980 novella The Mist, and a 1963 episode of The Outer Limits titled \"The Borderland\".",
+   "links": [
+    {
+     "text": "Doom",
+     "title": "Doom (1993 video game)",
+     "qid": "Q189784",
+     "description": "First-person shooter game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Quake",
+     "title": "Quake (video game)",
+     "qid": "Q217423",
+     "description": "1996 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Stephen King",
+     "title": "Stephen King",
+     "qid": "Q39829",
+     "description": "American author (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Mist",
+     "title": "The Mist (novella)",
+     "qid": "Q2344912",
+     "description": "Book by Stephen King",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "The Outer Limits",
+     "title": "The Outer Limits (1963 TV series)",
+     "qid": "Q839437",
+     "description": "American anthology television series (1963–1965)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "The Borderland",
+     "title": "The Borderland",
+     "qid": "Q4366830",
+     "description": "12th episode of the 1st season of The Outer Limits",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1963
+    }
+   ]
+  },
+  {
+   "id": "half-life-video-game#3",
+   "section": "Development",
+   "text": "According to the designer Brett Johnson, the level design was inspired by environments in the manga series Akira.",
+   "links": [
+    {
+     "text": "manga",
+     "title": "Manga",
+     "qid": "Q8274",
+     "description": "Japanese comics or graphic novels",
+     "instanceOf": [
+      "Q26971562",
+      "Q20087698",
+      "Q627436"
+     ],
+     "year": null
+    },
+    {
+     "text": "Akira",
+     "title": "Akira (manga)",
+     "qid": "Q91486",
+     "description": "Japanese manga series by Katsuhiro Otomo",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "half-life-video-game#4",
+   "section": "Development",
+   "text": "Newell said that Half-Life was influenced by the immersive first-person experience of Ultima Underworld, the horror of Resident Evil 2, and the game design of Super Mario 64.",
+   "links": [
+    {
+     "text": "Ultima Underworld",
+     "title": "Ultima Underworld: The Stygian Abyss",
+     "qid": "Q1891590",
+     "description": "1992 first-person role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Resident Evil 2",
+     "title": "Resident Evil 2",
+     "qid": "Q733992",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Super Mario 64",
+     "title": "Super Mario 64",
+     "qid": "Q216995",
+     "description": "1996 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "half-life-video-game#5",
+   "section": "Development",
+   "text": "Sierra On-Line signed Valve for a one-game deal as it was interested in making a 3D action game, especially one based on the Quake engine.",
+   "links": [
+    {
+     "text": "Sierra On-Line",
+     "title": "Sierra Entertainment",
+     "qid": "Q494614",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q1137109"
+     ],
+     "year": 1979
+    }
+   ]
+  },
+  {
+   "id": "half-life-video-game#6",
+   "section": "Other versions",
+   "text": "Newell cited several shortcomings such as the lack of an auto-updater and the lack of Team Fortress Classic, and in general was worried that Mac players would be \"second-class customers\" due to Valve being unable to justify ongoing updates to the Mac port.",
+   "links": [
+    {
+     "text": "Team Fortress Classic",
+     "title": "Team Fortress Classic",
+     "qid": "Q1799621",
+     "description": "1999 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1999
+    }
+   ]
+  }
+ ]
+}

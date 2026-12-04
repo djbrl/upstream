@@ -1,0 +1,274 @@
+{
+ "work": {
+  "title": "Solaris (1972 film)",
+  "qid": "Q125772",
+  "description": "1972 science fiction film by Andrei Tarkovsky",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1972,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q853"
+   ],
+   "screenwriter": [
+    "Q853",
+    "Q734835"
+   ],
+   "composer": [
+    "Q706995",
+    "Q1339"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "solaris-1972-film#0",
+   "section": "Lead",
+   "text": "Solaris (Russian: Солярис, romanized: Solyaris) is a 1972 Soviet science fiction and psychological horror film based on Stanisław Lem's 1961 novel of the same title.",
+   "links": [
+    {
+     "text": "science fiction",
+     "title": "Science fiction film",
+     "qid": "Q471839",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "psychological horror",
+     "title": "Psychological horror",
+     "qid": "Q604725",
+     "description": "Narrative subgenre",
+     "instanceOf": [
+      "Q116374620"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stanisław Lem",
+     "title": "Stanisław Lem",
+     "qid": "Q6530",
+     "description": "Polish science fiction author and futurologist (1921–2006)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "novel of the same title",
+     "title": "Solaris (novel)",
+     "qid": "Q261281",
+     "description": "1961 novel by Stanisław Lem",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#1",
+   "section": "Writing",
+   "text": "Another inspiration was Tarkovsky's desire to bring emotional depth to the science fiction genre, which he regarded as shallow due to its focus on technological invention; in a 1970 interview, he singled out Stanley Kubrick's 1968 film 2001: A Space Odyssey as \"phoney on many points\" and \"a lifeless schema with only pretensions to truth\".",
+   "links": [
+    {
+     "text": "science fiction",
+     "title": "Science fiction",
+     "qid": "Q24925",
+     "description": "Literary genre",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stanley Kubrick",
+     "title": "Stanley Kubrick",
+     "qid": "Q2001",
+     "description": "American filmmaker and photographer (1928–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#2",
+   "section": "Writing",
+   "text": "The film references Tarkovsky's 1966 film Andrei Rublev, as an icon by Andrei Rublev is present in Kelvin's room.",
+   "links": [
+    {
+     "text": "Andrei Rublev",
+     "title": "Andrei Rublev (film)",
+     "qid": "Q503046",
+     "description": "1966 film by Andrei Tarkovsky",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "Andrei Rublev",
+     "title": "Andrei Rublev",
+     "qid": "Q838",
+     "description": "Russian artist (c. 1360 – c. 1430)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#3",
+   "section": "Music",
+   "text": "The character Hari has her own subtheme, a cantus firmus based on Bach's music featuring Artemyev's music atop it; it is heard at Hari's death and at the story's end.",
+   "links": [
+    {
+     "text": "cantus firmus",
+     "title": "Cantus firmus",
+     "qid": "Q938118",
+     "description": "Pre-existing melody forming the basis of a polyphonic composition",
+     "instanceOf": [
+      "Q115211517",
+      "Q116748678",
+      "Q4897819"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#4",
+   "section": "Critical response",
+   "text": "Ebert and Jonathan Rosenbaum also noted Solaris's influence on the 1997 film Event Horizon.",
+   "links": [
+    {
+     "text": "Jonathan Rosenbaum",
+     "title": "Jonathan Rosenbaum",
+     "qid": "Q1343526",
+     "description": "American film critic (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Event Horizon",
+     "title": "Event Horizon (film)",
+     "qid": "Q849162",
+     "description": "1997 film by Paul Anderson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#5",
+   "section": "Critical response",
+   "text": "Since garnering further acclaim, the film has a rating of 92% on Rotten Tomatoes based on 66 reviews, with an average rating of 8.90/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#6",
+   "section": "Critical response",
+   "text": "It has a score of 93 out of 100 on Metacritic, based on eight critics.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#7",
+   "section": "Retrospective response",
+   "text": "Japanese filmmaker Akira Kurosawa cited Solaris as one of his favorite films.",
+   "links": [
+    {
+     "text": "Akira Kurosawa",
+     "title": "Akira Kurosawa",
+     "qid": "Q8006",
+     "description": "Japanese filmmaker (1910–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "solaris-1972-film#8",
+   "section": "Retrospective response",
+   "text": "Its influence on Christopher Nolan's Inception (2010) was noted.",
+   "links": [
+    {
+     "text": "Christopher Nolan",
+     "title": "Christopher Nolan",
+     "qid": "Q25191",
+     "description": "British and American filmmaker (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Inception",
+     "title": "Inception",
+     "qid": "Q25188",
+     "description": "2010 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    }
+   ]
+  }
+ ]
+}

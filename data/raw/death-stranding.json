@@ -1,0 +1,166 @@
+{
+ "work": {
+  "title": "Death Stranding",
+  "qid": "Q24666782",
+  "description": "2019 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2019,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q315577"
+   ],
+   "screenwriter": [
+    "Q315577"
+   ],
+   "composer": [
+    "Q59780390"
+   ],
+   "developer": [
+    "Q22123955",
+    "Q337910"
+   ],
+   "performer": [
+    "Q4820210"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q315577"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "death-stranding#0",
+   "section": "Gameplay",
+   "text": "The player is evaluated by the company and recipients based on their performance (including via \"likes\" similar to social networks), including whether the cargo was delivered, and if it is intact, among other factors.",
+   "links": [
+    {
+     "text": "likes",
+     "title": "Like button",
+     "qid": "Q2892536",
+     "description": "Communication software feature used to express support",
+     "instanceOf": [
+      "Q4485156"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "death-stranding#1",
+   "section": "Development",
+   "text": "The film director was modelled after Jordan Vogt-Roberts, while director Edgar Wright provided his likeness for Thomas Southerland.",
+   "links": [
+    {
+     "text": "Jordan Vogt-Roberts",
+     "title": "Jordan Vogt-Roberts",
+     "qid": "Q17091099",
+     "description": "American film director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Edgar Wright",
+     "title": "Edgar Wright",
+     "qid": "Q522057",
+     "description": "English filmmaker (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "death-stranding#2",
+   "section": "Development",
+   "text": "The same month during a segment of Conan, comedian Conan O'Brien revealed a character modeled after him in-game, with O'Brien having been digitally scanned during a visit to Kojima Productions' studio.",
+   "links": [
+    {
+     "text": "Conan",
+     "title": "Conan (talk show)",
+     "qid": "Q2814593",
+     "description": "American late-night talk show (2010–2021)",
+     "instanceOf": [
+      "Q15416",
+      "Q5398426"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Conan O'Brien",
+     "title": "Conan O'Brien",
+     "qid": "Q486740",
+     "description": "American television host and comedian (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "death-stranding#3",
+   "section": "Legacy",
+   "text": "The game's prescient similarities to the pandemic has drawn comparisons to the way in which a previous Kojima game from 2001, Metal Gear Solid 2: Sons of Liberty, had anticipated 2010s phenomena such as fake news and echo chambers.",
+   "links": [
+    {
+     "text": "Metal Gear Solid 2: Sons of Liberty",
+     "title": "Metal Gear Solid 2: Sons of Liberty",
+     "qid": "Q907226",
+     "description": "2001 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "fake news",
+     "title": "Fake news",
+     "qid": "Q28549308",
+     "description": "False information presented as news",
+     "instanceOf": [
+      "Q2101619",
+      "Q27949697"
+     ],
+     "year": null
+    },
+    {
+     "text": "echo chambers",
+     "title": "Echo chamber (media)",
+     "qid": "Q3334446",
+     "description": "Situation that reinforces beliefs by repetition inside a closed system",
+     "instanceOf": [
+      "Q18534",
+      "Q483247",
+      "Q602884"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "death-stranding#4",
+   "section": "Anime film",
+   "text": "In June 2025, Kojima Productions announced that an anime film based on Death Stranding tentatively named Death Stranding Mosquito was in development with Line Mileage.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

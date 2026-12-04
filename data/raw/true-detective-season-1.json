@@ -1,0 +1,345 @@
+{
+ "work": {
+  "title": "True Detective season 1",
+  "qid": "Q16685323",
+  "description": "Season of television series",
+  "instanceOf": [
+   "Q3464665"
+  ],
+  "year": null,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q512103"
+   ],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "true-detective-season-1#0",
+   "section": "Lead",
+   "text": "Further discourse addresses the story's comic and horror fiction influences, the show's artistic merits under the framework of auteur theory, and its depiction of women.",
+   "links": [
+    {
+     "text": "comic",
+     "title": "Comics",
+     "qid": "Q1004",
+     "description": "Creative work in which pictures and text convey information",
+     "instanceOf": [
+      "Q56055944",
+      "Q223393",
+      "Q4263830"
+     ],
+     "year": null
+    },
+    {
+     "text": "horror fiction",
+     "title": "Horror fiction",
+     "qid": "Q16575965",
+     "description": "Literary genre",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "auteur theory",
+     "title": "Auteur",
+     "qid": "Q788514",
+     "description": "Leader of a collaborative work comparable to the author of a book",
+     "instanceOf": [
+      "Q28793"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#1",
+   "section": "Recurring and guest",
+   "text": "Sanders as Billy Lee Tuttle, an influential reverend",
+   "links": [
+    {
+     "text": "reverend",
+     "title": "The Reverend",
+     "qid": "Q841594",
+     "description": "Christian religious honorific style",
+     "instanceOf": [
+      "Q115859699"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#2",
+   "section": "Conception",
+   "text": "His first commercial writing venture was a short story collection he published as Between Here and the Yellow Sea in 2006, inspired by HBO's series The Wire, The Sopranos, and Deadwood.",
+   "links": [
+    {
+     "text": "HBO",
+     "title": "HBO",
+     "qid": "Q23633",
+     "description": "American pay television network",
+     "instanceOf": [
+      "Q1762059",
+      "Q92483361"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "The Wire",
+     "title": "The Wire",
+     "qid": "Q478360",
+     "description": "American crime drama television series (2002–2008)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "The Sopranos",
+     "title": "The Sopranos",
+     "qid": "Q23628",
+     "description": "American crime drama television series by David Chase",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Deadwood",
+     "title": "Deadwood (TV series)",
+     "qid": "Q1050603",
+     "description": "American television series (2004–2006)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2004
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#3",
+   "section": "Art design",
+   "text": "DiGerlando cited voodoo art and the work of Henry Darger and James Charles Castle as strong stylistic influences and sought a primitive look for the figurines, one that revealed the workings of a man with \"some deep inner urge to express himself\".",
+   "links": [
+    {
+     "text": "voodoo art",
+     "title": "Vodun art",
+     "qid": "Q24906608",
+     "description": "",
+     "instanceOf": [
+      "Q968159"
+     ],
+     "year": null
+    },
+    {
+     "text": "Henry Darger",
+     "title": "Henry Darger",
+     "qid": "Q721013",
+     "description": "American artist and writer (1892–1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "James Charles Castle",
+     "title": "James Charles Castle",
+     "qid": "Q1680153",
+     "description": "American artist (1899–1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#4",
+   "section": "Philosophical pessimism and influences",
+   "text": "Critics have offered many readings of the influence of weird and horror fiction on True Detective's narrative, often examining the influence of Robert W.",
+   "links": [
+    {
+     "text": "weird",
+     "title": "Weird fiction",
+     "qid": "Q732782",
+     "description": "Subgenre of speculative fiction",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "horror fiction",
+     "title": "Horror fiction",
+     "qid": "Q16575965",
+     "description": "Literary genre",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "Robert W. Chambers",
+     "title": "Robert W. Chambers",
+     "qid": "Q1349144",
+     "description": "American artist and author (1865–1933)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#5",
+   "section": "Philosophical pessimism and influences",
+   "text": "Pizzolatto was accused of plagiarizing Ligotti because of close similarities between lines in True Detective and text from Ligotti's nonfiction book The Conspiracy Against the Human Race (2010)—accusations Pizzolatto denied, while acknowledging Ligotti's influence.",
+   "links": [
+    {
+     "text": "The Conspiracy Against the Human Race",
+     "title": "The Conspiracy Against the Human Race",
+     "qid": "Q65045853",
+     "description": "2010 book by Thomas Ligotti",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#6",
+   "section": "Philosophical pessimism and influences",
+   "text": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker.",
+   "links": [
+    {
+     "text": "Arthur Schopenhauer",
+     "title": "Arthur Schopenhauer",
+     "qid": "Q38193",
+     "description": "German philosopher (1788–1860)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Friedrich Nietzsche",
+     "title": "Friedrich Nietzsche",
+     "qid": "Q9358",
+     "description": "German philosopher (1844–1900)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Gilles Deleuze",
+     "title": "Gilles Deleuze",
+     "qid": "Q184226",
+     "description": "French philosopher (1925–1995)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ray Brassier",
+     "title": "Ray Brassier",
+     "qid": "Q7297230",
+     "description": "British philosopher (born August 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Emil Cioran",
+     "title": "Emil Cioran",
+     "qid": "Q193405",
+     "description": "Romanian philosopher, aphorist, and essayist (1911–1995)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eugene Thacker",
+     "title": "Eugene Thacker",
+     "qid": "Q17154156",
+     "description": "American author",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#7",
+   "section": "Philosophical pessimism and influences",
+   "text": "ComicsAlliance and New York columnist Abraham Riesman cited Top 10 as the inspiration for the season finale based on dialogue from the episode's closing scene.",
+   "links": [
+    {
+     "text": "ComicsAlliance",
+     "title": "ComicsAlliance",
+     "qid": "Q28228108",
+     "description": "Defunct website about comic books",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": null
+    },
+    {
+     "text": "New York",
+     "title": "New York (magazine)",
+     "qid": "Q1507987",
+     "description": "American lifestyle and politics magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Top 10",
+     "title": "Top 10 (comics)",
+     "qid": "Q1091891",
+     "description": "Comic book series",
+     "instanceOf": [
+      "Q14406742"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "true-detective-season-1#8",
+   "section": "Critical response",
+   "text": "On Rotten Tomatoes, the first season has an approval rating of 92% based on 100 reviews, with a critics consensus stating: \"In True Detective, performances by Woody Harrelson and Matthew McConaughey reel the viewer in, while the style, vision and direction make it hard to turn away.\"",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  }
+ ]
+}

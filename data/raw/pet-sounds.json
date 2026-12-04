@@ -1,0 +1,1060 @@
+{
+ "work": {
+  "title": "Pet Sounds",
+  "qid": "Q212863",
+  "description": "1966 studio album by the Beach Boys",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1966,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q183048"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "pet-sounds#0",
+   "section": "Lead",
+   "text": "Mike Love named the album in reference to its concluding sounds of barking dogs and the San Diego Zoo photoshoot that yielded its cover.",
+   "links": [
+    {
+     "text": "Mike Love",
+     "title": "Mike Love",
+     "qid": "Q453330",
+     "description": "American singer and lyricist (1941–2026)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "San Diego Zoo",
+     "title": "San Diego Zoo",
+     "qid": "Q818395",
+     "description": "Zoo in San Diego, California, U.S",
+     "instanceOf": [
+      "Q43501"
+     ],
+     "year": 1916
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#1",
+   "section": "Lead",
+   "text": "Pet Sounds is recognized for its ambitious production and sophisticated harmonic structures, and it is widely regarded as among the greatest and most influential albums in music history.",
+   "links": [
+    {
+     "text": "harmonic structures",
+     "title": "Harmony",
+     "qid": "Q184421",
+     "description": "Aspect of music",
+     "instanceOf": [
+      "Q115211517",
+      "Q24034552"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#2",
+   "section": "Writing sessions",
+   "text": "Asher later cited significant musical contributions to \"I Just Wasn't Made for These Times\", \"Caroline, No\", and \"That's Not Me\" and claimed conceptual input on three songs.",
+   "links": [
+    {
+     "text": "I Just Wasn't Made for These Times",
+     "title": "I Just Wasn't Made for These Times",
+     "qid": "Q897593",
+     "description": "1966 song by the Beach Boys",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    },
+    {
+     "text": "Caroline, No",
+     "title": "Caroline, No",
+     "qid": "Q601862",
+     "description": "1966 song by Brian Wilson and the Beach Boys",
+     "instanceOf": [
+      "Q134556",
+      "Q105543609"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "That's Not Me",
+     "title": "That's Not Me (The Beach Boys song)",
+     "qid": "Q685150",
+     "description": "1966 song by the Beach Boys",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#3",
+   "section": "Concept and lyrics",
+   "text": "Wilson identified Pet Sounds as an \"interpretation\" of Phil Spector's Wall of Sound technique that aimed to emulate aspects of Spector's productions, particularly the combination of color tones to create new textures.",
+   "links": [
+    {
+     "text": "Phil Spector",
+     "title": "Phil Spector",
+     "qid": "Q213793",
+     "description": "American record producer and murderer (1939–2021)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wall of Sound",
+     "title": "Wall of Sound",
+     "qid": "Q1856554",
+     "description": "Production method developed by Phil Spector",
+     "instanceOf": [
+      "Q109659781"
+     ],
+     "year": null
+    },
+    {
+     "text": "color tones",
+     "title": "Timbre",
+     "qid": "Q176501",
+     "description": "Quality of a musical note or sound or tone",
+     "instanceOf": [
+      "Q115211517"
+     ],
+     "year": null
+    },
+    {
+     "text": "textures",
+     "title": "Texture (music)",
+     "qid": "Q325944",
+     "description": "Way in which tempo, melody, and harmony are combined in a musical composition",
+     "instanceOf": [
+      "Q115211517"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#4",
+   "section": "Concept and lyrics",
+   "text": "In 2009, he said that although \"Rubber Soul didn't clarify my ideas for Pet Sounds\", the Beatles' use of sitar had inspired his choice of instrumentation for the album.",
+   "links": [
+    {
+     "text": "sitar",
+     "title": "Sitar",
+     "qid": "Q229205",
+     "description": "Indian plucked stringed instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#5",
+   "section": "Concept and lyrics",
+   "text": "Nelson Riddle's orchestral arrangements also influenced Wilson's approach; biographer Jon Stebbins felt Riddle's impact was more pronounced than Spector's on the album.",
+   "links": [
+    {
+     "text": "Nelson Riddle",
+     "title": "Nelson Riddle",
+     "qid": "Q961851",
+     "description": "American arranger, composer, bandleader and orchestrator (1921–1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jon Stebbins",
+     "title": "Jon Stebbins",
+     "qid": "Q6271624",
+     "description": "Musical artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#6",
+   "section": "Spirituality and coming of age themes",
+   "text": "Suffering from lifelong auditory hallucinations that emerged shortly after his first LSD experience, he later attributed the drug's influence to himself developing \"insecurities ... which I think went into the music\".",
+   "links": [
+    {
+     "text": "auditory hallucinations",
+     "title": "Auditory hallucination",
+     "qid": "Q1054088",
+     "description": "Perception of sound without auditory stimulus",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#7",
+   "section": "Spirituality and coming of age themes",
+   "text": "Lambert argued that Wilson likely intended a narrative, influenced by \"theme albums\" by Frank Sinatra and the Four Freshmen.",
+   "links": [
+    {
+     "text": "Frank Sinatra",
+     "title": "Frank Sinatra",
+     "qid": "Q40912",
+     "description": "American singer and actor (1915–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#8",
+   "section": "Genre, debate over categorization and psychedelia",
+   "text": "Johnston heard persistent doo-wop and R&B influences.",
+   "links": [
+    {
+     "text": "doo-wop",
+     "title": "Doo-wop",
+     "qid": "Q546359",
+     "description": "Style of rhythm and blues music",
+     "instanceOf": [
+      "Q188451",
+      "Q105756498"
+     ],
+     "year": 1930
+    },
+    {
+     "text": "R&B",
+     "title": "Rhythm and blues",
+     "qid": "Q45981",
+     "description": "Music genre originating in the 1940s in the United States",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1938
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#9",
+   "section": "Genre, debate over categorization and psychedelia",
+   "text": "Having seldom used string ensembles prior to Pet Sounds, Wilson drew from older popular music styles, as did Spector, and some of his innovations had precedents in 1950s incidental music and Muzak arrangements.",
+   "links": [
+    {
+     "text": "string ensembles",
+     "title": "String orchestra",
+     "qid": "Q1090674",
+     "description": "Musical ensemble",
+     "instanceOf": [
+      "Q105756498"
+     ],
+     "year": null
+    },
+    {
+     "text": "incidental music",
+     "title": "Incidental music",
+     "qid": "Q1147752",
+     "description": "Musical composition for a play",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "Muzak",
+     "title": "Muzak",
+     "qid": "Q17155557",
+     "description": "Brand of background music",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q431289",
+      "Q58318936"
+     ],
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#10",
+   "section": "Genre, debate over categorization and psychedelia",
+   "text": "Academics Paul Hegarty and Martin Halliwell attribute the psychedelic sound to Wilson's production approach—eclectic instrumentation, echo, reverb, and Spector-inspired techniques—which created layered and interwoven soundscapes.",
+   "links": [
+    {
+     "text": "Paul Hegarty",
+     "title": "Paul Hegarty (musician)",
+     "qid": "Q7151223",
+     "description": "Musician",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#11",
+   "section": "Genre, debate over categorization and psychedelia",
+   "text": "The term \"baroque pop\" was absent from early critical discussions about Pet Sounds, which instead favored \"progressive\", and emerged later in 1990s critiques of artists it influenced.",
+   "links": [
+    {
+     "text": "baroque pop",
+     "title": "Baroque pop",
+     "qid": "Q46046",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#12",
+   "section": "Structural unity",
+   "text": "The use of major and minor submediants, which establish tonic–submediant (I–vi/VI) relationships in all key-shifting tracks except \"God Only Knows\", is cited by Lambert as another \"important source of overall unity\".",
+   "links": [
+    {
+     "text": "submediants",
+     "title": "Submediant",
+     "qid": "Q2482085",
+     "description": "Tonal degree of the diatonic scale",
+     "instanceOf": [
+      "Q586277"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#13",
+   "section": "Structural unity",
+   "text": "(1963), may have been inspired by the Beatles' \"I'll Be Back\" (1964).",
+   "links": [
+    {
+     "text": "I'll Be Back",
+     "title": "I'll Be Back (song)",
+     "qid": "Q2455161",
+     "description": "1964 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#14",
+   "section": "Side one",
+   "text": "Musicologist Larry Starr references the piece's unusual AABCC structure as an example of the album's occasional formal experimentation.",
+   "links": [
+    {
+     "text": "Larry Starr",
+     "title": "Larry M. Starr",
+     "qid": "Q6490726",
+     "description": "Academic administrator",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#15",
+   "section": "Sleeve design and title",
+   "text": "Brian, in the 1970s, told biographer Byron Preiss the album was named for \"the dogs\", and later suggested the name paid homage to Phil Spector through shared initials (PS).",
+   "links": [
+    {
+     "text": "Byron Preiss",
+     "title": "Byron Preiss",
+     "qid": "Q1018628",
+     "description": "American writer, editor, and publisher",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#16",
+   "section": "Smile and spiritual successors",
+   "text": "Wilson, in 1976, cited the band's 1968 release Friends as his second \"solo album\" after Pet Sounds.",
+   "links": [
+    {
+     "text": "Friends",
+     "title": "Friends (The Beach Boys album)",
+     "qid": "Q175658",
+     "description": "1968 album by the Beach Boys",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#17",
+   "section": "Popular music and record production",
+   "text": "Despite limited initial commercial success, its impact was immediate and far-reaching, later influencing artists across rock, pop, hip-hop, jazz, electronic, experimental, and punk.",
+   "links": [
+    {
+     "text": "hip-hop",
+     "title": "Hip-hop",
+     "qid": "Q11401",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1973
+    },
+    {
+     "text": "electronic",
+     "title": "Electronic music",
+     "qid": "Q9778",
+     "description": "Music genre that uses electronic instruments",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "experimental",
+     "title": "Experimental music",
+     "qid": "Q1640319",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    },
+    {
+     "text": "punk",
+     "title": "Punk rock",
+     "qid": "Q3071",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#18",
+   "section": "Rock, psychedelic, and progressive music",
+   "text": "The album is also cited as a precursor to synthesizer adoption; music writer Jeff Nordstedt contends that Wilson's layered instrumental combinations, achieved without electronic tools, foreshadowed and \"fueled the drive toward\" the synthesizer's capacity to unify organic tones into novel timbres.",
+   "links": [
+    {
+     "text": "synthesizer",
+     "title": "Synthesizer",
+     "qid": "Q163829",
+     "description": "Electronic musical instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#19",
+   "section": "Rock, psychedelic, and progressive music",
+   "text": "According to music writer Noel Murray, while the Beach Boys' music diverged from the subsequent sunshine pop movement—a retrospective label for music originally categorized as \"soft pop\" or \"soft rock\"—the record's orchestration techniques were widely emulated by producers.",
+   "links": [
+    {
+     "text": "sunshine pop",
+     "title": "Sunshine pop",
+     "qid": "Q2461933",
+     "description": "Subgenre of pop music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "soft rock",
+     "title": "Soft rock",
+     "qid": "Q217191",
+     "description": "Music genre derived from popular and rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#20",
+   "section": "Rock, psychedelic, and progressive music",
+   "text": "Jimmy Webb, who penned songs for several of these groups, cited Pet Sounds as a benchmark work, declaring, \"There's no way I can overemphasize its importance to us, in terms of inspiration and our development.\"",
+   "links": [
+    {
+     "text": "Jimmy Webb",
+     "title": "Jimmy Webb",
+     "qid": "Q1287983",
+     "description": "American songwriter, composer, and singer (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#21",
+   "section": "Rock, psychedelic, and progressive music",
+   "text": "Chicago Reader's Noah Berlatsky posited that the Beach Boys helped bridge a gap between the pop harmonizing and \"melancholy\" of the Drifters and the \"psychedelic\" experimentation of the Chi-Lites, influencing the development of smooth soul.",
+   "links": [
+    {
+     "text": "Chicago Reader",
+     "title": "Chicago Reader",
+     "qid": "Q2076422",
+     "description": "Alternative weekly newspaper in Chicago",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "the Drifters",
+     "title": "The Drifters",
+     "qid": "Q1060576",
+     "description": "American pop and R&B/soul vocal group",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1953
+    },
+    {
+     "text": "the Chi-Lites",
+     "title": "The Chi-Lites",
+     "qid": "Q467933",
+     "description": "American R&B/soul vocal group from Chicago, Illinois",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": null
+    },
+    {
+     "text": "smooth soul",
+     "title": "Smooth soul",
+     "qid": "Q3963051",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#22",
+   "section": "Rock, psychedelic, and progressive music",
+   "text": "The album's impact extended to the mid-1970s subgenre later dubbed \"yacht rock\", retroactively applied to soft rock characterized by jazz-influenced arrangements, introspective lyrics, and apolitical themes; in particular, the track \"Sloop John B\" is frequently cited as a precursor to the genre's occasional nautical themes.",
+   "links": [
+    {
+     "text": "yacht rock",
+     "title": "Yacht rock",
+     "qid": "Q28401124",
+     "description": "Neologism for 1970s–1980s soft rock music style",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#23",
+   "section": "Rock, psychedelic, and progressive music",
+   "text": "It influenced producer Tony Clarke's orchestral-rock fusion on the Moody Blues' Days of Future Passed (1967).",
+   "links": [
+    {
+     "text": "Tony Clarke",
+     "title": "Tony Clarke (music producer)",
+     "qid": "Q2360618",
+     "description": "English record producer and guitarist (1941–2010)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Moody Blues",
+     "title": "The Moody Blues",
+     "qid": "Q211965",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "Days of Future Passed",
+     "title": "Days of Future Passed",
+     "qid": "Q555980",
+     "description": "1967 studio album by The Moody Blues",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#24",
+   "section": "Rock, psychedelic, and progressive music",
+   "text": "Musician and journalist Andy Gill suggested that Pet Sounds ultimately inspired rock bands to \"get clever\" and experiment with orchestration and time signatures.",
+   "links": [
+    {
+     "text": "Andy Gill",
+     "title": "Andy Gill",
+     "qid": "Q2524045",
+     "description": "British guitarist and record producer (1956–2020)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#25",
+   "section": "Indie/alternative music and continued impact",
+   "text": "By the 1990s, Pet Sounds had become a major influence on indie pop, with Wilson described as a \"godfather\" to indie musicians influenced by his melodic sensibilities, studio experimentation, and chamber orchestrations.",
+   "links": [
+    {
+     "text": "indie pop",
+     "title": "Indie pop",
+     "qid": "Q842324",
+     "description": "Genre of pop music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "chamber",
+     "title": "Chamber music",
+     "qid": "Q189201",
+     "description": "Form of classical music composed for a small group of instruments",
+     "instanceOf": [
+      "Q107487333",
+      "Q188451"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#26",
+   "section": "Indie/alternative music and continued impact",
+   "text": "During the mid-1990s, underground artists including Cardinal, the High Llamas, Yum-Yum, and members of the Elephant 6 collective drew inspiration from the album's arrangements, spurring a movement termed \"ork-pop\".",
+   "links": [
+    {
+     "text": "Cardinal",
+     "title": "Cardinal (band)",
+     "qid": "Q96374447",
+     "description": "American indie-pop band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": null
+    },
+    {
+     "text": "Elephant 6 collective",
+     "title": "Elephant 6",
+     "qid": "Q729248",
+     "description": "American musical collective",
+     "instanceOf": [
+      "Q18127",
+      "Q28820001"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#27",
+   "section": "Indie/alternative music and continued impact",
+   "text": "The album has been cited as a precursor to emo music, with writer Sean Cureton identifying parallels in the introspective themes of Weezer's Pinkerton (1996) and Death Cab for Cutie's Transatlanticism (2003).",
+   "links": [
+    {
+     "text": "emo",
+     "title": "Emo",
+     "qid": "Q10926",
+     "description": "Music genre derivative of punk rock",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Weezer",
+     "title": "Weezer",
+     "qid": "Q209956",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Pinkerton",
+     "title": "Pinkerton (album)",
+     "qid": "Q1536639",
+     "description": "1996 studio album by Weezer",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Death Cab for Cutie",
+     "title": "Death Cab for Cutie",
+     "qid": "Q16414",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Transatlanticism",
+     "title": "Transatlanticism",
+     "qid": "Q16418",
+     "description": "2003 studio album by Death Cab for Cutie",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#28",
+   "section": "Indie/alternative music and continued impact",
+   "text": "In 1998, Lester cited the High Llamas, Saint Etienne, Stereolab, Air, Kid Loco, and Lewis Taylor among \"today's most interesting acts\" drawing on Wilson's songwriting as part of a broader \"electronic pop\" category.",
+   "links": [
+    {
+     "text": "Air",
+     "title": "Air (French band)",
+     "qid": "Q318452",
+     "description": "French music duo",
+     "instanceOf": [
+      "Q215380",
+      "Q9212979",
+      "Q109288825"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Kid Loco",
+     "title": "Kid Loco",
+     "qid": "Q1277171",
+     "description": "Musical artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lewis Taylor",
+     "title": "Lewis Taylor",
+     "qid": "Q1363303",
+     "description": "Musical artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#29",
+   "section": "Indie/alternative music and continued impact",
+   "text": "The Japanese release Smiling Pets was one of the earliest tribute albums dedicated to Pet Sounds, including contributions from Seagull Screaming Kiss Her Kiss Her and Melt Banana.",
+   "links": [
+    {
+     "text": "Smiling Pets",
+     "title": "Smiling Pets",
+     "qid": "Q16206156",
+     "description": "1998 compilation album by various artists",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "tribute albums",
+     "title": "Album",
+     "qid": "Q482994",
+     "description": "Collection of audio recordings",
+     "instanceOf": [
+      "Q106043376"
+     ],
+     "year": null
+    },
+    {
+     "text": "Seagull Screaming Kiss Her Kiss Her",
+     "title": "Seagull Screaming Kiss Her Kiss Her",
+     "qid": "Q7440464",
+     "description": "Japanese rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": null
+    },
+    {
+     "text": "Melt Banana",
+     "title": "Melt-Banana",
+     "qid": "Q1119071",
+     "description": "Japanese noise rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#30",
+   "section": "Indie/alternative music and continued impact",
+   "text": "To honor the album's 50th anniversary, 26 artists contributed to a Pitchfork retrospective on its enduring influence, including comments from members of Talking Heads, Yo La Tengo, Chairlift, and Deftones, among others.",
+   "links": [
+    {
+     "text": "Talking Heads",
+     "title": "Talking Heads",
+     "qid": "Q205001",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q5741069",
+      "Q215380"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Yo La Tengo",
+     "title": "Yo La Tengo",
+     "qid": "Q221021",
+     "description": "American indie rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Chairlift",
+     "title": "Chairlift (band)",
+     "qid": "Q762601",
+     "description": "American synth-pop band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Deftones",
+     "title": "Deftones",
+     "qid": "Q485039",
+     "description": "American alternative metal band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#31",
+   "section": "Indie/alternative music and continued impact",
+   "text": "PopMatters contributor Danilo Castro acknowledged the album had \"restructured the landscape of modern music in its image\", with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean.",
+   "links": [
+    {
+     "text": "PopMatters",
+     "title": "PopMatters",
+     "qid": "Q1322364",
+     "description": "International online pop culture magazine",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "David Bowie",
+     "title": "David Bowie",
+     "qid": "Q5383",
+     "description": "English musician and actor (1947–2016)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bruce Springsteen",
+     "title": "Bruce Springsteen",
+     "qid": "Q1225",
+     "description": "American musician and songwriter (born 1949)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Flaming Lips",
+     "title": "The Flaming Lips",
+     "qid": "Q523184",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Kanye West",
+     "title": "Kanye West",
+     "qid": "Q15935",
+     "description": "American rapper and producer (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fleet Foxes",
+     "title": "Fleet Foxes",
+     "qid": "Q852335",
+     "description": "American indie folk band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Frank Ocean",
+     "title": "Frank Ocean",
+     "qid": "Q357645",
+     "description": "American singer (born 1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#32",
+   "section": "Before the 1990s",
+   "text": "Melody Maker journalist Richard Williams, in a 1971 reappraisal, shared this sentiment, attributing the album's muted reception, relative to the Beatles, to a perceived narrower range of influences.",
+   "links": [
+    {
+     "text": "Richard Williams",
+     "title": "Richard Williams (journalist)",
+     "qid": "Q7330008",
+     "description": "British music and sports journalist (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#33",
+   "section": "Later acclaim",
+   "text": "Music critic Tim Sommer considered it the greatest album of all time, \"probably by about 20 or 30 lengths\", and distinguished it as the only one among frequently cited masterpieces like Jethro Tull's Thick as a Brick (1972), Pink Floyd's The Dark Side of the Moon (1973), and Radiohead's OK Computer to have been written from a teenage or adolescent perspective.",
+   "links": [
+    {
+     "text": "Tim Sommer",
+     "title": "Tim Sommer",
+     "qid": "Q7804313",
+     "description": "American music journalist and producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jethro Tull",
+     "title": "Jethro Tull (band)",
+     "qid": "Q192353",
+     "description": "British rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Thick as a Brick",
+     "title": "Thick as a Brick",
+     "qid": "Q19076",
+     "description": "1972 studio album by Jethro Tull",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "The Dark Side of the Moon",
+     "title": "The Dark Side of the Moon",
+     "qid": "Q150901",
+     "description": "1973 studio album by Pink Floyd",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "pet-sounds#34",
+   "section": "Totemic status and criticism",
+   "text": "Comedian Fred Armisen portrayed a character in the television series Portlandia (2011–2018) that was based on his observations of recording engineers fixated on Pet Sounds and vintage studio equipment, whom he likened to 1950s car enthusiasts in their technical obsession.",
+   "links": [
+    {
+     "text": "Fred Armisen",
+     "title": "Fred Armisen",
+     "qid": "Q14535",
+     "description": "American comedian and actor (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Portlandia",
+     "title": "Portlandia",
+     "qid": "Q1645442",
+     "description": "2011 American TV series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2011
+    }
+   ]
+  }
+ ]
+}

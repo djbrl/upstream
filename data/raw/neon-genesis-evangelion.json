@@ -1,0 +1,976 @@
+{
+ "work": {
+  "title": "Neon Genesis Evangelion",
+  "qid": "Q662",
+  "description": "Japanese anime television series",
+  "instanceOf": [
+   "Q63952888"
+  ],
+  "year": 1995,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q23261"
+   ],
+   "screenwriter": [
+    "Q23261",
+    "Q11622273",
+    "Q11466760",
+    "Q930385",
+    "Q900501",
+    "Q2292589"
+   ],
+   "composer": [
+    "Q2456797"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q23261",
+    "Q834328"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "neon-genesis-evangelion#0",
+   "section": "Lead",
+   "text": "The series features archetypal imagery derived from Shinto cosmology and mystical Judeo-Christian religions and traditions, including Midrashic tales and Kabbalah.",
+   "links": [
+    {
+     "text": "imagery",
+     "title": "Themes of Neon Genesis Evangelion",
+     "qid": "Q16169347",
+     "description": "Academic analyses of Neon Genesis Evangelion",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Shinto cosmology",
+     "title": "Shinto",
+     "qid": "Q812767",
+     "description": "Religion from Japan",
+     "instanceOf": [
+      "Q1189816",
+      "Q32090",
+      "Q108704490",
+      "Q9174"
+     ],
+     "year": null
+    },
+    {
+     "text": "Judeo-Christian",
+     "title": "Christianity and Judaism",
+     "qid": "Q2297875",
+     "description": "",
+     "instanceOf": [
+      "Q1720648",
+      "Q4162051"
+     ],
+     "year": null
+    },
+    {
+     "text": "Midrashic",
+     "title": "Midrash",
+     "qid": "Q202344",
+     "description": "Traditional Jewish exegesis of Biblical texts",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Kabbalah",
+     "title": "Kabbalah",
+     "qid": "Q123006",
+     "description": "Type of Jewish mysticism",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#1",
+   "section": "Characters",
+   "text": "Their relationship was initially modeled on the one between Jean and Nadia in the earlier anime series Nadia.",
+   "links": [
+    {
+     "text": "Nadia",
+     "title": "Nadia: The Secret of Blue Water",
+     "qid": "Q696455",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#2",
+   "section": "Characters",
+   "text": "According to character designer Yoshiyuki Sadamoto, the characters of Gendo and Fuyutsuki are based on Ed Straker and Alec Freeman of the television series UFO.",
+   "links": [
+    {
+     "text": "UFO",
+     "title": "UFO (British TV series)",
+     "qid": "Q940655",
+     "description": "British science fiction series (1970–1971)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#3",
+   "section": "Production",
+   "text": "Critics noted how Evangelion borrowed certain scenarios and the use of introspection as a narrative device from a previous Anno project, the OVA series Gunbuster.",
+   "links": [
+    {
+     "text": "Gunbuster",
+     "title": "Gunbuster",
+     "qid": "Q1196284",
+     "description": "Japanese original video animation series",
+     "instanceOf": [
+      "Q113687694"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#4",
+   "section": "Production",
+   "text": "Director Anno himself stated he took inspiration from Hayao Miyazaki's movie Nausicaä of the Valley of the Wind (1984).",
+   "links": [
+    {
+     "text": "Hayao Miyazaki",
+     "title": "Hayao Miyazaki",
+     "qid": "Q55400",
+     "description": "Japanese animator and artist (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nausicaä of the Valley of the Wind",
+     "title": "Nausicaä of the Valley of the Wind (film)",
+     "qid": "Q8885676",
+     "description": "1984 film by Hayao Miyazaki",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#5",
+   "section": "Production",
+   "text": "He had worked on the film as an animator for the God Warrior scene and also mentioned the manga as a significant influence on Neon Genesis Evangelion.",
+   "links": [
+    {
+     "text": "the manga",
+     "title": "Nausicaä of the Valley of the Wind (manga)",
+     "qid": "Q95047",
+     "description": "Manga series by Hayao Miyazaki",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#6",
+   "section": "Production",
+   "text": "For the concept of organic robots with a capsule-shaped cockpit filled with liquid, the creators instead drew inspiration from Fight!",
+   "links": [
+    {
+     "text": "Fight! Iczer One",
+     "title": "Fight! Iczer One",
+     "qid": "Q121814633",
+     "description": "Japanese manga series and its adaptations",
+     "instanceOf": [
+      "Q113687694"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#7",
+   "section": "Production",
+   "text": "Clements and McCarthy, in the third revised edition of The Anime Encyclopedia, interpreted the Japanese title's reference to a \"new century\" as an allusion to the 1981 shinseiki sengen (\"new-century proclamation\"), a promotional event associated with the theatrical release of the Gundam films, and situated Evangelion within the history of anime fandom.",
+   "links": [
+    {
+     "text": "The Anime Encyclopedia",
+     "title": "The Anime Encyclopedia",
+     "qid": "Q7713844",
+     "description": "2001 encyclopedia by Jonathan Clements and Helen McCarthy",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "fandom",
+     "title": "Fandom",
+     "qid": "Q773944",
+     "description": "Subculture composed of fans sharing a common interest",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#8",
+   "section": "Themes",
+   "text": "References to mystical traditions in Judaism and Christianity, including Midrashic literature and Kabbalah, are threaded liberally through the series.",
+   "links": [
+    {
+     "text": "mystical",
+     "title": "Mysticism",
+     "qid": "Q45996",
+     "description": "Traditions of human transformation aided by religious experiences",
+     "instanceOf": [
+      "Q24034076"
+     ],
+     "year": null
+    },
+    {
+     "text": "Judaism",
+     "title": "Judaism",
+     "qid": "Q9268",
+     "description": "Religion of the Jewish people",
+     "instanceOf": [
+      "Q9174",
+      "Q1189816",
+      "Q32090",
+      "Q19842652"
+     ],
+     "year": 500
+    },
+    {
+     "text": "Christianity",
+     "title": "Christianity",
+     "qid": "Q5043",
+     "description": "Abrahamic monotheistic religion",
+     "instanceOf": [
+      "Q6957341",
+      "Q47280",
+      "Q9174",
+      "Q19842652"
+     ],
+     "year": 33
+    },
+    {
+     "text": "Midrashic",
+     "title": "Midrash",
+     "qid": "Q202344",
+     "description": "Traditional Jewish exegesis of Biblical texts",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Kabbalah",
+     "title": "Kabbalah",
+     "qid": "Q123006",
+     "description": "Type of Jewish mysticism",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#9",
+   "section": "Themes",
+   "text": "Assistant director Kazuya Tsurumaki stated the religious visual references were intended to make the series more \"interesting\" and \"exotic\" for a Japanese audience, denying the existence of a religious meaning for the use of Christian visual symbols in the show.",
+   "links": [
+    {
+     "text": "Kazuya Tsurumaki",
+     "title": "Kazuya Tsurumaki",
+     "qid": "Q742757",
+     "description": "Japanese anime director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#10",
+   "section": "Themes",
+   "text": "Elements of the Judeo-Christian tradition also feature prominently throughout the series, including references to Adam, Lilith, Eve, the Lance of Longinus, the Dead Sea Scrolls, the Kabbalistic concept of Adam Kadmon, and the Tree of Life.",
+   "links": [
+    {
+     "text": "Adam",
+     "title": "Adam",
+     "qid": "Q70899",
+     "description": "First man according to the Abrahamic creation myth",
+     "instanceOf": [
+      "Q20643955",
+      "Q4349921",
+      "Q4271324"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lilith",
+     "title": "Lilith",
+     "qid": "Q180627",
+     "description": "Female figure in Near Eastern mythology",
+     "instanceOf": [
+      "Q4271324",
+      "Q177413"
+     ],
+     "year": null
+    },
+    {
+     "text": "Eve",
+     "title": "Eve",
+     "qid": "Q830183",
+     "description": "First woman according to the Abrahamic creation myth",
+     "instanceOf": [
+      "Q20643955",
+      "Q4271324",
+      "Q4349921"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lance of Longinus",
+     "title": "Holy Lance",
+     "qid": "Q478195",
+     "description": "Lance that pierced Jesus' side as he hung on the cross",
+     "instanceOf": [
+      "Q220016"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dead Sea Scrolls",
+     "title": "Dead Sea Scrolls",
+     "qid": "Q145780",
+     "description": "Ancient Jewish biblical manuscripts",
+     "instanceOf": [
+      "Q220659",
+      "Q122949469",
+      "Q5281800"
+     ],
+     "year": null
+    },
+    {
+     "text": "Adam Kadmon",
+     "title": "Adam Kadmon",
+     "qid": "Q350669",
+     "description": "Mystical concept of a heavenly man or world",
+     "instanceOf": [
+      "Q13383731",
+      "Q107493815"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tree of Life",
+     "title": "Tree of life (Kabbalah)",
+     "qid": "Q4746743",
+     "description": "Diagram used in various mystical traditions",
+     "instanceOf": [
+      "Q959962"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#11",
+   "section": "Themes",
+   "text": "The series also contains references to philosophical and psychoanalytic concepts, such as the oral stage, introjection, oral personality, ambivalence, and the death drive, including elements of the works of Sigmund Freud, Arthur Schopenhauer, and Søren Kierkegaard.",
+   "links": [
+    {
+     "text": "oral stage",
+     "title": "Oral stage",
+     "qid": "Q3496249",
+     "description": "Freudian Psychosexual development",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "introjection",
+     "title": "Introjection",
+     "qid": "Q1340448",
+     "description": "Psychological process",
+     "instanceOf": [
+      "Q1969448"
+     ],
+     "year": null
+    },
+    {
+     "text": "ambivalence",
+     "title": "Ambivalence",
+     "qid": "Q5928045",
+     "description": "Simultaneous conflicting beliefs or feelings",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "death drive",
+     "title": "Death drive",
+     "qid": "Q1570600",
+     "description": "Concept from Freudian psychoanalytics",
+     "instanceOf": [
+      "Q77468620"
+     ],
+     "year": null
+    },
+    {
+     "text": "Arthur Schopenhauer",
+     "title": "Arthur Schopenhauer",
+     "qid": "Q38193",
+     "description": "German philosopher (1788–1860)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Søren Kierkegaard",
+     "title": "Søren Kierkegaard",
+     "qid": "Q6512",
+     "description": "Danish philosopher and theologian (1813–1855)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#12",
+   "section": "Video games",
+   "text": "Several video games based on the series have been developed, ranging from RPG and adventure games to mahjong and card games.",
+   "links": [
+    {
+     "text": "video games based on the series",
+     "title": "List of Neon Genesis Evangelion video games",
+     "qid": "Q13539250",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "RPG",
+     "title": "Role-playing video game",
+     "qid": "Q744038",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "adventure games",
+     "title": "Adventure game",
+     "qid": "Q23916",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "mahjong",
+     "title": "Mahjong",
+     "qid": "Q12263",
+     "description": "Chinese tile-based game",
+     "instanceOf": [
+      "Q3244175",
+      "Q1272194",
+      "Q131436",
+      "Q11416",
+      "Q2312410"
+     ],
+     "year": 1900
+    },
+    {
+     "text": "card games",
+     "title": "Card game",
+     "qid": "Q142714",
+     "description": "Game using playing cards as the primary device",
+     "instanceOf": [
+      "Q66152509",
+      "Q63981612",
+      "Q47728"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#13",
+   "section": "Video games",
+   "text": "The series has also spawned visual novels, two of which inspired the romance and comedy-focused manga series Angelic Days and Shinji Ikari Raising Project.",
+   "links": [
+    {
+     "text": "visual novels",
+     "title": "Visual novel",
+     "qid": "Q689445",
+     "description": "Narrative-focused video game genre",
+     "instanceOf": [
+      "Q659563",
+      "Q1437361",
+      "Q108317211"
+     ],
+     "year": null
+    },
+    {
+     "text": "Angelic Days",
+     "title": "Neon Genesis Evangelion: Angelic Days",
+     "qid": "Q13471331",
+     "description": "Manga based on the Neon Genesis Evangelion franchise",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": null
+    },
+    {
+     "text": "Shinji Ikari Raising Project",
+     "title": "Neon Genesis Evangelion: Shinji Ikari Raising Project",
+     "qid": "Q4045192",
+     "description": "Life simulation computer game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#14",
+   "section": "Reception",
+   "text": "On review aggregator Rotten Tomatoes, the series has an approval rating of 100% based on 32 reviews, with an average rating of 8.3/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#15",
+   "section": "Influence and legacy",
+   "text": "Critics have noted Evangelion's influence on subsequent anime series, such as Serial Experiments Lain, RahXephon, Texhnolyze, Gasaraki, Guilty Crown, Boogiepop Phantom, Blue Submarine No. 6, Martian Successor Nadesico, Rinne no Lagrange, Gurren Lagann, Dual!",
+   "links": [
+    {
+     "text": "Serial Experiments Lain",
+     "title": "Serial Experiments Lain",
+     "qid": "Q858387",
+     "description": "1998 television anime series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "RahXephon",
+     "title": "RahXephon",
+     "qid": "Q95072",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Texhnolyze",
+     "title": "Texhnolyze",
+     "qid": "Q777898",
+     "description": "Anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Gasaraki",
+     "title": "Gasaraki",
+     "qid": "Q1495051",
+     "description": "1998 mecha anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Guilty Crown",
+     "title": "Guilty Crown",
+     "qid": "Q494610",
+     "description": "Japanese anime television series and its franchise",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Boogiepop Phantom",
+     "title": "Boogiepop Phantom",
+     "qid": "Q2140751",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Blue Submarine No. 6",
+     "title": "Blue Submarine No. 6",
+     "qid": "Q885903",
+     "description": "Japanese manga series & its adaptations",
+     "instanceOf": [
+      "Q21198342",
+      "Q220898",
+      "Q14946528"
+     ],
+     "year": null
+    },
+    {
+     "text": "Martian Successor Nadesico",
+     "title": "Martian Successor Nadesico",
+     "qid": "Q701317",
+     "description": "1996 science fiction anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Rinne no Lagrange",
+     "title": "Lagrange: The Flower of Rin-ne",
+     "qid": "Q1105802",
+     "description": "Japanese anime television series and its adaptations",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Gurren Lagann",
+     "title": "Gurren Lagann",
+     "qid": "Q4277",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Dual! Parallel Trouble Adventure",
+     "title": "Dual! Parallel Trouble Adventure",
+     "qid": "Q1171190",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#16",
+   "section": "Influence and legacy",
+   "text": "References, homages and tributes to the series are also featured in Japanese and Western media such as Magical Shopping Arcade Abenobashi, Koi Koi Seven, Hayate the Combat Butler, Baka and Test, Regular Show, My Little Pony: Friendship is Magic, Gravity Falls, Sgt.",
+   "links": [
+    {
+     "text": "Magical Shopping Arcade Abenobashi",
+     "title": "Magical Shopping Arcade Abenobashi",
+     "qid": "Q2465820",
+     "description": "Japanese anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Koi Koi Seven",
+     "title": "Koi Koi Seven",
+     "qid": "Q1314517",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Hayate the Combat Butler",
+     "title": "Hayate the Combat Butler",
+     "qid": "Q116122",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Baka and Test",
+     "title": "Baka and Test",
+     "qid": "Q483263",
+     "description": "Japanese light novel series",
+     "instanceOf": [
+      "Q104213567"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Regular Show",
+     "title": "Regular Show",
+     "qid": "Q82617",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "My Little Pony: Friendship is Magic",
+     "title": "My Little Pony: Friendship Is Magic",
+     "qid": "Q5415",
+     "description": "American-Canadian animated series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Gravity Falls",
+     "title": "Gravity Falls",
+     "qid": "Q550555",
+     "description": "American animated television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Sgt. Frog",
+     "title": "Sgt. Frog",
+     "qid": "Q582630",
+     "description": "Japanese manga series by Mine Yoshizaki",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#17",
+   "section": "Influence and legacy",
+   "text": "The show's mixture of religion and mecha also influenced Japanese video games, including Xenogears and El Shaddai: Ascension of the Metatron.",
+   "links": [
+    {
+     "text": "Xenogears",
+     "title": "Xenogears",
+     "qid": "Q583360",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "El Shaddai: Ascension of the Metatron",
+     "title": "El Shaddai: Ascension of the Metatron",
+     "qid": "Q1324610",
+     "description": "2011 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#18",
+   "section": "Influence and legacy",
+   "text": "The design and personality traits of the character Rei Ayanami were emulated for many anime and manga characters of the late 1990s, such as Ruri Hoshino (Nadesico), Ruriko Tsukushima (Droplet), Miharu (Gasaraki), Anthy Himemiya (Revolutionary Girl Utena), and Lain Iwakura (Serial Experiments Lain).",
+   "links": [
+    {
+     "text": "Droplet",
+     "title": "Shizuku (video game)",
+     "qid": "Q7499489",
+     "description": "1996 visual novel video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Revolutionary Girl Utena",
+     "title": "Revolutionary Girl Utena",
+     "qid": "Q696377",
+     "description": "Japanese anime series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#19",
+   "section": "Influence and legacy",
+   "text": "Nobuhiro Watsuki designed several characters in Rurouni Kenshin based on characters from Neon Genesis Evangelion, namely Uonuma Usui, Honjō Kamatari and Fuji.",
+   "links": [
+    {
+     "text": "Nobuhiro Watsuki",
+     "title": "Nobuhiro Watsuki",
+     "qid": "Q316970",
+     "description": "Japanese manga artist (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rurouni Kenshin",
+     "title": "Rurouni Kenshin",
+     "qid": "Q216439",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": null
+    },
+    {
+     "text": "Uonuma Usui",
+     "title": "List of Rurouni Kenshin characters",
+     "qid": "Q7574735",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Honjō Kamatari",
+     "title": "List of Rurouni Kenshin characters",
+     "qid": "Q7574735",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fuji",
+     "title": "List of Rurouni Kenshin characters",
+     "qid": "Q7574735",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#20",
+   "section": "Influence and legacy",
+   "text": "Other artists have cited the series as an inspiration, including film director Makoto Shinkai, W.I.T.C.H. series director Marc Gordon and manga artist Gege Akutami on the Jujutsu Kaisen manga series.",
+   "links": [
+    {
+     "text": "Makoto Shinkai",
+     "title": "Makoto Shinkai",
+     "qid": "Q335080",
+     "description": "Japanese filmmaker and animator (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "W.I.T.C.H.",
+     "title": "W.I.T.C.H. (TV series)",
+     "qid": "Q3533342",
+     "description": "French-American animated television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Gege Akutami",
+     "title": "Gege Akutami",
+     "qid": "Q60231010",
+     "description": "Japanese manga artist (born 1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jujutsu Kaisen",
+     "title": "Jujutsu Kaisen",
+     "qid": "Q55522899",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "neon-genesis-evangelion#21",
+   "section": "Influence and legacy",
+   "text": "Neon Genesis Evangelion also influenced music artists, such as the British band Fightstar and its debut album, Grand Unification, and the Japanese band Rey, which derived its name from Rei Ayanami.",
+   "links": [
+    {
+     "text": "Fightstar",
+     "title": "Fightstar",
+     "qid": "Q1357682",
+     "description": "British rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Grand Unification",
+     "title": "Grand Unification (Fightstar album)",
+     "qid": "Q1758626",
+     "description": "2006 studio album by Fightstar",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Rey",
+     "title": "Rey (band)",
+     "qid": "Q7319394",
+     "description": "Japanese rock band",
+     "instanceOf": [
+      "Q5741069"
+     ],
+     "year": 2008
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "work": {
+  "title": "Succession (TV series)",
+  "qid": "Q30599007",
+  "description": "American television series (2018–2023)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 2018,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q15429514"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q3048171"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "succession-tv-series#0",
+   "section": "Development",
+   "text": "Armstrong wrote a new script centered on original characters loosely inspired by various powerful media families such as the Murdochs, the Redstones, the Maxwells, and the Sulzbergers.",
+   "links": [
+    {
+     "text": "Redstones",
+     "title": "Sumner Redstone",
+     "qid": "Q725940",
+     "description": "American business and media magnate (1923–2020)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Maxwells",
+     "title": "Robert Maxwell",
+     "qid": "Q333468",
+     "description": "British media proprietor (1923–1991)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sulzbergers",
+     "title": "Arthur Ochs Sulzberger",
+     "qid": "Q323342",
+     "description": "American businessman (1926–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "succession-tv-series#1",
+   "section": "Filming",
+   "text": "The series is distinct for its predominantly handheld cinematography, which was inspired by the Dogme 95 movement and intended to embody the style of mockumentaries.",
+   "links": [
+    {
+     "text": "handheld",
+     "title": "Hand-held camera",
+     "qid": "Q5647097",
+     "description": "Filmmaking technique",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Dogme 95",
+     "title": "Dogme 95",
+     "qid": "Q211481",
+     "description": "Danish filmmaking movement",
+     "instanceOf": [
+      "Q46337",
+      "Q2198855",
+      "Q3001152"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "mockumentaries",
+     "title": "Mockumentary",
+     "qid": "Q459435",
+     "description": "Comedic film and television genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

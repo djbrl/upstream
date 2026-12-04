@@ -1,0 +1,797 @@
+{
+ "work": {
+  "title": "Alien (film)",
+  "qid": "Q103569",
+  "description": "1979 film by Ridley Scott",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1979,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q56005"
+   ],
+   "screenwriter": [
+    "Q498430",
+    "Q3056094"
+   ],
+   "composer": [
+    "Q235077"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "alien-film#0",
+   "section": "Lead",
+   "text": "Alien is a 1979 science fiction horror film directed by Ridley Scott and written by Dan O'Bannon, based on a story by O'Bannon and Ronald Shusett.",
+   "links": [
+    {
+     "text": "science fiction horror",
+     "title": "List of science fiction horror films",
+     "qid": "Q3745426",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ridley Scott",
+     "title": "Ridley Scott",
+     "qid": "Q56005",
+     "description": "English filmmaker (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dan O'Bannon",
+     "title": "Dan O'Bannon",
+     "qid": "Q498430",
+     "description": "American screenwriter, director and visual effects supervisor (1946–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ronald Shusett",
+     "title": "Ronald Shusett",
+     "qid": "Q3056094",
+     "description": "American screenwriter and film producer (1935–2024)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "alien-film#1",
+   "section": "Writing",
+   "text": "The Thing from Another World (1951) inspired the idea of professionals being pursued by a deadly alien creature through a claustrophobic environment.",
+   "links": [
+    {
+     "text": "The Thing from Another World",
+     "title": "The Thing from Another World",
+     "qid": "Q1138425",
+     "description": "1951 science fiction film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1951
+    }
+   ]
+  },
+  {
+   "id": "alien-film#2",
+   "section": "Writing",
+   "text": "Planet of the Vampires (1965) contains a scene in which the heroes discover a giant alien skeleton; this influenced the Nostromo crew's discovery of the alien creature in the derelict spacecraft.",
+   "links": [
+    {
+     "text": "Planet of the Vampires",
+     "title": "Planet of the Vampires",
+     "qid": "Q1757747",
+     "description": "1965 film by Mario Bava",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "skeleton",
+     "title": "Skeleton",
+     "qid": "Q7881",
+     "description": "Part of the body that forms the supporting structure",
+     "instanceOf": [
+      "Q112826905"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "alien-film#3",
+   "section": "Writing",
+   "text": "O'Bannon has also noted the influence of \"Junkyard\" (1953), a short story by Clifford D.",
+   "links": [
+    {
+     "text": "Clifford D. Simak",
+     "title": "Clifford D. Simak",
+     "qid": "Q294625",
+     "description": "American science fiction writer (1904–1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "alien-film#4",
+   "section": "Writing",
+   "text": "He has also cited as influences Strange Relations by Philip José Farmer (1960), which covers alien reproduction and various EC Comics horror titles carrying stories in which monsters eat their way out of people.",
+   "links": [
+    {
+     "text": "Philip José Farmer",
+     "title": "Philip José Farmer",
+     "qid": "Q296256",
+     "description": "American science fiction and fantasy writer (1918–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "EC Comics",
+     "title": "EC Comics",
+     "qid": "Q1274252",
+     "description": "Former American publisher",
+     "instanceOf": [
+      "Q1320047",
+      "Q1114515"
+     ],
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "alien-film#5",
+   "section": "Filming",
+   "text": "Art director Les Dilley created 1⁄24-scale miniatures of the planetoid's surface and derelict spacecraft based on Giger's designs, then made moulds and casts and scaled them up as diagrams for the wood and fiberglass forms of the sets.",
+   "links": [
+    {
+     "text": "moulds",
+     "title": "Molding (process)",
+     "qid": "Q1055732",
+     "description": "Shaping a liquid or plastic material by making it conform to a more rigid mold",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "casts",
+     "title": "Casting",
+     "qid": "Q496098",
+     "description": "Manufacturing process in which a liquid is poured into a mold to solidify",
+     "instanceOf": [
+      "Q2695280",
+      "Q11177771"
+     ],
+     "year": null
+    },
+    {
+     "text": "fiberglass",
+     "title": "Fiberglass",
+     "qid": "Q7224880",
+     "description": "Type of plastic reinforced by glass fiber",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "alien-film#6",
+   "section": "Creature effects",
+   "text": "The \"chestburster\" design was inspired by Francis Bacon's 1944 painting Three Studies for Figures at the Base of a Crucifixion.",
+   "links": [
+    {
+     "text": "Francis Bacon",
+     "title": "Francis Bacon (artist)",
+     "qid": "Q154340",
+     "description": "Irish-born British figurative painter (1909–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Three Studies for Figures at the Base of a Crucifixion",
+     "title": "Three Studies for Figures at the Base of a Crucifixion",
+     "qid": "Q987711",
+     "description": "1944 triptych by Francis Bacon",
+     "instanceOf": [
+      "Q3305213",
+      "Q79218"
+     ],
+     "year": 1944
+    }
+   ]
+  },
+  {
+   "id": "alien-film#7",
+   "section": "Creature effects",
+   "text": "Screenwriter Dan O'Bannon credits his experiences with Crohn's disease for inspiring the chest-bursting scene.",
+   "links": [
+    {
+     "text": "Dan O'Bannon",
+     "title": "Dan O'Bannon",
+     "qid": "Q498430",
+     "description": "American screenwriter, director and visual effects supervisor (1946–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Crohn's disease",
+     "title": "Crohn's disease",
+     "qid": "Q1472",
+     "description": "Type of inflammatory bowel disease",
+     "instanceOf": [
+      "Q42303753",
+      "Q929833",
+      "Q112193867"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "alien-film#8",
+   "section": "Sets",
+   "text": "Light effects in the egg chamber were created by lasers borrowed from English rock band The Who.",
+   "links": [
+    {
+     "text": "The Who",
+     "title": "The Who",
+     "qid": "Q93346",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1964
+    }
+   ]
+  },
+  {
+   "id": "alien-film#9",
+   "section": "Spaceships and planets",
+   "text": "The final name was derived from the title of Joseph Conrad's 1904 novel Nostromo, while the escape shuttle, called Narcissus in the script, was named after Conrad's 1897 novella The Nigger of the 'Narcissus'.",
+   "links": [
+    {
+     "text": "Joseph Conrad",
+     "title": "Joseph Conrad",
+     "qid": "Q82925",
+     "description": "Polish-British writer (1857–1924)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nostromo",
+     "title": "Nostromo",
+     "qid": "Q430248",
+     "description": "1904 novel by Joseph Conrad",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1904
+    },
+    {
+     "text": "novella",
+     "title": "Novella",
+     "qid": "Q149537",
+     "description": "Fictional prose narrative form",
+     "instanceOf": [
+      "Q4263830",
+      "Q19610271"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Nigger of the 'Narcissus'",
+     "title": "The Nigger of the \"Narcissus\"",
+     "qid": "Q478537",
+     "description": "1897 novella by Joseph Conrad",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1897
+    }
+   ]
+  },
+  {
+   "id": "alien-film#10",
+   "section": "Cinematic analysis",
+   "text": "The film is often cited as a major work of abjection, as outlined by Julia Kristeva in her 1980 work Powers of Horror.",
+   "links": [
+    {
+     "text": "abjection",
+     "title": "Abjection",
+     "qid": "Q3815580",
+     "description": "State of being cast off",
+     "instanceOf": [
+      "Q33104279"
+     ],
+     "year": null
+    },
+    {
+     "text": "Julia Kristeva",
+     "title": "Julia Kristeva",
+     "qid": "Q159876",
+     "description": "Bulgarian philosopher (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Powers of Horror",
+     "title": "Powers of Horror",
+     "qid": "Q7236827",
+     "description": "1980 book by Julia Kristeva",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "alien-film#11",
+   "section": "Cinematic analysis",
+   "text": "Several critics have suggested that the film was inspired by Italian filmmaker Mario Bava's cult classic Planet of the Vampires (1965), in both narrative details and visual design.",
+   "links": [
+    {
+     "text": "Mario Bava",
+     "title": "Mario Bava",
+     "qid": "Q55438",
+     "description": "Italian filmmaker (1914–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "cult",
+     "title": "Cult film",
+     "qid": "Q219557",
+     "description": "Films with a devoted fanbase",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "classic",
+     "title": "Cult following",
+     "qid": "Q209672",
+     "description": "Group of fans who are highly dedicated to a specific area of culture",
+     "instanceOf": [
+      "Q3769299"
+     ],
+     "year": null
+    },
+    {
+     "text": "Planet of the Vampires",
+     "title": "Planet of the Vampires",
+     "qid": "Q1757747",
+     "description": "1965 film by Mario Bava",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "alien-film#12",
+   "section": "Cinematic analysis",
+   "text": "Writer David McIntee, as well as reviewers for PopMatters and Den of Geek, have noted similarities to the Doctor Who serial The Ark in Space (1975), in which an insectoid queen alien lays larvae inside humans which later eat their way out, a life cycle inspired by that of the ichneumon wasp.",
+   "links": [
+    {
+     "text": "David McIntee",
+     "title": "David A. McIntee",
+     "qid": "Q5230500",
+     "description": "British writer (1968–2024)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "PopMatters",
+     "title": "PopMatters",
+     "qid": "Q1322364",
+     "description": "International online pop culture magazine",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Den of Geek",
+     "title": "Den of Geek",
+     "qid": "Q65073063",
+     "description": "Website and magazine",
+     "instanceOf": [
+      "Q35127",
+      "Q4830453"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Doctor Who",
+     "title": "Doctor Who",
+     "qid": "Q34316",
+     "description": "British science fiction TV series (1963–2025)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1963
+    },
+    {
+     "text": "The Ark in Space",
+     "title": "The Ark in Space",
+     "qid": "Q3332877",
+     "description": "1975 Doctor Who serial",
+     "instanceOf": [
+      "Q28225717"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "larvae",
+     "title": "Larva",
+     "qid": "Q129270",
+     "description": "Juvenile form of distinct animals before metamorphosis",
+     "instanceOf": [
+      "Q55597235"
+     ],
+     "year": null
+    },
+    {
+     "text": "ichneumon wasp",
+     "title": "Ichneumonoidea",
+     "qid": "Q957016",
+     "description": "Superfamily of wasps",
+     "instanceOf": [
+      "Q16521"
+     ],
+     "year": 1450
+    }
+   ]
+  },
+  {
+   "id": "alien-film#13",
+   "section": "Critical reassessment",
+   "text": "It holds a 93% rating on Rotten Tomatoes, based on 208 reviews and an average rating of 9.1/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "alien-film#14",
+   "section": "Critical reassessment",
+   "text": "Metacritic reports a weighted average score of 89 out of 100 based on 34 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "alien-film#15",
+   "section": "Critical reassessment",
+   "text": "The ranks were based on a poll of over 1,500 film artists, critics, and historians, with Alien ranking just above Terminator 2: Judgment Day (1991) and just below Scott's other science fiction film Blade Runner (1982).",
+   "links": [
+    {
+     "text": "poll",
+     "title": "Opinion poll",
+     "qid": "Q49958",
+     "description": "Human research survey of public opinion",
+     "instanceOf": [
+      "Q134469332"
+     ],
+     "year": null
+    },
+    {
+     "text": "Terminator 2: Judgment Day",
+     "title": "Terminator 2: Judgment Day",
+     "qid": "Q170564",
+     "description": "1991 film by James Cameron",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "alien-film#16",
+   "section": "Critical reassessment",
+   "text": "The same year, Empire named Alien the 33rd-greatest film, based on a poll of 10,200 readers, critics, and members of the film industry.",
+   "links": [
+    {
+     "text": "Empire",
+     "title": "Empire (magazine)",
+     "qid": "Q1122760",
+     "description": "British monthly film magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "alien-film#17",
+   "section": "Cultural influence",
+   "text": "Other science fiction films of the time that borrowed elements from Alien include Galaxy of Terror (1981), Inseminoid (1981), Forbidden World (1982), Xtro (1982), and Dead Space (1991).",
+   "links": [
+    {
+     "text": "Galaxy of Terror",
+     "title": "Galaxy of Terror",
+     "qid": "Q2636180",
+     "description": "1981 film by Bruce D. Clark",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Inseminoid",
+     "title": "Inseminoid",
+     "qid": "Q743463",
+     "description": "1981 film by Norman J. Warren",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Forbidden World",
+     "title": "Forbidden World",
+     "qid": "Q3330919",
+     "description": "1982 science fiction film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Xtro",
+     "title": "Xtro",
+     "qid": "Q2364089",
+     "description": "1983 film directed by Harry Bromley Davenport",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    },
+    {
+     "text": "Dead Space",
+     "title": "Dead Space (film)",
+     "qid": "Q4424401",
+     "description": "1991 American film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "alien-film#18",
+   "section": "Cultural influence",
+   "text": "Nintendo's long-running Metroid video game series, created in 1986, was significantly influenced by Alien, both in stylistic and thematic elements.",
+   "links": [
+    {
+     "text": "Nintendo",
+     "title": "Nintendo",
+     "qid": "Q8093",
+     "description": "Japanese video game company",
+     "instanceOf": [
+      "Q1058914",
+      "Q1137109",
+      "Q891723",
+      "Q210167"
+     ],
+     "year": 1889
+    },
+    {
+     "text": "Metroid",
+     "title": "Metroid",
+     "qid": "Q12397",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "alien-film#19",
+   "section": "Cultural influence",
+   "text": "As an homage to Alien, villains in the first Metroid installment were named Ridley and Mother Brain, after the movie's director and the ship computer, respectively.",
+   "links": [
+    {
+     "text": "the first Metroid installment",
+     "title": "Metroid (video game)",
+     "qid": "Q2530723",
+     "description": "1986 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "alien-film#20",
+   "section": "Cultural influence",
+   "text": "Eli Roth cites Alien as his primary influence, saying \"I saw Alien when I was 8 years old.",
+   "links": [
+    {
+     "text": "Eli Roth",
+     "title": "Eli Roth",
+     "qid": "Q358714",
+     "description": "American film director and screenwriter (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "alien-film#21",
+   "section": "Cultural influence",
+   "text": "Ty Franck, one of the authors behind the sci-fi series The Expanse, credits Alien as one of his major inspirations.",
+   "links": [
+    {
+     "text": "Ty Franck",
+     "title": "Ty Franck",
+     "qid": "Q18608460",
+     "description": "American novelist, screenwriter, and television producer (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Expanse",
+     "title": "The Expanse (TV series)",
+     "qid": "Q18389644",
+     "description": "American science fiction television series (2015–2022)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "alien-film#22",
+   "section": "Video game adaptations",
+   "text": "With gameplay reminiscent of Pac-Man, in it the player traverses a maze collecting items and destroying alien eggs, while avoiding the creature.",
+   "links": [
+    {
+     "text": "Pac-Man",
+     "title": "Pac-Man",
+     "qid": "Q173626",
+     "description": "1980 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 1980
+    }
+   ]
+  },
+  {
+   "id": "alien-film#23",
+   "section": "Video game adaptations",
+   "text": "Predator, a Human-Xenomorph Hybrid based on the Newborn from Alien Resurrection, and Rain Carradine from Alien: Romulus as a Skin for Ripley.",
+   "links": [
+    {
+     "text": "Alien Resurrection",
+     "title": "Alien Resurrection",
+     "qid": "Q458314",
+     "description": "1997 film by Jean-Pierre Jeunet",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Alien: Romulus",
+     "title": "Alien: Romulus",
+     "qid": "Q115932544",
+     "description": "2024 film by Fede Álvarez",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "alien-film#24",
+   "section": "Sequels and franchise",
+   "text": "Several computer games based on the film were released, but not until several years after its theatrical run.",
+   "links": [
+    {
+     "text": "computer games",
+     "title": "Video game",
+     "qid": "Q7889",
+     "description": "Electronic game with user interface and visual feedback",
+     "instanceOf": [
+      "Q56055944",
+      "Q17155032"
+     ],
+     "year": null
+    },
+    {
+     "text": "based on the film",
+     "title": "List of Alien, Predator, and Alien vs. Predator games",
+     "qid": "Q16159499",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

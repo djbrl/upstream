@@ -1,0 +1,508 @@
+{
+ "work": {
+  "title": "EarthBound",
+  "qid": "Q2529000",
+  "description": "1994 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1994,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q2844009"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q924491",
+    "Q2521353"
+   ],
+   "developer": [
+    "Q512003",
+    "Q1068734"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "earthbound#0",
+   "section": "Plot",
+   "text": "In the Happy Happy Village, Ness rescues a young girl named Paula from cultists who abuse her psychic abilities after being influenced by a Mani Mani statue created by Giygas.",
+   "links": [
+    {
+     "text": "cultists",
+     "title": "Cult",
+     "qid": "Q11038979",
+     "description": "High-control social group",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "earthbound#1",
+   "section": "Development",
+   "text": "The final battle dialogue with Giygas was based on Itoi's recollections of a traumatic scene from the Shintoho film The Military Policeman and the Dismembered Beauty that he had accidentally seen in his childhood.",
+   "links": [
+    {
+     "text": "Shintoho",
+     "title": "Shintoho",
+     "qid": "Q3959532",
+     "description": "Former Japanese film studio",
+     "instanceOf": [
+      "Q375336"
+     ],
+     "year": 1947
+    },
+    {
+     "text": "The Military Policeman and the Dismembered Beauty",
+     "title": "Kenpei to Barabara Shibijin",
+     "qid": "Q6391332",
+     "description": "1957 Japanese film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1957
+    }
+   ]
+  },
+  {
+   "id": "earthbound#2",
+   "section": "Music",
+   "text": "Suzuki has stated that the percussive arranging in the game's soundtrack was based on the Beach Boys' albums Smile (unreleased) and Smiley Smile (1967), which both contained American themes shared with Van Dyke Parks' Song Cycle (1968).",
+   "links": [
+    {
+     "text": "percussive arranging",
+     "title": "Percussion notation",
+     "qid": "Q7167190",
+     "description": "Musical notation for percussive instruments",
+     "instanceOf": [
+      "Q115211517"
+     ],
+     "year": null
+    },
+    {
+     "text": "Smile",
+     "title": "Smile (The Beach Boys album)",
+     "qid": "Q9326242",
+     "description": "Unfinished studio album by the Beach Boys",
+     "instanceOf": [
+      "Q59557805"
+     ],
+     "year": null
+    },
+    {
+     "text": "Smiley Smile",
+     "title": "Smiley Smile",
+     "qid": "Q745000",
+     "description": "1967 studio album by the Beach Boys",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Van Dyke Parks",
+     "title": "Van Dyke Parks",
+     "qid": "Q339031",
+     "description": "American musician (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Song Cycle",
+     "title": "Song Cycle (album)",
+     "qid": "Q446458",
+     "description": "1967 album by Van Dyke Parks",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "earthbound#3",
+   "section": "Music",
+   "text": "Tanaka recalls Randy Newman being the first quintessentially American composer he could think of, and that his albums Little Criminals (1977) and Land of Dreams (1988) were influential.",
+   "links": [
+    {
+     "text": "Randy Newman",
+     "title": "Randy Newman",
+     "qid": "Q318475",
+     "description": "American musician (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Little Criminals",
+     "title": "Little Criminals",
+     "qid": "Q2316859",
+     "description": "1977 studio album by Randy Newman",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Land of Dreams",
+     "title": "Land of Dreams (Randy Newman album)",
+     "qid": "Q11057232",
+     "description": "1988 studio album by Randy Newman",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "earthbound#4",
+   "section": "Music",
+   "text": "While Suzuki corroborated with his own affinity for Harry Nilsson's Nilsson Sings Newman (1970), he also cited John Lennon as a strong influence due to the common theme of love in his music, which was also a prominent theme in the game, and that his album John Lennon/Plastic Ono Band (1970) helped him to avoid excessive instrumentation over the SNES's technical constraints.",
+   "links": [
+    {
+     "text": "Harry Nilsson",
+     "title": "Harry Nilsson",
+     "qid": "Q281034",
+     "description": "American singer-songwriter (1941–1994)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Nilsson Sings Newman",
+     "title": "Nilsson Sings Newman",
+     "qid": "Q7037469",
+     "description": "1970 studio album by Nilsson",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "John Lennon",
+     "title": "John Lennon",
+     "qid": "Q1203",
+     "description": "English musician and activist (1940–1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "John Lennon/Plastic Ono Band",
+     "title": "John Lennon/Plastic Ono Band",
+     "qid": "Q603000",
+     "description": "1970 studio album by John Lennon",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "earthbound#5",
+   "section": "Music",
+   "text": "The texture of the work was partially influenced by some salsa, reggae, and dub music.",
+   "links": [
+    {
+     "text": "salsa",
+     "title": "Salsa music",
+     "qid": "Q208239",
+     "description": "Latin American dance music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "reggae",
+     "title": "Reggae",
+     "qid": "Q9794",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "dub music",
+     "title": "Dub music",
+     "qid": "Q212688",
+     "description": "Style of reggae",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "earthbound#6",
+   "section": "Music",
+   "text": "Speaking about Frank Zappa's Make a Jazz Noise Here (1991), Tanaka felt that Zappa would have been the best at creating a live performance of Mother music, but could not detail Zappa's specific influence on EarthBound.",
+   "links": [
+    {
+     "text": "Frank Zappa",
+     "title": "Frank Zappa",
+     "qid": "Q127330",
+     "description": "American musician (1940–1993)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Make a Jazz Noise Here",
+     "title": "Make a Jazz Noise Here",
+     "qid": "Q1081221",
+     "description": "1991 live album by Frank Zappa",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "earthbound#7",
+   "section": "Music",
+   "text": "Miscellaneous influences on Suzuki and Tanaka for EarthBound include the music of Michael Nyman, Miklós Rózsa's film score for The Lost Weekend (1945), and albums by various other pop/rock musicians.",
+   "links": [
+    {
+     "text": "Michael Nyman",
+     "title": "Michael Nyman",
+     "qid": "Q313639",
+     "description": "English composer and pianist (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Miklós Rózsa",
+     "title": "Miklós Rózsa",
+     "qid": "Q319396",
+     "description": "Hungarian-American composer (1907–1995)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "film score",
+     "title": "Film score",
+     "qid": "Q492264",
+     "description": "Music written to accompany a film",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Lost Weekend",
+     "title": "The Lost Weekend",
+     "qid": "Q237134",
+     "description": "1945 film by Billy Wilder",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1945
+    }
+   ]
+  },
+  {
+   "id": "earthbound#8",
+   "section": "English localization",
+   "text": "Under directives from Nintendo, Lindblom worked with the Japanese artists and programmers to remove references to intellectual property, religion, and alcohol from the American release, such as a truck's Coca-Cola logo, the red crosses on hospitals, and crosses on tombstones.",
+   "links": [
+    {
+     "text": "Coca-Cola",
+     "title": "Coca-Cola",
+     "qid": "Q2813",
+     "description": "Cola soft drink",
+     "instanceOf": [
+      "Q114392939",
+      "Q167270",
+      "Q1485500"
+     ],
+     "year": 1886
+    }
+   ]
+  },
+  {
+   "id": "earthbound#9",
+   "section": "Acclaim and influence",
+   "text": "It was cited as an influence on video games including Costume Quest; South Park: The Stick of Truth (via South Park creator Trey Parker); Undertale; Contact; Omori; Lisa; Citizens of Earth; YIIK: A Postmodern RPG; the webcomic Homestuck; and Kyoto Wild.",
+   "links": [
+    {
+     "text": "Costume Quest",
+     "title": "Costume Quest",
+     "qid": "Q302120",
+     "description": "2010 role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "South Park: The Stick of Truth",
+     "title": "South Park: The Stick of Truth",
+     "qid": "Q1707918",
+     "description": "2014 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "South Park",
+     "title": "South Park",
+     "qid": "Q16538",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Trey Parker",
+     "title": "Trey Parker",
+     "qid": "Q44414",
+     "description": "American animator, filmmaker, songwriter and actor (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Undertale",
+     "title": "Undertale",
+     "qid": "Q21039924",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "Contact",
+     "title": "Contact (video game)",
+     "qid": "Q623083",
+     "description": "2006 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Omori",
+     "title": "Omori (video game)",
+     "qid": "Q105618699",
+     "description": "2020 role-playing video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    },
+    {
+     "text": "Lisa",
+     "title": "Lisa: The Painful",
+     "qid": "Q22019728",
+     "description": "2014 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Citizens of Earth",
+     "title": "Citizens of Earth",
+     "qid": "Q20647048",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "YIIK: A Postmodern RPG",
+     "title": "YIIK: A Postmodern RPG",
+     "qid": "Q28127420",
+     "description": "2019 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2019
+    },
+    {
+     "text": "webcomic",
+     "title": "Webcomic",
+     "qid": "Q213369",
+     "description": "Comics published online",
+     "instanceOf": [
+      "Q26971562"
+     ],
+     "year": null
+    },
+    {
+     "text": "Homestuck",
+     "title": "Homestuck",
+     "qid": "Q2618713",
+     "description": "Multimedia webcomic by Andrew Hussie",
+     "instanceOf": [
+      "Q213369"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "earthbound#10",
+   "section": "Fandom",
+   "text": "Digital Trends's Anthony John Agnello wrote that \"no video game fans have suffered as much as EarthBound fans\", and cited Nintendo's reluctance to release Mother series games in North America.",
+   "links": [
+    {
+     "text": "Digital Trends",
+     "title": "Digital Trends",
+     "qid": "Q5276019",
+     "description": "Tech news, lifestyle, and information website",
+     "instanceOf": [
+      "Q35127",
+      "Q43229"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "earthbound#11",
+   "section": "Fandom",
+   "text": "Unlicensed EarthBound-themed merchandise produced by Fangamer contributors included T-shirts, a pin set and a mug; The Verge cited the effort as proof of the fan base's dedication.",
+   "links": [
+    {
+     "text": "The Verge",
+     "title": "The Verge",
+     "qid": "Q2155442",
+     "description": "American technology news and media website",
+     "instanceOf": [
+      "Q17232649",
+      "Q72398691"
+     ],
+     "year": 2011
+    }
+   ]
+  }
+ ]
+}

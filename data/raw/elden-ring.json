@@ -1,0 +1,171 @@
+{
+ "work": {
+  "title": "Elden Ring",
+  "qid": "Q64826862",
+  "description": "2022 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2022,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q11454590"
+   ],
+   "screenwriter": [
+    "Q181677",
+    "Q11454590"
+   ],
+   "composer": [],
+   "developer": [
+    "Q2414469"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "elden-ring#0",
+   "section": "Lead",
+   "text": "Elden Ring won several Game of the Year awards and has been cited as one of the greatest games of all time, with praise directed towards its open world, gameplay systems, and setting.",
+   "links": [
+    {
+     "text": "Game of the Year awards",
+     "title": "List of Game of the Year awards",
+     "qid": "Q541142",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "greatest games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "elden-ring#1",
+   "section": "Development and release",
+   "text": "Miyazaki named Shadow of the Colossus, The Elder Scrolls, The Witcher 3, and The Legend of Zelda: Breath of the Wild as design influences for Elden Ring.",
+   "links": [
+    {
+     "text": "Shadow of the Colossus",
+     "title": "Shadow of the Colossus",
+     "qid": "Q846051",
+     "description": "2005 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "The Elder Scrolls",
+     "title": "The Elder Scrolls",
+     "qid": "Q466530",
+     "description": "Video game franchise",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Witcher 3",
+     "title": "The Witcher 3: Wild Hunt",
+     "qid": "Q4267401",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2015
+    },
+    {
+     "text": "The Legend of Zelda: Breath of the Wild",
+     "title": "The Legend of Zelda: Breath of the Wild",
+     "qid": "Q17185964",
+     "description": "2017 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "elden-ring#2",
+   "section": "Development and release",
+   "text": "He credited the tabletop role-playing game RuneQuest, and the novels The Lord of the Rings and The Eternal Champion as inspirations for the game's story.",
+   "links": [
+    {
+     "text": "tabletop role-playing game",
+     "title": "Tabletop role-playing game",
+     "qid": "Q1643932",
+     "description": "Form of role-playing game for leisure",
+     "instanceOf": [
+      "Q66152509"
+     ],
+     "year": null
+    },
+    {
+     "text": "RuneQuest",
+     "title": "RuneQuest",
+     "qid": "Q681338",
+     "description": "Fantasy tabletop role-playing game",
+     "instanceOf": [
+      "Q1643932"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "The Lord of the Rings",
+     "title": "The Lord of the Rings",
+     "qid": "Q15228",
+     "description": "1954–1955 fantasy novel by J. R. R. Tolkien",
+     "instanceOf": [
+      "Q1667921",
+      "Q13593966",
+      "Q7725634"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "The Eternal Champion",
+     "title": "The Eternal Champion (novel)",
+     "qid": "Q7732542",
+     "description": "1970 fantasy novel by Michael Moorcock",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1970
+    }
+   ]
+  },
+  {
+   "id": "elden-ring#3",
+   "section": "Reception",
+   "text": "It has been cited as one of the best video games of all time.",
+   "links": [
+    {
+     "text": "best video games of all time",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

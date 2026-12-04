@@ -1,0 +1,178 @@
+{
+ "work": {
+  "title": "Inside (video game)",
+  "qid": "Q22019785",
+  "description": "2016 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2016,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q26711847",
+    "Q26711852"
+   ],
+   "developer": [
+    "Q3137798"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "inside-video-game#0",
+   "section": "Theories",
+   "text": "A more metafictional interpretation of the game from its alternate ending is based on the notion of player agency.",
+   "links": [
+    {
+     "text": "metafictional",
+     "title": "Metafiction",
+     "qid": "Q531067",
+     "description": "Genre of fiction about fiction",
+     "instanceOf": [
+      "Q108465955",
+      "Q223393",
+      "Q104624828"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inside-video-game#1",
+   "section": "Development",
+   "text": "As a spiritual successor to Limbo, Inside reclaimed assets from Limbo's development.",
+   "links": [
+    {
+     "text": "spiritual successor",
+     "title": "Spiritual successor",
+     "qid": "Q1155016",
+     "description": "Follow-up work that does not continue the canon of its predecessor",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inside-video-game#2",
+   "section": "Development",
+   "text": "To animate it, Grøntved took inspiration from the motion of Nago the demon form of the boar god from Princess Mononoke, the squishiness of the main character of the game Gish, and human behavior during crowd surfing.",
+   "links": [
+    {
+     "text": "Princess Mononoke",
+     "title": "Princess Mononoke",
+     "qid": "Q186572",
+     "description": "1997 Japanese animated film by Hayao Miyazaki",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Gish",
+     "title": "Gish (video game)",
+     "qid": "Q2666964",
+     "description": "2004 platform video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "crowd surfing",
+     "title": "Crowd surfing",
+     "qid": "Q1141718",
+     "description": "When a person is passed overhead",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inside-video-game#3",
+   "section": "Development",
+   "text": "This model uses a 26-body simulation of the core of the Huddle, driven by a network of impulses based on the direction of the player and the local environment, which allowed the Huddle to reconfigure itself as it needed in certain situations, such as fitting into tight spaces.",
+   "links": [
+    {
+     "text": "26-body simulation",
+     "title": "N-body simulation",
+     "qid": "Q85787439",
+     "description": "Simulation of a dynamical system of particles",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inside-video-game#4",
+   "section": "Development",
+   "text": "The skin of the huddle was a mix of art styles borrowed from the sculptures of John Isaacs, and the art of Jenny Saville and Rembrandt.",
+   "links": [
+    {
+     "text": "Jenny Saville",
+     "title": "Jenny Saville",
+     "qid": "Q441461",
+     "description": "British painter (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rembrandt",
+     "title": "Rembrandt",
+     "qid": "Q5598",
+     "description": "Dutch painter and printmaker (1606–1669)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "inside-video-game#5",
+   "section": "Music",
+   "text": "Andersen was inspired by 1980s B horror films, often using synthesizers, but did not want to compose an actual soundtrack.",
+   "links": [
+    {
+     "text": "B",
+     "title": "B movie",
+     "qid": "Q223770",
+     "description": "Low-budget commercial film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "horror films",
+     "title": "Horror film",
+     "qid": "Q200092",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "synthesizers",
+     "title": "Synthesizer",
+     "qid": "Q163829",
+     "description": "Electronic musical instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

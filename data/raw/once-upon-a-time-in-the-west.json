@@ -1,0 +1,349 @@
+{
+ "work": {
+  "title": "Once Upon a Time in the West",
+  "qid": "Q168154",
+  "description": "1968 film by Sergio Leone",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1968,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q164562"
+   ],
+   "screenwriter": [
+    "Q164562",
+    "Q984596",
+    "Q53011",
+    "Q53009"
+   ],
+   "composer": [
+    "Q23848"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "once-upon-a-time-in-the-west#0",
+   "section": "Lead",
+   "text": "After directing The Good, the Bad and the Ugly, Leone decided to retire from Westerns and aimed to produce his film based on the novel The Hoods, which eventually became Once Upon a Time in America.",
+   "links": [
+    {
+     "text": "The Good, the Bad and the Ugly",
+     "title": "The Good, the Bad and the Ugly",
+     "qid": "Q41483",
+     "description": "1966 film directed by Sergio Leone",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "Westerns",
+     "title": "Western (genre)",
+     "qid": "Q21590660",
+     "description": "Multimedia genre",
+     "instanceOf": [
+      "Q108465955",
+      "Q1406161"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Hoods",
+     "title": "Harry Grey",
+     "qid": "Q649790",
+     "description": "American novelist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Once Upon a Time in America",
+     "title": "Once Upon a Time in America",
+     "qid": "Q206388",
+     "description": "1984 film directed by Sergio Leone",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#1",
+   "section": "Origins",
+   "text": "He had come across the novel The Hoods by the pseudonymous \"Harry Grey\", a fictionalized book based on the author's own experiences as a Jewish hood during Prohibition, and planned to adapt it into a film (17 years later, it would become his final film, Once Upon a Time in America).",
+   "links": [
+    {
+     "text": "Harry Grey",
+     "title": "Harry Grey",
+     "qid": "Q649790",
+     "description": "American novelist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Prohibition",
+     "title": "Prohibition",
+     "qid": "Q46388",
+     "description": "Outlawing of alcohol",
+     "instanceOf": [
+      "Q49371",
+      "Q49773",
+      "Q7257"
+     ],
+     "year": null
+    },
+    {
+     "text": "Once Upon a Time in America",
+     "title": "Once Upon a Time in America",
+     "qid": "Q206388",
+     "description": "1984 film directed by Sergio Leone",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#2",
+   "section": "Origins",
+   "text": "The men spent much of the following year watching and discussing numerous classic Westerns, such as High Noon, The Iron Horse, The Comancheros and The Searchers at Leone's house, and constructed a story made up almost entirely of references to American Westerns.",
+   "links": [
+    {
+     "text": "High Noon",
+     "title": "High Noon",
+     "qid": "Q245208",
+     "description": "1952 American Western film by Fred Zinnemann",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1952
+    },
+    {
+     "text": "The Iron Horse",
+     "title": "The Iron Horse (film)",
+     "qid": "Q477852",
+     "description": "1924 film directed by John Ford",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1924
+    },
+    {
+     "text": "The Comancheros",
+     "title": "The Comancheros (film)",
+     "qid": "Q1211898",
+     "description": "1961 film by Michael Curtiz",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "The Searchers",
+     "title": "The Searchers",
+     "qid": "Q276769",
+     "description": "1956 film by John Ford",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1956
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#3",
+   "section": "Style and pacing",
+   "text": "Leone's distinctive style, which is very different from, but very much influenced by, Akira Kurosawa's Sanshiro Sugata (1943), is still present, but has been modified for the beginning of Leone's second trilogy, the so-called Once Upon a Time trilogy.",
+   "links": [
+    {
+     "text": "Akira Kurosawa",
+     "title": "Akira Kurosawa",
+     "qid": "Q8006",
+     "description": "Japanese filmmaker (1910–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sanshiro Sugata",
+     "title": "Sanshiro Sugata",
+     "qid": "Q1077915",
+     "description": "1943 Japanese film by Akira Kurosawa",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1943
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#4",
+   "section": "Critical response",
+   "text": "Directors such as Martin Scorsese, George Lucas, Quentin Tarantino, and Vince Gilligan have cited the film as an influence on their work.",
+   "links": [
+    {
+     "text": "Martin Scorsese",
+     "title": "Martin Scorsese",
+     "qid": "Q41148",
+     "description": "American filmmaker (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "George Lucas",
+     "title": "George Lucas",
+     "qid": "Q38222",
+     "description": "American filmmaker and entrepreneur (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Quentin Tarantino",
+     "title": "Quentin Tarantino",
+     "qid": "Q3772",
+     "description": "American filmmaker (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Vince Gilligan",
+     "title": "Vince Gilligan",
+     "qid": "Q4500",
+     "description": "American writer, director, and producer (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#5",
+   "section": "Critical response",
+   "text": "On review aggregation website Rotten Tomatoes it has a 96% approval rating based on 68 reviews, with an average score of 9.1/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#6",
+   "section": "Critical response",
+   "text": "Metacritic gives the film a weighted average score of 82 out of 100 based on reviews from 9 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted average",
+     "qid": "Q107218751",
+     "description": "Statistical amount",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#7",
+   "section": "Film references",
+   "text": "The Iron Horse (1924): West may contain several subtle references to this film, including a low-angle shot of a shrieking train rushing towards the screen in the opening scene, and the shot of the train pulling into the Sweetwater station at the end.",
+   "links": [
+    {
+     "text": "The Iron Horse",
+     "title": "The Iron Horse (film)",
+     "qid": "Q477852",
+     "description": "1924 film directed by John Ford",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1924
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#8",
+   "section": "Film references",
+   "text": "Winchester '73 (1950): The scenes in West at the trading post are claimed to be based on those in Winchester '73, but the resemblance is slight.",
+   "links": [
+    {
+     "text": "Winchester '73",
+     "title": "Winchester '73",
+     "qid": "Q1425480",
+     "description": "1950 film by Anthony Mann",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "once-upon-a-time-in-the-west#9",
+   "section": "Film references",
+   "text": "Duel in the Sun (1946): The character of Morton, the crippled railroad baron in West, was based on the character played by Lionel Barrymore in this film.",
+   "links": [
+    {
+     "text": "Duel in the Sun",
+     "title": "Duel in the Sun (film)",
+     "qid": "Q1263918",
+     "description": "1946 film by King Vidor",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1946
+    },
+    {
+     "text": "Lionel Barrymore",
+     "title": "Lionel Barrymore",
+     "qid": "Q295593",
+     "description": "American actor, director, screenwriter (1878–1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

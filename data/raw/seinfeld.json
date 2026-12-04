@@ -1,0 +1,413 @@
+{
+ "work": {
+  "title": "Seinfeld",
+  "qid": "Q23733",
+  "description": "American television sitcom (1989–1998)",
+  "instanceOf": [
+   "Q5398426"
+  ],
+  "year": 1989,
+  "medium": "tv",
+  "credits": {
+   "director": [
+    "Q4797148",
+    "Q7815268",
+    "Q4760341",
+    "Q3018825"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q3183501"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q23728",
+    "Q215506"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "seinfeld#0",
+   "section": "Lead",
+   "text": "Seinfeld is universally regarded as one of the greatest and most influential American shows of all time.",
+   "links": [
+    {
+     "text": "greatest and most influential American shows of all time",
+     "title": "List of television shows listed among the best",
+     "qid": "Q134478885",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#1",
+   "section": "Filming",
+   "text": "More than 120 episodes make reference to the Superman franchise.",
+   "links": [
+    {
+     "text": "Superman franchise",
+     "title": "Superman (franchise)",
+     "qid": "Q3638",
+     "description": "Portrayals of Superman outside of comic books",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#2",
+   "section": "Plotlines",
+   "text": "For example, George's storyline in \"The Revenge\" is based on Larry David's experience at Saturday Night Live.",
+   "links": [
+    {
+     "text": "The Revenge",
+     "title": "The Revenge (Seinfeld)",
+     "qid": "Q7760503",
+     "description": "7th episode of the 2nd season of Seinfeld",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Saturday Night Live",
+     "title": "Saturday Night Live",
+     "qid": "Q13979",
+     "description": "American sketch comedy television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#3",
+   "section": "Plotlines",
+   "text": "\"The Contest\" is also based on David's experiences.",
+   "links": [
+    {
+     "text": "The Contest",
+     "title": "The Contest",
+     "qid": "Q2899183",
+     "description": "11th episode of the 4th season of Seinfeld",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#4",
+   "section": "Plotlines",
+   "text": "\"The Smelly Car\" storyline is based on Peter Mehlman's lawyer friend, who could not get a bad smell out of his car.",
+   "links": [
+    {
+     "text": "The Smelly Car",
+     "title": "The Smelly Car",
+     "qid": "Q7764902",
+     "description": "21st episode of the 4th season of Seinfeld",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#5",
+   "section": "Plotlines",
+   "text": "\"The Strike\" is based on Dan O'Keefe's dad, who made up his own holiday: Festivus.",
+   "links": [
+    {
+     "text": "The Strike",
+     "title": "The Strike (Seinfeld)",
+     "qid": "Q7767027",
+     "description": "10th episode of the 9th season of Seinfeld",
+     "instanceOf": [
+      "Q21191270",
+      "Q79766755"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Festivus",
+     "title": "Festivus",
+     "qid": "Q2115975",
+     "description": "Secular holiday celebrated December 23",
+     "instanceOf": [
+      "Q1445650"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#6",
+   "section": "Plotlines",
+   "text": "\"The Betrayal\" is famous for using reverse chronology and was inspired by a similar plot device in a Harold Pinter play, Betrayal.",
+   "links": [
+    {
+     "text": "The Betrayal",
+     "title": "The Betrayal",
+     "qid": "Q7717385",
+     "description": "8th episode of the 9th season of Seinfeld",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "reverse chronology",
+     "title": "Reverse chronology",
+     "qid": "Q2967297",
+     "description": "Narrative or analytical structure in reverse order to the plot or flow of time",
+     "instanceOf": [
+      "Q560311"
+     ],
+     "year": null
+    },
+    {
+     "text": "Harold Pinter",
+     "title": "Harold Pinter",
+     "qid": "Q41042",
+     "description": "English playwright (1930–2008)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Betrayal",
+     "title": "Betrayal (play)",
+     "qid": "Q3028771",
+     "description": "1978 play by Harold Pinter",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#7",
+   "section": "Themes",
+   "text": "Seinfeld is an avid Abbott and Costello fan and has cited The Abbott and Costello Show as an influence on Seinfeld: \"Everybody on the show knows I'm a fan.",
+   "links": [
+    {
+     "text": "Abbott and Costello",
+     "title": "Abbott and Costello",
+     "qid": "Q23679",
+     "description": "American comedy duo",
+     "instanceOf": [
+      "Q1141470",
+      "Q109288825"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Abbott and Costello Show",
+     "title": "The Abbott and Costello Show",
+     "qid": "Q3763674",
+     "description": "American syndicated TV sitcom (1952–54)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1952
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#8",
+   "section": "Themes",
+   "text": "\"The Old Man\" episode features a cantankerous character named \"Sid Fields\" as a tribute to the landlord on the team's TV show.",
+   "links": [
+    {
+     "text": "The Old Man",
+     "title": "The Old Man (Seinfeld)",
+     "qid": "Q7754870",
+     "description": "18th episode of the 4th season of Seinfeld",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#9",
+   "section": "Consumer products",
+   "text": "The makers of the Today Sponge created the \"Spongeworthy\" game on their website, inspired by \"The Sponge\".",
+   "links": [
+    {
+     "text": "Today Sponge",
+     "title": "Contraceptive sponge",
+     "qid": "Q2608022",
+     "description": "Birth control device",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "The Sponge",
+     "title": "The Sponge",
+     "qid": "Q7765990",
+     "description": "9th episode of the 7th season of Seinfeld",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#10",
+   "section": "Episodes",
+   "text": "Peterman catalog (based on John Peterman) and George Steinbrenner, owner of the New York Yankees.",
+   "links": [
+    {
+     "text": "John Peterman",
+     "title": "John Peterman",
+     "qid": "Q10307877",
+     "description": "American entrepreneur",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "George Steinbrenner",
+     "title": "George Steinbrenner",
+     "qid": "Q220210",
+     "description": "American businessman (1930–2010)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "New York Yankees",
+     "title": "New York Yankees",
+     "qid": "Q213417",
+     "description": "Major League Baseball franchise",
+     "instanceOf": [
+      "Q13027888"
+     ],
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#11",
+   "section": "Episodes",
+   "text": "Other characters based on real people include the Soup Nazi and Jackie Chiles, who was based on Johnnie Cochran.",
+   "links": [
+    {
+     "text": "Soup Nazi",
+     "title": "The Soup Nazi",
+     "qid": "Q7765504",
+     "description": "6th episode of the 7th season of Seinfeld",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Jackie Chiles",
+     "title": "Jackie Chiles",
+     "qid": "Q6116288",
+     "description": "Fictional character portrayed by American actor Phil Morris in the NBC sitcom Seinfeld",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    },
+    {
+     "text": "Johnnie Cochran",
+     "title": "Johnnie Cochran",
+     "qid": "Q1346641",
+     "description": "American attorney (1937–2005)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#12",
+   "section": "Seasons 4–5",
+   "text": "To circumvent this taboo, the word \"masturbation\" was never used in the script, instead substituted for by a variety of oblique references.",
+   "links": [
+    {
+     "text": "masturbation",
+     "title": "Masturbation",
+     "qid": "Q8396",
+     "description": "Sexual stimulation of one's own genitals",
+     "instanceOf": [
+      "Q782623"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seinfeld#13",
+   "section": "The Seinfeld \"curse\"",
+   "text": "Shows specifically cited regarding the Seinfeld curse are Julia Louis-Dreyfus's Watching Ellie, Jason Alexander's Bob Patterson and Listen Up, and Michael Richards's The Michael Richards Show.",
+   "links": [
+    {
+     "text": "Watching Ellie",
+     "title": "Watching Ellie",
+     "qid": "Q537116",
+     "description": "2002 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Bob Patterson",
+     "title": "Bob Patterson (TV series)",
+     "qid": "Q4933607",
+     "description": "2001 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Listen Up",
+     "title": "Listen Up (TV series)",
+     "qid": "Q2531885",
+     "description": "2004 American TV series or program",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "The Michael Richards Show",
+     "title": "The Michael Richards Show",
+     "qid": "Q7751238",
+     "description": "American television sitcom",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2000
+    }
+   ]
+  }
+ ]
+}

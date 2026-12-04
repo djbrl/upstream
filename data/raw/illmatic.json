@@ -1,0 +1,719 @@
+{
+ "work": {
+  "title": "Illmatic",
+  "qid": "Q847541",
+  "description": "1994 studio album by Nas",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1994,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q194220"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "illmatic#0",
+   "section": "Lead",
+   "text": "Styled as a hardcore hip-hop album, Illmatic features multi-syllabic internal rhymes and inner-city narratives based on Nas's experiences growing up in the Queensbridge Houses in Queens, New York.",
+   "links": [
+    {
+     "text": "hardcore hip-hop",
+     "title": "Hardcore hip-hop",
+     "qid": "Q966564",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "multi-syllabic",
+     "title": "Multisyllabic rhymes",
+     "qid": "Q6935108",
+     "description": "Rhymes containing two or more syllables",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "internal rhymes",
+     "title": "Internal rhyme",
+     "qid": "Q2098331",
+     "description": "Rhyme whose time is not the end of a line",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Queensbridge Houses",
+     "title": "Queensbridge Houses",
+     "qid": "Q1292552",
+     "description": "Public housing development in Queens, New York",
+     "instanceOf": [
+      "Q123705"
+     ],
+     "year": null
+    },
+    {
+     "text": "Queens",
+     "title": "Queens",
+     "qid": "Q18424",
+     "description": "Borough and county in New York, US",
+     "instanceOf": [
+      "Q408804",
+      "Q3301053"
+     ],
+     "year": 1683
+    }
+   ]
+  },
+  {
+   "id": "illmatic#1",
+   "section": "Lead",
+   "text": "Its influence on subsequent hip-hop artists has been attributed to the album's production and Nas's lyricism, and contributed to the revival of the New York City rap scene, introducing a number of stylistic trends to the region.",
+   "links": [
+    {
+     "text": "New York City rap scene",
+     "title": "East Coast hip-hop",
+     "qid": "Q876171",
+     "description": "Regional subgenre of hip-hop",
+     "instanceOf": [
+      "Q188451",
+      "Q28820001"
+     ],
+     "year": 1978
+    }
+   ]
+  },
+  {
+   "id": "illmatic#2",
+   "section": "Background",
+   "text": "The single added to the buzz surrounding Nas, earning him comparisons to the highly influential golden age rapper Rakim.",
+   "links": [
+    {
+     "text": "golden age",
+     "title": "Golden age hip-hop",
+     "qid": "Q1534821",
+     "description": "Hip-hop music from around 1985–1995",
+     "instanceOf": [
+      "Q12020884",
+      "Q188451"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rakim",
+     "title": "Rakim",
+     "qid": "Q364214",
+     "description": "American rapper (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#3",
+   "section": "Musical endowment",
+   "text": "These samples are intended to serve as tributes to \"Nas's lyrical forebearers [sic] and around-the-way influences.",
+   "links": [
+    {
+     "text": "sic",
+     "title": "Sic",
+     "qid": "Q192003",
+     "description": "Indicates an intentional reproduction in quotation",
+     "instanceOf": [
+      "Q3062294",
+      "Q8171"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#4",
+   "section": "Production",
+   "text": "Commenting on the album and its use of samples, Pitchfork's Jeff Weiss claims that both Nas and his producers found inspiration for the album's production through the music of their childhood: \"The loops rummage through their parent's collection: Donald Byrd, Joe Chambers, Ahmad Jamal, Parliament, Michael Jackson.",
+   "links": [
+    {
+     "text": "Pitchfork",
+     "title": "Pitchfork (website)",
+     "qid": "Q721140",
+     "description": "American online music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q1327300",
+      "Q35127",
+      "Q1591288"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Donald Byrd",
+     "title": "Donald Byrd",
+     "qid": "Q362764",
+     "description": "American jazz trumpeter (1932–2013)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Joe Chambers",
+     "title": "Joe Chambers",
+     "qid": "Q717207",
+     "description": "American jazz musician and composer (born 1942)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ahmad Jamal",
+     "title": "Ahmad Jamal",
+     "qid": "Q379613",
+     "description": "American jazz pianist (1930–2023)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Parliament",
+     "title": "Parliament (band)",
+     "qid": "Q1892425",
+     "description": "American funk band most prominent during the 1970s",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": null
+    },
+    {
+     "text": "Michael Jackson",
+     "title": "Michael Jackson",
+     "qid": "Q2831",
+     "description": "American singer and songwriter (1958–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#5",
+   "section": "Songs",
+   "text": "\"The World Is Yours\" provides a more optimistic narrative from Nas's viewpoint, as he cites political and spiritual leader Gandhi as an influence in its verse, in contrast to the previous Scarface references of \"N.Y.",
+   "links": [
+    {
+     "text": "The World Is Yours",
+     "title": "The World Is Yours (Nas song)",
+     "qid": "Q1115298",
+     "description": "1994 single by Nas",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Gandhi",
+     "title": "Mahatma Gandhi",
+     "qid": "Q1001",
+     "description": "Indian independence activist (1869–1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Scarface",
+     "title": "Scarface (1983 film)",
+     "qid": "Q47075",
+     "description": "1983 American film by Brian De Palma",
+     "instanceOf": [
+      "Q11424",
+      "Q104840802"
+     ],
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "illmatic#6",
+   "section": "Album cover",
+   "text": "According to Ego Trip, the cover of Illmatic is \"reputedly\" believed to have been inspired by a jazz album, Howard Hanger Trio's A Child Is Born (1974) — whose cover also features a photograph of a child, superimposed on an urban landscape.",
+   "links": [
+    {
+     "text": "Ego Trip",
+     "title": "Ego Trip (magazine)",
+     "qid": "Q741114",
+     "description": "Hip-hop magazine",
+     "instanceOf": [
+      "Q1002697"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "jazz",
+     "title": "Jazz",
+     "qid": "Q8341",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q627436"
+     ],
+     "year": 1917
+    }
+   ]
+  },
+  {
+   "id": "illmatic#7",
+   "section": "Album cover",
+   "text": "Nas has revealed that the inspiration for the album cover was derived from Michael Jackson.",
+   "links": [
+    {
+     "text": "Michael Jackson",
+     "title": "Michael Jackson",
+     "qid": "Q2831",
+     "description": "American singer and songwriter (1958–2009)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#8",
+   "section": "Critical reception",
+   "text": "NME called its music \"rhythmic perfection\", and Greg Kot of the Chicago Tribune cited it as the best hardcore hip-hop album \"out of the East Coast in years\".",
+   "links": [
+    {
+     "text": "NME",
+     "title": "NME",
+     "qid": "Q192632",
+     "description": "British music, film, gaming and culture website",
+     "instanceOf": [
+      "Q62470341",
+      "Q847906"
+     ],
+     "year": 1952
+    },
+    {
+     "text": "Greg Kot",
+     "title": "Greg Kot",
+     "qid": "Q1028115",
+     "description": "American music journalist and author",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Chicago Tribune",
+     "title": "Chicago Tribune",
+     "qid": "Q47596",
+     "description": "Major American newspaper, founded 1847",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q35127"
+     ],
+     "year": 1847
+    },
+    {
+     "text": "hardcore hip-hop",
+     "title": "Hardcore hip-hop",
+     "qid": "Q966564",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "illmatic#9",
+   "section": "Critical reception",
+   "text": "Jones IV cited his lyrics as \"the most urgent poetry since Public Enemy\" and commended Nas for honestly depicting dismal ghetto life without resorting to the sensationalism and misogyny of contemporary gangsta rappers.",
+   "links": [
+    {
+     "text": "Public Enemy",
+     "title": "Public Enemy",
+     "qid": "Q209182",
+     "description": "American hip-hop group",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "sensationalism",
+     "title": "Sensationalism",
+     "qid": "Q427532",
+     "description": "Type of editorial tactic used in mass media",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "misogyny",
+     "title": "Misogyny",
+     "qid": "Q308857",
+     "description": "Prejudice against, or hatred of, women",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "gangsta rappers",
+     "title": "Gangsta rap",
+     "qid": "Q753679",
+     "description": "Subgenre of hip-hop",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "illmatic#10",
+   "section": "Critical reception",
+   "text": "Charles Aaron of Spin felt that the comparisons to Rakim \"will be more deserved\" if Nas can expand on his ruminative lyrics with \"something more personally revealing\".",
+   "links": [
+    {
+     "text": "Charles Aaron",
+     "title": "Charles Aaron",
+     "qid": "Q22280592",
+     "description": "American music journalist and editor",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Spin",
+     "title": "Spin (magazine)",
+     "qid": "Q1025912",
+     "description": "American music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "illmatic#11",
+   "section": "The Source",
+   "text": "Upon its release, The Source gave Illmatic a five mic rating, their highest rating and a prestigious achievement at the time, given the magazine's influence in the hip-hop community.",
+   "links": [
+    {
+     "text": "The Source",
+     "title": "The Source (magazine)",
+     "qid": "Q2140254",
+     "description": "American hip hop magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "five mic",
+     "title": "The Source (magazine)",
+     "qid": "Q2140254",
+     "description": "American hip hop magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "hip-hop",
+     "title": "Hip-hop",
+     "qid": "Q11401",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "illmatic#12",
+   "section": "The Source",
+   "text": "Dre's The Chronic failed to earn the coveted rating, despite its universal acclaim and influence on the culture.",
+   "links": [
+    {
+     "text": "The Chronic",
+     "title": "The Chronic",
+     "qid": "Q749154",
+     "description": "1992 studio album by Dr. Dre",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1992
+    }
+   ]
+  },
+  {
+   "id": "illmatic#13",
+   "section": "Retrospect",
+   "text": "Jon Pareles of The New York Times cited Illmatic as a \"milestone in trying to capture the 'street ghetto essence'\".",
+   "links": [
+    {
+     "text": "Jon Pareles",
+     "title": "Jon Pareles",
+     "qid": "Q6271357",
+     "description": "American journalist (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    }
+   ]
+  },
+  {
+   "id": "illmatic#14",
+   "section": "Impact and legacy",
+   "text": "Illmatic has been noted as one of the most influential hip-hop albums of all time, with pundits describing it as an archetypal East Coast hip-hop album.",
+   "links": [
+    {
+     "text": "archetypal",
+     "title": "Archetype",
+     "qid": "Q131714",
+     "description": "Concept in psychology, literature, philosophy",
+     "instanceOf": [
+      "Q19478619"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#15",
+   "section": "Impact and legacy",
+   "text": "Illmatic's significant success has been viewed as shifting attention away from other styles of hip-hop, including West Coast G-funk and \"Native Tongues-inspired alternative rap\".",
+   "links": [
+    {
+     "text": "G-funk",
+     "title": "G-funk",
+     "qid": "Q1045541",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Native Tongues",
+     "title": "Native Tongues",
+     "qid": "Q975760",
+     "description": "American hip hop collective",
+     "instanceOf": [
+      "Q2088357"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#16",
+   "section": "Impact and legacy",
+   "text": "Despite its divergences from the prevailing styles of West Coast hip-hop, Illmatic has still been identified as influential on some West Coast artists such as Tupac Shakur.",
+   "links": [
+    {
+     "text": "West Coast hip-hop",
+     "title": "West Coast hip-hop",
+     "qid": "Q429264",
+     "description": "American regional musical subgenre",
+     "instanceOf": [
+      "Q188451",
+      "Q28820001"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Tupac Shakur",
+     "title": "Tupac Shakur",
+     "qid": "Q6107",
+     "description": "American rapper and actor (1971–1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#17",
+   "section": "Impact and legacy",
+   "text": "Nas's content, verbal pace, and intricate internal rhyme patterns inspired several rappers to improve their lyrical abilities.",
+   "links": [
+    {
+     "text": "internal rhyme",
+     "title": "Internal rhyme",
+     "qid": "Q2098331",
+     "description": "Rhyme whose time is not the end of a line",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "patterns",
+     "title": "Rhyme scheme",
+     "qid": "Q3264652",
+     "description": "Pattern of rhymes at the end of each line of a poem or song",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#18",
+   "section": "Impact and legacy",
+   "text": "Rappers who have been identified as influenced by Nas's lyrical style include Jay-Z, Ghostface Killah, and Detroit rapper Elzhi.",
+   "links": [
+    {
+     "text": "Jay-Z",
+     "title": "Jay-Z",
+     "qid": "Q62766",
+     "description": "American rapper and businessman (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ghostface Killah",
+     "title": "Ghostface Killah",
+     "qid": "Q323463",
+     "description": "American rapper (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Elzhi",
+     "title": "Elzhi",
+     "qid": "Q1334455",
+     "description": "American rapper (born 1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "illmatic#19",
+   "section": "Impact and legacy",
+   "text": "Musicians who have acknowledged Illmatic's influence upon them include conscious rappers Talib Kweli and Lupe Fiasco, the producers Just Blaze and 9th Wonder, and platinum-selling artists Wiz Khalifa, Alicia Keys and The Game.",
+   "links": [
+    {
+     "text": "conscious rappers",
+     "title": "Political hip-hop",
+     "qid": "Q969663",
+     "description": "Subgenre of hip-hop music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Talib Kweli",
+     "title": "Talib Kweli",
+     "qid": "Q318755",
+     "description": "American rapper (born 1975)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lupe Fiasco",
+     "title": "Lupe Fiasco",
+     "qid": "Q310116",
+     "description": "American rapper and record producer (born 1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Just Blaze",
+     "title": "Just Blaze",
+     "qid": "Q956870",
+     "description": "American record producer (born 1978)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "9th Wonder",
+     "title": "9th Wonder",
+     "qid": "Q277512",
+     "description": "American record producer (born 1975)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wiz Khalifa",
+     "title": "Wiz Khalifa",
+     "qid": "Q117139",
+     "description": "American rapper and singer-songwriter (born 1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alicia Keys",
+     "title": "Alicia Keys",
+     "qid": "Q121507",
+     "description": "American singer and songwriter (born 1981)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Game",
+     "title": "The Game (rapper)",
+     "qid": "Q189936",
+     "description": "American rapper (born 1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

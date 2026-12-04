@@ -1,0 +1,268 @@
+{
+ "work": {
+  "title": "Blue (Joni Mitchell album)",
+  "qid": "Q804554",
+  "description": "1971 studio album by Joni Mitchell",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1971,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q205721"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "blue-joni-mitchell-album#0",
+   "section": "Lead",
+   "text": "It has been noted for its influence on the singer-songwriter movement and its songs have been covered by a wide range of artists.",
+   "links": [
+    {
+     "text": "singer-songwriter",
+     "title": "Singer-songwriter",
+     "qid": "Q488205",
+     "description": "Musician who writes, composes, and sings their own material",
+     "instanceOf": [
+      "Q66715801",
+      "Q12737077"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#1",
+   "section": "Writing and recording",
+   "text": "Yaffe notes how Mitchell's guitar playing style had developed around this time, a percussive, \"slap\"-heavy style which displayed the influence of Stephen Stills's \"aggressive\" guitar playing yet remained \"inimitably hers\".",
+   "links": [
+    {
+     "text": "Stephen Stills",
+     "title": "Stephen Stills",
+     "qid": "Q354496",
+     "description": "American musician (born 1945)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#2",
+   "section": "Writing and recording",
+   "text": "\"Carey\" was one of the album's songs stemming from Mitchell's 1970 Greece trip, and was inspired by a \"fiery red-headed and red-bearded man wearing a white turban\" named Carey Raditz whom she met in a restaurant.",
+   "links": [
+    {
+     "text": "Carey",
+     "title": "Carey (song)",
+     "qid": "Q3437317",
+     "description": "1971 single by Joni Mitchell",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1971
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#3",
+   "section": "Side one",
+   "text": "O'Brien describes the genre as \"pre-reggae calypso\" with lyrics inspired by her encounter with Raditz in Greece.",
+   "links": [
+    {
+     "text": "reggae",
+     "title": "Reggae",
+     "qid": "Q9794",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "calypso",
+     "title": "Calypso music",
+     "qid": "Q752785",
+     "description": "Style of music that originated in Trinidad and Tobago",
+     "instanceOf": [
+      "Q862597",
+      "Q188451",
+      "Q107357104"
+     ],
+     "year": 1900
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#4",
+   "section": "Side two",
+   "text": "Aside from its musical references to \"Jingle Bells\", Kearns considers \"River\" to be moreso a \"breakup song\" in which \"Christmas [has] merely set the scene for the contemplation\" over the relationship's end.",
+   "links": [
+    {
+     "text": "Jingle Bells",
+     "title": "Jingle Bells",
+     "qid": "Q406845",
+     "description": "1857 Christmas song written by James Lord Pierpont",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1857
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#5",
+   "section": "Side two",
+   "text": "O'Brien considers this track to be one of Mitchell's \"most sensual and visceral\" compositions, due to its references to the Holy Communion which illustrate \"the lover's essence [turning] into sacred wine coursing through the bloodstream.\"",
+   "links": [
+    {
+     "text": "Holy Communion",
+     "title": "Eucharist",
+     "qid": "Q66086",
+     "description": "Christian rite and sacrament",
+     "instanceOf": [
+      "Q13024547",
+      "Q49703"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#6",
+   "section": "Legacy",
+   "text": "Parade writer Andrea Reiher cited Blue as a \"turning point\" in both Mitchell's career and the arc of popular music as a whole, noting its immense influence across a wide variety of genres, as well as its longevity and ability to resonate with younger audiences.",
+   "links": [
+    {
+     "text": "Parade",
+     "title": "Parade (magazine)",
+     "qid": "Q1189399",
+     "description": "American magazine turned website (founded 1941)",
+     "instanceOf": [
+      "Q7639615",
+      "Q35127"
+     ],
+     "year": 1941
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#7",
+   "section": "Legacy",
+   "text": "Singer-songwriter Taylor Swift has called Blue her favorite album of all time; it has been cited as a significant influence on her album Red (2012).",
+   "links": [
+    {
+     "text": "Taylor Swift",
+     "title": "Taylor Swift",
+     "qid": "Q26876",
+     "description": "American singer-songwriter (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Red",
+     "title": "Red (Taylor Swift album)",
+     "qid": "Q858750",
+     "description": "2012 studio album by Taylor Swift",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#8",
+   "section": "Legacy",
+   "text": "Bob Dylan's \"Tangled Up in Blue\" namechecks the album within its title, while the original recordings for Blood on the Tracks (1975) have been noted as heavily influenced by the work of Mitchell.",
+   "links": [
+    {
+     "text": "Bob Dylan",
+     "title": "Bob Dylan",
+     "qid": "Q392",
+     "description": "American singer-songwriter (born 1941)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tangled Up in Blue",
+     "title": "Tangled Up in Blue",
+     "qid": "Q3047985",
+     "description": "1975 song by Bob Dylan",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Blood on the Tracks",
+     "title": "Blood on the Tracks",
+     "qid": "Q300854",
+     "description": "1975 studio album by Bob Dylan",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#9",
+   "section": "Legacy",
+   "text": "American rock band Haim also cited Blue, specifically its title track, as a reference point for their album Women in Music Pt.",
+   "links": [
+    {
+     "text": "Haim",
+     "title": "Haim (band)",
+     "qid": "Q868810",
+     "description": "American pop rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Women in Music Pt. III",
+     "title": "Women in Music Pt. III",
+     "qid": "Q87070663",
+     "description": "2020 studio album by Haim",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "blue-joni-mitchell-album#10",
+   "section": "Legacy",
+   "text": "Elton John has described Blue as Mitchell's \"masterpiece\", highlighting \"Little Green\" as its \"most poignant, emotionally heavy\" song; John further noted the subconscious influence of Mitchell on his own music, such as on his song \"Madman Across the Water\" (1971).",
+   "links": [
+    {
+     "text": "Elton John",
+     "title": "Elton John",
+     "qid": "Q2808",
+     "description": "British musician and songwriter (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

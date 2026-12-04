@@ -1,0 +1,221 @@
+{
+ "work": {
+  "title": "The Binding of Isaac (video game)",
+  "qid": "Q1041427",
+  "description": "2011 video game",
+  "instanceOf": [
+   "Q7889",
+   "Q112144412"
+  ],
+  "year": 2011,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q5220115"
+   ],
+   "developer": [
+    "Q3048116"
+   ],
+   "performer": [
+    "Q5220115"
+   ],
+   "creator": [
+    "Q3048116",
+    "Q60997851"
+   ],
+   "author": [],
+   "designer": [
+    "Q3048116"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-binding-of-isaac-video-game#0",
+   "section": "Lead",
+   "text": "The game's title and plot are inspired by the Biblical story of the Binding of Isaac.",
+   "links": [
+    {
+     "text": "Biblical",
+     "title": "Bible",
+     "qid": "Q1845",
+     "description": "Collection of religious texts",
+     "instanceOf": [
+      "Q179461",
+      "Q12910132"
+     ],
+     "year": null
+    },
+    {
+     "text": "Binding of Isaac",
+     "title": "Binding of Isaac",
+     "qid": "Q5007906",
+     "description": "Biblical story featuring Isaac and Abraham",
+     "instanceOf": [
+      "Q119094",
+      "Q1406161",
+      "Q856663"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-binding-of-isaac-video-game#1",
+   "section": "Lead",
+   "text": "The game was the result of a week-long game jam between McMillen and Himsl to develop a The Legend of Zelda-inspired roguelike that allowed McMillen to showcase his feelings about both positive and negative aspects of religion, which he had come to discover from conflicts between his Catholic and born again Christian family members while growing up.",
+   "links": [
+    {
+     "text": "game jam",
+     "title": "Game jam",
+     "qid": "Q5519943",
+     "description": "Video game production contest limited in time",
+     "instanceOf": [
+      "Q108586636"
+     ],
+     "year": null
+    },
+    {
+     "text": "born again",
+     "title": "Born again",
+     "qid": "Q613015",
+     "description": "Evangelical Christian term",
+     "instanceOf": [
+      "Q151885"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-binding-of-isaac-video-game#2",
+   "section": "Plot",
+   "text": "The Binding of Isaac's plot is very loosely inspired by the biblical story of the same name.",
+   "links": [
+    {
+     "text": "biblical story of the same name",
+     "title": "Binding of Isaac",
+     "qid": "Q5007906",
+     "description": "Biblical story featuring Isaac and Abraham",
+     "instanceOf": [
+      "Q119094",
+      "Q1406161",
+      "Q856663"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-binding-of-isaac-video-game#3",
+   "section": "Development and release",
+   "text": "The concept McMillen had was two-fold: to develop a roguelike title based on the first The Legend of Zelda game's dungeon structure, and to develop a game that addressed McMillen's thoughts on religion.",
+   "links": [
+    {
+     "text": "roguelike",
+     "title": "Roguelike",
+     "qid": "Q1143132",
+     "description": "Subgenre of role-playing video games",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Legend of Zelda",
+     "title": "The Legend of Zelda (video game)",
+     "qid": "Q12395",
+     "description": "1986 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "the-binding-of-isaac-video-game#4",
+   "section": "Development and release",
+   "text": "McMillen had been inspired by Shigeru Miyamoto, the designer of the original Zelda games.",
+   "links": [
+    {
+     "text": "Shigeru Miyamoto",
+     "title": "Shigeru Miyamoto",
+     "qid": "Q12382",
+     "description": "Japanese video game designer (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-binding-of-isaac-video-game#5",
+   "section": "Development and release",
+   "text": "McMillen designed four of the selectable characters based on the main classes of Dungeons & Dragons—fighter, thief, cleric and wizard.",
+   "links": [
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "the-binding-of-isaac-video-game#6",
+   "section": "Soundtrack",
+   "text": "Other works were inspired by boss fight songs composed by Nobuo Uematsu for the Final Fantasy series.",
+   "links": [
+    {
+     "text": "Nobuo Uematsu",
+     "title": "Nobuo Uematsu",
+     "qid": "Q312327",
+     "description": "Japanese composer (born 1959)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Final Fantasy",
+     "title": "Final Fantasy",
+     "qid": "Q12391356",
+     "description": "Japanese media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-binding-of-isaac-video-game#7",
+   "section": "Reception",
+   "text": "On Metacritic, the game has an average of 84 out of 100 based on 30 reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

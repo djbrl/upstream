@@ -1,0 +1,217 @@
+{
+ "work": {
+  "title": "My Neighbor Totoro",
+  "qid": "Q39571",
+  "description": "1988 film by Hayao Miyazaki",
+  "instanceOf": [
+   "Q20650540"
+  ],
+  "year": 1988,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q55400"
+   ],
+   "screenwriter": [
+    "Q55400"
+   ],
+   "composer": [
+    "Q275900"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "my-neighbor-totoro#0",
+   "section": "English dubs",
+   "text": "The cable television network Turner Classic Movies (TCM) held the television premiere of Disney's new English dub in January 2006, as part of the network's tribute to Hayao Miyazaki.",
+   "links": [
+    {
+     "text": "Turner Classic Movies",
+     "title": "Turner Classic Movies",
+     "qid": "Q749719",
+     "description": "American classic movie-oriented television channel",
+     "instanceOf": [
+      "Q561068"
+     ],
+     "year": 1994
+    }
+   ]
+  },
+  {
+   "id": "my-neighbor-totoro#1",
+   "section": "Music",
+   "text": "Hisaishi was inspired by the contemporary composers Terry Riley, Philip Glass, Steve Reich, Karlheinz Stockhausen, and John Cage, and described Miyazaki's films as \"rich and personally compeling\".",
+   "links": [
+    {
+     "text": "Terry Riley",
+     "title": "Terry Riley",
+     "qid": "Q365243",
+     "description": "American composer and musician (born 1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Philip Glass",
+     "title": "Philip Glass",
+     "qid": "Q189729",
+     "description": "American composer (born 1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Steve Reich",
+     "title": "Steve Reich",
+     "qid": "Q262791",
+     "description": "American composer (born 1936)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Karlheinz Stockhausen",
+     "title": "Karlheinz Stockhausen",
+     "qid": "Q154556",
+     "description": "German composer (1928–2007)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "John Cage",
+     "title": "John Cage",
+     "qid": "Q180727",
+     "description": "American avant-garde composer (1912–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "my-neighbor-totoro#2",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 87 out of 100, based on 16 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "my-neighbor-totoro#3",
+   "section": "Critical response",
+   "text": "Japanese filmmaker Akira Kurosawa cited My Neighbor Totoro as one of his favorite films.",
+   "links": [
+    {
+     "text": "Akira Kurosawa",
+     "title": "Akira Kurosawa",
+     "qid": "Q8006",
+     "description": "Japanese filmmaker (1910–1998)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "my-neighbor-totoro#4",
+   "section": "Critical response",
+   "text": "Writing for the London Evening Standard, Charlotte O'Sullivan praised the charm of the film but said it lacks complexity in comparison with Spirited Away.",
+   "links": [
+    {
+     "text": "London Evening Standard",
+     "title": "The Standard (London newspaper)",
+     "qid": "Q666494",
+     "description": "British newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032",
+      "Q1002697"
+     ],
+     "year": 1827
+    },
+    {
+     "text": "Spirited Away",
+     "title": "Spirited Away",
+     "qid": "Q155653",
+     "description": "2001 film by Hayao Miyazaki",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "my-neighbor-totoro#5",
+   "section": "Legacy",
+   "text": "The Independent said Totoro is one of the greatest cartoon characters, describing the creature; \"At once innocent and awe-inspiring, King Totoro captures the innocence and magic of childhood more than any of Miyazaki's other magical creations\".",
+   "links": [
+    {
+     "text": "The Independent",
+     "title": "The Independent",
+     "qid": "Q11149",
+     "description": "British online daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1153191"
+     ],
+     "year": 1986
+    }
+   ]
+  },
+  {
+   "id": "my-neighbor-totoro#6",
+   "section": "Legacy",
+   "text": "The fund, started in 1990 after the film's release, held an auction in August 2008 at Pixar Animation Studios to sell over 210 original paintings, illustrations, and sculptures inspired by My Neighbor Totoro.",
+   "links": [
+    {
+     "text": "Pixar",
+     "title": "Pixar",
+     "qid": "Q127552",
+     "description": "American computer animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1762059",
+      "Q4830453"
+     ],
+     "year": 1986
+    }
+   ]
+  }
+ ]
+}

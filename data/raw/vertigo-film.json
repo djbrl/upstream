@@ -1,0 +1,488 @@
+{
+ "work": {
+  "title": "Vertigo (film)",
+  "qid": "Q202548",
+  "description": "1958 film by Alfred Hitchcock",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1958,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q7374"
+   ],
+   "screenwriter": [
+    "Q1437441",
+    "Q249718",
+    "Q432919",
+    "Q2662892",
+    "Q1686762"
+   ],
+   "composer": [
+    "Q296804"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "vertigo-film#0",
+   "section": "Lead",
+   "text": "The story was based on the 1954 novel D'entre les morts (From Among the Dead) by Boileau-Narcejac, with a screenplay by Alec Coppel and Samuel A.",
+   "links": [
+    {
+     "text": "D'entre les morts",
+     "title": "The Living and the Dead (Boileau-Narcejac novel)",
+     "qid": "Q3010971",
+     "description": "1954 French psychological mystery",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "Boileau-Narcejac",
+     "title": "Boileau-Narcejac",
+     "qid": "Q2662892",
+     "description": "Team of French writers",
+     "instanceOf": [
+      "Q16017119",
+      "Q109288825"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alec Coppel",
+     "title": "Alec Coppel",
+     "qid": "Q1437441",
+     "description": "Australian writer (1907–1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Samuel A. Taylor",
+     "title": "Samuel A. Taylor",
+     "qid": "Q249718",
+     "description": "American screenwriter (1912–2000)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#1",
+   "section": "Lead",
+   "text": "It was the first film to use the dolly zoom, an in-camera effect that distorts perspective to create disorientation, to convey Scottie's acrophobia; the technique is often referred to as \"the Vertigo effect\" in reference to its use in the film.",
+   "links": [
+    {
+     "text": "dolly zoom",
+     "title": "Dolly zoom",
+     "qid": "Q619904",
+     "description": "In-camera effect",
+     "instanceOf": [
+      "Q1001378"
+     ],
+     "year": null
+    },
+    {
+     "text": "in-camera effect",
+     "title": "In-camera effect",
+     "qid": "Q6008611",
+     "description": "Type of film special effect",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#2",
+   "section": "Music",
+   "text": "The score extensively references Richard Wagner's opera Tristan und Isolde; according to critic Alex Ross, this \"is a matter of deliberation and subtlety.",
+   "links": [
+    {
+     "text": "Richard Wagner",
+     "title": "Richard Wagner",
+     "qid": "Q1511",
+     "description": "German composer (1813–1883)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tristan und Isolde",
+     "title": "Tristan und Isolde",
+     "qid": "Q1324254",
+     "description": "1865 opera by Richard Wagner",
+     "instanceOf": [
+      "Q58483083"
+     ],
+     "year": 1850
+    },
+    {
+     "text": "Alex Ross",
+     "title": "Alex Ross (music critic)",
+     "qid": "Q952149",
+     "description": "American music critic (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#3",
+   "section": "Re-evaluation",
+   "text": "The Village Voice ranked Vertigo at No. 3 in its Top 250 \"Best Films of the Century\" list in 1999, based on a poll of critics.",
+   "links": [
+    {
+     "text": "The Village Voice",
+     "title": "The Village Voice",
+     "qid": "Q876158",
+     "description": "American weekly newspaper",
+     "instanceOf": [
+      "Q11032"
+     ],
+     "year": 1955
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#4",
+   "section": "Re-evaluation",
+   "text": "On review aggregator Rotten Tomatoes, the film holds an approval rating of 93% based on 98 reviews, with an average rating of 8.90/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#5",
+   "section": "Derivative works",
+   "text": "One on Top of the Other, a 1969 giallo film directed by Lucio Fulci, is heavily influenced by Vertigo.",
+   "links": [
+    {
+     "text": "One on Top of the Other",
+     "title": "One on Top of the Other",
+     "qid": "Q4004435",
+     "description": "1969 film directed by Lucio Fulci",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "giallo",
+     "title": "Giallo",
+     "qid": "Q1332055",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q20076756"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lucio Fulci",
+     "title": "Lucio Fulci",
+     "qid": "Q345217",
+     "description": "Italian filmmaker (1927–1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#6",
+   "section": "Derivative works",
+   "text": "Obsession, a 1976 film by Brian De Palma, is heavily influenced by Vertigo, while his 1984 film Body Double combines the plot elements of both Vertigo and Rear Window.",
+   "links": [
+    {
+     "text": "Obsession",
+     "title": "Obsession (1976 film)",
+     "qid": "Q2002001",
+     "description": "American psychological thriller film by Brian De Palma",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1976
+    },
+    {
+     "text": "Brian De Palma",
+     "title": "Brian De Palma",
+     "qid": "Q189526",
+     "description": "American filmmaker (born 1940)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Body Double",
+     "title": "Body Double",
+     "qid": "Q1197501",
+     "description": "1984 film by Brian De Palma",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "Rear Window",
+     "title": "Rear Window",
+     "qid": "Q34414",
+     "description": "1954 film by Alfred Hitchcock",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1954
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#7",
+   "section": "Derivative works",
+   "text": "Chris Marker's 1983 video essay Sans Soleil makes reference to the movie, declaring it the only film \"capable of portraying impossible memory\" over footage of Vertigo's shooting locations and stills from the film.",
+   "links": [
+    {
+     "text": "Chris Marker",
+     "title": "Chris Marker",
+     "qid": "Q170256",
+     "description": "French filmmaker (1921–2012)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sans Soleil",
+     "title": "Sans Soleil",
+     "qid": "Q290796",
+     "description": "1983 French documentary by Chris Marker",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1983
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#8",
+   "section": "Derivative works",
+   "text": "David Lynch's films Lost Highway (1997) and Mulholland Drive (2001) are reportedly influenced by Vertigo.",
+   "links": [
+    {
+     "text": "David Lynch",
+     "title": "David Lynch",
+     "qid": "Q2071",
+     "description": "American filmmaker (1946–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Lost Highway",
+     "title": "Lost Highway (film)",
+     "qid": "Q289204",
+     "description": "1997 film by David Lynch",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Mulholland Drive",
+     "title": "Mulholland Drive (film)",
+     "qid": "Q272608",
+     "description": "2001 film by David Lynch",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#9",
+   "section": "Derivative works",
+   "text": "Twin Peaks, a television series co-created by Lynch and Mark Frost, is also heavily inspired by Vertigo, particularly in the Doppelgänger character of Maddy Ferguson and various surrealist elements.",
+   "links": [
+    {
+     "text": "Twin Peaks",
+     "title": "Twin Peaks",
+     "qid": "Q2085",
+     "description": "American drama television series (1990–91, 2017)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Mark Frost",
+     "title": "Mark Frost",
+     "qid": "Q778585",
+     "description": "American novelist, screenwriter, and film and television producer (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Doppelgänger",
+     "title": "Doppelgänger",
+     "qid": "Q461363",
+     "description": "Supernatural double of a living person",
+     "instanceOf": [
+      "Q151885",
+      "Q332102"
+     ],
+     "year": null
+    },
+    {
+     "text": "Maddy Ferguson",
+     "title": "Maddy Ferguson",
+     "qid": "Q30587662",
+     "description": "Fictional character",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773317"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#10",
+   "section": "Derivative works",
+   "text": "Suzhou River, a 2000 Chinese film by Lou Ye which critics saw as an homage to Vertigo.",
+   "links": [
+    {
+     "text": "Suzhou River",
+     "title": "Suzhou River (film)",
+     "qid": "Q1421185",
+     "description": "2000 Chinese film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Lou Ye",
+     "title": "Lou Ye",
+     "qid": "Q423313",
+     "description": "Chinese director and screenwriter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#11",
+   "section": "Derivative works",
+   "text": "The lyric video for \"Look What You Made Me Do\" (2017) by Taylor Swift, co-produced by Kahn, pays homage to Saul Bass' designs for the film's poster and opening credits, with the use of a similar font and spiral motifs.",
+   "links": [
+    {
+     "text": "Look What You Made Me Do",
+     "title": "Look What You Made Me Do",
+     "qid": "Q37912621",
+     "description": "2017 single by Taylor Swift",
+     "instanceOf": [
+      "Q7366",
+      "Q105543609"
+     ],
+     "year": 2017
+    },
+    {
+     "text": "Taylor Swift",
+     "title": "Taylor Swift",
+     "qid": "Q26876",
+     "description": "American singer-songwriter (born 1989)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "vertigo-film#12",
+   "section": "Derivative works",
+   "text": "Alfred Hitchcock – Vertigo, a 2021 adventure video game by developer Pendulo Studios and publisher Microids, contains a plot inspired by but not directly adapted from the film.",
+   "links": [
+    {
+     "text": "Alfred Hitchcock – Vertigo",
+     "title": "Alfred Hitchcock – Vertigo",
+     "qid": "Q107160862",
+     "description": "2021 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2021
+    },
+    {
+     "text": "adventure",
+     "title": "Adventure game",
+     "qid": "Q23916",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Pendulo Studios",
+     "title": "Pendulo Studios",
+     "qid": "Q1617310",
+     "description": "Spanish video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Microids",
+     "title": "Microids",
+     "qid": "Q1850424",
+     "description": "French video game developer and publisher",
+     "instanceOf": [
+      "Q210167",
+      "Q43229"
+     ],
+     "year": 1985
+    }
+   ]
+  }
+ ]
+}

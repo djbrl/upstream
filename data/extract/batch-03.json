@@ -1,0 +1,2058 @@
+[
+ {
+  "sentence": "pet-sounds#3",
+  "from": "Q212863",
+  "to": "Q213793",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Wilson identified Pet Sounds as an \"interpretation\" of Phil Spector's Wall of Sound technique"
+ },
+ {
+  "sentence": "pet-sounds#3",
+  "from": "Q212863",
+  "to": "Q1856554",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Wilson identified Pet Sounds as an \"interpretation\" of Phil Spector's Wall of Sound technique"
+ },
+ {
+  "sentence": "pet-sounds#4",
+  "from": "Q212863",
+  "to": "Q229205",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the Beatles' use of sitar had inspired his choice of instrumentation for the album"
+ },
+ {
+  "sentence": "pet-sounds#5",
+  "from": "Q212863",
+  "to": "Q961851",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Nelson Riddle's orchestral arrangements also influenced Wilson's approach"
+ },
+ {
+  "sentence": "pet-sounds#7",
+  "from": "Q212863",
+  "to": "Q40912",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by \"theme albums\" by Frank Sinatra"
+ },
+ {
+  "sentence": "pet-sounds#8",
+  "from": "Q212863",
+  "to": "Q546359",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Johnston heard persistent doo-wop and R&B influences"
+ },
+ {
+  "sentence": "pet-sounds#8",
+  "from": "Q212863",
+  "to": "Q45981",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Johnston heard persistent doo-wop and R&B influences"
+ },
+ {
+  "sentence": "pet-sounds#20",
+  "from": "Q1287983",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Pet Sounds as a benchmark work"
+ },
+ {
+  "sentence": "pet-sounds#22",
+  "from": "Q28401124",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "The album's impact extended to the mid-1970s subgenre later dubbed \"yacht rock\""
+ },
+ {
+  "sentence": "pet-sounds#23",
+  "from": "Q555980",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It influenced producer Tony Clarke's orchestral-rock fusion on the Moody Blues' Days of Future Passed"
+ },
+ {
+  "sentence": "pet-sounds#25",
+  "from": "Q842324",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Pet Sounds had become a major influence on indie pop"
+ },
+ {
+  "sentence": "pet-sounds#26",
+  "from": "Q96374447",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "underground artists including Cardinal, the High Llamas, Yum-Yum, and members of the Elephant 6 collective drew inspiration from the album's arrangements"
+ },
+ {
+  "sentence": "pet-sounds#26",
+  "from": "Q729248",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "underground artists including Cardinal, the High Llamas, Yum-Yum, and members of the Elephant 6 collective drew inspiration from the album's arrangements"
+ },
+ {
+  "sentence": "pet-sounds#29",
+  "from": "Q16206156",
+  "to": "Q212863",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "one of the earliest tribute albums dedicated to Pet Sounds"
+ },
+ {
+  "sentence": "pet-sounds#31",
+  "from": "Q5383",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean"
+ },
+ {
+  "sentence": "pet-sounds#31",
+  "from": "Q1225",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean"
+ },
+ {
+  "sentence": "pet-sounds#31",
+  "from": "Q523184",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean"
+ },
+ {
+  "sentence": "pet-sounds#31",
+  "from": "Q15935",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean"
+ },
+ {
+  "sentence": "pet-sounds#31",
+  "from": "Q852335",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean"
+ },
+ {
+  "sentence": "pet-sounds#31",
+  "from": "Q357645",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "with its influence extending to David Bowie, Bruce Springsteen, the Flaming Lips, Kanye West, Fleet Foxes, and Frank Ocean"
+ },
+ {
+  "sentence": "the-dark-knight#0",
+  "from": "Q163872",
+  "to": "Q2695156",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Based on the DC Comics superhero Batman"
+ },
+ {
+  "sentence": "the-dark-knight#0",
+  "from": "Q163872",
+  "to": "Q166262",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "it is the sequel to Batman Begins (2005)"
+ },
+ {
+  "sentence": "the-dark-knight#1",
+  "from": "Q163872",
+  "to": "Q47703",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Influenced by films such as The Godfather (1972) and Heat (1995)"
+ },
+ {
+  "sentence": "the-dark-knight#1",
+  "from": "Q163872",
+  "to": "Q42198",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Influenced by films such as The Godfather (1972) and Heat (1995)"
+ },
+ {
+  "sentence": "the-dark-knight#2",
+  "from": "Q163872",
+  "to": "Q207676",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Comic-book influences included writer Frank Miller's 1980s works"
+ },
+ {
+  "sentence": "the-dark-knight#2",
+  "from": "Q163872",
+  "to": "Q512835",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the limited series Batman: The Long Halloween (1996–1997)"
+ },
+ {
+  "sentence": "the-dark-knight#3",
+  "from": "Q163872",
+  "to": "Q590350",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "were influenced by the character's comic-book appearances as well as the villain Dr."
+ },
+ {
+  "sentence": "the-dark-knight#4",
+  "from": "Q163872",
+  "to": "Q240358",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "helped the Nolans give purpose to an \"inherently purposeless\" character"
+ },
+ {
+  "sentence": "the-dark-knight#6",
+  "from": "Q163872",
+  "to": "Q3976302",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Influence also came from the 1953 painting Study after Velázquez's Portrait of Pope Innocent X by Francis Bacon"
+ },
+ {
+  "sentence": "the-dark-knight#9",
+  "from": "Q163872",
+  "to": "Q3071",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "used two notes with alternating tempos and a \"punk\" influence"
+ },
+ {
+  "sentence": "the-dark-knight#10",
+  "from": "Q163872",
+  "to": "Q44892",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The theme was influenced by electronic music innovators Kraftwerk"
+ },
+ {
+  "sentence": "the-dark-knight#10",
+  "from": "Q163872",
+  "to": "Q940536",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Zimmer's work with rock band The Damned"
+ },
+ {
+  "sentence": "the-dark-knight#16",
+  "from": "Q163872",
+  "to": "Q1692282",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "is reminiscent of the World Trade Center site after September 11"
+ },
+ {
+  "sentence": "the-dark-knight#17",
+  "from": "Q163872",
+  "to": "Q221689",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "reminiscent of the 2001 Patriot Act"
+ },
+ {
+  "sentence": "the-dark-knight#19",
+  "from": "Q18281265",
+  "to": "Q163872",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the DC Extended Universe, which more closely emulated the tone of The Dark Knight"
+ },
+ {
+  "sentence": "the-dark-knight#20",
+  "from": "Q4941",
+  "to": "Q163872",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Sam Mendes (Skyfall, 2012)"
+ },
+ {
+  "sentence": "the-dark-knight#20",
+  "from": "Q18604504",
+  "to": "Q163872",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "David Ayer (Suicide Squad, 2016), have cited it as an influence on their work"
+ },
+ {
+  "sentence": "the-dark-knight#20",
+  "from": "Q7383978",
+  "to": "Q163872",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ryan Coogler (Black Panther), and David Ayer (Suicide Squad, 2016), have cited it as an influence on their work"
+ },
+ {
+  "sentence": "the-dark-knight#21",
+  "from": "Q4858105",
+  "to": "Q163872",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Joker's appearance became a popular Halloween costume and also influenced the 2009 Barack Obama \"Joker\" poster"
+ },
+ {
+  "sentence": "the-dark-knight#22",
+  "from": "Q5388669",
+  "to": "Q163872",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited the character as an inspiration for his character Erik Killmonger"
+ },
+ {
+  "sentence": "kid-a#0",
+  "from": "Q220726",
+  "to": "Q9778",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Radiohead incorporated influences from electronic music, krautrock, jazz and 20th-century classical music"
+ },
+ {
+  "sentence": "kid-a#0",
+  "from": "Q220726",
+  "to": "Q320592",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Radiohead incorporated influences from electronic music, krautrock, jazz and 20th-century classical music"
+ },
+ {
+  "sentence": "kid-a#0",
+  "from": "Q220726",
+  "to": "Q8341",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Radiohead incorporated influences from electronic music, krautrock, jazz and 20th-century classical music"
+ },
+ {
+  "sentence": "kid-a#0",
+  "from": "Q220726",
+  "to": "Q1338153",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Radiohead incorporated influences from electronic music, krautrock, jazz and 20th-century classical music"
+ },
+ {
+  "sentence": "kid-a#1",
+  "from": "Q220726",
+  "to": "Q1299",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He cited the later Beatles albums as examples of effective sequencing"
+ },
+ {
+  "sentence": "kid-a#2",
+  "from": "Q220726",
+  "to": "Q7727198",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by the \"organised chaos\" of The Complete Town Hall Concert"
+ },
+ {
+  "sentence": "kid-a#3",
+  "from": "Q220726",
+  "to": "Q184805",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by the songwriter Tom Waits"
+ },
+ {
+  "sentence": "kid-a#4",
+  "from": "Q220726",
+  "to": "Q7414",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "attempting to emulate the soundtracks of 1950s Disney films"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q223161",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the 1990s IDM artists Aphex Twin and Autechre"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q247237",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the 1990s IDM artists Aphex Twin and Autechre"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q170132",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "1970s Krautrock bands such as Can"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q107432",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the jazz of Charles Mingus, Alice Coltrane and Miles Davis"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q238243",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the jazz of Charles Mingus, Alice Coltrane and Miles Davis"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q93341",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the jazz of Charles Mingus, Alice Coltrane and Miles Davis"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q880681",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "abstract hip-hop from the Mo'Wax label, including Blackalicious and DJ Krush"
+ },
+ {
+  "sentence": "kid-a#5",
+  "from": "Q220726",
+  "to": "Q1154159",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "abstract hip-hop from the Mo'Wax label, including Blackalicious and DJ Krush"
+ },
+ {
+  "sentence": "kid-a#6",
+  "from": "Q220726",
+  "to": "Q843416",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Remain in Light (1980) by Talking Heads as a \"massive reference point\""
+ },
+ {
+  "sentence": "kid-a#7",
+  "from": "Q220726",
+  "to": "Q42455",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Björk was another major influence"
+ },
+ {
+  "sentence": "kid-a#7",
+  "from": "Q220726",
+  "to": "Q617046",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "particularly her 1997 album Homogenic"
+ },
+ {
+  "sentence": "kid-a#7",
+  "from": "Q220726",
+  "to": "Q1775665",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "as was the Beta Band"
+ },
+ {
+  "sentence": "kid-a#8",
+  "from": "Q220726",
+  "to": "Q153469",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by the Polish composer Krzysztof Penderecki"
+ },
+ {
+  "sentence": "kid-a#9",
+  "from": "Q220726",
+  "to": "Q151593",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by Olivier Messiaen"
+ },
+ {
+  "sentence": "kid-a#10",
+  "from": "Q220726",
+  "to": "Q336640",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke cited David Byrne's approach to lyrics on Remain in Light as an influence"
+ },
+ {
+  "sentence": "kid-a#11",
+  "from": "Q220726",
+  "to": "Q215182",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by R.E.M. singer Michael Stipe"
+ },
+ {
+  "sentence": "kid-a#12",
+  "from": "Q220726",
+  "to": "Q1427926",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Yorke and Donwood became \"obsessed\" with the Worldwatch Institute website"
+ },
+ {
+  "sentence": "kid-a#13",
+  "from": "Q220726",
+  "to": "Q190029",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Donwood was inspired by a photograph taken during the Kosovo War"
+ },
+ {
+  "sentence": "kid-a#14",
+  "from": "Q220726",
+  "to": "Q4975786",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by the 1988 graphic novel Brought to Light"
+ },
+ {
+  "sentence": "kid-a#15",
+  "from": "Q220726",
+  "to": "Q159907",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited a Paris exhibition of paintings by David Hockney as another influence"
+ },
+ {
+  "sentence": "metropolis-1927-film#0",
+  "from": "Q151599",
+  "to": "Q3307458",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on von Harbou's 1925 novel of the same name"
+ },
+ {
+  "sentence": "metropolis-1927-film#1",
+  "from": "Q151599",
+  "to": "Q124354",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "draws influence from opera, Bauhaus, Cubist, and Futurist design, along with touches of the Gothic"
+ },
+ {
+  "sentence": "metropolis-1927-film#1",
+  "from": "Q151599",
+  "to": "Q42934",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "draws influence from opera, Bauhaus, Cubist, and Futurist design, along with touches of the Gothic"
+ },
+ {
+  "sentence": "metropolis-1927-film#1",
+  "from": "Q151599",
+  "to": "Q131221",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "draws influence from opera, Bauhaus, Cubist, and Futurist design, along with touches of the Gothic"
+ },
+ {
+  "sentence": "metropolis-1927-film#1",
+  "from": "Q151599",
+  "to": "Q46825",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "draws influence from opera, Bauhaus, Cubist, and Futurist design, along with touches of the Gothic"
+ },
+ {
+  "sentence": "metropolis-1927-film#5",
+  "from": "Q151599",
+  "to": "Q1511",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He drew inspiration from Richard Wagner and Richard Strauss"
+ },
+ {
+  "sentence": "metropolis-1927-film#5",
+  "from": "Q151599",
+  "to": "Q13894",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He drew inspiration from Richard Wagner and Richard Strauss"
+ },
+ {
+  "sentence": "metropolis-1927-film#9",
+  "from": "Q1629619",
+  "to": "Q151599",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "David Bowie's 1974 album Diamond Dogs and its following tour were inspired by the film"
+ },
+ {
+  "sentence": "metropolis-1927-film#9",
+  "from": "Q4037297",
+  "to": "Q151599",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "David Bowie's 1974 album Diamond Dogs and its following tour were inspired by the film"
+ },
+ {
+  "sentence": "metropolis-1927-film#10",
+  "from": "Q51787",
+  "to": "Q10327120",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Ralph McQuarrie was inspired by the aesthetic of the Maschinenmensch"
+ },
+ {
+  "sentence": "metropolis-1927-film#11",
+  "from": "Q582091",
+  "to": "Q151599",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Express Yourself\" pays homage to the film"
+ },
+ {
+  "sentence": "metropolis-1927-film#12",
+  "from": "Q6544664",
+  "to": "Q151599",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Haddaway's 1993 music video \"Life\" was inspired by the film"
+ },
+ {
+  "sentence": "metropolis-1927-film#13",
+  "from": "Q1407945",
+  "to": "Q151599",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "also pays homage to Lang's film"
+ },
+ {
+  "sentence": "metropolis-1927-film#14",
+  "from": "Q19848",
+  "to": "Q151599",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Lady Gaga has made a series of references to Lang's film"
+ },
+ {
+  "sentence": "metropolis-1927-film#15",
+  "from": "Q36153",
+  "to": "Q151599",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Beyoncé has also made a series of references to Lang's film"
+ },
+ {
+  "sentence": "metropolis-1927-film#16",
+  "from": "Q20013456",
+  "to": "Q151599",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a conceptual work inspired by the film"
+ },
+ {
+  "sentence": "metropolis-1927-film#17",
+  "from": "Q110680823",
+  "to": "Q151599",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "take direct inspiration from the movie"
+ },
+ {
+  "sentence": "interstellar-film#3",
+  "from": "Q13417189",
+  "to": "Q104905",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drawing inspiration from science-fiction films with apocalyptic themes, such as WALL-E (2008) and Avatar (2009)"
+ },
+ {
+  "sentence": "interstellar-film#3",
+  "from": "Q13417189",
+  "to": "Q24871",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drawing inspiration from science-fiction films with apocalyptic themes, such as WALL-E (2008) and Avatar (2009)"
+ },
+ {
+  "sentence": "interstellar-film#4",
+  "from": "Q13417189",
+  "to": "Q726501",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The setting was inspired by the Dust Bowl"
+ },
+ {
+  "sentence": "interstellar-film#5",
+  "from": "Q13417189",
+  "to": "Q7731250",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "After watching the 2012 documentary The Dust Bowl for inspiration"
+ },
+ {
+  "sentence": "interstellar-film#6",
+  "from": "Q13417189",
+  "to": "Q25271",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the Endurance was based on the International Space Station"
+ },
+ {
+  "sentence": "interstellar-film#7",
+  "from": "Q13417189",
+  "to": "Q151599",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan was influenced by what he called \"key touchstones\" of science fiction cinema, including Metropolis (1927), 2001: A Space Odyssey (1968), Blade Runner (1982), Star Wars (1977), and Alien (1979)"
+ },
+ {
+  "sentence": "interstellar-film#7",
+  "from": "Q13417189",
+  "to": "Q103474",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan was influenced by what he called \"key touchstones\" of science fiction cinema, including Metropolis (1927), 2001: A Space Odyssey (1968), Blade Runner (1982), Star Wars (1977), and Alien (1979)"
+ },
+ {
+  "sentence": "interstellar-film#7",
+  "from": "Q13417189",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan was influenced by what he called \"key touchstones\" of science fiction cinema, including Metropolis (1927), 2001: A Space Odyssey (1968), Blade Runner (1982), Star Wars (1977), and Alien (1979)"
+ },
+ {
+  "sentence": "interstellar-film#7",
+  "from": "Q13417189",
+  "to": "Q17738",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan was influenced by what he called \"key touchstones\" of science fiction cinema, including Metropolis (1927), 2001: A Space Odyssey (1968), Blade Runner (1982), Star Wars (1977), and Alien (1979)"
+ },
+ {
+  "sentence": "interstellar-film#7",
+  "from": "Q13417189",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan was influenced by what he called \"key touchstones\" of science fiction cinema, including Metropolis (1927), 2001: A Space Odyssey (1968), Blade Runner (1982), Star Wars (1977), and Alien (1979)"
+ },
+ {
+  "sentence": "interstellar-film#8",
+  "from": "Q13417189",
+  "to": "Q838149",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Mirror (1975) influenced \"elemental things in the story to do with wind and dust and water\""
+ },
+ {
+  "sentence": "interstellar-film#9",
+  "from": "Q13417189",
+  "to": "Q189505",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He sought to emulate films like Steven Spielberg's Jaws (1975) and Close Encounters of the Third Kind (1977)"
+ },
+ {
+  "sentence": "interstellar-film#9",
+  "from": "Q13417189",
+  "to": "Q320588",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He sought to emulate films like Steven Spielberg's Jaws (1975) and Close Encounters of the Third Kind (1977)"
+ },
+ {
+  "sentence": "interstellar-film#11",
+  "from": "Q13417189",
+  "to": "Q24572362",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "studied the IMAX NASA documentaries of filmmaker Toni Myers for visual reference of spacefaring missions"
+ },
+ {
+  "sentence": "interstellar-film#12",
+  "from": "Q13417189",
+  "to": "Q622769",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Clark Kent's upbringing in Man of Steel (2013) was the inspiration for the farm setting"
+ },
+ {
+  "sentence": "interstellar-film#13",
+  "from": "Q13417189",
+  "to": "Q41508",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nolan drew inspiration from the architecture of Ludwig Mies van der Rohe"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#0",
+  "from": "Q846051",
+  "to": "Q1324448",
+  "kind": "SUCCEEDS",
+  "evidence": "critic",
+  "quote": "to which the game is considered a spiritual successor"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#2",
+  "from": "Q846051",
+  "to": "Q201861",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "serves as a reference to the body of the biblical King Nimrod"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#3",
+  "from": "Q846051",
+  "to": "Q12393",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ueda cited The Legend of Zelda series as an influence"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#8",
+  "from": "Q846051",
+  "to": "Q118841",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He visited geographical landmarks of the Southwestern United States such as the Grand Canyon and Death Valley to seek inspiration for the game's setting"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#8",
+  "from": "Q846051",
+  "to": "Q118388",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He visited geographical landmarks of the Southwestern United States such as the Grand Canyon and Death Valley to seek inspiration for the game's setting"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#8",
+  "from": "Q846051",
+  "to": "Q858847",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He visited geographical landmarks of the Southwestern United States such as the Grand Canyon and Death Valley to seek inspiration for the game's setting"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#11",
+  "from": "Q846051",
+  "to": "Q753164",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspired by the opening theme from Silent Hill"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#10",
+  "from": "Q2701341",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ueda was inspired by the interplay between the horse and the protagonist to focus his following game, The Last Guardian"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#14",
+  "from": "Q2252689",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Shadow of the Colossus has been cited as an influence on various video games"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#14",
+  "from": "Q1129452",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Shadow of the Colossus has been cited as an influence on various video games"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#14",
+  "from": "Q19896736",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Shadow of the Colossus has been cited as an influence on various video games"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#14",
+  "from": "Q17185964",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Shadow of the Colossus has been cited as an influence on various video games"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#14",
+  "from": "Q56282378",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Shadow of the Colossus has been cited as an influence on various video games"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#14",
+  "from": "Q24895022",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Shadow of the Colossus has been cited as an influence on various video games"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#14",
+  "from": "Q64826862",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Shadow of the Colossus has been cited as an influence on various video games"
+ },
+ {
+  "sentence": "shadow-of-the-colossus#15",
+  "from": "Q219124",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "considers both Ico and Shadow of the Colossus as \"masterpieces\" and part of his directorial influence"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#0",
+  "from": "Q1248594",
+  "to": "Q1523333",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by the limitations on his 1989 horror game Sweet Home"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#0",
+  "from": "Q1523333",
+  "to": "Q1509384",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "itself a video game adaption of the Japanese horror film of the same name"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#2",
+  "from": "Q1248594",
+  "to": "Q1523333",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The inspiration for Resident Evil was the earlier Capcom horror game Sweet Home (1989)"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#2",
+  "from": "Q1523333",
+  "to": "Q1509384",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "itself a video game adaption of the Japanese horror film of the same name"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#3",
+  "from": "Q1248594",
+  "to": "Q16245593",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Part of the inspiration for limited ammunition came from the MSX port of the game Alcazar: The Forgotten Fortress"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#4",
+  "from": "Q1248594",
+  "to": "Q186341",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by The Overlook Hotel, the setting for the 1980 horror film, The Shining"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#5",
+  "from": "Q1248594",
+  "to": "Q219155",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited the 1978 film Dawn of the Dead as a negative inspiration for the game"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#6",
+  "from": "Q1248594",
+  "to": "Q51511",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "opting for an American zombie horror style influenced by George A."
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#7",
+  "from": "Q1248594",
+  "to": "Q5075219",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Mikami discovered Alone in the Dark (1992), which influenced him to adopt a cinematic fixed-view camera system"
+ },
+ {
+  "sentence": "resident-evil-1996-video-game#13",
+  "from": "Q221075",
+  "to": "Q1248594",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "credited the original Resident Evil video game as a primary influence on his script for the horror film 28 Days Later (2002)"
+ },
+ {
+  "sentence": "remain-in-light#0",
+  "from": "Q843416",
+  "to": "Q313868",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Drawing influence from Nigerian Afrobeat musician Fela Kuti"
+ },
+ {
+  "sentence": "remain-in-light#1",
+  "from": "Q843416",
+  "to": "Q11401",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a scattered, stream of consciousness lyrical style inspired by early rap"
+ },
+ {
+  "sentence": "remain-in-light#3",
+  "from": "Q843416",
+  "to": "Q388296",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "with Afrobeat influences"
+ },
+ {
+  "sentence": "remain-in-light#4",
+  "from": "Q843416",
+  "to": "Q12827256",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the album was inspired by African mythologies and rhythms"
+ },
+ {
+  "sentence": "remain-in-light#6",
+  "from": "Q843416",
+  "to": "Q211374",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "is based on a New York Post headline Eno read in the summer of 1980"
+ },
+ {
+  "sentence": "remain-in-light#6",
+  "from": "Q843416",
+  "to": "Q1066535",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Byrne rewrote the song title \"Don't Worry About the Government\" from Talking Heads' debut studio album, Talking Heads: 77 (1977)"
+ },
+ {
+  "sentence": "remain-in-light#7",
+  "from": "Q843416",
+  "to": "Q2410017",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by early hip-hop, specifically Kurtis Blow's \"The Breaks\""
+ },
+ {
+  "sentence": "remain-in-light#7",
+  "from": "Q843416",
+  "to": "Q868855",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by early hip-hop, specifically Kurtis Blow's \"The Breaks\""
+ },
+ {
+  "sentence": "remain-in-light#8",
+  "from": "Q843416",
+  "to": "Q103550",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "pays homage to early rap techniques and the music of the Velvet Underground"
+ },
+ {
+  "sentence": "remain-in-light#9",
+  "from": "Q843416",
+  "to": "Q624044",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "features Arabic music influences"
+ },
+ {
+  "sentence": "remain-in-light#12",
+  "from": "Q220726",
+  "to": "Q843416",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Radiohead credited Remain in Light as an influence on their fourth album, Kid A (2000)"
+ },
+ {
+  "sentence": "bioshock-video-game#0",
+  "from": "Q57270",
+  "to": "Q220260",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the game borrows concepts from the survival horror genre, notably the Resident Evil series"
+ },
+ {
+  "sentence": "bioshock-video-game#0",
+  "from": "Q57270",
+  "to": "Q333967",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the game borrows concepts from the survival horror genre"
+ },
+ {
+  "sentence": "bioshock-video-game#1",
+  "from": "Q57270",
+  "to": "Q108371532",
+  "kind": "SUCCEEDS",
+  "evidence": "critic",
+  "quote": "considered a spiritual successor to the System Shock series"
+ },
+ {
+  "sentence": "bioshock-video-game#6",
+  "from": "Q57270",
+  "to": "Q732858",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The artists drew inspiration from a Gotham-style metropolis, with Hugh Ferriss's architectural illustrations and the Art Deco architecture of New York City"
+ },
+ {
+  "sentence": "bioshock-video-game#6",
+  "from": "Q57270",
+  "to": "Q1634329",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The artists drew inspiration from a Gotham-style metropolis, with Hugh Ferriss's architectural illustrations and the Art Deco architecture of New York City"
+ },
+ {
+  "sentence": "bioshock-video-game#6",
+  "from": "Q57270",
+  "to": "Q85743118",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The artists drew inspiration from a Gotham-style metropolis, with Hugh Ferriss's architectural illustrations and the Art Deco architecture of New York City"
+ },
+ {
+  "sentence": "bioshock-video-game#7",
+  "from": "Q57270",
+  "to": "Q220260",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He cited Capcom's survival horror series Resident Evil as a significant influence on BioShock"
+ },
+ {
+  "sentence": "bioshock-video-game#8",
+  "from": "Q57270",
+  "to": "Q275950",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The team were particularly influenced by Resident Evil 4"
+ },
+ {
+  "sentence": "bioshock-video-game#9",
+  "from": "Q57270",
+  "to": "Q208460",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Levine cited the books Nineteen Eighty-Four and Logan's Run"
+ },
+ {
+  "sentence": "bioshock-video-game#9",
+  "from": "Q57270",
+  "to": "Q1131423",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Levine cited the books Nineteen Eighty-Four and Logan's Run"
+ },
+ {
+  "sentence": "bioshock-video-game#10",
+  "from": "Q57270",
+  "to": "Q521387",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by films like The Manchurian Candidate"
+ },
+ {
+  "sentence": "bioshock-video-game#11",
+  "from": "Q27877322",
+  "to": "Q57270",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "In homage to BioShock, Black Mirror's video game-centric episode \"Playtest\" includes the phrase"
+ },
+ {
+  "sentence": "final-fantasy-vii#2",
+  "from": "Q214232",
+  "to": "Q193344",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nomura was influenced by his view of their rivalry mirroring the legendary animosity between Miyamoto Musashi and Sasaki Kojirō"
+ },
+ {
+  "sentence": "final-fantasy-vii#2",
+  "from": "Q214232",
+  "to": "Q549737",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Nomura was influenced by his view of their rivalry mirroring the legendary animosity between Miyamoto Musashi and Sasaki Kojirō"
+ },
+ {
+  "sentence": "final-fantasy-vii#3",
+  "from": "Q214232",
+  "to": "Q5075219",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "influenced by the team's exposure to the 3D character models used in Alone in the Dark (1992)"
+ },
+ {
+  "sentence": "final-fantasy-vii#4",
+  "from": "Q214232",
+  "to": "Q206015",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspired by The Rite of Spring by Igor Stravinsky"
+ },
+ {
+  "sentence": "final-fantasy-vii#7",
+  "from": "Q2647594",
+  "to": "Q214232",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game inspired an unofficial version for the NES"
+ },
+ {
+  "sentence": "final-fantasy-vii#8",
+  "from": "Q134469857",
+  "to": "Q214232",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game also inspired a LittleBigPlanet fan remake"
+ },
+ {
+  "sentence": "final-fantasy-vii#11",
+  "from": "Q96377920",
+  "to": "Q214232",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on the motorbike minigame featured in the original game"
+ },
+ {
+  "sentence": "toy-story#0",
+  "from": "Q171048",
+  "to": "Q46611",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Lightyear's design was modeled on the suits worn by Apollo astronauts"
+ },
+ {
+  "sentence": "toy-story#1",
+  "from": "Q171048",
+  "to": "Q1442531",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Woody was inspired by a Casper the Friendly Ghost doll"
+ },
+ {
+  "sentence": "toy-story#2",
+  "from": "Q171048",
+  "to": "Q609860",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "to pay homage to the Western actor Woody Strode"
+ },
+ {
+  "sentence": "toy-story#3",
+  "from": "Q171048",
+  "to": "Q847802",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The story department drew inspiration from films such as Midnight Run and The Odd Couple"
+ },
+ {
+  "sentence": "toy-story#3",
+  "from": "Q171048",
+  "to": "Q1077690",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The story department drew inspiration from films such as Midnight Run and The Odd Couple"
+ },
+ {
+  "sentence": "toy-story#4",
+  "from": "Q171048",
+  "to": "Q264714",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "They were inspired by his guidance, based on Aristotle's Poetics"
+ },
+ {
+  "sentence": "planescape-torment#1",
+  "from": "Q847638",
+  "to": "Q5338719",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The game's role-playing ruleset is based on that of Advanced Dungeons & Dragons 2nd Edition"
+ },
+ {
+  "sentence": "planescape-torment#3",
+  "from": "Q847638",
+  "to": "Q633812",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Planescape: Torment was inspired by books, comics, and games, including Archie Comics, The Chronicles of Amber, The Elementals, and Shadowrun"
+ },
+ {
+  "sentence": "planescape-torment#3",
+  "from": "Q847638",
+  "to": "Q1053330",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Planescape: Torment was inspired by books, comics, and games, including Archie Comics, The Chronicles of Amber, The Elementals, and Shadowrun"
+ },
+ {
+  "sentence": "planescape-torment#3",
+  "from": "Q847638",
+  "to": "Q5358871",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Planescape: Torment was inspired by books, comics, and games, including Archie Comics, The Chronicles of Amber, The Elementals, and Shadowrun"
+ },
+ {
+  "sentence": "planescape-torment#3",
+  "from": "Q847638",
+  "to": "Q1042442",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Planescape: Torment was inspired by books, comics, and games, including Archie Comics, The Chronicles of Amber, The Elementals, and Shadowrun"
+ },
+ {
+  "sentence": "planescape-torment#4",
+  "from": "Q847638",
+  "to": "Q15228",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "makes references to The Lord of the Rings to describe some characters"
+ },
+ {
+  "sentence": "planescape-torment#5",
+  "from": "Q847638",
+  "to": "Q214232",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The game's credits also cite Final Fantasy VII as an inspiration"
+ },
+ {
+  "sentence": "planescape-torment#9",
+  "from": "Q6568802",
+  "to": "Q847638",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "the spiritual successor, titled Torment: Tides of Numenera"
+ },
+ {
+  "sentence": "dark-souls-video-game#0",
+  "from": "Q1166232",
+  "to": "Q1153708",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "a spiritual successor to FromSoftware's Demon's Souls"
+ },
+ {
+  "sentence": "dark-souls-video-game#3",
+  "from": "Q1166232",
+  "to": "Q18068",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "a designer cited Milan Cathedral as a reference for Anor Londo's buttresses, while Miyazaki said that New Londo Ruins was based partly on Mont-Saint-Michel in Normandy"
+ },
+ {
+  "sentence": "dark-souls-video-game#3",
+  "from": "Q1166232",
+  "to": "Q20892",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "a designer cited Milan Cathedral as a reference for Anor Londo's buttresses, while Miyazaki said that New Londo Ruins was based partly on Mont-Saint-Michel in Normandy"
+ },
+ {
+  "sentence": "dark-souls-video-game#4",
+  "from": "Q1166232",
+  "to": "Q18558978",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Miyazaki later said that the manga series Berserk had influenced Dark Souls"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q210275",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q24192183",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q108371155",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q29257518",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q19658419",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q13427374",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q19896736",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q23759338",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q4267401",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q7023416",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#7",
+  "from": "Q18345138",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influenced by Dark Souls include Destiny, Alienation, Lords of the Fallen, The Surge, Salt and Sanctuary, Shovel Knight, Titan Souls, Enter the Gungeon, The Witcher 3: Wild Hunt, Nioh, and God of War"
+ },
+ {
+  "sentence": "dark-souls-video-game#8",
+  "from": "Q19798734",
+  "to": "Q1166232",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Dark Souls was also cited as an inspiration for the television show Stranger Things"
+ },
+ {
+  "sentence": "minecraft#2",
+  "from": "Q49740",
+  "to": "Q248810",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a base-building game inspired by Dwarf Fortress"
+ },
+ {
+  "sentence": "minecraft#3",
+  "from": "Q49740",
+  "to": "Q18202464",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired Persson's vision for RubyDung's future direction"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q3071",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q211573",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q320592",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q598929",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q209137",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q181861",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q272167",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q485395",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q659599",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#0",
+  "from": "Q183504",
+  "to": "Q259667",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "influencing many subgenres of rock and alternative music, including punk, garage rock, krautrock, post-punk, post-rock, noise rock, shoegaze, gothic rock, art punk, and indie rock"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#3",
+  "from": "Q259667",
+  "to": "Q44634",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "\"I'll Be Your Mirror\", inspired by Nico"
+ },
+ {
+  "sentence": "the-velvet-underground-nico#8",
+  "from": "Q108857403",
+  "to": "Q259667",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "a track-by-track cover of the album"
+ },
+ {
+  "sentence": "pan-s-labyrinth#0",
+  "from": "Q216006",
+  "to": "Q699",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by fairy tales"
+ },
+ {
+  "sentence": "pan-s-labyrinth#1",
+  "from": "Q216006",
+  "to": "Q1350521",
+  "kind": "SUCCEEDS",
+  "evidence": "creator",
+  "quote": "to which Pan's Labyrinth is a spiritual successor, according to del Toro"
+ },
+ {
+  "sentence": "pan-s-labyrinth#2",
+  "from": "Q216006",
+  "to": "Q38082",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drew on for inspiration include Lewis Carroll's Alice books, Jorge Luis Borges' Ficciones, Arthur Machen's The Great God Pan and The White People"
+ },
+ {
+  "sentence": "pan-s-labyrinth#2",
+  "from": "Q216006",
+  "to": "Q2483432",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drew on for inspiration include Lewis Carroll's Alice books, Jorge Luis Borges' Ficciones, Arthur Machen's The Great God Pan and The White People"
+ },
+ {
+  "sentence": "pan-s-labyrinth#2",
+  "from": "Q216006",
+  "to": "Q1394704",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drew on for inspiration include Lewis Carroll's Alice books, Jorge Luis Borges' Ficciones, Arthur Machen's The Great God Pan and The White People"
+ },
+ {
+  "sentence": "pan-s-labyrinth#2",
+  "from": "Q216006",
+  "to": "Q19102231",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drew on for inspiration include Lewis Carroll's Alice books, Jorge Luis Borges' Ficciones, Arthur Machen's The Great God Pan and The White People"
+ },
+ {
+  "sentence": "pan-s-labyrinth#2",
+  "from": "Q216006",
+  "to": "Q458658",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Lord Dunsany's The Blessing of Pan, Algernon Blackwood's Pan's Garden and Francisco Goya's works"
+ },
+ {
+  "sentence": "pan-s-labyrinth#2",
+  "from": "Q216006",
+  "to": "Q507991",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Lord Dunsany's The Blessing of Pan, Algernon Blackwood's Pan's Garden and Francisco Goya's works"
+ },
+ {
+  "sentence": "pan-s-labyrinth#2",
+  "from": "Q216006",
+  "to": "Q5432",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Lord Dunsany's The Blessing of Pan, Algernon Blackwood's Pan's Garden and Francisco Goya's works"
+ },
+ {
+  "sentence": "pan-s-labyrinth#3",
+  "from": "Q216006",
+  "to": "Q314938",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "It was also influenced by the illustrations of Arthur Rackham"
+ },
+ {
+  "sentence": "pan-s-labyrinth#4",
+  "from": "Q216006",
+  "to": "Q2002745",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The giant toad was inspired by The Maze"
+ },
+ {
+  "sentence": "the-wire#0",
+  "from": "Q478360",
+  "to": "Q3047160",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a police drama loosely based on the experiences of Simon's writing partner Ed Burns"
+ },
+ {
+  "sentence": "the-wire#1",
+  "from": "Q478360",
+  "to": "Q3047160",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Simon has stated that he originally set out to create a police drama loosely based on the experiences of his writing partner Ed Burns"
+ },
+ {
+  "sentence": "the-wire#4",
+  "from": "Q7089745",
+  "to": "Q5296634",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Donnie Andrews served as the main inspiration of Omar Little"
+ },
+ {
+  "sentence": "the-wire#5",
+  "from": "Q16385218",
+  "to": "Q120260",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Martin O'Malley served as \"one of the inspirations\" for Tommy Carcetti"
+ },
+ {
+  "sentence": "pet-sounds#17",
+  "from": "Q11401",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "its impact was immediate and far-reaching, later influencing artists across rock, pop, hip-hop, jazz, electronic, experimental, and punk"
+ },
+ {
+  "sentence": "pet-sounds#17",
+  "from": "Q9778",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "its impact was immediate and far-reaching, later influencing artists across rock, pop, hip-hop, jazz, electronic, experimental, and punk"
+ },
+ {
+  "sentence": "pet-sounds#17",
+  "from": "Q1640319",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "its impact was immediate and far-reaching, later influencing artists across rock, pop, hip-hop, jazz, electronic, experimental, and punk"
+ },
+ {
+  "sentence": "pet-sounds#17",
+  "from": "Q3071",
+  "to": "Q212863",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "its impact was immediate and far-reaching, later influencing artists across rock, pop, hip-hop, jazz, electronic, experimental, and punk"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#0",
+  "from": "Q845040",
+  "to": "Q4030",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "a tribute to jazz musician Duke Ellington"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#0",
+  "from": "Q845040",
+  "to": "Q107008",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "also pays homage to jazz musicians Count Basie, Louis Armstrong. and Ella Fitzgerald"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#0",
+  "from": "Q845040",
+  "to": "Q1779",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "also pays homage to jazz musicians Count Basie, Louis Armstrong. and Ella Fitzgerald"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#0",
+  "from": "Q845040",
+  "to": "Q1768",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "also pays homage to jazz musicians Count Basie, Louis Armstrong. and Ella Fitzgerald"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#1",
+  "from": "Q845040",
+  "to": "Q102870",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Wonder references the contributions of people of color in American history, including figures such as Harriet Tubman and Lau Sing Kee"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#1",
+  "from": "Q845040",
+  "to": "Q107490615",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Wonder references the contributions of people of color in American history, including figures such as Harriet Tubman and Lau Sing Kee"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#4",
+  "from": "Q34389",
+  "to": "Q845040",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Whitney Houston remarked on its influence on her singing"
+ },
+ {
+  "sentence": "songs-in-the-key-of-life#5",
+  "from": "Q38848",
+  "to": "Q845040",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Its influence has even been felt by heavy metal musicians"
+ },
+ {
+  "sentence": "edward-scissorhands#1",
+  "from": "Q217182",
+  "to": "Q2037884",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954)"
+ },
+ {
+  "sentence": "edward-scissorhands#1",
+  "from": "Q217182",
+  "to": "Q288425",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954)"
+ },
+ {
+  "sentence": "edward-scissorhands#1",
+  "from": "Q217182",
+  "to": "Q927919",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954)"
+ },
+ {
+  "sentence": "edward-scissorhands#1",
+  "from": "Q217182",
+  "to": "Q546829",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954)"
+ },
+ {
+  "sentence": "edward-scissorhands#1",
+  "from": "Q217182",
+  "to": "Q124612",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954)"
+ },
+ {
+  "sentence": "edward-scissorhands#1",
+  "from": "Q217182",
+  "to": "Q309048",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954)"
+ },
+ {
+  "sentence": "edward-scissorhands#1",
+  "from": "Q217182",
+  "to": "Q699",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced by Universal Horror films, such as The Hunchback of Notre Dame (1923), The Phantom of the Opera (1925), Frankenstein (1931), and Creature from the Black Lagoon (1954)"
+ },
+ {
+  "sentence": "edward-scissorhands#2",
+  "from": "Q217182",
+  "to": "Q495442",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the film can also be seen as being influenced by Beauty and the Beast"
+ },
+ {
+  "sentence": "edward-scissorhands#4",
+  "from": "Q1583306",
+  "to": "Q217182",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "with its lyrics written about the film in homage to its legacy"
+ },
+ {
+  "sentence": "edward-scissorhands#5",
+  "from": "Q96417982",
+  "to": "Q217182",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "premiered during Super Bowl LV and is based on the film"
+ },
+ {
+  "sentence": "papers-please#0",
+  "from": "Q14565978",
+  "to": "Q59653",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspiration came from films like Argo and the Bourne series"
+ },
+ {
+  "sentence": "papers-please#0",
+  "from": "Q14565978",
+  "to": "Q868683",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Inspiration came from films like Argo and the Bourne series"
+ },
+ {
+  "sentence": "papers-please#1",
+  "from": "Q14565978",
+  "to": "Q22908270",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Arstotzka drew partial inspiration from Pope's earlier game The Republia Times"
+ },
+ {
+  "sentence": "papers-please#2",
+  "from": "Q14565978",
+  "to": "Q16957",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "elements inspired by the Berlin Wall and the division between East and West Germany"
+ },
+ {
+  "sentence": "papers-please#2",
+  "from": "Q14565978",
+  "to": "Q713750",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "elements inspired by the Berlin Wall and the division between East and West Germany"
+ },
+ {
+  "sentence": "papers-please#3",
+  "from": "Q14565978",
+  "to": "Q1053749",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by Pope's earlier experiences with visual programming tools like HyperCard"
+ },
+ {
+  "sentence": "blade-runner-2049#2",
+  "from": "Q21500755",
+  "to": "Q994776",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The two were inspired by the architecture of several global cities to develop a hostile, imposing brutalist style"
+ },
+ {
+  "sentence": "blade-runner-2049#2",
+  "from": "Q21500755",
+  "to": "Q2319878",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The two were inspired by the architecture of several global cities to develop a hostile, imposing brutalist style"
+ },
+ {
+  "sentence": "blade-runner-2049#2",
+  "from": "Q21500755",
+  "to": "Q1571416",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "The two were inspired by the architecture of several global cities to develop a hostile, imposing brutalist style"
+ },
+ {
+  "sentence": "loveless-album#1",
+  "from": "Q174163",
+  "to": "Q1102161",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "some of the music was possibly influenced by jungle music"
+ },
+ {
+  "sentence": "mass-effect-video-game#0",
+  "from": "Q275960",
+  "to": "Q1462499",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Classic space exploration games such as Starflight and Star Control were cited as a major inspiration"
+ },
+ {
+  "sentence": "mass-effect-video-game#0",
+  "from": "Q275960",
+  "to": "Q614831",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Classic space exploration games such as Starflight and Star Control were cited as a major inspiration"
+ },
+ {
+  "sentence": "mass-effect-video-game#1",
+  "from": "Q275960",
+  "to": "Q3968290",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Star Control II would also be an inspiration for their writing and character design"
+ },
+ {
+  "sentence": "mass-effect-video-game#2",
+  "from": "Q275960",
+  "to": "Q17738",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences"
+ },
+ {
+  "sentence": "mass-effect-video-game#2",
+  "from": "Q275960",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences"
+ },
+ {
+  "sentence": "mass-effect-video-game#2",
+  "from": "Q275960",
+  "to": "Q465478",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences"
+ },
+ {
+  "sentence": "mass-effect-video-game#2",
+  "from": "Q275960",
+  "to": "Q184843",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences"
+ },
+ {
+  "sentence": "mass-effect-video-game#2",
+  "from": "Q275960",
+  "to": "Q478626",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences"
+ },
+ {
+  "sentence": "mass-effect-video-game#2",
+  "from": "Q275960",
+  "to": "Q752541",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Films such as Star Wars, Alien, Star Trek II: The Wrath of Khan, Blade Runner, Starship Troopers, and especially Final Fantasy: The Spirits Within, were major influences"
+ }
+]

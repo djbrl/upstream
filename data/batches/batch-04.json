@@ -1,0 +1,6241 @@
+[
+ {
+  "work": {
+   "qid": "Q202996",
+   "title": "OK Computer",
+   "year": 1997,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "ok-computer#0",
+    "section": "Lead",
+    "text": "OK Computer's abstract lyrics, densely layered sound and eclectic influences laid the groundwork for Radiohead's later, more experimental work.",
+    "links": [
+     {
+      "qid": "Q1641839",
+      "title": "Experimental rock",
+      "description": "Music genre",
+      "year": 1966
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#1",
+    "section": "Lead",
+    "text": "OK Computer received acclaim and has been cited as one of the greatest albums.",
+    "links": [
+     {
+      "qid": "Q131384581",
+      "title": "List of 1990s albums considered the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#2",
+    "section": "Style and influences",
+    "text": "Yorke identified \"I'll Wear It Proudly\" by Elvis Costello, \"Fall on Me\" by R.E.M., \"Dress\" by PJ Harvey and \"A Day in the Life\" by the Beatles as particularly influential.",
+    "links": [
+     {
+      "qid": "Q206939",
+      "title": "Elvis Costello",
+      "description": "English singer-songwriter (born 1954)",
+      "year": null
+     },
+     {
+      "qid": "Q1419723",
+      "title": "Fall on Me (R.E.M. song)",
+      "description": "R.E.M. song",
+      "year": 1986
+     },
+     {
+      "qid": "Q134969",
+      "title": "R.E.M.",
+      "description": "American rock band",
+      "year": 1980
+     },
+     {
+      "qid": "Q5307034",
+      "title": "Dress (PJ Harvey song)",
+      "description": "1991 single by PJ Harvey",
+      "year": 1991
+     },
+     {
+      "qid": "Q219772",
+      "title": "PJ Harvey",
+      "description": "English musician (born 1969)",
+      "year": null
+     },
+     {
+      "qid": "Q300385",
+      "title": "A Day in the Life",
+      "description": "1967 song by the Beatles",
+      "year": 1967
+     },
+     {
+      "qid": "Q1299",
+      "title": "The Beatles",
+      "description": "English rock band",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#3",
+    "section": "Style and influences",
+    "text": "Radiohead drew further inspiration from the film soundtrack composer Ennio Morricone and the krautrock band Can, musicians Yorke described as \"abusing the recording process\".",
+    "links": [
+     {
+      "qid": "Q217199",
+      "title": "Soundtrack",
+      "description": "Recorded sound accompanying a production such as a film",
+      "year": null
+     },
+     {
+      "qid": "Q23848",
+      "title": "Ennio Morricone",
+      "description": "Italian composer and conductor (1928–2020)",
+      "year": null
+     },
+     {
+      "qid": "Q320592",
+      "title": "Krautrock",
+      "description": "Music genre that originated in Germany in the late 1960s",
+      "year": 1967
+     },
+     {
+      "qid": "Q170132",
+      "title": "Can (band)",
+      "description": "German experimental rock band",
+      "year": 1968
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#4",
+    "section": "Style and influences",
+    "text": "Critics suggested a stylistic debt to 1970s progressive rock, an influence Radiohead disavowed.",
+    "links": [
+     {
+      "qid": "Q49451",
+      "title": "Progressive rock",
+      "description": "Genre of rock music",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#5",
+    "section": "Lyrics",
+    "text": "Yorke also drew inspiration from books, including Noam Chomsky's political writing, Eric Hobsbawm's The Age of Extremes, Will Hutton's The State We're In, Jonathan Coe's What a Carve Up! and Philip K.",
+    "links": [
+     {
+      "qid": "Q9049",
+      "title": "Noam Chomsky",
+      "description": "American linguist and activist (born 1928)",
+      "year": null
+     },
+     {
+      "qid": "Q34933",
+      "title": "Eric Hobsbawm",
+      "description": "British academic historian and Marxist historiographer (1917–2012)",
+      "year": null
+     },
+     {
+      "qid": "Q1368077",
+      "title": "The Age of Extremes",
+      "description": "1994 book by Eric Hobsbawm",
+      "year": 1994
+     },
+     {
+      "qid": "Q1430036",
+      "title": "Will Hutton",
+      "description": "English journalist (born 1950)",
+      "year": null
+     },
+     {
+      "qid": "Q734278",
+      "title": "Jonathan Coe",
+      "description": "English novelist",
+      "year": null
+     },
+     {
+      "qid": "Q3519092",
+      "title": "What a Carve Up! (novel)",
+      "description": "1994 novel by Jonathan Coe",
+      "year": 1994
+     },
+     {
+      "qid": "Q171091",
+      "title": "Philip K. Dick",
+      "description": "American science fiction author (1928–1982)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#6",
+    "section": "Tracks 1–6",
+    "text": "The band sampled the drum track with a sampler and edited it with a Macintosh computer, inspired by the music of DJ Shadow, but admitted to making approximations in emulating Shadow's style due to their programming inexperience.",
+    "links": [
+     {
+      "qid": "Q320002",
+      "title": "Sampler (musical instrument)",
+      "description": "Device that records and plays back samples",
+      "year": null
+     },
+     {
+      "qid": "Q75687",
+      "title": "Mac (computer)",
+      "description": "Family of personal computers made by Apple",
+      "year": 1984
+     },
+     {
+      "qid": "Q217716",
+      "title": "DJ Shadow",
+      "description": "American DJ and record producer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#7",
+    "section": "Tracks 1–6",
+    "text": "The references to automobile crashes and reincarnation were inspired by a magazine article titled \"An Airbag Saved My Life\" and The Tibetan Book of the Dead.",
+    "links": [
+     {
+      "qid": "Q128593",
+      "title": "Reincarnation",
+      "description": "Concept of rebirth in different physical form",
+      "year": null
+     },
+     {
+      "qid": "Q597697",
+      "title": "Bardo Thodol",
+      "description": "Tibetan Book of the Dead",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#8",
+    "section": "Tracks 1–6",
+    "text": "The BBC wrote about the influence of J.",
+    "links": [
+     {
+      "qid": "Q140201",
+      "title": "J. G. Ballard",
+      "description": "English writer (1930–2009)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#9",
+    "section": "Tracks 1–6",
+    "text": "The unconventional structure was inspired by the Beatles' \"Happiness Is a Warm Gun\" and Queen's \"Bohemian Rhapsody\", which also eschew a traditional verse-chorus-verse structure.",
+    "links": [
+     {
+      "qid": "Q1416923",
+      "title": "Happiness Is a Warm Gun",
+      "description": "1968 song by the Beatles",
+      "year": 1968
+     },
+     {
+      "qid": "Q15862",
+      "title": "Queen (band)",
+      "description": "British rock band",
+      "year": 1970
+     },
+     {
+      "qid": "Q187745",
+      "title": "Bohemian Rhapsody",
+      "description": "1975 single by Queen",
+      "year": 1975
+     },
+     {
+      "qid": "Q2616514",
+      "title": "Verse–chorus form",
+      "description": "Musical form common in popular music",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#10",
+    "section": "Tracks 1–6",
+    "text": "Its musical style was also inspired by the music of the Pixies.",
+    "links": [
+     {
+      "qid": "Q188464",
+      "title": "Pixies (band)",
+      "description": "American alternative rock band",
+      "year": 1986
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#11",
+    "section": "Tracks 1–6",
+    "text": "Its title and lyrics are a reference to Marvin the Paranoid Android from Douglas Adams's The Hitchhiker's Guide to the Galaxy series.",
+    "links": [
+     {
+      "qid": "Q264685",
+      "title": "Marvin the Paranoid Android",
+      "description": "Fictional robot in The Hitchhiker's Guide to the Galaxy",
+      "year": null
+     },
+     {
+      "qid": "Q42",
+      "title": "Douglas Adams",
+      "description": "English writer and humourist (1952–2001)",
+      "year": null
+     },
+     {
+      "qid": "Q25169",
+      "title": "The Hitchhiker's Guide to the Galaxy",
+      "description": "Science fiction series",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#12",
+    "section": "Tracks 1–6",
+    "text": "Its title references the Bob Dylan song \"Subterranean Homesick Blues\", and the lyrics describe an isolated narrator who fantasises about being abducted by extraterrestrials.",
+    "links": [
+     {
+      "qid": "Q392",
+      "title": "Bob Dylan",
+      "description": "American singer-songwriter (born 1941)",
+      "year": null
+     },
+     {
+      "qid": "Q2430567",
+      "title": "Subterranean Homesick Blues",
+      "description": "1965 Bob Dylan song",
+      "year": 1965
+     },
+     {
+      "qid": "Q892757",
+      "title": "Alien abduction",
+      "description": "Subjective experience of victimization by extraterrestrials",
+      "year": null
+     },
+     {
+      "qid": "Q181508",
+      "title": "Extraterrestrial life",
+      "description": "Life that does not originate on Earth",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#13",
+    "section": "Tracks 1–6",
+    "text": "The lyrics were inspired by an assignment from Yorke's time at Abingdon School to write a piece of \"Martian poetry\", a British literary movement that humorously recontextualises mundane aspects of human life from an alien perspective.",
+    "links": [
+     {
+      "qid": "Q4667847",
+      "title": "Abingdon School",
+      "description": "Independent school in Oxfordshire, England",
+      "year": 1980
+     },
+     {
+      "qid": "Q6774741",
+      "title": "Martian poetry",
+      "description": "Movement in British poetry",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#14",
+    "section": "Tracks 1–6",
+    "text": "William Shakespeare's Romeo and Juliet inspired the lyrics for \"Exit Music (For a Film)\".",
+    "links": [
+     {
+      "qid": "Q692",
+      "title": "William Shakespeare",
+      "description": "English playwright and poet (1564–1616)",
+      "year": null
+     },
+     {
+      "qid": "Q83186",
+      "title": "Romeo and Juliet",
+      "description": "Tragedy by William Shakespeare",
+      "year": 1597
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#15",
+    "section": "Tracks 1–6",
+    "text": "The climactic portion of the song is an attempt to emulate the sound of trip hop group Portishead, but in a style that the bassist, Colin Greenwood, called more \"stilted and leaden and mechanical\".",
+    "links": [
+     {
+      "qid": "Q205560",
+      "title": "Trip hop",
+      "description": "Genre of electronic music",
+      "year": 1992
+     },
+     {
+      "qid": "Q191352",
+      "title": "Portishead (band)",
+      "description": "English band",
+      "year": 1991
+     },
+     {
+      "qid": "Q842267",
+      "title": "Colin Greenwood",
+      "description": "English bassist (born 1969)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#16",
+    "section": "Tracks 1–6",
+    "text": "O'Brien said the song was influenced by Phil Spector, a producer and songwriter best known for his reverberating \"Wall of Sound\" recording techniques.",
+    "links": [
+     {
+      "qid": "Q213793",
+      "title": "Phil Spector",
+      "description": "American record producer and murderer (1939–2021)",
+      "year": null
+     },
+     {
+      "qid": "Q1856554",
+      "title": "Wall of Sound",
+      "description": "Production method developed by Phil Spector",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#17",
+    "section": "Tracks 7–12",
+    "text": "The cynical \"Electioneering\" is the album's most directly political song, with lyrics inspired by the poll tax riots.",
+    "links": [
+     {
+      "qid": "Q7225532",
+      "title": "Poll tax riots",
+      "description": "Series of protests in Great Britain (1990s)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#18",
+    "section": "Tracks 7–12",
+    "text": "The song was also inspired by Chomsky's Manufacturing Consent, a book analysing contemporary mass media under the propaganda model.",
+    "links": [
+     {
+      "qid": "Q1213103",
+      "title": "Manufacturing Consent",
+      "description": "1988 book by Edward S. Herman and Noam Chomsky",
+      "year": 1988
+     },
+     {
+      "qid": "Q1482076",
+      "title": "Propaganda model",
+      "description": "Conceptual model in political economy",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#19",
+    "section": "Tracks 7–12",
+    "text": "Regarding its oblique political references, Yorke said, \"What can you say about the IMF, or politicians?",
+    "links": [
+     {
+      "qid": "Q7804",
+      "title": "International Monetary Fund",
+      "description": "Financial institution and UN specialized agency",
+      "year": 1944
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#20",
+    "section": "Tracks 7–12",
+    "text": "The string section, composed by Jonny Greenwood and written for 16 instruments, was inspired by modern classical composer Krzysztof Penderecki's Threnody to the Victims of Hiroshima.",
+    "links": [
+     {
+      "qid": "Q1338153",
+      "title": "20th-century classical music",
+      "description": "Art movement",
+      "year": 1900
+     },
+     {
+      "qid": "Q153469",
+      "title": "Krzysztof Penderecki",
+      "description": "Polish composer and conductor (1933–2020)",
+      "year": null
+     },
+     {
+      "qid": "Q2571069",
+      "title": "Threnody to the Victims of Hiroshima",
+      "description": "1961 composition by Krzysztof Penderecki",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#21",
+    "section": "Tracks 7–12",
+    "text": "For the lyrics, Yorke drew from his time as an orderly in a mental hospital during the Care in the Community policy of deinstitutionalising mental health patients, and a New York Times article about serial killers.",
+    "links": [
+     {
+      "qid": "Q1120613",
+      "title": "Care in the Community",
+      "description": "British health policy",
+      "year": null
+     },
+     {
+      "qid": "Q2657096",
+      "title": "Deinstitutionalisation",
+      "description": "Replacement of psychiatric hospitals",
+      "year": null
+     },
+     {
+      "qid": "Q9684",
+      "title": "The New York Times",
+      "description": "American daily newspaper",
+      "year": 1851
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#22",
+    "section": "Tracks 7–12",
+    "text": "\"No Surprises\", recorded in a single take, is arranged with electric guitar (inspired by the Beach Boys' \"Wouldn't It Be Nice\"), acoustic guitar, glockenspiel and vocal harmonies.",
+    "links": [
+     {
+      "qid": "Q1990047",
+      "title": "No Surprises",
+      "description": "1998 single by Radiohead",
+      "year": 1997
+     },
+     {
+      "qid": "Q919198",
+      "title": "Wouldn't It Be Nice",
+      "description": "1966 single by the Beach Boys",
+      "year": 1966
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#23",
+    "section": "Tracks 7–12",
+    "text": "\"Lucky\" was inspired by the Bosnian War.",
+    "links": [
+     {
+      "qid": "Q6697831",
+      "title": "Lucky (Radiohead song)",
+      "description": "1997 single by Radiohead",
+      "year": 1997
+     },
+     {
+      "qid": "Q181533",
+      "title": "Bosnian War",
+      "description": "1992–1995 armed conflict in Bosnia and Herzegovina",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#24",
+    "section": "Title",
+    "text": "Wired writer Leander Kahney suggests that it is an homage to Macintosh computers, as the Mac's speech recognition software responds to the command \"OK computer\" as an alternative to clicking the \"OK\" button.",
+    "links": [
+     {
+      "qid": "Q520154",
+      "title": "Wired (magazine)",
+      "description": "American technology magazine",
+      "year": 1993
+     },
+     {
+      "qid": "Q189436",
+      "title": "Speech recognition",
+      "description": "Automatic conversion of spoken language into text",
+      "year": 1952
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#25",
+    "section": "Title",
+    "text": "Other titles considered were Ones and Zeroes—a reference to the binary numeral system—and Your Home May Be at Risk If You Do Not Keep Up Payments.",
+    "links": [
+     {
+      "qid": "Q3913",
+      "title": "Binary number",
+      "description": "Number expressed in the base-2 numeral system",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#26",
+    "section": "Accolades",
+    "text": "Radiohead rejected links to progressive rock and art rock, despite comparisons to Pink Floyd's 1973 album The Dark Side of the Moon.",
+    "links": [
+     {
+      "qid": "Q150901",
+      "title": "The Dark Side of the Moon",
+      "description": "1973 studio album by Pink Floyd",
+      "year": 1973
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#27",
+    "section": "Retrospective appraisal",
+    "text": "In 2019, Classic Rock named it the 47th-best rock album, writing: \"Combining prog with alternative influences, they came up with a style that was supple, subtle and sensuous.",
+    "links": [
+     {
+      "qid": "Q509854",
+      "title": "Classic Rock (magazine)",
+      "description": "British rock music magazine",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#28",
+    "section": "Commentary, interpretation and analysis",
+    "text": "The album inspired a radio play, also titled OK Computer, which was first broadcast on BBC Radio 4 in 2007.",
+    "links": [
+     {
+      "qid": "Q2635894",
+      "title": "Radio drama",
+      "description": "Purely acoustic dramatized performance",
+      "year": null
+     },
+     {
+      "qid": "Q795598",
+      "title": "BBC Radio 4",
+      "description": "British national radio station",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#29",
+    "section": "Influence",
+    "text": "Bloc Party and TV on the Radio listened to or were influenced by OK Computer; TV on the Radio's debut album was titled OK Calculator as a lighthearted tribute.",
+    "links": [
+     {
+      "qid": "Q205838",
+      "title": "Bloc Party",
+      "description": "English indie rock band",
+      "year": 2003
+     },
+     {
+      "qid": "Q829138",
+      "title": "TV on the Radio",
+      "description": "American rock band",
+      "year": 2001
+     },
+     {
+      "qid": "Q829138",
+      "title": "TV on the Radio",
+      "description": "American rock band",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#30",
+    "section": "Influence",
+    "text": "David Cavanagh said that most of OK Computer's purported mainstream influence more likely stemmed from the ballads on The Bends.",
+    "links": [
+     {
+      "qid": "Q60316017",
+      "title": "David Cavanagh",
+      "description": "Irish writer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "ok-computer#31",
+    "section": "Influence",
+    "text": "In 2007, the music blog Stereogum released OKX: A Tribute to OK Computer, with covers by artists including Vampire Weekend.",
+    "links": [
+     {
+      "qid": "Q2532689",
+      "title": "Stereogum",
+      "description": "News site and weblog for indie music",
+      "year": 2002
+     },
+     {
+      "qid": "Q816452",
+      "title": "Vampire Weekend",
+      "description": "American indie rock band",
+      "year": 2006
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q104123",
+   "title": "Pulp Fiction",
+   "year": 1994,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "pulp-fiction#0",
+    "section": "Lead",
+    "text": "The self-reflexivity, unconventional structure, and extensive homage and pastiche have led critics to describe it as a touchstone of postmodern film.",
+    "links": [
+     {
+      "qid": "Q16249975",
+      "title": "Homage (arts)",
+      "description": "Art demonstration of respect or dedication to someone or something",
+      "year": null
+     },
+     {
+      "qid": "Q1128018",
+      "title": "Pastiche",
+      "description": "Art genre based on imitation",
+      "year": null
+     },
+     {
+      "qid": "Q7234396",
+      "title": "Postmodernist film",
+      "description": "Film genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#1",
+    "section": "Main characters",
+    "text": "Butch's look was modeled on Aldo Ray in Nightfall and his demeanor based on Ralph Meeker's portrayal of Mike Hammer in Robert Aldrich's Kiss Me Deadly.",
+    "links": [
+     {
+      "qid": "Q714010",
+      "title": "Aldo Ray",
+      "description": "American actor (1926–1991)",
+      "year": null
+     },
+     {
+      "qid": "Q1159969",
+      "title": "Nightfall (1956 film)",
+      "description": "1956 film by Jacques Tourneur",
+      "year": 1956
+     },
+     {
+      "qid": "Q1370520",
+      "title": "Ralph Meeker",
+      "description": "American actor",
+      "year": null
+     },
+     {
+      "qid": "Q2632785",
+      "title": "Mike Hammer (character)",
+      "description": "Fictional character",
+      "year": null
+     },
+     {
+      "qid": "Q95133",
+      "title": "Robert Aldrich",
+      "description": "American film director (1918–1983)",
+      "year": null
+     },
+     {
+      "qid": "Q2061752",
+      "title": "Kiss Me Deadly",
+      "description": "1955 film by Robert Aldrich",
+      "year": 1955
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#2",
+    "section": "Main characters",
+    "text": "Gary Oldman was the preferred choice among TriStar executives, based on his portrayal of drug-dealing pimp Drexl Spivey in True Romance (1993).",
+    "links": [
+     {
+      "qid": "Q1127709",
+      "title": "True Romance",
+      "description": "1993 American romantic crime film by Tony Scott",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#3",
+    "section": "Secondary characters",
+    "text": "Her casting and character were inspired by her performance in the 1991 short film Curdled, later remade as a 1996 feature film with finance from Tarantino and again starring Jones.",
+    "links": [
+     {
+      "qid": "Q961100",
+      "title": "Curdled (film)",
+      "description": "1996 film by Reb Braddock",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#4",
+    "section": "Writing",
+    "text": "The initial inspiration was the three-part horror anthology film Black Sabbath (1963), by Italian filmmaker Mario Bava.",
+    "links": [
+     {
+      "qid": "Q336144",
+      "title": "Anthology film",
+      "description": "Feature film consisting of several different short films",
+      "year": null
+     },
+     {
+      "qid": "Q2270855",
+      "title": "Black Sabbath (film)",
+      "description": "1963 film by Mario Bava",
+      "year": 1963
+     },
+     {
+      "qid": "Q55438",
+      "title": "Mario Bava",
+      "description": "Italian filmmaker (1914–1980)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#5",
+    "section": "Writing",
+    "text": "The adrenaline scene was inspired by the Martin Scorsese documentary American Boy: A Profile of Steven Prince about Taxi Driver actor Steven Prince, who played arms dealer Easy Andy in the film.",
+    "links": [
+     {
+      "qid": "Q132621",
+      "title": "Adrenaline",
+      "description": "Hormone and medication",
+      "year": null
+     },
+     {
+      "qid": "Q3284432",
+      "title": "American Boy: A Profile of Steven Prince",
+      "description": "1978 film by Martin Scorsese",
+      "year": 1978
+     },
+     {
+      "qid": "Q47221",
+      "title": "Taxi Driver",
+      "description": "1976 film by Martin Scorsese",
+      "year": 1976
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#6",
+    "section": "Filming",
+    "text": "For the costumes, Tarantino took his inspiration from French director Jean-Pierre Melville, who believed that the clothes his characters wore were their symbolic suits of armor.",
+    "links": [
+     {
+      "qid": "Q168693",
+      "title": "Jean-Pierre Melville",
+      "description": "French filmmaker and actor (1917–1973)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#7",
+    "section": "Critical response",
+    "text": "On Metacritic, the film has a weighted average score of 95 out of 100, based on 25 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q19033",
+      "title": "Arithmetic mean",
+      "description": "Type of average of a collection of numbers",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#8",
+    "section": "Critical response",
+    "text": "Responding to comparisons between Tarantino's film and the work of French New Wave director Jean-Luc Godard, especially his first, most famous feature, Jonathan Rosenbaum of the Chicago Reader wrote: \"The fact that Pulp Fiction is garnering more extravagant raves than Breathless ever did tells you plenty about which kind of cultural references are regarded as more fruitful – namely, the ones we already have and don't wish to expand\".",
+    "links": [
+     {
+      "qid": "Q193541",
+      "title": "French New Wave",
+      "description": "Mid-20th century French cinema movement",
+      "year": 1958
+     },
+     {
+      "qid": "Q53001",
+      "title": "Jean-Luc Godard",
+      "description": "French and Swiss film director (1930–2022)",
+      "year": null
+     },
+     {
+      "qid": "Q1343526",
+      "title": "Jonathan Rosenbaum",
+      "description": "American film critic (born 1943)",
+      "year": null
+     },
+     {
+      "qid": "Q2076422",
+      "title": "Chicago Reader",
+      "description": "Alternative weekly newspaper in Chicago",
+      "year": 1971
+     },
+     {
+      "qid": "Q86427",
+      "title": "Breathless (1960 film)",
+      "description": "1960 French film by Jean-Luc Godard",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#9",
+    "section": "Legacy and influence",
+    "text": "Ken Dancyger writes that its \"imitative and innovative style\" – like that of its predecessor, Reservoir Dogs – represents",
+    "links": [
+     {
+      "qid": "Q72962",
+      "title": "Reservoir Dogs",
+      "description": "1992 American crime film by Quentin Tarantino",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#10",
+    "section": "Legacy and influence",
+    "text": "Dole had not mentioned the film, instead citing two less-celebrated movies based on Tarantino screenplays, Oliver Stone's Natural Born Killers and Tony Scott's True Romance.",
+    "links": [
+     {
+      "qid": "Q179497",
+      "title": "Oliver Stone",
+      "description": "American filmmaker (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q748986",
+      "title": "Natural Born Killers",
+      "description": "1994 crime film by Oliver Stone",
+      "year": 1994
+     },
+     {
+      "qid": "Q193648",
+      "title": "Tony Scott",
+      "description": "English filmmaker (1944–2012)",
+      "year": null
+     },
+     {
+      "qid": "Q1127709",
+      "title": "True Romance",
+      "description": "1993 American romantic crime film by Tony Scott",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#11",
+    "section": "Legacy and influence",
+    "text": "Among the first Hollywood films cited as its imitators were Destiny Turns on the Radio (1995), in which Tarantino acted, Things to Do in Denver When You're Dead (1995), and 2 Days in the Valley (1996).",
+    "links": [
+     {
+      "qid": "Q2546056",
+      "title": "Destiny Turns on the Radio",
+      "description": "1995 American comedy film",
+      "year": 1995
+     },
+     {
+      "qid": "Q1169589",
+      "title": "Things to Do in Denver When You're Dead",
+      "description": "1995 film by Gary Fleder",
+      "year": 1995
+     },
+     {
+      "qid": "Q222873",
+      "title": "2 Days in the Valley",
+      "description": "1996 film by John Herzfeld",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#12",
+    "section": "Legacy and influence",
+    "text": "Internationally, according to David Desser, it \"not only influenced a British brand of noir, but extended the noir vision virtually around the world\".",
+    "links": [
+     {
+      "qid": "Q5232937",
+      "title": "David Desser",
+      "description": "American academic",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#13",
+    "section": "Legacy and influence",
+    "text": "Adding Pulp Fiction to his roster of The Great Movies in 2001, Roger Ebert called it \"the most influential film of the decade\".",
+    "links": [
+     {
+      "qid": "Q20001903",
+      "title": "The Great Movies",
+      "description": "Publication",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#14",
+    "section": "Critical analysis",
+    "text": "James Mottram regards crime novelist Elmore Leonard, whose influence Tarantino has acknowledged, as the film's primary literary antecedent.",
+    "links": [
+     {
+      "qid": "Q336519",
+      "title": "Elmore Leonard",
+      "description": "American novelist and screenwriter (1925–2013)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#15",
+    "section": "Critical analysis",
+    "text": "Film scholar/historian Robert Kolker sees the \"flourishes, the apparent witty banality of the dialogue, the goofy fracturing of temporality [as] a patina over a pastiche.",
+    "links": [
+     {
+      "qid": "Q105489698",
+      "title": "Robert P. Kolker",
+      "description": "Film and media studies historian/theorist/critic",
+      "year": null
+     },
+     {
+      "qid": "Q1128018",
+      "title": "Pastiche",
+      "description": "Art genre based on imitation",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#16",
+    "section": "Critical analysis",
+    "text": "The pastiche ... is essentially of two films that Tarantino can't seem to get out of his mind: Mean Streets [1973; directed by Martin Scorsese, who loved Pulp Fiction and the way the film was told] and The Killing [1956; directed by Stanley Kubrick]\".",
+    "links": [
+     {
+      "qid": "Q841335",
+      "title": "Mean Streets",
+      "description": "1973 film by Martin Scorsese",
+      "year": 1976
+     },
+     {
+      "qid": "Q41148",
+      "title": "Martin Scorsese",
+      "description": "American filmmaker (born 1942)",
+      "year": null
+     },
+     {
+      "qid": "Q592072",
+      "title": "The Killing (film)",
+      "description": "1956 film by Stanley Kubrick",
+      "year": 1956
+     },
+     {
+      "qid": "Q2001",
+      "title": "Stanley Kubrick",
+      "description": "American filmmaker and photographer (1928–1999)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#17",
+    "section": "Cinema",
+    "text": "Many have assumed that the dance sequence at Jack Rabbit Slim's was intended as a reference to Travolta's star-making performance as Tony Manero in the epochal Saturday Night Fever (1977); Tarantino, however, credits a scene in the Jean-Luc Godard film Bande à part (1964) with the inspiration.",
+    "links": [
+     {
+      "qid": "Q47654",
+      "title": "Saturday Night Fever",
+      "description": "1977 film by John Badham",
+      "year": 1977
+     },
+     {
+      "qid": "Q53001",
+      "title": "Jean-Luc Godard",
+      "description": "French and Swiss film director (1930–2022)",
+      "year": null
+     },
+     {
+      "qid": "Q1211216",
+      "title": "Bande à part (film)",
+      "description": "1964 film by Jean-Luc Godard",
+      "year": 1964
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#18",
+    "section": "Cinema",
+    "text": "She also argues that in this passage the film \"briefly shifts from its habitually ironic discourse to one that references the conventions of the classic film musical and in doing so makes it possible for the film to inhabit an affective space that goes beyond stylistic allusion\".",
+    "links": [
+     {
+      "qid": "Q842256",
+      "title": "Musical film",
+      "description": "Film genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#19",
+    "section": "The mysterious 666 briefcase",
+    "text": "In their review of Alex Cox's 1984 film Repo Man in The Daily Telegraph, Nick Cowen and Hari Patience suggested that Pulp Fiction may also owe \"a debt of inspiration\" to the glowing car trunk in that film.",
+    "links": [
+     {
+      "qid": "Q778865",
+      "title": "Alex Cox",
+      "description": "English film director, screenwriter, and actor (born 1954)",
+      "year": null
+     },
+     {
+      "qid": "Q1280565",
+      "title": "Repo Man (film)",
+      "description": "1984 film by Alex Cox",
+      "year": 1984
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#20",
+    "section": "Jules' Bible passage",
+    "text": "Tarantino's primary inspiration for the speech was the work of Japanese martial arts star Sonny Chiba.",
+    "links": [
+     {
+      "qid": "Q1033891",
+      "title": "Martial arts film",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q351732",
+      "title": "Sonny Chiba",
+      "description": "Japanese actor and martial artist (1939–2021)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#21",
+    "section": "Jules' Bible passage",
+    "text": "Adele Reinhartz wrote that the \"depth of Jules's transformation\" is indicated by the difference in his two deliveries of the passage: \"In the first, he is a majestic and awe-inspiring figure, proclaiming the prophecy with fury and self-righteousness ...",
+    "links": [
+     {
+      "qid": "Q4681899",
+      "title": "Adele Reinhartz",
+      "description": "Canadian academic (born 1953)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "pulp-fiction#22",
+    "section": "NFT dispute",
+    "text": "In November 2021, Miramax filed a lawsuit against Tarantino who released seven NFTs based on uncut and unseen scenes of Pulp Fiction and including the original handwritten script \"revealing secrets about the film and its creator\".",
+    "links": [
+     {
+      "qid": "Q55648452",
+      "title": "Non-fungible token",
+      "description": "Unique digital identifier that is recorded on a blockchain",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q945926",
+   "title": "The Miseducation of Lauryn Hill",
+   "year": 1998,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "the-miseducation-of-lauryn-hill#0",
+    "section": "Background and development",
+    "text": "While inspired, Hill wrote over 30 songs in her attic studio in South Orange, New Jersey.",
+    "links": [
+     {
+      "qid": "Q656185",
+      "title": "South Orange, New Jersey",
+      "description": "Village in Essex County, New Jersey, US",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#1",
+    "section": "Background and development",
+    "text": "Having written songs for artists in gospel, hip-hop, and R&B, she drew on these influences and experiences to record The Miseducation of Lauryn Hill.",
+    "links": [
+     {
+      "qid": "Q11401",
+      "title": "Hip-hop",
+      "description": "Music genre",
+      "year": 1973
+     },
+     {
+      "qid": "Q850412",
+      "title": "Contemporary R&B",
+      "description": "Rhythm and blues music genre",
+      "year": 1980
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#2",
+    "section": "Musical style",
+    "text": "She did not intend for the record's sound to be commercially appealing or overproduced, shunning Billboard chart trends in favor of 1960s–1970s influences from Aretha Franklin, Al Green, and Sam Cooke.",
+    "links": [
+     {
+      "qid": "Q19754079",
+      "title": "Billboard charts",
+      "description": "Music sales rankings by the trade magazine Billboard",
+      "year": null
+     },
+     {
+      "qid": "Q313260",
+      "title": "Al Green",
+      "description": "American soul singer, songwriter and pastor (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q295919",
+      "title": "Sam Cooke",
+      "description": "American singer and songwriter (1931–1964)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#3",
+    "section": "Musical style",
+    "text": "Its hook interpolates Sister Nancy's \"Bam Bam\". 1960s-influenced soul track \"Ex-Factor\" received comparisons to Minnie Riperton and Aretha Franklin.",
+    "links": [
+     {
+      "qid": "Q127124",
+      "title": "Hook (music)",
+      "description": "Musical idea used to add appeal",
+      "year": null
+     },
+     {
+      "qid": "Q439040",
+      "title": "Sister Nancy",
+      "description": "Jamaican dancehall DJ and singer",
+      "year": null
+     },
+     {
+      "qid": "Q39069690",
+      "title": "Bam Bam (Sister Nancy song)",
+      "description": "1982 single by Sister Nancy",
+      "year": 1982
+     },
+     {
+      "qid": "Q232176",
+      "title": "Minnie Riperton",
+      "description": "American soul singer (1947–1979)",
+      "year": null
+     },
+     {
+      "qid": "Q125121",
+      "title": "Aretha Franklin",
+      "description": "American soul singer (1942–2018)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#4",
+    "section": "Musical style",
+    "text": "Another roots reggae-influenced track, \"Forgive Them Father\" is an interpretation of \"Concrete Jungle\" by Bob Marley and the Wailers.",
+    "links": [
+     {
+      "qid": "Q2525354",
+      "title": "Bob Marley and the Wailers",
+      "description": "Jamaican reggae band (1963–1981)",
+      "year": 1963
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#5",
+    "section": "Lyrical themes",
+    "text": "In reference to the theme, Hill originally wanted to title the album after Sonny Carson's autobiographical novel The Education of Sonny Carson and its 1974 film adaptation.",
+    "links": [
+     {
+      "qid": "Q4670478",
+      "title": "Robert \"Sonny\" Carson",
+      "description": "Civil rights and community activist",
+      "year": null
+     },
+     {
+      "qid": "Q7731603",
+      "title": "The Education of Sonny Carson",
+      "description": "1974 film directed by Michael Campus",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#6",
+    "section": "Lyrical themes",
+    "text": "However, her collaborators urged a more \"self-deprecating\" title, inspired by Carter G.",
+    "links": [
+     {
+      "qid": "Q5047158",
+      "title": "Carter G. Woodson",
+      "description": "African-American historian, writer, and journalist (1875–1950)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#7",
+    "section": "Imagery",
+    "text": "\"Doo Wop (That Thing)\" featured a split screen showing a block party in Washington Heights; the left side displayed the party set in 1967, with Hill wearing a 1960s-inspired wig and a zebra-striped dress, while the right side showed the party set in 1998.",
+    "links": [
+     {
+      "qid": "Q20819854",
+      "title": "Split screen effect",
+      "description": "Filmmaking technique",
+      "year": null
+     },
+     {
+      "qid": "Q1370292",
+      "title": "Washington Heights, Manhattan",
+      "description": "Neighborhood in New York City",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#8",
+    "section": "Awards and honors",
+    "text": "At the 1998 Billboard Music Awards, the album won R&B Album of the Year, based on its performance on the Billboard charts.",
+    "links": [
+     {
+      "qid": "Q28454240",
+      "title": "Billboard Music Award for Top R&B Album",
+      "description": "Annual American music award",
+      "year": null
+     },
+     {
+      "qid": "Q19754079",
+      "title": "Billboard charts",
+      "description": "Music sales rankings by the trade magazine Billboard",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#9",
+    "section": "Influence",
+    "text": "Chris Mench of Complex wrote that the album set a new creative standard for female rappers, and for hip-hop artists altogether, while David Opie of Highsnobiety declared that it had \"educated pretty much everyone\" who has recorded music since its release; both critics noted its influence extending beyond the context of hip-hop.",
+    "links": [
+     {
+      "qid": "Q5156550",
+      "title": "Complex Networks",
+      "description": "American media and entertainment company",
+      "year": 2002
+     },
+     {
+      "qid": "Q39047811",
+      "title": "Highsnobiety",
+      "description": "Online music magazine",
+      "year": 2005
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#10",
+    "section": "Influence",
+    "text": "MTV's Kyle Anderson reflected on the album's influence on subsequent efforts from neo soul artists such as Erykah Badu, Alicia Keys, and Jill Scott, while journalist Emil Wilbekin attributed the broad utilization of live instruments in contemporary R&B to the album.",
+    "links": [
+     {
+      "qid": "Q43359",
+      "title": "MTV",
+      "description": "American cable television channel",
+      "year": 1981
+     },
+     {
+      "qid": "Q121507",
+      "title": "Alicia Keys",
+      "description": "American singer and songwriter (born 1981)",
+      "year": null
+     },
+     {
+      "qid": "Q232592",
+      "title": "Jill Scott (singer)",
+      "description": "American singer-songwriter (born 1972)",
+      "year": null
+     },
+     {
+      "qid": "Q104417506",
+      "title": "Emil Wilbekin",
+      "description": "American journalist",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#11",
+    "section": "Influence",
+    "text": "Its feminist themes and autobiographical songwriting have been acknowledged as the herald of Lemonade (2016) by Beyoncé, Ctrl (2017) by SZA, and Dirty Computer (2018) by Janelle Monáe, while its lyrical honesty and vulnerability went on to inspire Confessions (2004) by Usher.",
+    "links": [
+     {
+      "qid": "Q23905116",
+      "title": "Lemonade (album)",
+      "description": "2016 studio album by Beyoncé",
+      "year": 2016
+     },
+     {
+      "qid": "Q36153",
+      "title": "Beyoncé",
+      "description": "American singer and songwriter (born 1981)",
+      "year": null
+     },
+     {
+      "qid": "Q30598066",
+      "title": "Ctrl (SZA album)",
+      "description": "2017 studio album by SZA",
+      "year": 2017
+     },
+     {
+      "qid": "Q16210722",
+      "title": "SZA",
+      "description": "American singer-songwriter (born 1989)",
+      "year": null
+     },
+     {
+      "qid": "Q52213432",
+      "title": "Dirty Computer",
+      "description": "2018 studio album by Janelle Monáe",
+      "year": 2018
+     },
+     {
+      "qid": "Q234356",
+      "title": "Janelle Monáe",
+      "description": "American musician and actor (born 1985)",
+      "year": null
+     },
+     {
+      "qid": "Q1125266",
+      "title": "Confessions (Usher album)",
+      "description": "2004 studio album by Usher",
+      "year": 2004
+     },
+     {
+      "qid": "Q165911",
+      "title": "Usher (musician)",
+      "description": "American singer (born 1978)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#12",
+    "section": "Influence",
+    "text": "Influences of The Miseducation's musical style have been noted on Black Diamond (1999) by Angie Stone, Who Is Jill Scott?: Words and Sounds Vol. 1 (2000) by Jill Scott, 4 (2011) by Beyoncé, and Ivory (2022) by Omar Apollo.",
+    "links": [
+     {
+      "qid": "Q4035151",
+      "title": "Black Diamond (Angie Stone album)",
+      "description": "1999 studio album by Angie Stone",
+      "year": 1999
+     },
+     {
+      "qid": "Q241660",
+      "title": "Angie Stone",
+      "description": "American singer and actress (1961–2025)",
+      "year": null
+     },
+     {
+      "qid": "Q7582447",
+      "title": "Who Is Jill Scott?: Words and Sounds Vol. 1",
+      "description": "2000 studio album by Jill Scott",
+      "year": 2000
+     },
+     {
+      "qid": "Q232592",
+      "title": "Jill Scott (singer)",
+      "description": "American singer-songwriter (born 1972)",
+      "year": null
+     },
+     {
+      "qid": "Q238235",
+      "title": "4 (Beyoncé album)",
+      "description": "2011 studio album by Beyoncé",
+      "year": 2011
+     },
+     {
+      "qid": "Q112323577",
+      "title": "Ivory (Omar Apollo album)",
+      "description": "2022 studio album by Omar Apollo",
+      "year": 2022
+     },
+     {
+      "qid": "Q65675682",
+      "title": "Omar Apollo",
+      "description": "American singer (born 1997)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#13",
+    "section": "Influence",
+    "text": "Rappers Kanye West and Pusha T have credited The Miseducation of Lauryn Hill for influencing their albums The College Dropout (2004) and Daytona (2018), respectively, while Lizzo employed Hill's rap-singing style and political themes on her debut studio album Lizzobangers (2013).",
+    "links": [
+     {
+      "qid": "Q2329709",
+      "title": "Pusha T",
+      "description": "American rapper (born 1977)",
+      "year": null
+     },
+     {
+      "qid": "Q747526",
+      "title": "The College Dropout",
+      "description": "2004 studio album by Kanye West",
+      "year": 2004
+     },
+     {
+      "qid": "Q54171177",
+      "title": "Daytona (album)",
+      "description": "2018 studio album by Pusha T",
+      "year": 2018
+     },
+     {
+      "qid": "Q16232225",
+      "title": "Lizzo",
+      "description": "American singer and rapper (born 1988)",
+      "year": null
+     },
+     {
+      "qid": "Q20813664",
+      "title": "Lizzobangers",
+      "description": "2013 studio album by Lizzo",
+      "year": 2013
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#14",
+    "section": "Influence",
+    "text": "Some hip-hop artists have titled their recordings after the album, such as Freddie Gibbs with his mixtape The Miseducation of Freddie Gibbs (2009), whose cover artwork also imitates Hill's, Lil' Kim with her 2007 track \"Mis-education of Lil' Kim\", which heavily samples and interpolates \"Lost Ones\", Teyana Taylor with her mixtape The Misunderstanding of Teyana Taylor (2012), and Calboy and Lil Wayne with their 2021 single \"Miseducation\".",
+    "links": [
+     {
+      "qid": "Q1246237",
+      "title": "Freddie Gibbs",
+      "description": "American rapper (born 1982)",
+      "year": null
+     },
+     {
+      "qid": "Q229379",
+      "title": "Lil' Kim",
+      "description": "American rapper (born 1974)",
+      "year": null
+     },
+     {
+      "qid": "Q10332952",
+      "title": "Ms. G.O.A.T.",
+      "description": "2008 mixtape by Lil' Kim",
+      "year": 2008
+     },
+     {
+      "qid": "Q7708542",
+      "title": "Teyana Taylor",
+      "description": "American singer and actress (born 1990)",
+      "year": null
+     },
+     {
+      "qid": "Q66085272",
+      "title": "Calboy",
+      "description": "American rapper (born 1999)",
+      "year": null
+     },
+     {
+      "qid": "Q15615",
+      "title": "Lil Wayne",
+      "description": "American rapper (born 1982)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#15",
+    "section": "Influence",
+    "text": "Jesse Carmichael of the pop rock band Maroon 5 credited it with determining the sound of the band's debut studio album Songs About Jane (2002), with Hill's \"Tell Him\" influencing Maroon 5's \"Sweetest Goodbye\".",
+    "links": [
+     {
+      "qid": "Q459375",
+      "title": "Jesse Carmichael",
+      "description": "American musician (born 1979)",
+      "year": null
+     },
+     {
+      "qid": "Q484641",
+      "title": "Pop rock",
+      "description": "Music genre",
+      "year": 1965
+     },
+     {
+      "qid": "Q182223",
+      "title": "Maroon 5",
+      "description": "American pop rock band",
+      "year": 1994
+     },
+     {
+      "qid": "Q217268",
+      "title": "Songs About Jane",
+      "description": "2002 studio album by Maroon 5",
+      "year": 2002
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#16",
+    "section": "Influence",
+    "text": "Americana-folk rock singer-songwriter Lucinda Williams drew on The Miseducation of Lauryn Hill to incorporate soul stylings to her album World Without Tears (2003), particularly on its track \"Righteously\".",
+    "links": [
+     {
+      "qid": "Q2407862",
+      "title": "Americana music",
+      "description": "Genre of music and radio format",
+      "year": null
+     },
+     {
+      "qid": "Q186472",
+      "title": "Folk rock",
+      "description": "Fusion genre of rock and folk music",
+      "year": 1964
+     },
+     {
+      "qid": "Q256813",
+      "title": "Lucinda Williams",
+      "description": "American musician (born 1953)",
+      "year": null
+     },
+     {
+      "qid": "Q8036516",
+      "title": "World Without Tears",
+      "description": "2003 studio album by Lucinda Williams",
+      "year": 2003
+     },
+     {
+      "qid": "Q113504877",
+      "title": "Righteously (song)",
+      "description": "2003 single by Lucinda Williams",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#17",
+    "section": "Influence",
+    "text": "Sweetener (2018) by the pop singer Ariana Grande was also influenced by The Miseducation of Lauryn Hill, principally through chord changes on \"No Tears Left to Cry\".",
+    "links": [
+     {
+      "qid": "Q52477911",
+      "title": "Sweetener (album)",
+      "description": "2018 studio album by Ariana Grande",
+      "year": 2018
+     },
+     {
+      "qid": "Q151892",
+      "title": "Ariana Grande",
+      "description": "American musician and actress (b. 1993)",
+      "year": null
+     },
+     {
+      "qid": "Q52003303",
+      "title": "No Tears Left to Cry",
+      "description": "2018 single by Ariana Grande",
+      "year": 2018
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#18",
+    "section": "Tributes",
+    "text": "In 2015, Marvel Comics released a series of variant comic book covers inspired by influential contemporary rap albums, which included a reimagined The Miseducation of Lauryn Hill-themed Ms.",
+    "links": [
+     {
+      "qid": "Q173496",
+      "title": "Marvel Comics",
+      "description": "American comic book publisher",
+      "year": 1939
+     },
+     {
+      "qid": "Q3316552",
+      "title": "Ms. Marvel",
+      "description": "Comic book superhero created in 1977",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#19",
+    "section": "Tributes",
+    "text": "Yerba Buena Center for the Arts music collective UnderCover Presents released the tribute album UnderCover Presents: A Tribute to The Miseducation of Lauryn Hill in 2017.",
+    "links": [
+     {
+      "qid": "Q1884883",
+      "title": "Yerba Buena Center for the Arts",
+      "description": "Art museum and event venue in California",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-miseducation-of-lauryn-hill#20",
+    "section": "Tributes",
+    "text": "To further commemorate the anniversary, Hill collaborated with American clothing company Woolrich to design The Miseducation of Lauryn Hill-inspired pieces for their collection \"American Soul Since 1830\", and starred in its accompanying advertising campaign.",
+    "links": [
+     {
+      "qid": "Q2593287",
+      "title": "Woolrich",
+      "description": "American outdoor clothing company",
+      "year": 1830
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q23572",
+   "title": "Game of Thrones",
+   "year": 2011,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "game-of-thrones#0",
+    "section": "Premise",
+    "text": "Game of Thrones is roughly based on the storylines of the A Song of Ice and Fire book series by George R.",
+    "links": [
+     {
+      "qid": "Q45875",
+      "title": "A Song of Ice and Fire",
+      "description": "Series of novels by George R. R. Martin",
+      "year": 1996
+     },
+     {
+      "qid": "Q181677",
+      "title": "George R. R. Martin",
+      "description": "American writer and television producer (born 1948)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#1",
+    "section": "Inspirations and derivations",
+    "text": "Most of Westeros is reminiscent of high medieval Europe, from its geography and castles to its cultures, the feudal system, palace intrigues, and the knights' tournaments.",
+    "links": [
+     {
+      "qid": "Q212685",
+      "title": "High Middle Ages",
+      "description": "Period of European history between AD 1000 and 1300",
+      "year": 1000
+     },
+     {
+      "qid": "Q37739",
+      "title": "Feudalism",
+      "description": "Legal and military structure in medieval Europe",
+      "year": null
+     },
+     {
+      "qid": "Q736161",
+      "title": "Tournament (medieval)",
+      "description": "Chivalrous competition or mock fight from the Middle Ages",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#2",
+    "section": "Inspirations and derivations",
+    "text": "A principal inspiration for the novels is the English Wars of the Roses (1455–1485) between the houses of Lancaster and York, reflected in Martin's houses of Lannister and Stark.",
+    "links": [
+     {
+      "qid": "Q127751",
+      "title": "Wars of the Roses",
+      "description": "Series of civil wars in England (1455–1487)",
+      "year": 1455
+     },
+     {
+      "qid": "Q105278",
+      "title": "House of Lancaster",
+      "description": "Cadet branch of the House of Plantagenet",
+      "year": null
+     },
+     {
+      "qid": "Q105285",
+      "title": "House of York",
+      "description": "Cadet branch of the House of Plantagenet",
+      "year": 1385
+     },
+     {
+      "qid": "Q2728258",
+      "title": "List of A Song of Ice and Fire characters",
+      "description": "Cast of the novels by George R. R. Martin",
+      "year": null
+     },
+     {
+      "qid": "Q2728258",
+      "title": "List of A Song of Ice and Fire characters",
+      "description": "Cast of the novels by George R. R. Martin",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#3",
+    "section": "Inspirations and derivations",
+    "text": "She and her family, as portrayed in Maurice Druon's historical novel series, The Accursed Kings, were a main inspiration of Martin's.",
+    "links": [
+     {
+      "qid": "Q223949",
+      "title": "Maurice Druon",
+      "description": "French writer and scholar (1918–2009)",
+      "year": null
+     },
+     {
+      "qid": "Q684593",
+      "title": "The Accursed Kings",
+      "description": "Series of historical novels by French author Maurice Druon",
+      "year": 1955
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#4",
+    "section": "Production design",
+    "text": "The designs for the series's costumes were inspired by several sources, such as Japanese and Persian armor.",
+    "links": [
+     {
+      "qid": "Q3671179",
+      "title": "Japanese armour",
+      "description": "Armor originating from Japan",
+      "year": null
+     },
+     {
+      "qid": "Q7170231",
+      "title": "Persian clothing",
+      "description": "Traditional and historical Iranian costume of the courtly and urban population of Iran",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#5",
+    "section": "Production design",
+    "text": "Björk's Alexander McQueen high-neckline dresses inspired Margaery Tyrell's funnel-neck outfit, and prostitutes' dresses were designed for easy removal.",
+    "links": [
+     {
+      "qid": "Q42455",
+      "title": "Björk",
+      "description": "Icelandic singer (born 1965)",
+      "year": null
+     },
+     {
+      "qid": "Q207939",
+      "title": "Alexander McQueen",
+      "description": "British fashion designer (1969–2010)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#6",
+    "section": "Music",
+    "text": "In addition to the originally scored music, Columbia Records released the For the Throne: Music Inspired by the HBO Series Game of Thrones companion album on April 26, 2019.",
+    "links": [
+     {
+      "qid": "Q183387",
+      "title": "Columbia Records",
+      "description": "American record label",
+      "year": 1889
+     },
+     {
+      "qid": "Q63664373",
+      "title": "For the Throne: Music Inspired by the HBO Series Game of Thrones",
+      "description": "2019 soundtrack album by various artists",
+      "year": 2019
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#7",
+    "section": "Language",
+    "text": "Peterson with constructing Dothraki and Valyrian languages based on the few words in the novels.",
+    "links": [
+     {
+      "qid": "Q33215",
+      "title": "Constructed language",
+      "description": "Intentionally devised human language",
+      "year": null
+     },
+     {
+      "qid": "Q2914733",
+      "title": "Dothraki language",
+      "description": "Fictional language in \"Game of Thrones\"",
+      "year": 2009
+     },
+     {
+      "qid": "Q13563729",
+      "title": "Valyrian languages",
+      "description": "Fictional languages in \"Game of Thrones\"",
+      "year": 2012
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#8",
+    "section": "General",
+    "text": "Writing for Vox, Emily VanDerWerff cited the departure from the source material as a reason for the \"circular storytelling\".",
+    "links": [
+     {
+      "qid": "Q20877087",
+      "title": "Vox (website)",
+      "description": "American news website",
+      "year": 2014
+     },
+     {
+      "qid": "Q64356062",
+      "title": "Emily St. James",
+      "description": "American journalist and author (born 1982)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#9",
+    "section": "Concerns over depiction of sex and violence",
+    "text": "One commentator cited the male gaze as one of main sources of the \"romanticized female rape\" and general nudity throughout the series.",
+    "links": [
+     {
+      "qid": "Q15930278",
+      "title": "Male gaze",
+      "description": "Concept in feminist theory",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#10",
+    "section": "Cultural influence",
+    "text": "On the eve of the second season's premiere, CNN said, \"after this weekend, you may be hard pressed to find someone who isn't a fan of some form of epic fantasy\" and cited Ian Bogost as saying that the series continues a trend of successful screen adaptations beginning with Peter Jackson's The Lord of the Rings film trilogy (2001–2003) and the Harry Potter films (2001–2011) establishing fantasy as a mass-market genre; they are \"gateway drugs to fantasy fan culture\".",
+    "links": [
+     {
+      "qid": "Q48340",
+      "title": "CNN",
+      "description": "American news channel",
+      "year": 1980
+     },
+     {
+      "qid": "Q326439",
+      "title": "High fantasy",
+      "description": "Subgenre of fiction",
+      "year": null
+     },
+     {
+      "qid": "Q3147236",
+      "title": "Ian Bogost",
+      "description": "American philosopher",
+      "year": null
+     },
+     {
+      "qid": "Q4465",
+      "title": "Peter Jackson",
+      "description": "New Zealand filmmaker (born 1961)",
+      "year": null
+     },
+     {
+      "qid": "Q190214",
+      "title": "The Lord of the Rings (film series)",
+      "description": "2001–2003 films by Peter Jackson",
+      "year": 2001
+     },
+     {
+      "qid": "Q216930",
+      "title": "Harry Potter (film series)",
+      "description": "Fantasy film series",
+      "year": 2001
+     },
+     {
+      "qid": "Q1309388",
+      "title": "Gateway drug effect",
+      "description": "Substance-related disorder",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#11",
+    "section": "Cultural influence",
+    "text": "With other fantasy series, it has been cited as a reason for an increase in the purchase (and abandonment) of huskies and other wolf-like dogs.",
+    "links": [
+     {
+      "qid": "Q3244349",
+      "title": "Husky",
+      "description": "Dog type",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#12",
+    "section": "Cultural influence",
+    "text": "In 2019, singer-songwriter Taylor Swift told Entertainment Weekly that several songs on her 2017 album Reputation were inspired by Game of Thrones characters and plots.",
+    "links": [
+     {
+      "qid": "Q26876",
+      "title": "Taylor Swift",
+      "description": "American singer-songwriter (born 1989)",
+      "year": null
+     },
+     {
+      "qid": "Q37814092",
+      "title": "Reputation (album)",
+      "description": "2017 studio album by Taylor Swift",
+      "year": 2017
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#13",
+    "section": "Fandom",
+    "text": "Vulture.com cited Westeros.org and WinterIsComing.net (news and discussion forums), ToweroftheHand.com (which organizes communal readings of the novels) and Podcastoficeandfire.com as fan sites dedicated to the TV and novel series; and podcasts cover Game of Thrones.",
+    "links": [
+     {
+      "qid": "Q1350108",
+      "title": "Fansite",
+      "description": "Website created and maintained by a fan of something or someone",
+      "year": null
+     },
+     {
+      "qid": "Q20899",
+      "title": "Podcast",
+      "description": "Type of audio digital media",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#14",
+    "section": "Spin-offs",
+    "text": "In July 2021, two more animated series were in development at HBO Max, with one being set in Yi Ti, a nation in Essos loosely based on Imperial China.",
+    "links": [
+     {
+      "qid": "Q82972",
+      "title": "History of China",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#15",
+    "section": "Spin-offs",
+    "text": "In March 2021, it was reported that three Game of Thrones spin-offs were in development at HBO; they include 10,000 Ships (from Amanda Segal), a reference to the voyages made by warrior queen Princess Nymeria, who later founds Dorne; 9 Voyages aka The Sea Snake (from Bruno Heller), about the voyages of Corlys Velaryon on his vessel the Sea Snake; and a project based on Flea Bottom, the poorest slum in King's Landing.",
+    "links": [
+     {
+      "qid": "Q965484",
+      "title": "Bruno Heller",
+      "description": "British screenwriter and producer (born 1960)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#16",
+    "section": "House of the Dragon",
+    "text": "The 10-episode series is to be based on material from Fire and Blood, executive produced by Martin, Vince Gerardis, Condal, and Miguel Sapochnik; the latter two are to be its showrunners as well.",
+    "links": [
+     {
+      "qid": "Q55611675",
+      "title": "Fire & Blood (novel)",
+      "description": "2018 book by George R. R. Martin",
+      "year": 2018
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#17",
+    "section": "A Knight of the Seven Kingdoms",
+    "text": "In January 2021, it was revealed that HBO were developing another prequel series to be based on Martin's novella series Tales of Dunk and Egg.",
+    "links": [
+     {
+      "qid": "Q2975594",
+      "title": "Tales of Dunk and Egg",
+      "description": "Series of novellas by George R. R. Martin",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "game-of-thrones#18",
+    "section": "Merchandise and exhibition",
+    "text": "HBO has licensed a variety of merchandise based on Game of Thrones, including games, replica weapons and armor, jewelry, bobblehead dolls by Funko, beer by Ommegang and apparel.",
+    "links": [
+     {
+      "qid": "Q740777",
+      "title": "Merchandising",
+      "description": "Promotion of product sales",
+      "year": null
+     },
+     {
+      "qid": "Q17164884",
+      "title": "Game of Thrones (franchise)",
+      "description": "American fantasy media franchise",
+      "year": null
+     },
+     {
+      "qid": "Q359678",
+      "title": "Bobblehead",
+      "description": "Doll with a large head on a spring",
+      "year": null
+     },
+     {
+      "qid": "Q5509271",
+      "title": "Funko",
+      "description": "American toy company",
+      "year": 1998
+     },
+     {
+      "qid": "Q2425707",
+      "title": "Brewery Ommegang",
+      "description": "Brewery near Cooperstown, New York",
+      "year": 1997
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q103474",
+   "title": "2001: A Space Odyssey",
+   "year": 1968,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "2001-a-space-odyssey-film#0",
+    "section": "Lead",
+    "text": "Its plot was inspired by several short stories optioned from Clarke, primarily \"The Sentinel\" (1951) and \"Encounter in the Dawn\" (1953).",
+    "links": [
+     {
+      "qid": "Q3884265",
+      "title": "Option (filmmaking)",
+      "description": "Filmmaking contract",
+      "year": null
+     },
+     {
+      "qid": "Q2688051",
+      "title": "The Sentinel (short story)",
+      "description": "1951 short story by Arthur C. Clarke",
+      "year": 1951
+     },
+     {
+      "qid": "Q5375577",
+      "title": "Encounter in the Dawn",
+      "description": "Short story by Arthur C. Clarke",
+      "year": 1953
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#1",
+    "section": "Lead",
+    "text": "The film is widely regarded as one of the greatest and most influential films ever made.",
+    "links": [
+     {
+      "qid": "Q1898121",
+      "title": "List of films voted the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#2",
+    "section": "Plot",
+    "text": "The next day the tribe finds an alien monolith, which influences them into using bones of dead animals as weapons.",
+    "links": [
+     {
+      "qid": "Q852068",
+      "title": "Monolith (Space Odyssey)",
+      "description": "Fictional artefacts from Arthur C. Clarke's ''Space Odyssey'' novels",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#3",
+    "section": "Development",
+    "text": "Biographer John Baxter notes possible inspirations in the late 1950s, including British productions featuring dramas on satellites and aliens modifying early humans, Metro-Goldwyn-Mayer (MGM)'s big budget CinemaScope production Forbidden Planet, and the slick widescreen cinematography and set design of Japanese kaiju (monster film) productions (such as Ishirō Honda and Eiji Tsuburaya's Godzilla films and Koji Shima's Warning from Space).",
+    "links": [
+     {
+      "qid": "Q15485269",
+      "title": "John Baxter (author)",
+      "description": "Australian writer, born 1939",
+      "year": null
+     },
+     {
+      "qid": "Q179200",
+      "title": "Metro-Goldwyn-Mayer",
+      "description": "American film and distribution company",
+      "year": 1924
+     },
+     {
+      "qid": "Q485544",
+      "title": "CinemaScope",
+      "description": "Early widescreen filming system",
+      "year": null
+     },
+     {
+      "qid": "Q1331230",
+      "title": "Forbidden Planet",
+      "description": "1956 science fiction film by Fred M. Wilcox",
+      "year": 1956
+     },
+     {
+      "qid": "Q1065444",
+      "title": "Kaiju",
+      "description": "Japanese media genre",
+      "year": null
+     },
+     {
+      "qid": "Q150840",
+      "title": "Ishirō Honda",
+      "description": "Japanese filmmaker (1911–1993)",
+      "year": null
+     },
+     {
+      "qid": "Q2466933",
+      "title": "Eiji Tsuburaya",
+      "description": "Japanese special effects director (1901–1970)",
+      "year": null
+     },
+     {
+      "qid": "Q28859760",
+      "title": "Godzilla (franchise)",
+      "description": "Japanese media franchise",
+      "year": 1954
+     },
+     {
+      "qid": "Q6426459",
+      "title": "Koji Shima",
+      "description": "Japanese film director (1901–1986)",
+      "year": null
+     },
+     {
+      "qid": "Q7969831",
+      "title": "Warning from Space",
+      "description": "1956 Japanese science fiction tokusatsu film",
+      "year": 1956
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#4",
+    "section": "Pre-production",
+    "text": "Two educational films, the National Film Board of Canada's 1960 animated short documentary Universe and the 1964 New York World's Fair film To the Moon and Beyond, were major influences.",
+    "links": [
+     {
+      "qid": "Q1530721",
+      "title": "National Film Board of Canada",
+      "description": "Public film and digital media producer and distributor",
+      "year": 1939
+     },
+     {
+      "qid": "Q7894196",
+      "title": "Universe (1960 film)",
+      "description": "1960 Canadian film",
+      "year": 1960
+     },
+     {
+      "qid": "Q1189910",
+      "title": "1964 New York World's Fair",
+      "description": "World's fair held in New York City",
+      "year": 1964
+     },
+     {
+      "qid": "Q7811290",
+      "title": "To the Moon and Beyond",
+      "description": "Film",
+      "year": 1964
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#5",
+    "section": "Writing",
+    "text": "Clarke said that his 1953 story \"Encounter in the Dawn\" inspired the film's \"Dawn of Man\" sequence.",
+    "links": [
+     {
+      "qid": "Q5375577",
+      "title": "Encounter in the Dawn",
+      "description": "Short story by Arthur C. Clarke",
+      "year": 1953
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#6",
+    "section": "Writing",
+    "text": "Intending to set the film apart from the \"monsters-and-sex\" type of science-fiction films of the time, Kubrick used Homer's The Odyssey as both a model of literary merit and a source of inspiration for the title.",
+    "links": [
+     {
+      "qid": "Q6691",
+      "title": "Homer",
+      "description": "Ancient Greek poet",
+      "year": null
+     },
+     {
+      "qid": "Q35160",
+      "title": "Odyssey",
+      "description": "Epic poem attributed to Homer",
+      "year": 800
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#7",
+    "section": "\"Star Gate\" sequence",
+    "text": "Kubrick was in part inspired to make the scene by seeing abstract effects in experimental films, such as the 1963 short film Sublimated Birth, whose creators would later work on the Star Gate sequence.",
+    "links": [
+     {
+      "qid": "Q790192",
+      "title": "Experimental film",
+      "description": "Cinematic works that are experimental form or content",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#8",
+    "section": "Critical response",
+    "text": "(Sarris changed his opinion upon a second viewing, done under the influence of drugs, and declared, \"2001 is indeed a major work by a major artist.\") John Simon felt it was \"a regrettable failure, although not a total one.",
+    "links": [
+     {
+      "qid": "Q6257894",
+      "title": "John Simon (critic)",
+      "description": "American theater critic (1925–2019)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#9",
+    "section": "Critical response",
+    "text": "On review aggregator Rotten Tomatoes, the film has a rating of 91% based on 169 reviews, with an average rating of 9.6/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#10",
+    "section": "Critical response",
+    "text": "Review aggregator Metacritic, which uses a weighted average, has assigned the film a score of 84 out of 100, based on 25 critics’ reviews. 2001 was the only science fiction film to make Sight & Sound's 2012 list of the ten best films, and tops the Online Film Critics Society list of greatest science fiction films of all time.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q107218751",
+      "title": "Weighted average",
+      "description": "Statistical amount",
+      "year": null
+     },
+     {
+      "qid": "Q4835528",
+      "title": "The Sight & Sound Greatest Films of All Time 2012",
+      "description": "Critics' and directors' lists of greatest films per British Film Institute's opinion poll",
+      "year": 2012
+     },
+     {
+      "qid": "Q2024454",
+      "title": "Online Film Critics Society",
+      "description": "International professional association of online film journalists",
+      "year": 1997
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#11",
+    "section": "Critical response",
+    "text": "In 2012, the Motion Picture Editors Guild listed it as the 19th best-edited film of all time based on a survey of its membership.",
+    "links": [
+     {
+      "qid": "Q6917753",
+      "title": "Motion Picture Editors Guild",
+      "description": "American guild for film editors and others",
+      "year": 1937
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#12",
+    "section": "Awards and honours",
+    "text": "The film was voted the 47th most inspiring film on the 100 Years... 100 Cheers list, and was the no. 1 science fiction film on AFI's 10 Top 10.",
+    "links": [
+     {
+      "qid": "Q2463328",
+      "title": "AFI's 100 Years...100 Cheers",
+      "description": "'Most inspiring movies' list by American Film Institute",
+      "year": null
+     },
+     {
+      "qid": "Q599107",
+      "title": "AFI's 10 Top 10",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#13",
+    "section": "\"Star Child\" symbolism",
+    "text": "The symbolism of life and death can be seen through the final moments of the film, which are defined by the image of the \"Star Child\", an in utero foetus that draws on the work of Lennart Nilsson.",
+    "links": [
+     {
+      "qid": "Q9612",
+      "title": "Uterus",
+      "description": "Female sex organ in mammals",
+      "year": null
+     },
+     {
+      "qid": "Q568506",
+      "title": "Lennart Nilsson",
+      "description": "Swedish photographer (1922–2017)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#14",
+    "section": "Influence",
+    "text": "2001: A Space Odyssey is widely regarded as among the greatest and most influential films.",
+    "links": [
+     {
+      "qid": "Q1898121",
+      "title": "List of films voted the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#15",
+    "section": "Influence",
+    "text": "The Village Voice ranked the film at number 11 in its Top 250 \"Best Films of the Century\" list in 1999, based on a poll of critics.",
+    "links": [
+     {
+      "qid": "Q876158",
+      "title": "The Village Voice",
+      "description": "American weekly newspaper",
+      "year": 1955
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#16",
+    "section": "Home media",
+    "text": "Home Entertainment re-released it on Blu-ray and Ultra HD Blu-ray, based on a 8K scan of the original camera negative and audio remixed and remastered in DTS-HD MA 5.1 along with the original 70mm 6-track theatrical audio.",
+    "links": [
+     {
+      "qid": "Q19953724",
+      "title": "Ultra HD Blu-ray",
+      "description": "Optical disc storage medium",
+      "year": null
+     },
+     {
+      "qid": "Q3456907",
+      "title": "8K resolution",
+      "description": "Resolutions with approximate width of 8,000 pixels",
+      "year": null
+     },
+     {
+      "qid": "Q998420",
+      "title": "DTS-HD Master Audio",
+      "description": "Lossless audio codec for home theater",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "2001-a-space-odyssey-film#17",
+    "section": "Re-releases",
+    "text": "This was done under the supervision of film director Christopher Nolan, who has spoken of 2001's influence on his career.",
+    "links": [
+     {
+      "qid": "Q25191",
+      "title": "Christopher Nolan",
+      "description": "British and American filmmaker (born 1970)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q155653",
+   "title": "Spirited Away",
+   "year": 2001,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "spirited-away#0",
+    "section": "Development and inspiration",
+    "text": "For inspiration, he read the shōjo manga magazines (like Nakayoshi and Ribon) that the girls had left at the cabin, but felt they only offered subjects on \"crushes\" and romance.",
+    "links": [
+     {
+      "qid": "Q242492",
+      "title": "Shōjo manga",
+      "description": "Manga aimed at a teenage female readership",
+      "year": null
+     },
+     {
+      "qid": "Q749250",
+      "title": "Nakayoshi",
+      "description": "Japanese manga magazine",
+      "year": 1954
+     },
+     {
+      "qid": "Q1189613",
+      "title": "Ribon",
+      "description": "Japanese manga magazine",
+      "year": 1955
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#1",
+    "section": "Development and inspiration",
+    "text": "During production, Miyazaki often sought inspiration by visiting the Edo-Tokyo Open Air Architectural Museum in Koganei, Tokyo.",
+    "links": [
+     {
+      "qid": "Q1051229",
+      "title": "Edo-Tokyo Open Air Architectural Museum",
+      "description": "Architecture museum in Tokyo, Japan",
+      "year": 1993
+     },
+     {
+      "qid": "Q242874",
+      "title": "Koganei",
+      "description": "City in Kantō, Japan",
+      "year": 1889
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#2",
+    "section": "Development and inspiration",
+    "text": "While some guidebooks and articles claim that the old gold town of Jiufen in Taiwan served as an inspirational model for the film, Miyazaki has denied this.",
+    "links": [
+     {
+      "qid": "Q31093",
+      "title": "Jiufen",
+      "description": "Historic town in Ruifang District near Keelung, Taiwan",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#3",
+    "section": "Development and inspiration",
+    "text": "The Dōgo Onsen was also an inspiration for the film's bathhouse.",
+    "links": [
+     {
+      "qid": "Q1037748",
+      "title": "Dōgo Onsen",
+      "description": "Onsen in Matsuyama, Japan",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#4",
+    "section": "Development and inspiration",
+    "text": "Toshio Suzuki, the producer of the film, also cites European inspirations and influences in the production of Spirited Away.",
+    "links": [
+     {
+      "qid": "Q713511",
+      "title": "Toshio Suzuki",
+      "description": "Japanese film producer (born 1948)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#5",
+    "section": "Development and inspiration",
+    "text": "He specifically invokes the structure of the film as European-inspired due to Miyazaki's own influences by European films such as The Snow Queen and The Shepherdess and the Chimney Sweep [d].",
+    "links": [
+     {
+      "qid": "Q2376391",
+      "title": "The Snow Queen (1957 film)",
+      "description": "1957 Soviet animated musical fantasy film",
+      "year": 1957
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#6",
+    "section": "Supernaturalism",
+    "text": "The major themes of Spirited Away, heavily influenced by Japanese Shinto-Buddhist folklore, center on the protagonist, Chihiro, and her liminal journey through the realm of spirits.",
+    "links": [
+     {
+      "qid": "Q812767",
+      "title": "Shinto",
+      "description": "Religion from Japan",
+      "year": null
+     },
+     {
+      "qid": "Q736311",
+      "title": "Buddhism in Japan",
+      "description": "",
+      "year": 600
+     },
+     {
+      "qid": "Q1825499",
+      "title": "Liminality",
+      "description": "Quality of ambiguity, disorientation, or state of transition",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#7",
+    "section": "Western consumerism",
+    "text": "For instance, Yubaba is stylistically unique within the bathhouse, wearing a Western dress and living among European décor and furnishings, in contrast with the minimalist Japanese style of her employees' quarters, representing the Western capitalist influence over Japan in its Meiji period and beyond.",
+    "links": [
+     {
+      "qid": "Q173436",
+      "title": "Minimalism",
+      "description": "Movement in various forms of art and design",
+      "year": null
+     },
+     {
+      "qid": "Q6206",
+      "title": "Capitalism",
+      "description": "Economic system based on private ownership",
+      "year": null
+     },
+     {
+      "qid": "Q3125096",
+      "title": "Meiji era",
+      "description": "Period of Japanese history (1868–1912)",
+      "year": 1868
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#8",
+    "section": "Critical response",
+    "text": "On review aggregator Rotten Tomatoes, the film holds a 96% approval rating based on 226 reviews, with an average rating of 8.8/10.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#9",
+    "section": "Critical response",
+    "text": "On Metacritic, it has a weighted average score of 96 out of 100 based on reviews from 41 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#10",
+    "section": "Critical response",
+    "text": "Mitchell drew a favorable comparison to Lewis Carroll's Through the Looking-Glass, and wrote that Miyazaki's \"movies are as much about moodiness as mood\" and that \"the prospect of animated figures not being what they seem – either spiritually or physically – heightens the tension.\"",
+    "links": [
+     {
+      "qid": "Q220331",
+      "title": "Through the Looking-Glass",
+      "description": "1871 children's novel by Lewis Carroll",
+      "year": 1871
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#11",
+    "section": "Film industry",
+    "text": "The film has been cited as an influence on various Disney and Pixar animated films.",
+    "links": [
+     {
+      "qid": "Q1047410",
+      "title": "Walt Disney Animation Studios",
+      "description": "American animation studio",
+      "year": 1923
+     },
+     {
+      "qid": "Q127552",
+      "title": "Pixar",
+      "description": "American computer animation studio",
+      "year": 1986
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#12",
+    "section": "Film industry",
+    "text": "Production designer Harley Jessup said that he initially looked at Spirited Away and was inspired by its spiritual elements to utilize similar themes in Coco.",
+    "links": [
+     {
+      "qid": "Q668877",
+      "title": "Harley Jessup",
+      "description": "American production designer and visual effects art director",
+      "year": null
+     },
+     {
+      "qid": "Q5815826",
+      "title": "Coco (2017 film)",
+      "description": "American animated fantasy film by Lee Unkrich",
+      "year": 2017
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#13",
+    "section": "Film industry",
+    "text": "Co-writers Ken and Ryan Firpo cited the film as one of the influences that helped them explore \"ideas of morality and humanity\" in Eternals.",
+    "links": [
+     {
+      "qid": "Q23894629",
+      "title": "Eternals (film)",
+      "description": "2021 Marvel Studios film",
+      "year": 2021
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#14",
+    "section": "Film industry",
+    "text": "Turning Red's director Domee Shi named Spirited Away as one of her favorite animated films and one of the influences for her film.",
+    "links": [
+     {
+      "qid": "Q104845027",
+      "title": "Turning Red",
+      "description": "2022 film by Domee Shi",
+      "year": 2022
+     },
+     {
+      "qid": "Q55070915",
+      "title": "Domee Shi",
+      "description": "Canadian filmmaker (born 1989)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#15",
+    "section": "Commercial and cultural significance",
+    "text": "Denison emphasized that John Lasseter and Disney \"boosted Spirited Away's visibility in America by heavily campaigning for the film to be considered for the Academy Awards\", and cited it as one of the reasons why it won Academy Award for Best Animated Feature.",
+    "links": [
+     {
+      "qid": "Q269214",
+      "title": "John Lasseter",
+      "description": "American filmmaker and animator (born 1957)",
+      "year": null
+     },
+     {
+      "qid": "Q1047410",
+      "title": "Walt Disney Animation Studios",
+      "description": "American animation studio",
+      "year": 1923
+     },
+     {
+      "qid": "Q106800",
+      "title": "Academy Award for Best Animated Feature",
+      "description": "Film award",
+      "year": 2002
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#16",
+    "section": "Commercial and cultural significance",
+    "text": "In 2024, Billie Eilish released the song \"Chihiro\", inspired by the film and named after the main character.",
+    "links": [
+     {
+      "qid": "Q29564107",
+      "title": "Billie Eilish",
+      "description": "American singer-songwriter (born 2001)",
+      "year": null
+     },
+     {
+      "qid": "Q126374965",
+      "title": "Chihiro (song)",
+      "description": "2025 single by Billie Eilish",
+      "year": 2025
+     }
+    ]
+   },
+   {
+    "id": "spirited-away#17",
+    "section": "Magazine and news sources",
+    "text": "\"How Coco was influenced by John Wick, Spirited Away, and Mexican history\". /Film.",
+    "links": [
+     {
+      "qid": "Q573998",
+      "title": "/Film",
+      "description": "American film blog",
+      "year": 2005
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q200437",
+   "title": "Stalker (1979 film)",
+   "year": 1979,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "stalker-1979-film#0",
+    "section": "Lead",
+    "text": "Stalker (Russian: Сталкер, IPA: [ˈstaɫkʲɪr]) is a 1979 Soviet post-apocalyptic drama film directed by Andrei Tarkovsky with a screenplay written by Arkady and Boris Strugatsky, loosely based on their 1972 novel Roadside Picnic.",
+    "links": [
+     {
+      "qid": "Q197949",
+      "title": "Apocalyptic and post-apocalyptic fiction",
+      "description": "Genre of fiction",
+      "year": null
+     },
+     {
+      "qid": "Q25372",
+      "title": "Drama",
+      "description": "Artwork intended for performance; formal type of literature",
+      "year": null
+     },
+     {
+      "qid": "Q853",
+      "title": "Andrei Tarkovsky",
+      "description": "Soviet filmmaker (1932–1986)",
+      "year": null
+     },
+     {
+      "qid": "Q153796",
+      "title": "Arkady and Boris Strugatsky",
+      "description": "Soviet and Russian brothers, writer duo",
+      "year": null
+     },
+     {
+      "qid": "Q848517",
+      "title": "Roadside Picnic",
+      "description": "1972 novel by Arkady and Boris Strugatsky",
+      "year": 1972
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#1",
+    "section": "Plot",
+    "text": "The three men discuss their reasons for wanting to visit the Room as they travel: the Writer fears losing his inspiration, the calm Professor hopes to analyze the Zone in order to win a Nobel Prize, and the Stalker insists he has no motive beyond the altruistic aim of aiding the desperate to their desires.",
+    "links": [
+     {
+      "qid": "Q7191",
+      "title": "Nobel Prize",
+      "description": "Prizes established by Alfred Nobel in 1895",
+      "year": 1901
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#2",
+    "section": "Title",
+    "text": "The meaning of the word \"stalker\" was derived from its use by the Strugatsky brothers in their novel Roadside Picnic, upon which the movie is based.",
+    "links": [
+     {
+      "qid": "Q153796",
+      "title": "Arkady and Boris Strugatsky",
+      "description": "Soviet and Russian brothers, writer duo",
+      "year": null
+     },
+     {
+      "qid": "Q848517",
+      "title": "Roadside Picnic",
+      "description": "1972 novel by Arkady and Boris Strugatsky",
+      "year": 1972
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#3",
+    "section": "Title",
+    "text": "According to Boris Strugatsky, \"prospectors\" and \"trappers\" were potential word choices before \"stalker\" was decided on, which was at least partially inspired by Rudyard Kipling's character \"Stalky\" in his Stalky & Co. stories, of which both authors were fans.",
+    "links": [
+     {
+      "qid": "Q34743",
+      "title": "Rudyard Kipling",
+      "description": "English writer and poet (1865–1936)",
+      "year": null
+     },
+     {
+      "qid": "Q4439259",
+      "title": "Stalky & Co.",
+      "description": "1899 novel by Rudyard Kipling",
+      "year": 1899
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#4",
+    "section": "Film score",
+    "text": "A musician was invited from Azerbaijan who played the main melody on a tar based on mugham, accompanied by orchestral background music written by Artemyev.",
+    "links": [
+     {
+      "qid": "Q546936",
+      "title": "Tar (string instrument)",
+      "description": "Iranian string instrument",
+      "year": null
+     },
+     {
+      "qid": "Q1474372",
+      "title": "Mugham",
+      "description": "Folk musical composition from Azerbaijan",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#5",
+    "section": "Sound design",
+    "text": "While the camera still shows a pool of water inside the Zone, the audience begins to hear the sound of a train and Ravel's Boléro, reminiscent of the opening scene.",
+    "links": [
+     {
+      "qid": "Q1178",
+      "title": "Maurice Ravel",
+      "description": "French composer (1875–1937)",
+      "year": null
+     },
+     {
+      "qid": "Q327331",
+      "title": "Boléro",
+      "description": "1928 orchestral composition by Maurice Ravel",
+      "year": 1929
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#6",
+    "section": "Critical response",
+    "text": "On review aggregator Rotten Tomatoes, Stalker is rated at 100% based on 46 reviews with an average rating of 8.8/10.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     },
+     {
+      "qid": "Q15298003",
+      "title": "List of films with a 100% rating on Rotten Tomatoes",
+      "description": "A list of 100% rated films from the Rotten Tomatoes website",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#7",
+    "section": "Critical response",
+    "text": "Metacritic assigned the film a weighted average score of 85 out of 100, based on 17 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#8",
+    "section": "Cultural events",
+    "text": "The film heavily influenced the Cacophony Society, which began in 1986 in the San Francisco Bay Area and which organized \"Zone Trips\" for participants.",
+    "links": [
+     {
+      "qid": "Q5016070",
+      "title": "Cacophony Society",
+      "description": "American counterculture organization",
+      "year": 1986
+     },
+     {
+      "qid": "Q213205",
+      "title": "San Francisco Bay Area",
+      "description": "Region in California, United States",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#9",
+    "section": "Film and television",
+    "text": "Jonathan Nolan, co-creator of Westworld (2016–2022), cites Stalker as an influence on his work for the HBO series.",
+    "links": [
+     {
+      "qid": "Q372788",
+      "title": "Jonathan Nolan",
+      "description": "British and American screenwriter (born 1976)",
+      "year": null
+     },
+     {
+      "qid": "Q17572811",
+      "title": "Westworld (TV series)",
+      "description": "American dystopian science fiction Western television series (2016–2022)",
+      "year": 2016
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#10",
+    "section": "Film and television",
+    "text": "Annihilation (2018), a science fiction psychological horror film written and directed by Alex Garland, although based on the eponymous novel by Jeff VanderMeer, for some critics seems to have obvious similarities with the Roadside Picnic and Stalker.",
+    "links": [
+     {
+      "qid": "Q25136228",
+      "title": "Annihilation (film)",
+      "description": "2018 science fiction cosmic horror film by Alex Garland",
+      "year": 2018
+     },
+     {
+      "qid": "Q542634",
+      "title": "Alex Garland",
+      "description": "British writer and director (born 1970)",
+      "year": null
+     },
+     {
+      "qid": "Q16961640",
+      "title": "Annihilation (VanderMeer novel)",
+      "description": "2014 novel by Jeff VanderMeer",
+      "year": 2014
+     },
+     {
+      "qid": "Q1038440",
+      "title": "Jeff VanderMeer",
+      "description": "American writer (born 1968)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#11",
+    "section": "Film and television",
+    "text": "The documentary film Shadowland (2024) portrays an esoteric Pyrenean community led by Richard Stanley, who borrows the Zone concept both as a personal interpretation of the supernatural and as a tool of manipulation.",
+    "links": [
+     {
+      "qid": "Q131840094",
+      "title": "Shadowland (film)",
+      "description": "2024 Finnish documentary film",
+      "year": 2024
+     },
+     {
+      "qid": "Q12431",
+      "title": "Pyrenees",
+      "description": "Range of mountains in southwest Europe",
+      "year": null
+     },
+     {
+      "qid": "Q323285",
+      "title": "Richard Stanley (director)",
+      "description": "South African filmmaker",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#12",
+    "section": "Music",
+    "text": "Stalker was the inspiration for the 1995 album of the same title by Robert Rich and B.",
+    "links": [
+     {
+      "qid": "Q7597278",
+      "title": "Stalker (album)",
+      "description": "1995 studio album by Robert Rich and B. Lustmord",
+      "year": 1995
+     },
+     {
+      "qid": "Q1976619",
+      "title": "Robert Rich (musician)",
+      "description": "American ambient musician and composer (born 1963)",
+      "year": null
+     },
+     {
+      "qid": "Q913245",
+      "title": "Lustmord",
+      "description": "Welsh musician and composer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#13",
+    "section": "Music",
+    "text": "The lyrics of the 2013 album Pelagial by the progressive metal band The Ocean are inspired by the film.",
+    "links": [
+     {
+      "qid": "Q14777519",
+      "title": "Pelagial",
+      "description": "2013 studio album by the Ocean",
+      "year": 2013
+     },
+     {
+      "qid": "Q669745",
+      "title": "The Ocean (band)",
+      "description": "German post-metal band",
+      "year": 2000
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#14",
+    "section": "Video games",
+    "text": "In 2007, the Ukrainian video-game developer GSC Game World published S.T.A.L.K.E.R.: Shadow of Chernobyl, an open-world, first-person shooter very loosely based on the film, the original novel, and the real-life Chernobyl disaster.",
+    "links": [
+     {
+      "qid": "Q215861",
+      "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "description": "2007 video game",
+      "year": 2007
+     },
+     {
+      "qid": "Q185029",
+      "title": "First-person shooter",
+      "description": "Video game genre",
+      "year": 1990
+     },
+     {
+      "qid": "Q486",
+      "title": "Chernobyl disaster",
+      "description": "1986 nuclear accident in the Soviet Union",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stalker-1979-film#15",
+    "section": "Video games",
+    "text": "Pacific Drive is inspired by the novel Roadside Picnic, on which the film was based.",
+    "links": [
+     {
+      "qid": "Q113959701",
+      "title": "Pacific Drive (video game)",
+      "description": "2024 video game",
+      "year": 2024
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q23733",
+   "title": "Seinfeld",
+   "year": 1989,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "seinfeld#0",
+    "section": "Lead",
+    "text": "Seinfeld is universally regarded as one of the greatest and most influential American shows of all time.",
+    "links": [
+     {
+      "qid": "Q134478885",
+      "title": "List of television shows listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#1",
+    "section": "Filming",
+    "text": "More than 120 episodes make reference to the Superman franchise.",
+    "links": [
+     {
+      "qid": "Q3638",
+      "title": "Superman (franchise)",
+      "description": "Portrayals of Superman outside of comic books",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#2",
+    "section": "Plotlines",
+    "text": "For example, George's storyline in \"The Revenge\" is based on Larry David's experience at Saturday Night Live.",
+    "links": [
+     {
+      "qid": "Q7760503",
+      "title": "The Revenge (Seinfeld)",
+      "description": "7th episode of the 2nd season of Seinfeld",
+      "year": 1991
+     },
+     {
+      "qid": "Q13979",
+      "title": "Saturday Night Live",
+      "description": "American sketch comedy television series",
+      "year": 1975
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#3",
+    "section": "Plotlines",
+    "text": "\"The Contest\" is also based on David's experiences.",
+    "links": [
+     {
+      "qid": "Q2899183",
+      "title": "The Contest",
+      "description": "11th episode of the 4th season of Seinfeld",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#4",
+    "section": "Plotlines",
+    "text": "\"The Smelly Car\" storyline is based on Peter Mehlman's lawyer friend, who could not get a bad smell out of his car.",
+    "links": [
+     {
+      "qid": "Q7764902",
+      "title": "The Smelly Car",
+      "description": "21st episode of the 4th season of Seinfeld",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#5",
+    "section": "Plotlines",
+    "text": "\"The Strike\" is based on Dan O'Keefe's dad, who made up his own holiday: Festivus.",
+    "links": [
+     {
+      "qid": "Q7767027",
+      "title": "The Strike (Seinfeld)",
+      "description": "10th episode of the 9th season of Seinfeld",
+      "year": 1997
+     },
+     {
+      "qid": "Q2115975",
+      "title": "Festivus",
+      "description": "Secular holiday celebrated December 23",
+      "year": 1966
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#6",
+    "section": "Plotlines",
+    "text": "\"The Betrayal\" is famous for using reverse chronology and was inspired by a similar plot device in a Harold Pinter play, Betrayal.",
+    "links": [
+     {
+      "qid": "Q7717385",
+      "title": "The Betrayal",
+      "description": "8th episode of the 9th season of Seinfeld",
+      "year": 1997
+     },
+     {
+      "qid": "Q2967297",
+      "title": "Reverse chronology",
+      "description": "Narrative or analytical structure in reverse order to the plot or flow of time",
+      "year": null
+     },
+     {
+      "qid": "Q41042",
+      "title": "Harold Pinter",
+      "description": "English playwright (1930–2008)",
+      "year": null
+     },
+     {
+      "qid": "Q3028771",
+      "title": "Betrayal (play)",
+      "description": "1978 play by Harold Pinter",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#7",
+    "section": "Themes",
+    "text": "Seinfeld is an avid Abbott and Costello fan and has cited The Abbott and Costello Show as an influence on Seinfeld: \"Everybody on the show knows I'm a fan.",
+    "links": [
+     {
+      "qid": "Q23679",
+      "title": "Abbott and Costello",
+      "description": "American comedy duo",
+      "year": null
+     },
+     {
+      "qid": "Q3763674",
+      "title": "The Abbott and Costello Show",
+      "description": "American syndicated TV sitcom (1952–54)",
+      "year": 1952
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#8",
+    "section": "Themes",
+    "text": "\"The Old Man\" episode features a cantankerous character named \"Sid Fields\" as a tribute to the landlord on the team's TV show.",
+    "links": [
+     {
+      "qid": "Q7754870",
+      "title": "The Old Man (Seinfeld)",
+      "description": "18th episode of the 4th season of Seinfeld",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#9",
+    "section": "Consumer products",
+    "text": "The makers of the Today Sponge created the \"Spongeworthy\" game on their website, inspired by \"The Sponge\".",
+    "links": [
+     {
+      "qid": "Q2608022",
+      "title": "Contraceptive sponge",
+      "description": "Birth control device",
+      "year": null
+     },
+     {
+      "qid": "Q7765990",
+      "title": "The Sponge",
+      "description": "9th episode of the 7th season of Seinfeld",
+      "year": 1995
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#10",
+    "section": "Episodes",
+    "text": "Peterman catalog (based on John Peterman) and George Steinbrenner, owner of the New York Yankees.",
+    "links": [
+     {
+      "qid": "Q10307877",
+      "title": "John Peterman",
+      "description": "American entrepreneur",
+      "year": null
+     },
+     {
+      "qid": "Q220210",
+      "title": "George Steinbrenner",
+      "description": "American businessman (1930–2010)",
+      "year": null
+     },
+     {
+      "qid": "Q213417",
+      "title": "New York Yankees",
+      "description": "Major League Baseball franchise",
+      "year": 1903
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#11",
+    "section": "Episodes",
+    "text": "Other characters based on real people include the Soup Nazi and Jackie Chiles, who was based on Johnnie Cochran.",
+    "links": [
+     {
+      "qid": "Q7765504",
+      "title": "The Soup Nazi",
+      "description": "6th episode of the 7th season of Seinfeld",
+      "year": 1995
+     },
+     {
+      "qid": "Q6116288",
+      "title": "Jackie Chiles",
+      "description": "Fictional character portrayed by American actor Phil Morris in the NBC sitcom Seinfeld",
+      "year": null
+     },
+     {
+      "qid": "Q1346641",
+      "title": "Johnnie Cochran",
+      "description": "American attorney (1937–2005)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#12",
+    "section": "Seasons 4–5",
+    "text": "To circumvent this taboo, the word \"masturbation\" was never used in the script, instead substituted for by a variety of oblique references.",
+    "links": [
+     {
+      "qid": "Q8396",
+      "title": "Masturbation",
+      "description": "Sexual stimulation of one's own genitals",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "seinfeld#13",
+    "section": "The Seinfeld \"curse\"",
+    "text": "Shows specifically cited regarding the Seinfeld curse are Julia Louis-Dreyfus's Watching Ellie, Jason Alexander's Bob Patterson and Listen Up, and Michael Richards's The Michael Richards Show.",
+    "links": [
+     {
+      "qid": "Q537116",
+      "title": "Watching Ellie",
+      "description": "2002 American TV series or program",
+      "year": 2002
+     },
+     {
+      "qid": "Q4933607",
+      "title": "Bob Patterson (TV series)",
+      "description": "2001 American TV series or program",
+      "year": 2001
+     },
+     {
+      "qid": "Q2531885",
+      "title": "Listen Up (TV series)",
+      "description": "2004 American TV series or program",
+      "year": 2004
+     },
+     {
+      "qid": "Q7751238",
+      "title": "The Michael Richards Show",
+      "description": "American television sitcom",
+      "year": 2000
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q101244908",
+   "title": "Cowboy Bebop",
+   "year": 1998,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "cowboy-bebop#0",
+    "section": "Genre and themes",
+    "text": "Jonathan Clements also identified blaxploitation, martial arts films and Westerns among the series' stylistic influences, alongside the Lupin III franchise.",
+    "links": [
+     {
+      "qid": "Q2634813",
+      "title": "Jonathan Clements",
+      "description": "British author and scriptwriter (born 1971)",
+      "year": null
+     },
+     {
+      "qid": "Q883179",
+      "title": "Blaxploitation",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q1033891",
+      "title": "Martial arts film",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q876182",
+      "title": "Lupin the Third",
+      "description": "Japanese media franchise created by Monkey Punch",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#1",
+    "section": "Genre and themes",
+    "text": "The series also makes specific references to or pastiches multiple films, including the works of John Woo and Bruce Lee, Midnight Run, 2001: A Space Odyssey, and Alien.",
+    "links": [
+     {
+      "qid": "Q55432",
+      "title": "John Woo",
+      "description": "Hong Kong filmmaker (born 1947)",
+      "year": null
+     },
+     {
+      "qid": "Q16397",
+      "title": "Bruce Lee",
+      "description": "Martial artist and actor (1940–1973)",
+      "year": null
+     },
+     {
+      "qid": "Q847802",
+      "title": "Midnight Run",
+      "description": "1988 film by Martin Brest",
+      "year": 1988
+     },
+     {
+      "qid": "Q103474",
+      "title": "2001: A Space Odyssey",
+      "description": "1968 film by Stanley Kubrick",
+      "year": 1968
+     },
+     {
+      "qid": "Q103569",
+      "title": "Alien (film)",
+      "description": "1979 film by Ridley Scott",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#2",
+    "section": "Genre and themes",
+    "text": "Additionally, the series incorporates extensive references and elements from science fiction, bearing strong similarities to the cyberpunk fiction of William Gibson.",
+    "links": [
+     {
+      "qid": "Q24925",
+      "title": "Science fiction",
+      "description": "Literary genre",
+      "year": null
+     },
+     {
+      "qid": "Q188987",
+      "title": "William Gibson",
+      "description": "American-Canadian speculative fiction novelist (born 1948)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#3",
+    "section": "Genre and themes",
+    "text": "Clements and McCarthy further highlighted the visual contrasts between cityscapes reminiscent of kung fu cinema, futuristic architecture influenced by Blade Runner, and frontier settlements in the Martian desert.",
+    "links": [
+     {
+      "qid": "Q184843",
+      "title": "Blade Runner",
+      "description": "1982 film by Ridley Scott",
+      "year": 1982
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#4",
+    "section": "Characters",
+    "text": "The former had her behavior based on the antics of Yoko Kanno as observed by Watanabe when he first met her.",
+    "links": [
+     {
+      "qid": "Q224981",
+      "title": "Yoko Kanno",
+      "description": "Japanese composer (born 1963)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#5",
+    "section": "Concept",
+    "text": "His main inspiration for Cowboy Bebop was the first series of the anime Lupin III, a crime drama focusing on the exploits of the series' titular character.",
+    "links": [
+     {
+      "qid": "Q5389984",
+      "title": "Lupin the 3rd Part I",
+      "description": "Japanese anime television series",
+      "year": 1971
+     },
+     {
+      "qid": "Q876182",
+      "title": "Lupin the Third",
+      "description": "Japanese media franchise created by Monkey Punch",
+      "year": null
+     },
+     {
+      "qid": "Q2294962",
+      "title": "Lupin III (character)",
+      "description": "Fictional character created by Monkey Punch",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#6",
+    "section": "Concept",
+    "text": "Co-writer Keiko Nobumoto was also inspired by British acid jazz Jamiroquai's song \"Space Cowboy\".",
+    "links": [
+     {
+      "qid": "Q3302187",
+      "title": "Keiko Nobumoto",
+      "description": "Japanese screenwriter (1964–2021)",
+      "year": null
+     },
+     {
+      "qid": "Q202041",
+      "title": "Jamiroquai",
+      "description": "English acid jazz band",
+      "year": 1992
+     },
+     {
+      "qid": "Q1448352",
+      "title": "Space Cowboy (Jamiroquai song)",
+      "description": "1994 single by Jamiroquai",
+      "year": 1994
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#7",
+    "section": "Development",
+    "text": "The city locations of the show were generally inspired by New York and Hong Kong.",
+    "links": [
+     {
+      "qid": "Q60",
+      "title": "New York City",
+      "description": "Most populous city in the United States",
+      "year": 1624
+     },
+     {
+      "qid": "Q8646",
+      "title": "Hong Kong",
+      "description": "Special administrative region of China",
+      "year": 1997
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#8",
+    "section": "Super Robot Wars T",
+    "text": "In 2024, skins based on Cowboy Bebop characters were added to Blizzard Entertainment's first-person shooter Overwatch 2.",
+    "links": [
+     {
+      "qid": "Q8023663",
+      "title": "Glossary of video game terms",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q178824",
+      "title": "Blizzard Entertainment",
+      "description": "American video game publisher and developer",
+      "year": 1991
+     },
+     {
+      "qid": "Q73163646",
+      "title": "Overwatch (2023 video game)",
+      "description": "2023 video game",
+      "year": 2022
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#9",
+    "section": "Super Robot Wars T",
+    "text": "In 2025, skins based on Cowboy Bebop characters Spike Spiegel and Faye Valentine were added to Epic Games' Fortnite Battle Royale.",
+    "links": [
+     {
+      "qid": "Q2570349",
+      "title": "Spike Spiegel",
+      "description": "Fictional character from Cowboy Bebop",
+      "year": null
+     },
+     {
+      "qid": "Q749192",
+      "title": "List of Cowboy Bebop characters",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q739711",
+      "title": "Epic Games",
+      "description": "American video game company",
+      "year": 1991
+     },
+     {
+      "qid": "Q50822580",
+      "title": "Fortnite Battle Royale",
+      "description": "2017 video game",
+      "year": 2017
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#10",
+    "section": "Critical reception",
+    "text": "On review aggregator Rotten Tomatoes, the series has an approval rating of 100% based on 23 reviews.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#11",
+    "section": "Accolades",
+    "text": "A 2004 poll in Newtype USA, the US edition of the Japanese magazine Newtype, asked its readers to vote the \"Top 25 Anime Titles of All Time\"; Cowboy Bebop ranked second on the list, after Neon Genesis Evangelion, placing it as one of the most socially relevant and influential anime series ever created.",
+    "links": [
+     {
+      "qid": "Q482793",
+      "title": "Newtype",
+      "description": "Japanese pop culture magazine",
+      "year": 1985
+     },
+     {
+      "qid": "Q662",
+      "title": "Neon Genesis Evangelion",
+      "description": "Japanese anime television series",
+      "year": 1995
+     }
+    ]
+   },
+   {
+    "id": "cowboy-bebop#12",
+    "section": "Legacy",
+    "text": "American filmmaker Rian Johnson has cited Cowboy Bebop as a visual influence on his films, most notably Brick (2005).",
+    "links": [
+     {
+      "qid": "Q621818",
+      "title": "Rian Johnson",
+      "description": "American filmmaker (born 1973)",
+      "year": null
+     },
+     {
+      "qid": "Q913439",
+      "title": "Brick (film)",
+      "description": "2005 film directed by Rian Johnson",
+      "year": 2005
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q165325",
+   "title": "Kill Bill: Volume 1",
+   "year": 2003,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "kill-bill-volume-1#0",
+    "section": "Lead",
+    "text": "Kill Bill was inspired by 1970s exploitation films and martial arts films.",
+    "links": [
+     {
+      "qid": "Q1067324",
+      "title": "Exploitation film",
+      "description": "Informal film genre",
+      "year": null
+     },
+     {
+      "qid": "Q1033891",
+      "title": "Martial arts film",
+      "description": "Film genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#1",
+    "section": "Writing",
+    "text": "Thurman cited Clint Eastwood's performance as Blondie in the 1966 film The Good, the Bad and the Ugly as an inspiration.",
+    "links": [
+     {
+      "qid": "Q43203",
+      "title": "Clint Eastwood",
+      "description": "American actor and filmmaker (born 1930)",
+      "year": null
+     },
+     {
+      "qid": "Q596978",
+      "title": "Man with No Name",
+      "description": "Character of actor Clint Eastwood",
+      "year": null
+     },
+     {
+      "qid": "Q41483",
+      "title": "The Good, the Bad and the Ugly",
+      "description": "1966 film directed by Sergio Leone",
+      "year": 1966
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#2",
+    "section": "Influences",
+    "text": "Kill Bill was inspired by exploitation films that played in cheap US theaters in the 1970s, including martial arts films, samurai cinema, blaxploitation films and spaghetti westerns.",
+    "links": [
+     {
+      "qid": "Q1067324",
+      "title": "Exploitation film",
+      "description": "Informal film genre",
+      "year": null
+     },
+     {
+      "qid": "Q654526",
+      "title": "Grindhouse",
+      "description": "Low-budget movie theater",
+      "year": null
+     },
+     {
+      "qid": "Q1033891",
+      "title": "Martial arts film",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q169672",
+      "title": "Samurai cinema",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q883179",
+      "title": "Blaxploitation",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q212781",
+      "title": "Spaghetti Western",
+      "description": "Italian Western subgenre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#3",
+    "section": "Influences",
+    "text": "It pays homage to the Shaw Brothers Studio, known for its martial arts films, with the inclusion of the ShawScope logo in the opening titles and the \"crashing zoom\", a fast zoom usually ending in a close-up commonly used in Shaw Brothers films.",
+    "links": [
+     {
+      "qid": "Q947354",
+      "title": "Shaw Brothers Studio",
+      "description": "Film production company in Hong Kong",
+      "year": 1958
+     },
+     {
+      "qid": "Q220285",
+      "title": "Zooming (filmmaking)",
+      "description": "In filmmaking refers to the technique of changing the focal length of a zoom lens",
+      "year": null
+     },
+     {
+      "qid": "Q296001",
+      "title": "Close-up",
+      "description": "Photography and film term referring to framing a shot",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#4",
+    "section": "Influences",
+    "text": "The animated sequence pays homage to the anime ultraviolence shown in Golgo 13: The Professional (1983) as well as the urban gothic elements of Wicked City (1987).",
+    "links": [
+     {
+      "qid": "Q1107",
+      "title": "Anime",
+      "description": "Japanese animation",
+      "year": null
+     },
+     {
+      "qid": "Q583684",
+      "title": "Golgo 13: The Professional",
+      "description": "1983 Japanese anime film by Osamu Dezaki",
+      "year": 1983
+     },
+     {
+      "qid": "Q7899913",
+      "title": "Urban Gothic",
+      "description": "Subgenre of Gothic fiction, film horror and television",
+      "year": null
+     },
+     {
+      "qid": "Q10943025",
+      "title": "Wicked City (1987 film)",
+      "description": "1987 Japanese film by Yoshiaki Kawajiri",
+      "year": 1987
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#5",
+    "section": "Influences",
+    "text": "Tarantino stated in the supplementary material on the Kill Bill DVD that the character Hattori Hanzō was named in tribute to Sonny Chiba's former role as Hattori Hanzō (the historical 16th-century Iga ninja) in the 1980s Japanese TV series Shadow Warriors.",
+    "links": [
+     {
+      "qid": "Q3275530",
+      "title": "Iga-ryū",
+      "description": "Ninja tradition of Japan",
+      "year": null
+     },
+     {
+      "qid": "Q924383",
+      "title": "Shadow Warriors (TV series)",
+      "description": "1980 Japanese TV series or program",
+      "year": 1980
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#6",
+    "section": "Influences",
+    "text": "This homage was arranged by the production coordinator Shinji Higuchi, who worked on both films.",
+    "links": [
+     {
+      "qid": "Q900501",
+      "title": "Shinji Higuchi",
+      "description": "Japanese film director (born 1965)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#7",
+    "section": "Influences",
+    "text": "According to Tarantino, the animated sequence was inspired by the 2001 Indian film Aalavandhan.",
+    "links": [
+     {
+      "qid": "Q3424207",
+      "title": "Aalavandhan",
+      "description": "2001 Indian film directed by Suresh Krissna",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#8",
+    "section": "Reception",
+    "text": "On the review aggregator Rotten Tomatoes, Kill Bill: Volume 1 has a score of 85% based on reviews from 238 critics.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#9",
+    "section": "Reception",
+    "text": "At Metacritic, which assigns a weighted average score 69 out of 100 based on 43 reviews from mainstream critics, indicating \"generally favorable\" reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#10",
+    "section": "Legacy",
+    "text": "The 2023 single \"Kill Bill\" by the American singer-songwriter SZA was inspired by the film.",
+    "links": [
+     {
+      "qid": "Q115706733",
+      "title": "Kill Bill (song)",
+      "description": "2023 single by SZA",
+      "year": 2023
+     },
+     {
+      "qid": "Q16210722",
+      "title": "SZA",
+      "description": "American singer-songwriter (born 1989)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "kill-bill-volume-1#11",
+    "section": "Legacy",
+    "text": "The 2026 single \"Tarantino\" by the Thai rapper and singer Lisa, was inspired by the director and the film.",
+    "links": [
+     {
+      "qid": "Q141775659",
+      "title": "Tarantino (song)",
+      "description": "2026 single by Lisa",
+      "year": 2026
+     },
+     {
+      "qid": "Q26707663",
+      "title": "Lisa (rapper)",
+      "description": "Thai rapper and singer (born 1997)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q804554",
+   "title": "Blue (Joni Mitchell album)",
+   "year": 1971,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "blue-joni-mitchell-album#0",
+    "section": "Lead",
+    "text": "It has been noted for its influence on the singer-songwriter movement and its songs have been covered by a wide range of artists.",
+    "links": [
+     {
+      "qid": "Q488205",
+      "title": "Singer-songwriter",
+      "description": "Musician who writes, composes, and sings their own material",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#1",
+    "section": "Writing and recording",
+    "text": "Yaffe notes how Mitchell's guitar playing style had developed around this time, a percussive, \"slap\"-heavy style which displayed the influence of Stephen Stills's \"aggressive\" guitar playing yet remained \"inimitably hers\".",
+    "links": [
+     {
+      "qid": "Q354496",
+      "title": "Stephen Stills",
+      "description": "American musician (born 1945)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#2",
+    "section": "Writing and recording",
+    "text": "\"Carey\" was one of the album's songs stemming from Mitchell's 1970 Greece trip, and was inspired by a \"fiery red-headed and red-bearded man wearing a white turban\" named Carey Raditz whom she met in a restaurant.",
+    "links": [
+     {
+      "qid": "Q3437317",
+      "title": "Carey (song)",
+      "description": "1971 single by Joni Mitchell",
+      "year": 1971
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#3",
+    "section": "Side one",
+    "text": "O'Brien describes the genre as \"pre-reggae calypso\" with lyrics inspired by her encounter with Raditz in Greece.",
+    "links": [
+     {
+      "qid": "Q9794",
+      "title": "Reggae",
+      "description": "Music genre",
+      "year": 1961
+     },
+     {
+      "qid": "Q752785",
+      "title": "Calypso music",
+      "description": "Style of music that originated in Trinidad and Tobago",
+      "year": 1900
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#4",
+    "section": "Side two",
+    "text": "Aside from its musical references to \"Jingle Bells\", Kearns considers \"River\" to be moreso a \"breakup song\" in which \"Christmas [has] merely set the scene for the contemplation\" over the relationship's end.",
+    "links": [
+     {
+      "qid": "Q406845",
+      "title": "Jingle Bells",
+      "description": "1857 Christmas song written by James Lord Pierpont",
+      "year": 1857
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#5",
+    "section": "Side two",
+    "text": "O'Brien considers this track to be one of Mitchell's \"most sensual and visceral\" compositions, due to its references to the Holy Communion which illustrate \"the lover's essence [turning] into sacred wine coursing through the bloodstream.\"",
+    "links": [
+     {
+      "qid": "Q66086",
+      "title": "Eucharist",
+      "description": "Christian rite and sacrament",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#6",
+    "section": "Legacy",
+    "text": "Parade writer Andrea Reiher cited Blue as a \"turning point\" in both Mitchell's career and the arc of popular music as a whole, noting its immense influence across a wide variety of genres, as well as its longevity and ability to resonate with younger audiences.",
+    "links": [
+     {
+      "qid": "Q1189399",
+      "title": "Parade (magazine)",
+      "description": "American magazine turned website (founded 1941)",
+      "year": 1941
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#7",
+    "section": "Legacy",
+    "text": "Singer-songwriter Taylor Swift has called Blue her favorite album of all time; it has been cited as a significant influence on her album Red (2012).",
+    "links": [
+     {
+      "qid": "Q26876",
+      "title": "Taylor Swift",
+      "description": "American singer-songwriter (born 1989)",
+      "year": null
+     },
+     {
+      "qid": "Q858750",
+      "title": "Red (Taylor Swift album)",
+      "description": "2012 studio album by Taylor Swift",
+      "year": 2012
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#8",
+    "section": "Legacy",
+    "text": "Bob Dylan's \"Tangled Up in Blue\" namechecks the album within its title, while the original recordings for Blood on the Tracks (1975) have been noted as heavily influenced by the work of Mitchell.",
+    "links": [
+     {
+      "qid": "Q392",
+      "title": "Bob Dylan",
+      "description": "American singer-songwriter (born 1941)",
+      "year": null
+     },
+     {
+      "qid": "Q3047985",
+      "title": "Tangled Up in Blue",
+      "description": "1975 song by Bob Dylan",
+      "year": 1975
+     },
+     {
+      "qid": "Q300854",
+      "title": "Blood on the Tracks",
+      "description": "1975 studio album by Bob Dylan",
+      "year": 1975
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#9",
+    "section": "Legacy",
+    "text": "American rock band Haim also cited Blue, specifically its title track, as a reference point for their album Women in Music Pt.",
+    "links": [
+     {
+      "qid": "Q868810",
+      "title": "Haim (band)",
+      "description": "American pop rock band",
+      "year": 2007
+     },
+     {
+      "qid": "Q87070663",
+      "title": "Women in Music Pt. III",
+      "description": "2020 studio album by Haim",
+      "year": 2020
+     }
+    ]
+   },
+   {
+    "id": "blue-joni-mitchell-album#10",
+    "section": "Legacy",
+    "text": "Elton John has described Blue as Mitchell's \"masterpiece\", highlighting \"Little Green\" as its \"most poignant, emotionally heavy\" song; John further noted the subconscious influence of Mitchell on his own music, such as on his song \"Madman Across the Water\" (1971).",
+    "links": [
+     {
+      "qid": "Q2808",
+      "title": "Elton John",
+      "description": "British musician and songwriter (born 1947)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q886",
+   "title": "The Simpsons",
+   "year": 1989,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "the-simpsons#0",
+    "section": "Humor",
+    "text": "These calls were apparently based on a series of prank calls known as the Tube Bar recordings, though Groening has denied any causal connection.",
+    "links": [
+     {
+      "qid": "Q2936904",
+      "title": "Tube Bar prank calls",
+      "description": "Series of prank calls made in the 1970s",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#1",
+    "section": "Idioms",
+    "text": "The voice of Homer, Dan Castellaneta, says he borrowed the phrase from James Finlayson, an actor in many Laurel and Hardy comedies, who pronounced it in a more elongated and whining tone.",
+    "links": [
+     {
+      "qid": "Q963194",
+      "title": "James Finlayson (actor)",
+      "description": "British actor (1887–1953)",
+      "year": null
+     },
+     {
+      "qid": "Q33497",
+      "title": "Laurel and Hardy",
+      "description": "English-American comedy duo",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#2",
+    "section": "Television",
+    "text": "The Simpsons has also influenced live-action shows like Malcolm in the Middle, which featured the use of sight gags and did not use a laugh track, unlike most sitcoms.",
+    "links": [
+     {
+      "qid": "Q242596",
+      "title": "Malcolm in the Middle",
+      "description": "American television sitcom (2000–2006)",
+      "year": 2000
+     },
+     {
+      "qid": "Q1191969",
+      "title": "Visual gag",
+      "description": "Humor through visualization rather than sound or words",
+      "year": null
+     },
+     {
+      "qid": "Q1427463",
+      "title": "Laugh track",
+      "description": "Recorded laughter in broadcast comedy show",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#3",
+    "section": "Television",
+    "text": "Ricky Gervais called The Simpsons an influence on The Office, and fellow British sitcom Spaced was, according to its director Edgar Wright, \"an attempt to do a live-action The Simpsons\".",
+    "links": [
+     {
+      "qid": "Q23517",
+      "title": "Ricky Gervais",
+      "description": "English comedian (born 1961)",
+      "year": null
+     },
+     {
+      "qid": "Q23829",
+      "title": "The Office (British TV series)",
+      "description": "British mockumentary television sitcom (2001–2003)",
+      "year": 2001
+     },
+     {
+      "qid": "Q114231",
+      "title": "Spaced",
+      "description": "British TV sitcom (1999–2001)",
+      "year": 1999
+     },
+     {
+      "qid": "Q522057",
+      "title": "Edgar Wright",
+      "description": "English filmmaker (born 1974)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#4",
+    "section": "Early success",
+    "text": "The rating is based on the number of household televisions that were tuned into the show, but Nielsen Media Research estimated that 33.6 million viewers watched the episode, making it the number one show in terms of actual viewers that week.",
+    "links": [
+     {
+      "qid": "Q699413",
+      "title": "Nielsen Media Research",
+      "description": "American audience measurement service",
+      "year": 1946
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#5",
+    "section": "Awards and honors",
+    "text": "In that same issue, Time included Bart Simpson in the Time 100, the publication's list of the century's 100 most influential people.",
+    "links": [
+     {
+      "qid": "Q2584203",
+      "title": "Time 100: The Most Important People of the Century",
+      "description": "List of influential people of the 20th century",
+      "year": 1999
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#6",
+    "section": "Perceived decline in quality",
+    "text": "Jim Schembri of The Sydney Morning Herald attributed the decline in quality to an abandonment of character-driven storylines in favor of celebrity cameo appearances and references to popular culture.",
+    "links": [
+     {
+      "qid": "Q390216",
+      "title": "The Sydney Morning Herald",
+      "description": "Daily compact newspaper in Australia",
+      "year": 1831
+     },
+     {
+      "qid": "Q191796",
+      "title": "Cameo appearance",
+      "description": "Brief appearance in performing art",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#7",
+    "section": "Perceived decline in quality",
+    "text": "Jon Heacock of LucidWorks stated that \"for the first ten years [seasons], the show was consistently at the top of its game\", with \"so many moments, quotations, and references – both epic and obscure – that helped turn the Simpson family into the cultural icons that they remain to this day\".",
+    "links": [
+     {
+      "qid": "Q16193627",
+      "title": "Jon Heacock",
+      "description": "American football player and coach (born 1960)",
+      "year": null
+     },
+     {
+      "qid": "Q6696906",
+      "title": "Lucidworks",
+      "description": "SaaS software company",
+      "year": 2007
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#8",
+    "section": "Perceived decline in quality",
+    "text": "In the season thirty-two episode \"I, Carumbus\", the show itself makes a nod to these concerns in its credits gag where the god Jupiter notes that \"It definitely feels like they're wrapping it up ... any day now.\"",
+    "links": [
+     {
+      "qid": "Q61816313",
+      "title": "The Simpsons season 32",
+      "description": "Season of television series",
+      "year": 2020
+     },
+     {
+      "qid": "Q99362017",
+      "title": "I, Carumbus",
+      "description": "2nd episode of the 32nd season of The Simpsons",
+      "year": 2020
+     },
+     {
+      "qid": "Q4649",
+      "title": "Jupiter (god)",
+      "description": "Chief deity of Roman state religion",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#9",
+    "section": "Comic books",
+    "text": "The first comic strips based on The Simpsons appeared in 1991 in the magazine Simpsons Illustrated, which was a companion magazine to the show.",
+    "links": [
+     {
+      "qid": "Q838795",
+      "title": "Comic strip",
+      "description": "Short serialized comics",
+      "year": null
+     },
+     {
+      "qid": "Q2127092",
+      "title": "Simpsons Illustrated",
+      "description": "Magazine about The Simpsons",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "the-simpsons#10",
+    "section": "Video games",
+    "text": "Electronic Arts, which produced The Simpsons Game, secured the exclusive rights to create video games based on the show in 2005.",
+    "links": [
+     {
+      "qid": "Q173941",
+      "title": "Electronic Arts",
+      "description": "American video game company",
+      "year": 1982
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q11618",
+   "title": "Eraserhead",
+   "year": 1977,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "eraserhead#0",
+    "section": "Pre-production",
+    "text": "Lynch's script for Eraserhead was influenced by his reading as a film student; Franz Kafka's 1915 novella The Metamorphosis and Nikolai Gogol's 1836 short story \"The Nose\" were strong influences on the screenplay.",
+    "links": [
+     {
+      "qid": "Q905",
+      "title": "Franz Kafka",
+      "description": "German-language writer from Prague (1883–1924)",
+      "year": null
+     },
+     {
+      "qid": "Q184222",
+      "title": "The Metamorphosis",
+      "description": "1915 novella by Franz Kafka",
+      "year": 1915
+     },
+     {
+      "qid": "Q43718",
+      "title": "Nikolai Gogol",
+      "description": "Ukrainian-Russian writer (1809–1852)",
+      "year": null
+     },
+     {
+      "qid": "Q785580",
+      "title": "The Nose (Gogol short story)",
+      "description": "1836 short story by Nikolai Gogol",
+      "year": 1836
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#1",
+    "section": "Pre-production",
+    "text": "The script is also thought to have been inspired by Lynch's fear of fatherhood; his daughter Jennifer had been born with \"severely clubbed feet\", requiring extensive corrective surgery as a child.",
+    "links": [
+     {
+      "qid": "Q271162",
+      "title": "Jennifer Lynch",
+      "description": "American film director (born 1968)",
+      "year": null
+     },
+     {
+      "qid": "Q1162164",
+      "title": "Clubfoot",
+      "description": "Bone development disease",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#2",
+    "section": "Themes and analysis",
+    "text": "This fosters a \"threatening\" and \"unnerving\" atmosphere, which has been imitated in works such as David Fincher's 1995 thriller Seven and the Coen brothers' 1991 black comedy Barton Fink.",
+    "links": [
+     {
+      "qid": "Q184903",
+      "title": "David Fincher",
+      "description": "American filmmaker (born 1962)",
+      "year": null
+     },
+     {
+      "qid": "Q190908",
+      "title": "Seven (1995 film)",
+      "description": "1995 film by David Fincher",
+      "year": 1995
+     },
+     {
+      "qid": "Q56095",
+      "title": "Coen brothers",
+      "description": "American filmmakers",
+      "year": null
+     },
+     {
+      "qid": "Q237215",
+      "title": "Barton Fink",
+      "description": "1991 film by the Coen brothers",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#3",
+    "section": "Themes and analysis",
+    "text": "This passive behavior culminates in his sole act of instigation at the film's climax; his apparent act of infanticide is driven by the domineering and controlling influences that beset him.",
+    "links": [
+     {
+      "qid": "Q916412",
+      "title": "Infanticide",
+      "description": "Intentional killing of human offspring",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#4",
+    "section": "Reception",
+    "text": "On Rotten Tomatoes, the film holds an approval rating of 87% based on 86 reviews, with an average rating of 8.7/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#5",
+    "section": "Reception",
+    "text": "On Metacritic, the film has a weighted average score of 87 out of 100 based on 15 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#6",
+    "section": "Reception",
+    "text": "In The Daily Telegraph, filmmaker Marc Evans praised both the sound design and Lynch's ability \"to make the ordinary seem so odd\", considering the film an inspiration for his own work.",
+    "links": [
+     {
+      "qid": "Q192621",
+      "title": "The Daily Telegraph",
+      "description": "British daily broadsheet newspaper",
+      "year": 1855
+     },
+     {
+      "qid": "Q1892607",
+      "title": "Marc Evans",
+      "description": "Welsh film director",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#7",
+    "section": "Legacy",
+    "text": "Eraserhead also served as an influence on Kubrick's 1980 film The Shining; Kubrick reportedly screened the film for the cast and crew to \"put them in the mood\" that he wanted the film to achieve.",
+    "links": [
+     {
+      "qid": "Q186341",
+      "title": "The Shining (film)",
+      "description": "1980 film by Stanley Kubrick",
+      "year": 1980
+     }
+    ]
+   },
+   {
+    "id": "eraserhead#8",
+    "section": "Legacy",
+    "text": "Eraserhead is also credited with influencing the 1989 Japanese cyberpunk film Tetsuo: The Iron Man, the experimental 1989 horror film Begotten, and Darren Aronofsky's 1998 directorial debut Pi.",
+    "links": [
+     {
+      "qid": "Q185884",
+      "title": "Tetsuo: The Iron Man",
+      "description": "1989 film by Shinya Tsukamoto",
+      "year": 1989
+     },
+     {
+      "qid": "Q374207",
+      "title": "Begotten (film)",
+      "description": "1989 film by E. Elias Merhige",
+      "year": 1989
+     },
+     {
+      "qid": "Q192762",
+      "title": "Darren Aronofsky",
+      "description": "American filmmaker (born 1969)",
+      "year": null
+     },
+     {
+      "qid": "Q937762",
+      "title": "Pi (film)",
+      "description": "1998 thriller film by Darren Aronofsky",
+      "year": 1998
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q17444",
+   "title": "Nevermind",
+   "year": 1991,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "nevermind#0",
+    "section": "Lead",
+    "text": "Musically rooted in grunge and alternative rock, the album also features acoustic ballads and punk-inspired hard rock.",
+    "links": [
+     {
+      "qid": "Q11365",
+      "title": "Grunge",
+      "description": "Genre of rock music",
+      "year": 1985
+     },
+     {
+      "qid": "Q11366",
+      "title": "Alternative rock",
+      "description": "Music genre",
+      "year": 1978
+     },
+     {
+      "qid": "Q286080",
+      "title": "Acoustic music",
+      "description": "Non-electric music created through acoustics",
+      "year": null
+     },
+     {
+      "qid": "Q3071",
+      "title": "Punk rock",
+      "description": "Music genre",
+      "year": 1975
+     },
+     {
+      "qid": "Q83270",
+      "title": "Hard rock",
+      "description": "Music genre",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "nevermind#1",
+    "section": "Background and early sessions",
+    "text": "Ultimately, eight were recorded, some of which were later rerecorded for Nevermind: \"Imodium\" (later renamed \"Breed\"), \"Dive\" (later released as the B-side to \"Sliver\"), \"In Bloom\", \"Pay to Play\" (later renamed \"Stay Away\"), \"Sappy\", \"Lithium\", \"Here She Comes Now\" (released on Heaven & Hell: A Tribute to the Velvet Underground), and \"Polly\".",
+    "links": [
+     {
+      "qid": "Q765421",
+      "title": "Breed (song)",
+      "description": "1991 song by Nirvana",
+      "year": 1991
+     },
+     {
+      "qid": "Q3032215",
+      "title": "Dive (Nirvana song)",
+      "description": "1990 song by Nirvana",
+      "year": 1992
+     },
+     {
+      "qid": "Q215233",
+      "title": "A-side and B-side",
+      "description": "Two sides of phonograph records and cassettes",
+      "year": null
+     },
+     {
+      "qid": "Q1706908",
+      "title": "Sliver (song)",
+      "description": "1990 single by Nirvana",
+      "year": 1990
+     },
+     {
+      "qid": "Q1129976",
+      "title": "In Bloom",
+      "description": "1992 single by Nirvana",
+      "year": 1990
+     },
+     {
+      "qid": "Q3068429",
+      "title": "Sappy",
+      "description": "1993 song by Nirvana",
+      "year": 1993
+     },
+     {
+      "qid": "Q1130059",
+      "title": "Lithium (Nirvana song)",
+      "description": "1992 single by Nirvana",
+      "year": 1992
+     },
+     {
+      "qid": "Q2491037",
+      "title": "Here She Comes Now / Venus in Furs",
+      "description": "1991 single by Nirvana and Melvins",
+      "year": 1991
+     },
+     {
+      "qid": "Q5694566",
+      "title": "Heaven & Hell: A Tribute to the Velvet Underground",
+      "description": "1990 compilation album series by various artists",
+      "year": 1990
+     },
+     {
+      "qid": "Q1575153",
+      "title": "Polly (Nirvana song)",
+      "description": "1991 song by Nirvana",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nevermind#2",
+    "section": "Background and early sessions",
+    "text": "A number of labels courted them; Nirvana signed with Geffen Records imprint DGC Records based on recommendations from Kim Gordon of Sonic Youth and their management company.",
+    "links": [
+     {
+      "qid": "Q212699",
+      "title": "Geffen Records",
+      "description": "American record label",
+      "year": 1980
+     },
+     {
+      "qid": "Q2311775",
+      "title": "DGC Records",
+      "description": "American record label",
+      "year": 1990
+     },
+     {
+      "qid": "Q240570",
+      "title": "Kim Gordon",
+      "description": "American musician and artist (born 1953)",
+      "year": null
+     },
+     {
+      "qid": "Q188626",
+      "title": "Sonic Youth",
+      "description": "American rock band (1981–2011)",
+      "year": 1981
+     }
+    ]
+   },
+   {
+    "id": "nevermind#3",
+    "section": "Recording",
+    "text": "These included several Stratocasters fitted with humbucker pickups in the bridge positions, as well as a 1965 Jaguar with DiMarzio pickups and a 1969 Mustang, the latter of which Cobain cited as his favorite due to its design flaws.",
+    "links": [
+     {
+      "qid": "Q208173",
+      "title": "Fender Stratocaster",
+      "description": "Solid-body electric guitar",
+      "year": 1954
+     },
+     {
+      "qid": "Q516104",
+      "title": "Humbucker",
+      "description": "Electric guitar pickup",
+      "year": null
+     },
+     {
+      "qid": "Q775605",
+      "title": "Fender Jaguar",
+      "description": "Electric guitar",
+      "year": 1962
+     },
+     {
+      "qid": "Q1207857",
+      "title": "DiMarzio",
+      "description": "American manufacturer of guitar pickups",
+      "year": 1975
+     },
+     {
+      "qid": "Q384486",
+      "title": "Fender Mustang",
+      "description": "US solid body electric guitar",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nevermind#4",
+    "section": "Music",
+    "text": "Though the album is considered a cornerstone of the grunge genre, it is noted for its musical diversity, which includes acoustic ballads (\"Polly\" and \"Something in the Way\") and punk-influenced hard rock (\"Territorial Pissings\" and \"Stay Away\").",
+    "links": [
+     {
+      "qid": "Q11365",
+      "title": "Grunge",
+      "description": "Genre of rock music",
+      "year": 1985
+     },
+     {
+      "qid": "Q5332963",
+      "title": "Eclecticism in music",
+      "description": "Use of diverse music genres",
+      "year": null
+     },
+     {
+      "qid": "Q1575153",
+      "title": "Polly (Nirvana song)",
+      "description": "1991 song by Nirvana",
+      "year": null
+     },
+     {
+      "qid": "Q2716700",
+      "title": "Something in the Way",
+      "description": "1991 song by Nirvana",
+      "year": 1991
+     },
+     {
+      "qid": "Q3071",
+      "title": "Punk rock",
+      "description": "Music genre",
+      "year": 1975
+     },
+     {
+      "qid": "Q83270",
+      "title": "Hard rock",
+      "description": "Music genre",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "nevermind#5",
+    "section": "Title",
+    "text": "Novoselic said the inspiration for the title was the band's cynicism about the public's reaction to Operation Desert Storm.",
+    "links": [
+     {
+      "qid": "Q37643",
+      "title": "Gulf War",
+      "description": "1990–1991 conflict in the Middle East",
+      "year": 1990
+     }
+    ]
+   },
+   {
+    "id": "nevermind#6",
+    "section": "Spencer Elden lawsuits",
+    "text": "On September 2, 2022, a judge ruled against Elden, saying he had waited too long to file the suit and cited a 10-year statute of limitations from the date the plaintiff becomes a legal adult at age 18, meaning Elden needed to file before he turned 28 (around 2019).",
+    "links": [
+     {
+      "qid": "Q1899048",
+      "title": "Statute of limitations",
+      "description": "Time limit for starting legal proceedings",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nevermind#7",
+    "section": "Cultural impact",
+    "text": "Journalist Chuck Eddy cited Nevermind's release as roughly the end of the \"high album era\".",
+    "links": [
+     {
+      "qid": "Q867101",
+      "title": "Chuck Eddy",
+      "description": "American music journalist (born 1960)",
+      "year": null
+     },
+     {
+      "qid": "Q16960681",
+      "title": "Album era",
+      "description": "1960s–2000s period in the music industry",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nevermind#8",
+    "section": "Cultural impact",
+    "text": "Billboard writer William Goodman lauds the album, particularly in comparison to the music and image of hair metal acts: \"Instead of the chest-beating, coke-blowing, women-objectifying macho rock star of the '80s, Cobain popularized (or re-invigorated) the image of the sensitive artist, the pro-feminism, anti-authoritarian smart alec punk with a sweet smile and gentle soul.\"",
+    "links": [
+     {
+      "qid": "Q485240",
+      "title": "Billboard (magazine)",
+      "description": "American weekly music magazine",
+      "year": 1894
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q4267401",
+   "title": "The Witcher 3: Wild Hunt",
+   "year": 2015,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "the-witcher-3-wild-hunt#0",
+    "section": "Lead",
+    "text": "The game takes place in a fictional fantasy world based on Slavic folklore.",
+    "links": [
+     {
+      "qid": "Q16798524",
+      "title": "Fantasy world",
+      "description": "Imaginary world created for fictional media",
+      "year": null
+     },
+     {
+      "qid": "Q55858818",
+      "title": "Slavic folklore",
+      "description": "Folklore of the Slavic peoples",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#1",
+    "section": "Lead",
+    "text": "It holds more than 200 game of the year awards and has been cited as one of the greatest video games ever made.",
+    "links": [
+     {
+      "qid": "Q541142",
+      "title": "List of Game of the Year awards",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#2",
+    "section": "Gameplay",
+    "text": "The game uses dynamic environments, for instance, the day-night cycle influences some monsters; a werewolf becomes powerful during the night of a full moon.",
+    "links": [
+     {
+      "qid": "Q9410",
+      "title": "Werewolf",
+      "description": "Mythological human able to transform into a wolf",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#3",
+    "section": "Setting",
+    "text": "The game is set in the Continent, a fictional fantasy world based on Slavic folklore.",
+    "links": [
+     {
+      "qid": "Q16798524",
+      "title": "Fantasy world",
+      "description": "Imaginary world created for fictional media",
+      "year": null
+     },
+     {
+      "qid": "Q55858818",
+      "title": "Slavic folklore",
+      "description": "Folklore of the Slavic peoples",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#4",
+    "section": "Development",
+    "text": "While the game is based on Andrzej Sapkowski's novels, it is not an official continuation of them, and Sapkowski's involvement with the game was limited to the creation of its in-game map.",
+    "links": [
+     {
+      "qid": "Q312101",
+      "title": "Andrzej Sapkowski",
+      "description": "Polish fantasy writer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#5",
+    "section": "Development",
+    "text": "Game director Konrad Tomaszkiewicz and senior game designer Damien Monnier cited Dark Souls and Demon's Souls as influences on Wild Hunt's combat system, and level designer Miles Tost and senior environment artist Jonas Mattsson cited The Legend of Zelda series and Red Dead Redemption as influencing the game's level designs and environments.",
+    "links": [
+     {
+      "qid": "Q99431276",
+      "title": "Dark Souls",
+      "description": "Video game series",
+      "year": null
+     },
+     {
+      "qid": "Q1153708",
+      "title": "Demon's Souls",
+      "description": "2009 video game",
+      "year": 2009
+     },
+     {
+      "qid": "Q12393",
+      "title": "The Legend of Zelda",
+      "description": "Video game series",
+      "year": 1986
+     },
+     {
+      "qid": "Q548203",
+      "title": "Red Dead Redemption",
+      "description": "2010 video game",
+      "year": 2010
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#6",
+    "section": "Development",
+    "text": "The developers also cited the Gothic series as a big influence.",
+    "links": [
+     {
+      "qid": "Q1088631",
+      "title": "Gothic (series)",
+      "description": "Video game series",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#7",
+    "section": "Development",
+    "text": "Areas of the open world were based on Poland, Amsterdam, and Scandinavia.",
+    "links": [
+     {
+      "qid": "Q727",
+      "title": "Amsterdam",
+      "description": "Capital and largest city of the Netherlands",
+      "year": 1300
+     },
+     {
+      "qid": "Q21195",
+      "title": "Scandinavia",
+      "description": "Subregion of northern Europe",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-witcher-3-wild-hunt#8",
+    "section": "\"Next-Gen\" update",
+    "text": "The \"Next-Gen\" update included new outfits and a quest inspired by the Netflix series, improved visuals, performance, and bug fixes as well as all previously released downloadable content.",
+    "links": [
+     {
+      "qid": "Q47500433",
+      "title": "The Witcher (TV series)",
+      "description": "Fantasy drama television series",
+      "year": 2019
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q61448040",
+   "title": "Parasite (2019 film)",
+   "year": 2019,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "parasite-2019-film#0",
+    "section": "Lead",
+    "text": "Bong said he was inspired by the Korean film The Housemaid (1960) and the 1930s Christine and Léa Papin incident.",
+    "links": [
+     {
+      "qid": "Q49729",
+      "title": "The Housemaid (1960 film)",
+      "description": "1960 film by Kim Ki-young",
+      "year": 1960
+     },
+     {
+      "qid": "Q771306",
+      "title": "Christine and Léa Papin",
+      "description": "French sisters sentenced for a February 1933 murder",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "parasite-2019-film#1",
+    "section": "Lead",
+    "text": "In 2025, The New York Times ranked it as the best movie of the 21st century so far in a list based on a vote by readers, actors, and directors.",
+    "links": [
+     {
+      "qid": "Q9684",
+      "title": "The New York Times",
+      "description": "American daily newspaper",
+      "year": 1851
+     },
+     {
+      "qid": "Q135428108",
+      "title": "NYT's 100 Best Movies of the 21st Century (June 2025)",
+      "description": "2025 list of films voted to be the best of the 21st century",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "parasite-2019-film#2",
+    "section": "Lead",
+    "text": "As of February 2025, an HBO limited television series based on the film is in early development.",
+    "links": [
+     {
+      "qid": "Q23633",
+      "title": "HBO",
+      "description": "American pay television network",
+      "year": 1972
+     }
+    ]
+   },
+   {
+    "id": "parasite-2019-film#3",
+    "section": "Writing",
+    "text": "Bong said the film was influenced by the 1960 Korean \"domestic Gothic\" film The Housemaid, in which a middle-class family's stability is threatened by a disruptive interloper in the form of household help.",
+    "links": [
+     {
+      "qid": "Q49729",
+      "title": "The Housemaid (1960 film)",
+      "description": "1960 film by Kim Ki-young",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "parasite-2019-film#4",
+    "section": "Writing",
+    "text": "Bong further referenced the design of the wealthy protagonist's house in Kurosawa's 1963 film High and Low as an important visual influence, as was the incident of Christine and Léa Papin to the story—an event wherein two live-in maids murdered their employers in 1930s France.",
+    "links": [
+     {
+      "qid": "Q8006",
+      "title": "Akira Kurosawa",
+      "description": "Japanese filmmaker (1910–1998)",
+      "year": null
+     },
+     {
+      "qid": "Q244878",
+      "title": "High and Low (1963 film)",
+      "description": "1963 Japanese police procedural film by Akira Kurosawa",
+      "year": 1963
+     },
+     {
+      "qid": "Q771306",
+      "title": "Christine and Léa Papin",
+      "description": "French sisters sentenced for a February 1933 murder",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "parasite-2019-film#5",
+    "section": "Critical response",
+    "text": "On review aggregator Rotten Tomatoes, Parasite has an approval rating of 99% based on 485 reviews, with an average rating of 9.40/10.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "parasite-2019-film#6",
+    "section": "Spin-off television series",
+    "text": "A six-hour HBO limited series based on the film, with Bong and Adam McKay as executive producers, was announced to be in early development in January 2020.",
+    "links": [
+     {
+      "qid": "Q23633",
+      "title": "HBO",
+      "description": "American pay television network",
+      "year": 1972
+     },
+     {
+      "qid": "Q350405",
+      "title": "Adam McKay",
+      "description": "American filmmaker (born 1968)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "parasite-2019-film#7",
+    "section": "City tourism and food",
+    "text": "The Justice Party claims that it became famous due to the universal recognition of global inequality, but sees the development of a tourist attraction based on the film in Seoul as further exploitation of poverty.",
+    "links": [
+     {
+      "qid": "Q487520",
+      "title": "Justice Party (South Korea)",
+      "description": "South Korean political party",
+      "year": 2012
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q200872",
+   "title": "Wish You Were Here (Pink Floyd album)",
+   "year": 1975,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "wish-you-were-here-pink-floyd-album#0",
+    "section": "Lead",
+    "text": "Based on material composed while performing in Europe, Wish You Were Here was recorded over numerous sessions throughout 1975 at EMI Studios in London.",
+    "links": [
+     {
+      "qid": "Q209651",
+      "title": "Abbey Road Studios",
+      "description": "Recording studio in London, England",
+      "year": 1931
+     },
+     {
+      "qid": "Q84",
+      "title": "London",
+      "description": "Capital of England and the United Kingdom",
+      "year": 47
+     }
+    ]
+   },
+   {
+    "id": "wish-you-were-here-pink-floyd-album#1",
+    "section": "Lead",
+    "text": "The bulk of the album is taken up by \"Shine On You Crazy Diamond\", a nine-part tribute to Syd Barrett, a Pink Floyd co-founder who had left seven years earlier due to his deteriorating mental health; Barrett coincidentally visited the studio during recording.",
+    "links": [
+     {
+      "qid": "Q1122893",
+      "title": "Shine On You Crazy Diamond",
+      "description": "1975 composition by Pink Floyd",
+      "year": 1975
+     },
+     {
+      "qid": "Q173061",
+      "title": "Syd Barrett",
+      "description": "English musician (1946–2006)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "wish-you-were-here-pink-floyd-album#2",
+    "section": "Lead",
+    "text": "Keyboardist Richard Wright, drummer Nick Mason, and guitarist David Gilmour have cited it as their favourite Pink Floyd album, while bassist Roger Waters called it their \"most complete\" album.",
+    "links": [
+     {
+      "qid": "Q190251",
+      "title": "Richard Wright (musician)",
+      "description": "English keyboardist and musician (1943–2008)",
+      "year": null
+     },
+     {
+      "qid": "Q192936",
+      "title": "Nick Mason",
+      "description": "English drummer (born 1944)",
+      "year": null
+     },
+     {
+      "qid": "Q178517",
+      "title": "David Gilmour",
+      "description": "English musician (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q180861",
+      "title": "Roger Waters",
+      "description": "English musician and songwriter (born 1943)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "wish-you-were-here-pink-floyd-album#3",
+    "section": "Background",
+    "text": "Nick Mason said later that a critical NME review by Nick Kent, who Mason felt preferred the band's earlier music, may have influenced the band to return to the studio during the first week of 1975.",
+    "links": [
+     {
+      "qid": "Q192936",
+      "title": "Nick Mason",
+      "description": "English drummer (born 1944)",
+      "year": null
+     },
+     {
+      "qid": "Q192632",
+      "title": "NME",
+      "description": "British music, film, gaming and culture website",
+      "year": 1952
+     },
+     {
+      "qid": "Q517464",
+      "title": "Nick Kent",
+      "description": "British music journalist (born 1951)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "wish-you-were-here-pink-floyd-album#4",
+    "section": "Concept",
+    "text": "The album begins with a long instrumental introduction shifting from ambient music to the main refrain of \"Shine On You Crazy Diamond\", the lyrics of which were penned as a tribute to Syd Barrett, whose mental breakdown had forced him to leave the group seven years earlier.",
+    "links": [
+     {
+      "qid": "Q193207",
+      "title": "Ambient music",
+      "description": "Music genre",
+      "year": 1967
+     },
+     {
+      "qid": "Q173061",
+      "title": "Syd Barrett",
+      "description": "English musician (1946–2006)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "wish-you-were-here-pink-floyd-album#5",
+    "section": "Concept",
+    "text": "Similarly, \"Have a Cigar\" scorns record industry \"fat-cats\" with the lyrics repeating a stream of clichés heard by rising newcomers in the industry, and including the question \"by the way, which one's Pink?\"; this was derived from an actual interaction with an agent who asked this of the band.",
+    "links": [
+     {
+      "qid": "Q838317",
+      "title": "Have a Cigar",
+      "description": "1975 single by Pink Floyd featuring Roy Harper",
+      "year": 1973
+     }
+    ]
+   },
+   {
+    "id": "wish-you-were-here-pink-floyd-album#6",
+    "section": "Recording",
+    "text": "A subtle refrain performed by Wright, lifted from \"See Emily Play\", is also audible towards the end.",
+    "links": [
+     {
+      "qid": "Q753488",
+      "title": "See Emily Play",
+      "description": "1967 song by Pink Floyd",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "wish-you-were-here-pink-floyd-album#7",
+    "section": "Packaging and album cover art",
+    "text": "The cover images were photographed by Aubrey Powell, Thorgerson's partner at the design studio Hipgnosis, and inspired by the idea that people tend to conceal their true feelings, for fear of \"getting burned\", and thus two businessmen were pictured shaking hands, one man on fire.",
+    "links": [
+     {
+      "qid": "Q4819178",
+      "title": "Aubrey Powell (designer)",
+      "description": "English album cover designer and film director",
+      "year": null
+     },
+     {
+      "qid": "Q846392",
+      "title": "Hipgnosis",
+      "description": "English art design group",
+      "year": 1968
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q165929",
+   "title": "StarCraft (video game)",
+   "year": 1998,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "starcraft-video-game#0",
+    "section": "Development",
+    "text": "According to programmer Patrick Wyatt, the E3 1996 build of StarCraft fared especially poorly in comparison to Dominion: Storm Over Gift 3, another science fiction real-time strategy game which was being demoed at E3, despite the fact that the demo had been faked by Ion Storm employees; in reality, the demo for Dominion was actually a pre-rendered video that the employees were merely pretending to play.",
+    "links": [
+     {
+      "qid": "Q7147866",
+      "title": "Patrick Wyatt",
+      "description": "American video game programmer",
+      "year": null
+     },
+     {
+      "qid": "Q3034910",
+      "title": "Dominion: Storm Over Gift 3",
+      "description": "1998 video game",
+      "year": 1998
+     },
+     {
+      "qid": "Q1070755",
+      "title": "Ion Storm",
+      "description": "American video game developer",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "starcraft-video-game#1",
+    "section": "Development",
+    "text": "Bill Roper, one of the game's producers, stated this would be a major departure from the Warcraft approach, comparing its two equal sides to those of chess and stating that StarCraft would allow players to \"develop very unique strategies based on which species is being played, and will require players to think of different strategies to combat the other two species.\"",
+    "links": [
+     {
+      "qid": "Q862425",
+      "title": "Bill Roper (video game producer)",
+      "description": "American video game designer and producer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "starcraft-video-game#2",
+    "section": "Development",
+    "text": "The continual delays inspired a group of StarCraft fans on the official forums who labeled themselves \"Operation: Can't Wait Any Longer\" to write a series of fictional stories in which the members of Operation CWAL attempted to retrieve the beta version of StarCraft from Blizzard's headquarters in Irvine, California.",
+    "links": [
+     {
+      "qid": "Q1211457",
+      "title": "Software release life cycle",
+      "description": "Stages in development and support of computer software",
+      "year": null
+     },
+     {
+      "qid": "Q49219",
+      "title": "Irvine, California",
+      "description": "City in Orange County, California, US",
+      "year": 1971
+     }
+    ]
+   },
+   {
+    "id": "starcraft-video-game#3",
+    "section": "Music",
+    "text": "The musical score of the game was received well by reviewers, who have described it as \"appropriately melodic and dark\" and \"impressive\", with one reviewer noting that some of the music owed much of its inspiration to Jerry Goldsmith's score for the film Alien.",
+    "links": [
+     {
+      "qid": "Q235077",
+      "title": "Jerry Goldsmith",
+      "description": "American film composer (1929–2004)",
+      "year": null
+     },
+     {
+      "qid": "Q103569",
+      "title": "Alien (film)",
+      "description": "1979 film by Ridley Scott",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "starcraft-video-game#4",
+    "section": "Music",
+    "text": "The first official game soundtrack, StarCraft: Game Music Vol. 1, was released in 2000, comprising tracks from both StarCraft and Brood War, as well as a sizable portion of remix tracks and music inspired by StarCraft, created by several South Korean disc jockeys.",
+    "links": [
+     {
+      "qid": "Q840409",
+      "title": "StarCraft: Brood War",
+      "description": "Expansion pack for StarCraft",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "starcraft-video-game#5",
+    "section": "Legacy",
+    "text": "During the 2022 Russian Invasion of Ukraine, Ukrainian presidential spokesman and Chief of Staff Oleksiy Arestovych described reports of a potential Russian offensive as a \"zerg rush\" of 10,000 volunteers (in reference to Zerg swarm species tactics from the game), and proceeded to explain the meaning of the term.",
+    "links": [
+     {
+      "qid": "Q136556880",
+      "title": "2022 Russian invasion of Ukraine",
+      "description": "Campaign in ongoing war since 2014",
+      "year": null
+     },
+     {
+      "qid": "Q63666332",
+      "title": "Oleksii Arestovych",
+      "description": "Former Ukrainian presidential adviser and blogger (born 1975)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "starcraft-video-game#6",
+    "section": "Merchandise",
+    "text": "A number of action figures and collectable statues based upon the characters and units in StarCraft have been produced by ToyCom.",
+    "links": [
+     {
+      "qid": "Q343566",
+      "title": "Action figure",
+      "description": "Character toy figurine made commonly of plastic",
+      "year": 1964
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q22019785",
+   "title": "Inside (video game)",
+   "year": 2016,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "inside-video-game#0",
+    "section": "Theories",
+    "text": "A more metafictional interpretation of the game from its alternate ending is based on the notion of player agency.",
+    "links": [
+     {
+      "qid": "Q531067",
+      "title": "Metafiction",
+      "description": "Genre of fiction about fiction",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "inside-video-game#1",
+    "section": "Development",
+    "text": "As a spiritual successor to Limbo, Inside reclaimed assets from Limbo's development.",
+    "links": [
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "inside-video-game#2",
+    "section": "Development",
+    "text": "To animate it, Grøntved took inspiration from the motion of Nago the demon form of the boar god from Princess Mononoke, the squishiness of the main character of the game Gish, and human behavior during crowd surfing.",
+    "links": [
+     {
+      "qid": "Q186572",
+      "title": "Princess Mononoke",
+      "description": "1997 Japanese animated film by Hayao Miyazaki",
+      "year": 1997
+     },
+     {
+      "qid": "Q2666964",
+      "title": "Gish (video game)",
+      "description": "2004 platform video game",
+      "year": 2004
+     },
+     {
+      "qid": "Q1141718",
+      "title": "Crowd surfing",
+      "description": "When a person is passed overhead",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "inside-video-game#3",
+    "section": "Development",
+    "text": "This model uses a 26-body simulation of the core of the Huddle, driven by a network of impulses based on the direction of the player and the local environment, which allowed the Huddle to reconfigure itself as it needed in certain situations, such as fitting into tight spaces.",
+    "links": [
+     {
+      "qid": "Q85787439",
+      "title": "N-body simulation",
+      "description": "Simulation of a dynamical system of particles",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "inside-video-game#4",
+    "section": "Development",
+    "text": "The skin of the huddle was a mix of art styles borrowed from the sculptures of John Isaacs, and the art of Jenny Saville and Rembrandt.",
+    "links": [
+     {
+      "qid": "Q441461",
+      "title": "Jenny Saville",
+      "description": "British painter (born 1970)",
+      "year": null
+     },
+     {
+      "qid": "Q5598",
+      "title": "Rembrandt",
+      "description": "Dutch painter and printmaker (1606–1669)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "inside-video-game#5",
+    "section": "Music",
+    "text": "Andersen was inspired by 1980s B horror films, often using synthesizers, but did not want to compose an actual soundtrack.",
+    "links": [
+     {
+      "qid": "Q223770",
+      "title": "B movie",
+      "description": "Low-budget commercial film genre",
+      "year": null
+     },
+     {
+      "qid": "Q200092",
+      "title": "Horror film",
+      "description": "Film genre",
+      "year": null
+     },
+     {
+      "qid": "Q163829",
+      "title": "Synthesizer",
+      "description": "Electronic musical instrument",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q578595",
+   "title": "Paprika (2006 film)",
+   "year": 2006,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "paprika-2006-film#0",
+    "section": "Lead",
+    "text": "It is based on the 1993 novel by Yasutaka Tsutsui.",
+    "links": [
+     {
+      "qid": "Q7133130",
+      "title": "Paprika (novel)",
+      "description": "1993 novel by Yasutaka Tsutsui",
+      "year": 1993
+     },
+     {
+      "qid": "Q719250",
+      "title": "Yasutaka Tsutsui",
+      "description": "Japanese writer (born 1934)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "paprika-2006-film#1",
+    "section": "Critical reception",
+    "text": "Metacritic assigned the film a weighted average score of 81 out of 100 based on 26 critic reviews, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q107218751",
+      "title": "Weighted average",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "paprika-2006-film#2",
+    "section": "Inception",
+    "text": "Several critics and scholars have noted many striking similarities that later appeared in the 2010 Christopher Nolan's film Inception, including plot similarities, similar scenes and similar characters, arguing that Inception was influenced by Paprika, or in extreme cases, some accuse Nolan of stealing the idea from Satoshi Kon.",
+    "links": [
+     {
+      "qid": "Q25191",
+      "title": "Christopher Nolan",
+      "description": "British and American filmmaker (born 1970)",
+      "year": null
+     },
+     {
+      "qid": "Q25188",
+      "title": "Inception",
+      "description": "2010 film by Christopher Nolan",
+      "year": 2010
+     }
+    ]
+   },
+   {
+    "id": "paprika-2006-film#3",
+    "section": "Inception",
+    "text": "Ciara Wardlow of Film School Rejects argues that Inception was influenced by Paprika based on similarities too numerous to be coincidence, from \"the focus on dream sharing technology to Ariadne's wardrobe to references to Greek mythology, physics-defying hallways, significant dream-elevators, and the choice of having a Japanese businessman (Saito) be the one to hire Cobb and the dream team, among other things\".",
+    "links": [
+     {
+      "qid": "Q5448965",
+      "title": "Film School Rejects",
+      "description": "American film blog",
+      "year": 2006
+     }
+    ]
+   },
+   {
+    "id": "paprika-2006-film#4",
+    "section": "Inception",
+    "text": "Julian Rizzo-Smith of IGN claims that \"Nolan drew upon famous scenery of Paprika\", noting striking similarities such as \"the ever-stretching long hallway where Toshimi witnesses a murder, and the visual effect of the dream world shattering like glass.\"",
+    "links": [
+     {
+      "qid": "Q207708",
+      "title": "IGN",
+      "description": "American entertainment website",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "paprika-2006-film#5",
+    "section": "Inception",
+    "text": "French film site Excessif claimed in 2010 that Nolan cited Paprika as an influence on Elliot Page's character Ariadne in Inception, a claim repeated by Phil de Semlyen of Empire, but Film School Rejects and Anime News Network note that no direct quote from Nolan was given to support this claim.",
+    "links": [
+     {
+      "qid": "Q173399",
+      "title": "Elliot Page",
+      "description": "Canadian actor and producer (born 1987)",
+      "year": null
+     },
+     {
+      "qid": "Q1122760",
+      "title": "Empire (magazine)",
+      "description": "British monthly film magazine",
+      "year": 1989
+     },
+     {
+      "qid": "Q220509",
+      "title": "Anime News Network",
+      "description": "Anime news website",
+      "year": 1998
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q24666782",
+   "title": "Death Stranding",
+   "year": 2019,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "death-stranding#0",
+    "section": "Gameplay",
+    "text": "The player is evaluated by the company and recipients based on their performance (including via \"likes\" similar to social networks), including whether the cargo was delivered, and if it is intact, among other factors.",
+    "links": [
+     {
+      "qid": "Q2892536",
+      "title": "Like button",
+      "description": "Communication software feature used to express support",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "death-stranding#1",
+    "section": "Development",
+    "text": "The film director was modelled after Jordan Vogt-Roberts, while director Edgar Wright provided his likeness for Thomas Southerland.",
+    "links": [
+     {
+      "qid": "Q17091099",
+      "title": "Jordan Vogt-Roberts",
+      "description": "American film director",
+      "year": null
+     },
+     {
+      "qid": "Q522057",
+      "title": "Edgar Wright",
+      "description": "English filmmaker (born 1974)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "death-stranding#2",
+    "section": "Development",
+    "text": "The same month during a segment of Conan, comedian Conan O'Brien revealed a character modeled after him in-game, with O'Brien having been digitally scanned during a visit to Kojima Productions' studio.",
+    "links": [
+     {
+      "qid": "Q2814593",
+      "title": "Conan (talk show)",
+      "description": "American late-night talk show (2010–2021)",
+      "year": 2010
+     },
+     {
+      "qid": "Q486740",
+      "title": "Conan O'Brien",
+      "description": "American television host and comedian (born 1963)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "death-stranding#3",
+    "section": "Legacy",
+    "text": "The game's prescient similarities to the pandemic has drawn comparisons to the way in which a previous Kojima game from 2001, Metal Gear Solid 2: Sons of Liberty, had anticipated 2010s phenomena such as fake news and echo chambers.",
+    "links": [
+     {
+      "qid": "Q907226",
+      "title": "Metal Gear Solid 2: Sons of Liberty",
+      "description": "2001 video game",
+      "year": 2001
+     },
+     {
+      "qid": "Q28549308",
+      "title": "Fake news",
+      "description": "False information presented as news",
+      "year": null
+     },
+     {
+      "qid": "Q3334446",
+      "title": "Echo chamber (media)",
+      "description": "Situation that reinforces beliefs by repetition inside a closed system",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "death-stranding#4",
+    "section": "Anime film",
+    "text": "In June 2025, Kojima Productions announced that an anime film based on Death Stranding tentatively named Death Stranding Mosquito was in development with Line Mileage.",
+    "links": [
+     {
+      "qid": "Q1107",
+      "title": "Anime",
+      "description": "Japanese animation",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q271787",
+   "title": "Paranoid (album)",
+   "year": 1970,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "paranoid-album#0",
+    "section": "Lead",
+    "text": "Paranoid is widely regarded as one of the greatest and most influential heavy metal albums of all time, often cited as a key influence for the development of the genre, as well as one of its earliest albums.",
+    "links": [
+     {
+      "qid": "Q38848",
+      "title": "Heavy metal music",
+      "description": "Genre of rock music",
+      "year": 1970
+     }
+    ]
+   },
+   {
+    "id": "paranoid-album#1",
+    "section": "Composition",
+    "text": "Geezer also liked to put a lot of topical stuff, like Vietnam references, into our songs.",
+    "links": [
+     {
+      "qid": "Q8740",
+      "title": "Vietnam War",
+      "description": "1955–1975 war in Southeast Asia",
+      "year": 1955
+     }
+    ]
+   },
+   {
+    "id": "paranoid-album#2",
+    "section": "Composition",
+    "text": "Bob Dylan had long since faded from the present memory and there was nobody talkin' about the things that I wanted to talk about – political stuff – so that's what inspired me.\"",
+    "links": [
+     {
+      "qid": "Q392",
+      "title": "Bob Dylan",
+      "description": "American singer-songwriter (born 1941)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "paranoid-album#3",
+    "section": "Composition",
+    "text": "Django Reinhardt's jazz influence is apparent on Iommi's guitar playing.",
+    "links": [
+     {
+      "qid": "Q44122",
+      "title": "Django Reinhardt",
+      "description": "French jazz musician (1910–1953)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "paranoid-album#4",
+    "section": "Release and reception",
+    "text": "From contemporary reviews, an uncredited writer in Disc praised the album, declaring the group's music as \"tight, loud, simple and exciting\" with material based on \"simple, catchy riffs [...] with lyrics that don't put them in the Dylan class\".",
+    "links": [
+     {
+      "qid": "Q3282454",
+      "title": "Disc (magazine)",
+      "description": "British popular music magazine",
+      "year": 1958
+     },
+     {
+      "qid": "Q392",
+      "title": "Bob Dylan",
+      "description": "American singer-songwriter (born 1941)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q29300592",
+   "title": "Hollow Knight",
+   "year": 2017,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "hollow-knight#0",
+    "section": "Lead",
+    "text": "Adelaide-based Team Cherry—founded by artist Ari Gibson and web designer William Pellen—wanted to create a game inspired by older platformers that replicated the explorational aspects of its influences.",
+    "links": [
+     {
+      "qid": "Q5112",
+      "title": "Adelaide",
+      "description": "Capital city of South Australia",
+      "year": 1836
+     },
+     {
+      "qid": "Q135428356",
+      "title": "Ari Gibson",
+      "description": "Australian artist and game designer (born 1983)",
+      "year": null
+     },
+     {
+      "qid": "Q136048312",
+      "title": "William Pellen",
+      "description": "Australian game designer (born 1985 or 1986)",
+      "year": null
+     },
+     {
+      "qid": "Q828322",
+      "title": "Platformer",
+      "description": "Video game genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "hollow-knight#1",
+    "section": "Lead",
+    "text": "Inspirations for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X.",
+    "links": [
+     {
+      "qid": "Q1398972",
+      "title": "Faxanadu",
+      "description": "1987 video game",
+      "year": 1987
+     },
+     {
+      "qid": "Q12397",
+      "title": "Metroid",
+      "description": "Video game series",
+      "year": 1986
+     },
+     {
+      "qid": "Q187339",
+      "title": "Zelda II: The Adventure of Link",
+      "description": "1987 video game",
+      "year": 1987
+     },
+     {
+      "qid": "Q2747942",
+      "title": "Mega Man X",
+      "description": "Video game series",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "hollow-knight#2",
+    "section": "Development",
+    "text": "Influences for the game include Faxanadu, Metroid, Zelda II: The Adventure of Link, and Mega Man X.",
+    "links": [
+     {
+      "qid": "Q1398972",
+      "title": "Faxanadu",
+      "description": "1987 video game",
+      "year": 1987
+     },
+     {
+      "qid": "Q12397",
+      "title": "Metroid",
+      "description": "Video game series",
+      "year": 1986
+     },
+     {
+      "qid": "Q187339",
+      "title": "Zelda II: The Adventure of Link",
+      "description": "1987 video game",
+      "year": 1987
+     },
+     {
+      "qid": "Q2747942",
+      "title": "Mega Man X",
+      "description": "Video game series",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "hollow-knight#3",
+    "section": "Reception",
+    "text": "Critics also made comparisons to the Dark Souls series, noting the mechanic of losing currency on death and having to defeat a Shade to regain it.",
+    "links": [
+     {
+      "qid": "Q99431276",
+      "title": "Dark Souls",
+      "description": "Video game series",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q23016639",
+   "title": "Atlanta (TV series)",
+   "year": 2016,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "atlanta-tv-series#0",
+    "section": "Production",
+    "text": "Glover revealed that the second season takes inspiration from Tiny Toon Adventures, specifically How I Spent My Vacation.",
+    "links": [
+     {
+      "qid": "Q387943",
+      "title": "Tiny Toon Adventures",
+      "description": "American animated television series",
+      "year": 1990
+     },
+     {
+      "qid": "Q1315247",
+      "title": "Tiny Toon Adventures: How I Spent My Vacation",
+      "description": "1992 American animated film",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "atlanta-tv-series#1",
+    "section": "Critical response",
+    "text": "The review aggregation website Rotten Tomatoes gives the first season an approval rating of 98% based on 141 reviews, with an average rating of 8.6/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "atlanta-tv-series#2",
+    "section": "Critical response",
+    "text": "On Metacritic, the first season has a score of 90 out of 100, based on reviews from 37 critics.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q19631660",
+   "title": "Outer Wilds",
+   "year": 2019,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "outer-wilds#0",
+    "section": "Development and release",
+    "text": "He was inspired by the \"spirit of space exploration\" in an uncontrollable environment in the films Apollo 13 (1995) and 2001: A Space Odyssey (1968), and took cues from The Legend of Zelda: The Wind Waker's (2002) non-player characters that would tell tales of distant lands to entice the player to explore those areas for themselves, and the sense of impending doom of The Legend of Zelda: Majora's Mask.",
+    "links": [
+     {
+      "qid": "Q106428",
+      "title": "Apollo 13 (film)",
+      "description": "1995 film by Ron Howard",
+      "year": 1995
+     },
+     {
+      "qid": "Q103474",
+      "title": "2001: A Space Odyssey",
+      "description": "1968 film by Stanley Kubrick",
+      "year": 1968
+     },
+     {
+      "qid": "Q852563",
+      "title": "The Legend of Zelda: The Wind Waker",
+      "description": "2002 video game",
+      "year": 2002
+     },
+     {
+      "qid": "Q466466",
+      "title": "Non-player character",
+      "description": "Tabletop and video game character not controlled by a player",
+      "year": null
+     },
+     {
+      "qid": "Q732943",
+      "title": "The Legend of Zelda: Majora's Mask",
+      "description": "2000 video game",
+      "year": 2000
+     }
+    ]
+   },
+   {
+    "id": "outer-wilds#1",
+    "section": "Design",
+    "text": "Martin combined this with his childhood in the Santa Cruz mountains to make a visual design for Timber Hearth of a redwood forest, which was expanded to give many of the planets designs based on specific areas.",
+    "links": [
+     {
+      "qid": "Q108122",
+      "title": "Santa Cruz County, California",
+      "description": "County in California, United States",
+      "year": 1850
+     },
+     {
+      "qid": "Q149335",
+      "title": "Sequoioideae",
+      "description": "Subfamily of coniferous trees (redwoods)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "outer-wilds#2",
+    "section": "Design",
+    "text": "Timber Hearth is based on Yellowstone National Park, Sequoia National Park, and Mount Rainier; Brittle Hollow is based on Iceland and Greenland; and Giant's Deep is loosely based on Santa Cruz beach cliffs.",
+    "links": [
+     {
+      "qid": "Q351",
+      "title": "Yellowstone National Park",
+      "description": "National park in the western United States",
+      "year": 1872
+     },
+     {
+      "qid": "Q152660",
+      "title": "Sequoia National Park",
+      "description": "National park in California, United States",
+      "year": 1890
+     },
+     {
+      "qid": "Q194057",
+      "title": "Mount Rainier",
+      "description": "Stratovolcano in the U.S. state of Washington",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q437808",
+   "title": "Fullmetal Alchemist: Brotherhood",
+   "year": 2009,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "fullmetal-alchemist-brotherhood#0",
+    "section": "Reception",
+    "text": "On review aggregator site Rotten Tomatoes, the series holds an approval rating of 100% based on 14 reviews, with an average rating of 8/10.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   }
+  ]
+ }
+]

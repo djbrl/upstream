@@ -1,0 +1,673 @@
+{
+ "work": {
+  "title": "The Dark Knight",
+  "qid": "Q163872",
+  "description": "2008 film by Christopher Nolan",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2008,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q25191"
+   ],
+   "screenwriter": [
+    "Q372788",
+    "Q25191",
+    "Q313048",
+    "Q352010",
+    "Q464282"
+   ],
+   "composer": [
+    "Q76364",
+    "Q213869"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q25191"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-dark-knight#0",
+   "section": "Lead",
+   "text": "Based on the DC Comics superhero Batman, it is the sequel to Batman Begins (2005), and the second installment in The Dark Knight trilogy.",
+   "links": [
+    {
+     "text": "DC Comics",
+     "title": "DC Comics",
+     "qid": "Q2924461",
+     "description": "American comic book publisher",
+     "instanceOf": [
+      "Q1114515",
+      "Q1320047"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "Batman",
+     "title": "Batman",
+     "qid": "Q2695156",
+     "description": "DC Comics superhero",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617",
+      "Q15773347",
+      "Q15773317",
+      "Q15711870",
+      "Q80447738",
+      "Q76450109",
+      "Q117089018"
+     ],
+     "year": 1939
+    },
+    {
+     "text": "Batman Begins",
+     "title": "Batman Begins",
+     "qid": "Q166262",
+     "description": "2005 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "The Dark Knight trilogy",
+     "title": "Batman in film",
+     "qid": "Q2111133",
+     "description": "Film adaptations of the DC superhero",
+     "instanceOf": [
+      "Q24856"
+     ],
+     "year": 1940
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#1",
+   "section": "Writing",
+   "text": "Influenced by films such as The Godfather (1972) and Heat (1995), and maintaining the tone of Batman Begins, their finished script bore more resemblance to a crime drama than a traditional superhero film.",
+   "links": [
+    {
+     "text": "The Godfather",
+     "title": "The Godfather",
+     "qid": "Q47703",
+     "description": "1972 film by Francis Ford Coppola",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "Heat",
+     "title": "Heat (1995 film)",
+     "qid": "Q42198",
+     "description": "Crime drama film by Michael Mann",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "superhero film",
+     "title": "Superhero film",
+     "qid": "Q1535153",
+     "description": "Film genre revolving around superheroes",
+     "instanceOf": [
+      "Q201658",
+      "Q59825918"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#2",
+   "section": "Writing",
+   "text": "Comic-book influences included writer Frank Miller's 1980s works, which portray characters in a serious tone, and the limited series Batman: The Long Halloween (1996–1997), which explores the relationship between Batman, Dent, and Gordon.",
+   "links": [
+    {
+     "text": "Frank Miller",
+     "title": "Frank Miller",
+     "qid": "Q207676",
+     "description": "American writer, artist, and director (born 1957)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Batman: The Long Halloween",
+     "title": "Batman: The Long Halloween",
+     "qid": "Q512835",
+     "description": "Limited comic book series by Jeph Loeb (1996–1997)",
+     "instanceOf": [
+      "Q3297186"
+     ],
+     "year": 1996
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#3",
+   "section": "Writing",
+   "text": "The Nolans identified the traits common to his media incarnations and were influenced by the character's comic-book appearances as well as the villain Dr.",
+   "links": [
+    {
+     "text": "Dr. Mabuse",
+     "title": "Dr. Mabuse",
+     "qid": "Q590350",
+     "description": "Fictional villain created by Norbert Jacques",
+     "instanceOf": [
+      "Q15632617",
+      "Q15773347",
+      "Q3658341"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#4",
+   "section": "Writing",
+   "text": "Writer Alan Moore's graphic novel, Batman: The Killing Joke (1988), did not influence the main narrative but Christopher believed his interpretation of the Joker as someone partially driven to prove anyone can become like him when pushed far enough helped the Nolans give purpose to an \"inherently purposeless\" character.",
+   "links": [
+    {
+     "text": "Alan Moore",
+     "title": "Alan Moore",
+     "qid": "Q205739",
+     "description": "English author (born 1953)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "graphic novel",
+     "title": "Graphic novel",
+     "qid": "Q725377",
+     "description": "Book with primarily comics contents",
+     "instanceOf": [
+      "Q223393",
+      "Q26971562",
+      "Q4263830",
+      "Q968159"
+     ],
+     "year": null
+    },
+    {
+     "text": "Batman: The Killing Joke",
+     "title": "Batman: The Killing Joke",
+     "qid": "Q240358",
+     "description": "1988 graphic novel by Alan Moore and Brian Bolland",
+     "instanceOf": [
+      "Q725377"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#5",
+   "section": "Special effects and design",
+   "text": "Corbould's team built the Batpod, which is based on a prototype Crowley and Nolan built by combining different commercial model components.",
+   "links": [
+    {
+     "text": "combining different commercial model components",
+     "title": "Kitbashing",
+     "qid": "Q6417941",
+     "description": "Creation of a new model by combining elements of multiple commercial kit models",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#6",
+   "section": "Special effects and design",
+   "text": "Influence also came from the 1953 painting Study after Velázquez's Portrait of Pope Innocent X by Francis Bacon—suggested by Nolan—and the character's comic-book appearances.",
+   "links": [
+    {
+     "text": "Study after Velázquez's Portrait of Pope Innocent X",
+     "title": "Study after Velázquez's Portrait of Pope Innocent X",
+     "qid": "Q3976302",
+     "description": "1953 painting by Francis Bacon",
+     "instanceOf": [
+      "Q3305213"
+     ],
+     "year": 1953
+    },
+    {
+     "text": "Francis Bacon",
+     "title": "Francis Bacon (artist)",
+     "qid": "Q154340",
+     "description": "Irish-born British figurative painter (1909–1992)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#7",
+   "section": "Special effects and design",
+   "text": "Prosthetics supervisor Conor O'Sullivan created Joker's scars, which he partly based on a scarred delivery man he met, and used his own technique to create and apply the supple, skin-like prosthesis.",
+   "links": [
+    {
+     "text": "Conor O'Sullivan",
+     "title": "Conor O'Sullivan (make-up artist)",
+     "qid": "Q16253881",
+     "description": "British prosthetic makeup artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#8",
+   "section": "Special effects and design",
+   "text": "John Caglione Jr designed Joker's \"organic\" makeup to look as though it had been worn for days; this idea was partly based on more of Bacon's works.",
+   "links": [
+    {
+     "text": "John Caglione Jr",
+     "title": "John Caglione Jr.",
+     "qid": "Q6224742",
+     "description": "American make-up artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#9",
+   "section": "Music",
+   "text": "He could not make it work, however, and used two notes with alternating tempos and a \"punk\" influence.",
+   "links": [
+    {
+     "text": "punk",
+     "title": "Punk rock",
+     "qid": "Q3071",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1975
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#10",
+   "section": "Music",
+   "text": "The theme was influenced by electronic music innovators Kraftwerk and Zimmer's work with rock band The Damned.",
+   "links": [
+    {
+     "text": "electronic music",
+     "title": "Electronic music",
+     "qid": "Q9778",
+     "description": "Music genre that uses electronic instruments",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "Kraftwerk",
+     "title": "Kraftwerk",
+     "qid": "Q44892",
+     "description": "German electronic band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "The Damned",
+     "title": "The Damned (band)",
+     "qid": "Q940536",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1976
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#11",
+   "section": "Marketing and anti-piracy",
+   "text": "Influenced by the script and the comic books The Killing Joke, The Long Halloween, and Arkham Asylum: A Serious House on Serious Earth (1989), 42 Entertainment paced the ARG over annual events, although Warner Bros. rejected their ideas to use Jokerized Santas at Christmas, coffins filled with chattering teeth on Mother's Day (mocking Wayne's late mother), and Batman actors on rooftops due to safety concerns.",
+   "links": [
+    {
+     "text": "Arkham Asylum: A Serious House on Serious Earth",
+     "title": "Arkham Asylum: A Serious House on Serious Earth",
+     "qid": "Q791347",
+     "description": "1989 Batman graphic novel by Grant Morrison",
+     "instanceOf": [
+      "Q725377"
+     ],
+     "year": 1989
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#12",
+   "section": "Marketing and anti-piracy",
+   "text": "Following Ledger's death, the campaign continued unchanged with a focus on Dent's election, which was influenced by the ongoing 2008 United States presidential election.",
+   "links": [
+    {
+     "text": "2008 United States presidential election",
+     "title": "2008 United States presidential election",
+     "qid": "Q45578",
+     "description": "Election of Barack Obama",
+     "instanceOf": [
+      "Q47566"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#13",
+   "section": "Context",
+   "text": "Analysts said its success would be influenced by the lengthy running time that limited the number of screenings per day, and counter-programming from the romantic comedy Mamma Mia!—which surveyed well with women—and the family comedy Space Chimps.",
+   "links": [
+    {
+     "text": "counter-programming",
+     "title": "Counterprogramming (film distribution)",
+     "qid": "Q17150965",
+     "description": "Film industry marketing strategy",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Mamma Mia!",
+     "title": "Mamma Mia! (film)",
+     "qid": "Q188850",
+     "description": "2008 film by Phyllida Lloyd",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Space Chimps",
+     "title": "Space Chimps",
+     "qid": "Q2558033",
+     "description": "2008 animated comic science fiction film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2008
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#14",
+   "section": "Critical response",
+   "text": "On Metacritic the film has a weighted average score of 85 out of 100 based on 41 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#15",
+   "section": "Accolades",
+   "text": "Before The Dark Knight's release, film industry discourse focused on Ledger potentially earning an Academy Award nomination at the 81st Academy Awards in 2009, making him only the seventh person to be nominated posthumously, and if the decision would be influenced by his death or performance.",
+   "links": [
+    {
+     "text": "81st Academy Awards",
+     "title": "81st Academy Awards",
+     "qid": "Q190441",
+     "description": "Award ceremony for films of 2008",
+     "instanceOf": [
+      "Q16913666"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#16",
+   "section": "Terrorism and escalation",
+   "text": "The scene in which Batman stands in the ruins of a destroyed building, having failed to prevent the Joker's plot, is reminiscent of the World Trade Center site after September 11.",
+   "links": [
+    {
+     "text": "World Trade Center site",
+     "title": "World Trade Center site",
+     "qid": "Q1692282",
+     "description": "Region in New York City",
+     "instanceOf": [
+      "Q2221906"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#17",
+   "section": "Terrorism and escalation",
+   "text": "Adlakha described this act as a \"militaristic fantasy\", in which a significant violation of civil liberties is required through the means of advanced technology to capture a dangerous terrorist, reminiscent of the 2001 Patriot Act.",
+   "links": [
+    {
+     "text": "2001 Patriot Act",
+     "title": "Patriot Act",
+     "qid": "Q221689",
+     "description": "2001 United States anti-terrorism law",
+     "instanceOf": [
+      "Q476068"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#18",
+   "section": "Cultural influence",
+   "text": "Before The Dark Knight, superhero films closely emulated their comic-book source material, and though the genre had seen significant successes such as Superman (1978), Batman (1989), X-Men (2000), and Spider-Man (2002), they were often considered disposable entertainment that did not garner much industry respect.",
+   "links": [
+    {
+     "text": "Superman",
+     "title": "Superman (1978 film)",
+     "qid": "Q213053",
+     "description": "1978 superhero film by Richard Donner",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "Batman",
+     "title": "Batman (1989 film)",
+     "qid": "Q116852",
+     "description": "1989 superhero film by Tim Burton",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "X-Men",
+     "title": "X-Men (film)",
+     "qid": "Q106182",
+     "description": "2000 film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Spider-Man",
+     "title": "Spider-Man (2002 film)",
+     "qid": "Q484442",
+     "description": "2002 film by Sam Raimi",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#19",
+   "section": "Cultural influence",
+   "text": "The MCU is seen as a successful continuation of what made The Dark Knight a success, combining genres and tones relevant to each respective film while treating the source material seriously, unlike the DC Extended Universe, which more closely emulated the tone of The Dark Knight but failed to replicate its success.",
+   "links": [
+    {
+     "text": "DC Extended Universe",
+     "title": "DC Extended Universe",
+     "qid": "Q18281265",
+     "description": "2013–2023 superhero media franchise",
+     "instanceOf": [
+      "Q24856",
+      "Q196600"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#20",
+   "section": "Cultural influence",
+   "text": "Directors including Sam Mendes (Skyfall, 2012), Ryan Coogler (Black Panther), and David Ayer (Suicide Squad, 2016), have cited it as an influence on their work, Steven Spielberg and Leonardo DiCaprio listed it among their favorite films, and Timothée Chalamet said it inspired him to become an actor.",
+   "links": [
+    {
+     "text": "Sam Mendes",
+     "title": "Sam Mendes",
+     "qid": "Q223233",
+     "description": "British filmmaker and stage director (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Skyfall",
+     "title": "Skyfall",
+     "qid": "Q4941",
+     "description": "2012 James Bond film by Sam Mendes",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Ryan Coogler",
+     "title": "Ryan Coogler",
+     "qid": "Q7383978",
+     "description": "American filmmaker (born 1986)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "David Ayer",
+     "title": "David Ayer",
+     "qid": "Q1091339",
+     "description": "American filmmaker (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Suicide Squad",
+     "title": "Suicide Squad (2016 film)",
+     "qid": "Q18604504",
+     "description": "2016 American film by David Ayer",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Steven Spielberg",
+     "title": "Steven Spielberg",
+     "qid": "Q8877",
+     "description": "American filmmaker (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Leonardo DiCaprio",
+     "title": "Leonardo DiCaprio",
+     "qid": "Q38111",
+     "description": "American actor (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Timothée Chalamet",
+     "title": "Timothée Chalamet",
+     "qid": "Q19877770",
+     "description": "American and French actor (born 1995)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#21",
+   "section": "Cultural influence",
+   "text": "Joker's appearance became a popular Halloween costume and also influenced the 2009 Barack Obama \"Joker\" poster.",
+   "links": [
+    {
+     "text": "Barack Obama \"Joker\" poster",
+     "title": "Barack Obama \"Joker\" poster",
+     "qid": "Q4858105",
+     "description": "Digitally manipulated image of former United States President Barack Obama",
+     "instanceOf": [
+      "Q2927074"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-dark-knight#22",
+   "section": "Retrospective assessments",
+   "text": "Jordan cited the character as an inspiration for his character Erik Killmonger in Black Panther.",
+   "links": [
+    {
+     "text": "Erik Killmonger",
+     "title": "Erik Killmonger",
+     "qid": "Q5388669",
+     "description": "Marvel Comics character",
+     "instanceOf": [
+      "Q1114461",
+      "Q15632617"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

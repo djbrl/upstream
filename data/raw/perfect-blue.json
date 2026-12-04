@@ -1,0 +1,191 @@
+{
+ "work": {
+  "title": "Perfect Blue",
+  "qid": "Q1205051",
+  "description": "1997 Japanese animated film by Satoshi Kon",
+  "instanceOf": [
+   "Q20650540"
+  ],
+  "year": 1997,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q333643"
+   ],
+   "screenwriter": [
+    "Q788148"
+   ],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "perfect-blue#0",
+   "section": "Lead",
+   "text": "It is loosely based on the novel Perfect Blue: Complete Metamorphosis (パーフェクトブルー：完全変態, Pāfekuto Burū: Kanzen Hentai) by Yoshikazu Takeuchi, with a screenplay by Sadayuki Murai.",
+   "links": [
+    {
+     "text": "Yoshikazu Takeuchi",
+     "title": "Yoshikazu Takeuchi",
+     "qid": "Q5610225",
+     "description": "Japanese author",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "perfect-blue#1",
+   "section": "Production",
+   "text": "The original author, Yoshikazu Takeuchi, allegedly first planned a live-action film based on his novel.",
+   "links": [
+    {
+     "text": "live-action film",
+     "title": "Live action",
+     "qid": "Q517386",
+     "description": "Cinematography, videography not produced using animation",
+     "instanceOf": [
+      "Q1001378"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "perfect-blue#2",
+   "section": "Production",
+   "text": "To find the film's core motif, Kon came up with the motif of two things that should have a \"borderline\", such as \"dream and reality\", \"memory and fact\", and \"oneself and others\", becoming borderless and blending together, based on the short film Magnetic Rose (from Memories), for which he had written a script, and the suspended manga Opus.",
+   "links": [
+    {
+     "text": "Magnetic Rose",
+     "title": "Memories (1995 film)",
+     "qid": "Q564403",
+     "description": "1995 Japanese animated science fiction anthology film",
+     "instanceOf": [
+      "Q20650540",
+      "Q202866"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Memories",
+     "title": "Memories (1995 film)",
+     "qid": "Q564403",
+     "description": "1995 Japanese animated science fiction anthology film",
+     "instanceOf": [
+      "Q20650540",
+      "Q202866"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "perfect-blue#3",
+   "section": "Production",
+   "text": "The concept of \"memory and fact\" in the plot was inspired by the album Sim City by Susumu Hirasawa.",
+   "links": [
+    {
+     "text": "Sim City",
+     "title": "Sim City (album)",
+     "qid": "Q7517257",
+     "description": "1995 studio album by Susumu Hirasawa",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Susumu Hirasawa",
+     "title": "Susumu Hirasawa",
+     "qid": "Q930143",
+     "description": "Japanese musician (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "perfect-blue#4",
+   "section": "Reception and legacy",
+   "text": "As of October 2026, the film holds an 88% approval rating on Rotten Tomatoes based on 59 reviews, with an average score of 7.6/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "perfect-blue#5",
+   "section": "Reception and legacy",
+   "text": "On Metacritic, the film has a score of 67 based on 17 reviews, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "perfect-blue#6",
+   "section": "Reception and legacy",
+   "text": "His 2000 film Requiem for a Dream pays homage to Perfect Blue in some of its angles and shots, including a remake of the bathtub scene.",
+   "links": [
+    {
+     "text": "Requiem for a Dream",
+     "title": "Requiem for a Dream",
+     "qid": "Q487181",
+     "description": "2000 film by Darren Aronofsky",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "perfect-blue#7",
+   "section": "Reception and legacy",
+   "text": "Aronofsky acknowledged the similarities to Perfect Blue in his 2010 film Black Swan, but denied that Black Swan was inspired by Perfect Blue.",
+   "links": [
+    {
+     "text": "Black Swan",
+     "title": "Black Swan (film)",
+     "qid": "Q180214",
+     "description": "2010 film by Darren Aronofsky",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    }
+   ]
+  }
+ ]
+}

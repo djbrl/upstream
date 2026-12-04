@@ -1,0 +1,185 @@
+{
+ "work": {
+  "title": "What's Going On (album)",
+  "qid": "Q901648",
+  "description": "1971 album by Marvin Gaye",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1971,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q189758"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "what-s-going-on-marvin-gaye-album#0",
+   "section": "Conception",
+   "text": "Returning to Detroit, Motown songwriter Al Cleveland wrote and composed a song based on his conversations with Benson of what he had seen in Berkeley.",
+   "links": [
+    {
+     "text": "Al Cleveland",
+     "title": "Al Cleveland",
+     "qid": "Q4703683",
+     "description": "Musical artist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "composed",
+     "title": "Musical composition",
+     "qid": "Q207628",
+     "description": "Original musical piece, or the process of creating such",
+     "instanceOf": [
+      "Q116474095",
+      "Q11862829"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "what-s-going-on-marvin-gaye-album#1",
+   "section": "Conception",
+   "text": "Gaye cited the 1965 Watts riots as a pivotal moment in his life in which he asked himself, \"with the world exploding around me, how am I supposed to keep singing love songs?\"",
+   "links": [
+    {
+     "text": "1965 Watts riots",
+     "title": "Watts riots",
+     "qid": "Q377682",
+     "description": "1965 riots in Los Angeles, United States",
+     "instanceOf": [
+      "Q124757"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "what-s-going-on-marvin-gaye-album#2",
+   "section": "Music and lyrics",
+   "text": "A truncated version of \"God Is Love\" follows \"Save the Children\" and makes references to God.",
+   "links": [
+    {
+     "text": "God",
+     "title": "God",
+     "qid": "Q190",
+     "description": "Supreme deity in theistic belief systems",
+     "instanceOf": [
+      "Q23847174",
+      "Q178885"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "what-s-going-on-marvin-gaye-album#3",
+   "section": "Music and lyrics",
+   "text": "\"Right On\" was a seven-minute jam influenced by funk rock and Latin soul rhythms that focused on Gaye's own divided soul in which Gaye later pleaded in falsetto, \"if you let me, I will take you to live where love is King\" after complying that \"true love can conquer hate every time\".",
+   "links": [
+    {
+     "text": "funk rock",
+     "title": "Funk rock",
+     "qid": "Q835891",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1970
+    },
+    {
+     "text": "Latin soul",
+     "title": "Latin soul",
+     "qid": "Q6496549",
+     "description": "Musical genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1961
+    }
+   ]
+  },
+  {
+   "id": "what-s-going-on-marvin-gaye-album#4",
+   "section": "Critical reception",
+   "text": "Richie Unterberger found the album somewhat overrated, writing in The Rough Guide to Rock (2003) that much of its \"meandering introspection\" paled in comparison to its three singles.",
+   "links": [
+    {
+     "text": "Richie Unterberger",
+     "title": "Richie Unterberger",
+     "qid": "Q7330590",
+     "description": "American writer; music critic (born 1962)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Rough Guide to Rock",
+     "title": "Rough Guides",
+     "qid": "Q955545",
+     "description": "Travel Company",
+     "instanceOf": [
+      "Q4830453",
+      "Q2085381",
+      "Q1320047"
+     ],
+     "year": 1982
+    }
+   ]
+  },
+  {
+   "id": "what-s-going-on-marvin-gaye-album#5",
+   "section": "Critical reception",
+   "text": "At Metacritic, which assigns a normalized rating out of 100 to reviews from mainstream critics, the album received an average score of 100, based on ten reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "normalized",
+     "title": "Standard score",
+     "qid": "Q1050272",
+     "description": "How many standard deviations apart from the mean an observed datum is",
+     "instanceOf": [
+      "Q12202238"
+     ],
+     "year": null
+    },
+    {
+     "text": "average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

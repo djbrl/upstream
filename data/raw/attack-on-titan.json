@@ -1,0 +1,411 @@
+{
+ "work": {
+  "title": "Attack on Titan",
+  "qid": "Q586025",
+  "description": "Japanese manga series and franchise",
+  "instanceOf": [
+   "Q21198342"
+  ],
+  "year": 2009,
+  "medium": "tv",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [
+    "Q3782468"
+   ],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "attack-on-titan#0",
+   "section": "Production",
+   "text": "George Wada, the anime's producer, stated that the \"Wall of Fear\" was influenced by the isolated and enclosed nature of Japanese culture.",
+   "links": [
+    {
+     "text": "George Wada",
+     "title": "George Wada",
+     "qid": "Q16960477",
+     "description": "Japanese anime producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#1",
+   "section": "Production",
+   "text": "Isayama later would confirm that Attack on Titan was inspired in part by Muv-Luv Alternative, the second installment of the Muv-Luv visual novel series.",
+   "links": [
+    {
+     "text": "Muv-Luv Alternative",
+     "title": "Muv-Luv",
+     "qid": "Q2759489",
+     "description": "Japanese media franchise",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#2",
+   "section": "Production",
+   "text": "Isayama also noted that his image of carnivorous titans was inspired by Gyaos from the Gamera franchise, The War of the Gargantuas, Man-eating Mona Lisa from the Jigoku Sensei Nūbē series, and the dinosaurs from the Jurassic Park series.",
+   "links": [
+    {
+     "text": "Gamera",
+     "title": "Gamera",
+     "qid": "Q687240",
+     "description": "Fictional monster, or kaiju",
+     "instanceOf": [
+      "Q15773347",
+      "Q18616317",
+      "Q19833563"
+     ],
+     "year": null
+    },
+    {
+     "text": "The War of the Gargantuas",
+     "title": "The War of the Gargantuas",
+     "qid": "Q1444735",
+     "description": "1966 Japanese film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1966
+    },
+    {
+     "text": "Jigoku Sensei Nūbē",
+     "title": "Hell Teacher: Jigoku Sensei Nube",
+     "qid": "Q704164",
+     "description": "Japanese manga series and its adaptations",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Jurassic Park",
+     "title": "Jurassic Park (franchise)",
+     "qid": "Q2336369",
+     "description": "American science fiction media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#3",
+   "section": "Spin-offs",
+   "text": "A chibi parody spin-off based on the series, titled Attack on Titan: Junior High (進撃！巨人中学校, Shingeki!",
+   "links": [
+    {
+     "text": "chibi",
+     "title": "Chibi (style)",
+     "qid": "Q1146647",
+     "description": "Japanese anime art style with exaggerated proportions",
+     "instanceOf": [
+      "Q122985379"
+     ],
+     "year": null
+    },
+    {
+     "text": "spin-off",
+     "title": "Spin-off (media)",
+     "qid": "Q1186399",
+     "description": "Narrative work derived from existing works",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Attack on Titan: Junior High",
+     "title": "Attack on Titan: Junior High",
+     "qid": "Q20856829",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2012
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#4",
+   "section": "Spin-offs",
+   "text": "Another manga series based on the prequel light novel series Attack on Titan: Before the Fall started serialization in Kodansha's Monthly Shōnen Sirius in August 2013, illustrated by Satoshi Shiki.",
+   "links": [
+    {
+     "text": "Attack on Titan: Before the Fall",
+     "title": "Attack on Titan: Before the Fall",
+     "qid": "Q21160018",
+     "description": "Japanese light novels series",
+     "instanceOf": [
+      "Q104213567"
+     ],
+     "year": 2011
+    },
+    {
+     "text": "Monthly Shōnen Sirius",
+     "title": "Monthly Shōnen Sirius",
+     "qid": "Q3276169",
+     "description": "Japanese manga magazine",
+     "instanceOf": [
+      "Q15296520"
+     ],
+     "year": 2005
+    },
+    {
+     "text": "Satoshi Shiki",
+     "title": "Satoshi Shiki",
+     "qid": "Q27286",
+     "description": "Japanese manga artist and illustrator",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#5",
+   "section": "Spin-offs",
+   "text": "An additional spin-off based on the No Regrets visual novel was serialized in the manga magazine Aria, titled Attack on Titan: No Regrets (進撃の巨人 悔いなき選択, Shingeki no Kyojin: Kuinaki Sentaku).",
+   "links": [
+    {
+     "text": "Aria",
+     "title": "Aria (magazine)",
+     "qid": "Q81351",
+     "description": "Japanese manga magazine",
+     "instanceOf": [
+      "Q15296520",
+      "Q24826340"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Attack on Titan: No Regrets",
+     "title": "Attack on Titan: No Regrets",
+     "qid": "Q24037178",
+     "description": "Japanese manga series",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#6",
+   "section": "Anime",
+   "text": "An anime television series based on the manga was produced by Wit Studio and directed by Tetsurō Araki.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wit Studio",
+     "title": "Wit Studio",
+     "qid": "Q14508383",
+     "description": "Japanese animation studio",
+     "instanceOf": [
+      "Q1107679",
+      "Q1480166"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Tetsurō Araki",
+     "title": "Tetsurō Araki",
+     "qid": "Q1101038",
+     "description": "Japanese animator and director (born 1976)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#7",
+   "section": "Anime",
+   "text": "Two original animation DVD (OAD) episodes, based on the Attack on Titan: No Regrets prequel manga, were bundled with the 15th and 16th volumes of the main series, released on December 9, 2014, and April 9, 2015, respectively.",
+   "links": [
+    {
+     "text": "original animation DVD",
+     "title": "Original video animation",
+     "qid": "Q220898",
+     "description": "Anime designed for release to home video",
+     "instanceOf": [
+      "Q81941037"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#8",
+   "section": "Video games",
+   "text": "A set of Attack on Titan costumes was added to Dead or Alive 5 Last Round in July 2016, alongside a playable arena based on Wall Rose during an attack by the Colossal Titan.",
+   "links": [
+    {
+     "text": "Dead or Alive 5 Last Round",
+     "title": "Dead or Alive 5 Last Round",
+     "qid": "Q18340979",
+     "description": "2015 video game",
+     "instanceOf": [
+      "Q7889",
+      "Q112144412"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#9",
+   "section": "Other media",
+   "text": "From January 23 to May 10, 2015, Universal Studios Japan hosted attractions based on Attack on Titan.",
+   "links": [
+    {
+     "text": "Universal Studios Japan",
+     "title": "Universal Studios Japan",
+     "qid": "Q1375103",
+     "description": "Theme park in Osaka, Japan",
+     "instanceOf": [
+      "Q2416723"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#10",
+   "section": "Sales",
+   "text": "Based on a December 16, 2023, survey conducted by Nikkei Entertainment, the fanbase of Attack on Titan within Japan has an average age of 33 years, and a male-to-female ratio that skews 40:60.",
+   "links": [
+    {
+     "text": "Nikkei Entertainment",
+     "title": "Nikkei Business Publications",
+     "qid": "Q7035171",
+     "description": "Japanese book and magazine publisher",
+     "instanceOf": [
+      "Q2085381"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#11",
+   "section": "Critical response",
+   "text": "In 2013, media linked to a 2010 blog post by Isayama indicating that the design of the character Dot Pixis was based on the Imperial Japanese General Akiyama Yoshifuru, whose war record included atrocities during Japanese occupation of Korea and China, such as allowing the Port Arthur massacre to occur.",
+   "links": [
+    {
+     "text": "Dot Pixis",
+     "title": "List of Attack on Titan characters",
+     "qid": "Q13369466",
+     "description": "",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    },
+    {
+     "text": "Imperial Japanese",
+     "title": "Empire of Japan",
+     "qid": "Q188712",
+     "description": "Japanese nation state from 1868 to 1947",
+     "instanceOf": [
+      "Q3024240",
+      "Q48349"
+     ],
+     "year": 1868
+    },
+    {
+     "text": "General",
+     "title": "Military star ranking",
+     "qid": "Q111953793",
+     "description": "Terminology for general and flag officers",
+     "instanceOf": [
+      "Q526719"
+     ],
+     "year": null
+    },
+    {
+     "text": "Akiyama Yoshifuru",
+     "title": "Akiyama Yoshifuru",
+     "qid": "Q419492",
+     "description": "Japanese general (1859–1930)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Japanese occupation of Korea",
+     "title": "Korea under Japanese rule",
+     "qid": "Q503585",
+     "description": "1910–1945 colony of the Empire of Japan",
+     "instanceOf": [
+      "Q133156",
+      "Q19953632",
+      "Q1048835"
+     ],
+     "year": 1910
+    },
+    {
+     "text": "China",
+     "title": "Second Sino-Japanese War",
+     "qid": "Q170314",
+     "description": "1937–1945 conflict in East Asia",
+     "instanceOf": [
+      "Q198"
+     ],
+     "year": 1937
+    },
+    {
+     "text": "Port Arthur massacre",
+     "title": "Port Arthur massacre (China)",
+     "qid": "Q708189",
+     "description": "1894 massacre by the Japanese army",
+     "instanceOf": [
+      "Q3199915"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "attack-on-titan#12",
+   "section": "Critical response",
+   "text": "An Internet flame war about the general and his influence on the character ensued on Isayama's blog and included death threats to the author.",
+   "links": [
+    {
+     "text": "Internet flame war",
+     "title": "Flaming (internet term)",
+     "qid": "Q277503",
+     "description": "Act of insulting and offending people on the internet",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

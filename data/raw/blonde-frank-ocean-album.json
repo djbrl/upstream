@@ -1,0 +1,253 @@
+{
+ "work": {
+  "title": "Blonde (Frank Ocean album)",
+  "qid": "Q26450992",
+  "description": "2016 studio album by Frank Ocean",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2016,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q357645"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "blonde-frank-ocean-album#0",
+   "section": "Lead",
+   "text": "Blonde features an abstract and experimental sound in comparison to Ocean's previous releases, encompassing styles such as R&B, pop, soul, avant-garde, indie rock, electronica, psychedelia, and hip-hop.",
+   "links": [
+    {
+     "text": "R&B",
+     "title": "Contemporary R&B",
+     "qid": "Q850412",
+     "description": "Rhythm and blues music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "pop",
+     "title": "Pop music",
+     "qid": "Q37073",
+     "description": "Genre of music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1950
+    },
+    {
+     "text": "soul",
+     "title": "Soul music",
+     "qid": "Q131272",
+     "description": "Genre of music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "avant-garde",
+     "title": "Avant-garde music",
+     "qid": "Q2332751",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1945
+    },
+    {
+     "text": "indie rock",
+     "title": "Indie rock",
+     "qid": "Q183504",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "electronica",
+     "title": "Electronica",
+     "qid": "Q817138",
+     "description": "Broad group of electronic-based music genres",
+     "instanceOf": [
+      "Q188451",
+      "Q28820001"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "psychedelia",
+     "title": "Psychedelic music",
+     "qid": "Q846119",
+     "description": "Range of popular music styles and genres",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1964
+    },
+    {
+     "text": "hip-hop",
+     "title": "Hip-hop",
+     "qid": "Q11401",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1973
+    }
+   ]
+  },
+  {
+   "id": "blonde-frank-ocean-album#1",
+   "section": "Lead",
+   "text": "The album's themes surround Ocean dealing with his masculinity and emotions, inspired by sexual experiences, heartbreak, loss, duality, and trauma.",
+   "links": [
+    {
+     "text": "masculinity",
+     "title": "Masculinity",
+     "qid": "Q1076509",
+     "description": "Attributes associated with men",
+     "instanceOf": [
+      "Q15404978",
+      "Q139885513"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blonde-frank-ocean-album#2",
+   "section": "Music and composition",
+   "text": "Besides the Beatles, the album draws influences from Stevie Wonder.",
+   "links": [
+    {
+     "text": "Stevie Wonder",
+     "title": "Stevie Wonder",
+     "qid": "Q714",
+     "description": "American musician (born 1950)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blonde-frank-ocean-album#3",
+   "section": "Music and composition",
+   "text": "Additionally, the Beach Boys' de facto leader Brian Wilson is recognized as a strong influence on the album's lush arrangements and layered vocal harmonies.",
+   "links": [
+    {
+     "text": "Brian Wilson",
+     "title": "Brian Wilson",
+     "qid": "Q313013",
+     "description": "American musician (1942–2025)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blonde-frank-ocean-album#4",
+   "section": "Music and composition",
+   "text": "The track \"Seigfried\" interpolates a spoken word part by Elliott Smith and \"White Ferrari\" borrows musical elements from the Beatles' song \"Here, There and Everywhere\", while \"Close to You\" incorporates a Stevie Wonder sample.",
+   "links": [
+    {
+     "text": "Seigfried",
+     "title": "Seigfried (song)",
+     "qid": "Q135104518",
+     "description": "2016 song by Frank Ocean",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    },
+    {
+     "text": "Elliott Smith",
+     "title": "Elliott Smith",
+     "qid": "Q210428",
+     "description": "American musician (1969–2003)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "White Ferrari",
+     "title": "White Ferrari",
+     "qid": "Q131513360",
+     "description": "2016 song by Frank Ocean",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    },
+    {
+     "text": "Here, There and Everywhere",
+     "title": "Here, There and Everywhere",
+     "qid": "Q1343063",
+     "description": "1966 song by the Beatles",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1966
+    }
+   ]
+  },
+  {
+   "id": "blonde-frank-ocean-album#5",
+   "section": "Critical reception",
+   "text": "At Metacritic, which assigns a normalized rating out of 100 to reviews from professional critics, the album received an average score of 87, based on 38 reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "normalized",
+     "title": "Standard score",
+     "qid": "Q1050272",
+     "description": "How many standard deviations apart from the mean an observed datum is",
+     "instanceOf": [
+      "Q12202238"
+     ],
+     "year": null
+    },
+    {
+     "text": "average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,164 @@
+{
+ "work": {
+  "title": "Ex Machina (film)",
+  "qid": "Q16635326",
+  "description": "2014 film by Alex Garland",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2015,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q542634"
+   ],
+   "screenwriter": [
+    "Q542634"
+   ],
+   "composer": [
+    "Q18921422",
+    "Q1373294"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "ex-machina-film#0",
+   "section": "Production",
+   "text": "Besides the Turing test, the film references the Chinese room thought experiment, as well as Mary's room, a thought experiment about a scientist who has studied, but never experienced, the concept of colour.",
+   "links": [
+    {
+     "text": "Chinese room",
+     "title": "Chinese room",
+     "qid": "Q304726",
+     "description": "Thought experiment on artificial intelligence",
+     "instanceOf": [
+      "Q186619",
+      "Q147027"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Mary's room",
+     "title": "Knowledge argument",
+     "qid": "Q1068312",
+     "description": "Thought experiment in the philosophy of mind",
+     "instanceOf": [
+      "Q147027"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ex-machina-film#1",
+   "section": "Production",
+   "text": "Other inspirations came from films like 2001: A Space Odyssey, Altered States, and books written by Ludwig Wittgenstein, Ray Kurzweil, and others.",
+   "links": [
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Altered States",
+     "title": "Altered States",
+     "qid": "Q1194524",
+     "description": "1980 film by Ken Russell",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Ludwig Wittgenstein",
+     "title": "Ludwig Wittgenstein",
+     "qid": "Q9391",
+     "description": "Austrian philosopher and logician (1889–1951)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ray Kurzweil",
+     "title": "Ray Kurzweil",
+     "qid": "Q298341",
+     "description": "American computer scientist, author and futurist (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "ex-machina-film#2",
+   "section": "Production",
+   "text": "It is also influenced by William Shakespeare's The Tempest.",
+   "links": [
+    {
+     "text": "William Shakespeare",
+     "title": "William Shakespeare",
+     "qid": "Q692",
+     "description": "English playwright and poet (1564–1616)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Tempest",
+     "title": "The Tempest",
+     "qid": "Q86440",
+     "description": "Play by William Shakespeare",
+     "instanceOf": [
+      "Q116476516"
+     ],
+     "year": 1623
+    }
+   ]
+  },
+  {
+   "id": "ex-machina-film#3",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 78 out of 100, based on 42 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,276 @@
+{
+ "work": {
+  "title": "Red Dead Redemption 2",
+  "qid": "Q27438121",
+  "description": "2018 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 2018,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [
+    "Q935340"
+   ],
+   "composer": [
+    "Q55637894"
+   ],
+   "developer": [
+    "Q959329"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "red-dead-redemption-2#0",
+   "section": "Lead",
+   "text": "They drew influence from real locations as opposed to film or art, focused on creating an accurate reflection of the time with the game's characters and world.",
+   "links": [
+    {
+     "text": "the game's characters",
+     "title": "List of Red Dead Redemption 2 characters",
+     "qid": "Q60978407",
+     "description": "Characters in the 2018 video game Red Dead Redemption 2",
+     "instanceOf": [
+      "Q63032896"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "red-dead-redemption-2#1",
+   "section": "Development",
+   "text": "Rockstar's Vice President of Creativity Dan Houser was inspired by film and literature when writing the game, though he avoided contemporary works to avoid being accused of stealing ideas.",
+   "links": [
+    {
+     "text": "Dan Houser",
+     "title": "Dan Houser",
+     "qid": "Q935340",
+     "description": "English video game producer (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "red-dead-redemption-2#2",
+   "section": "Sales",
+   "text": "VentureBeat's Dean Takahashi noted the game likely broke-even in its first week and, based on analyst estimates, would begin to earn a profit by December 2018.",
+   "links": [
+    {
+     "text": "VentureBeat",
+     "title": "VentureBeat",
+     "qid": "Q4052640",
+     "description": "American technology news and analysis website",
+     "instanceOf": [
+      "Q35127",
+      "Q17232649",
+      "Q43229",
+      "Q11032"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "Dean Takahashi",
+     "title": "Dean Takahashi",
+     "qid": "Q4450128",
+     "description": "American journalist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "broke-even",
+     "title": "Break-even",
+     "qid": "Q15213823",
+     "description": "Point of balance at which neither a profit nor a loss is made",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "profit",
+     "title": "Profit (economics)",
+     "qid": "Q26911",
+     "description": "Concept in economics",
+     "instanceOf": [
+      "Q29028649"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "red-dead-redemption-2#3",
+   "section": "Legal disputes",
+   "text": "Kotaku's Keza MacDonald similarly described the events as \"extraordinary\" as it likely meant Take-Two argued the information was a trade secret and Trusted Reviews was unable to use a public interest defense; she added \"it might prove to be influential\" and prevent publications from leaking information, even if obtained legally.",
+   "links": [
+    {
+     "text": "trade secret",
+     "title": "Trade secret",
+     "qid": "Q602938",
+     "description": "Business information kept secret to gain or maintain a competitive advantage",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "public interest defense",
+     "title": "Public interest defence",
+     "qid": "Q7257921",
+     "description": "Legal defence",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "red-dead-redemption-2#4",
+   "section": "Critical reassessment",
+   "text": "Since its release, Red Dead Redemption 2 has been cited as one of the greatest video games ever made.",
+   "links": [
+    {
+     "text": "greatest video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "red-dead-redemption-2#5",
+   "section": "Cultural influence",
+   "text": "Game footage was used in the first music video for \"Old Town Road\" by Lil Nas X in December, which scholars saw as the influence of the game on Western culture and country music.",
+   "links": [
+    {
+     "text": "Old Town Road",
+     "title": "Old Town Road",
+     "qid": "Q62587323",
+     "description": "2018 debut single by Lil Nas X",
+     "instanceOf": [
+      "Q134556",
+      "Q55850593"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Lil Nas X",
+     "title": "Lil Nas X",
+     "qid": "Q62591281",
+     "description": "American rapper and singer (born 1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "country music",
+     "title": "Country music",
+     "qid": "Q83440",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451",
+      "Q589183"
+     ],
+     "year": 1920
+    }
+   ]
+  },
+  {
+   "id": "red-dead-redemption-2#6",
+   "section": "Cultural influence",
+   "text": "The Legend of Zelda: Tears of the Kingdom (2023) producer Eiji Aonuma said open world games like Red Dead Redemption 2 inspired the developers.",
+   "links": [
+    {
+     "text": "The Legend of Zelda: Tears of the Kingdom",
+     "title": "The Legend of Zelda: Tears of the Kingdom",
+     "qid": "Q64577191",
+     "description": "2023 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2023
+    },
+    {
+     "text": "Eiji Aonuma",
+     "title": "Eiji Aonuma",
+     "qid": "Q731575",
+     "description": "Japanese video game designer and producer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "red-dead-redemption-2#7",
+   "section": "Cultural influence",
+   "text": "In late 2021, University of Tennessee professor Tore Olsson started teaching \"Red Dead America\", a class about United States history in the late nineteenth and early twentieth centuries, including the frontier myth, Jim Crow laws, settler colonialism, and women's suffrage, inspired by the lack of academic discourse surrounding the game's history.",
+   "links": [
+    {
+     "text": "University of Tennessee",
+     "title": "University of Tennessee",
+     "qid": "Q1150105",
+     "description": "Public university in Knoxville, Tennessee, U.S.",
+     "instanceOf": [
+      "Q875538",
+      "Q15936437",
+      "Q7638697",
+      "Q615150",
+      "Q23002039",
+      "Q123705",
+      "Q3918"
+     ],
+     "year": 1794
+    },
+    {
+     "text": "frontier myth",
+     "title": "Frontier myth",
+     "qid": "Q5506051",
+     "description": "Influential myth in American culture",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Jim Crow laws",
+     "title": "Jim Crow laws",
+     "qid": "Q865365",
+     "description": "Laws enforcing racial segregation in the U.S.",
+     "instanceOf": [],
+     "year": 1870
+    },
+    {
+     "text": "settler colonialism",
+     "title": "Settler colonialism",
+     "qid": "Q716815",
+     "description": "Colonialism which replaces natives with settlers",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "women's suffrage",
+     "title": "Women's suffrage in the United States",
+     "qid": "Q3246745",
+     "description": "",
+     "instanceOf": [
+      "Q74817647",
+      "Q49773"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

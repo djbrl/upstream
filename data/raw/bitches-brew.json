@@ -1,0 +1,218 @@
+{
+ "work": {
+  "title": "Bitches Brew",
+  "qid": "Q804096",
+  "description": "1970 studio album by Miles Davis",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1970,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q93341"
+   ],
+   "creator": [
+    "Q213890"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "bitches-brew#0",
+   "section": "Lead",
+   "text": "With these instruments, such as the electric piano and guitar, Davis departed from traditional jazz rhythms in favor of loose, rock-influenced arrangements based on improvisation.",
+   "links": [
+    {
+     "text": "electric piano",
+     "title": "Electric piano",
+     "qid": "Q1136507",
+     "description": "Electro-mechanical keyboard musical instrument",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "guitar",
+     "title": "Electric guitar",
+     "qid": "Q78987",
+     "description": "Electrical string musical instrument",
+     "instanceOf": [
+      "Q110295396"
+     ],
+     "year": 1932
+    }
+   ]
+  },
+  {
+   "id": "bitches-brew#1",
+   "section": "Lead",
+   "text": "In subsequent years, Bitches Brew gained recognition as one of jazz's greatest albums and a progenitor of the jazz rock genre, as well as a major influence on rock and '70s crossover musicians.",
+   "links": [
+    {
+     "text": "jazz rock",
+     "title": "Jazz fusion",
+     "qid": "Q105527",
+     "description": "Music genre combining jazz methods with rock music, funk, and rhythm and blues",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1950
+    }
+   ]
+  },
+  {
+   "id": "bitches-brew#2",
+   "section": "Background and recording",
+   "text": "At this point in his career Davis was influenced by contemporary rock and funk music, Zawinul's playing with Cannonball Adderley, and the work of English composer Paul Buckmaster.",
+   "links": [
+    {
+     "text": "Cannonball Adderley",
+     "title": "Cannonball Adderley",
+     "qid": "Q110477",
+     "description": "American jazz saxophonist (1928–1975)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Paul Buckmaster",
+     "title": "Paul Buckmaster",
+     "qid": "Q374682",
+     "description": "British cellist and composer (1946–2017)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "bitches-brew#3",
+   "section": "Post-production",
+   "text": "Macero, who has a classical education and was most likely inspired by '50s and '60s French musique concrète experiments, used tape editing as a form of arranging and composition.",
+   "links": [
+    {
+     "text": "musique concrète",
+     "title": "Musique concrète",
+     "qid": "Q823560",
+     "description": "Form of electroacoustic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1948
+    }
+   ]
+  },
+  {
+   "id": "bitches-brew#4",
+   "section": "Reception and legacy",
+   "text": "Thom Yorke, singer of the English rock band Radiohead, cited it as an influence on their 1997 album OK Computer: \"It was building something up and watching it fall apart, that's the beauty of it.",
+   "links": [
+    {
+     "text": "Thom Yorke",
+     "title": "Thom Yorke",
+     "qid": "Q188668",
+     "description": "English musician (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Radiohead",
+     "title": "Radiohead",
+     "qid": "Q44190",
+     "description": "English rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "OK Computer",
+     "title": "OK Computer",
+     "qid": "Q202996",
+     "description": "1997 studio album by Radiohead",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "bitches-brew#5",
+   "section": "Reception and legacy",
+   "text": "The album has also left a mark on ambient and electronic music: Brian Eno, along with Aphex Twin, Tricky, Can, Portishead, and Flying Lotus, have all cited it as an influence.",
+   "links": [
+    {
+     "text": "Brian Eno",
+     "title": "Brian Eno",
+     "qid": "Q569003",
+     "description": "English musician and producer (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Aphex Twin",
+     "title": "Aphex Twin",
+     "qid": "Q223161",
+     "description": "British electronic musician (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tricky",
+     "title": "Tricky (rapper)",
+     "qid": "Q313627",
+     "description": "British musician and record producer (born 1968)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Can",
+     "title": "Can (band)",
+     "qid": "Q170132",
+     "description": "German experimental rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1968
+    },
+    {
+     "text": "Portishead",
+     "title": "Portishead (band)",
+     "qid": "Q191352",
+     "description": "English band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Flying Lotus",
+     "title": "Flying Lotus",
+     "qid": "Q139121",
+     "description": "American musician and record producer (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

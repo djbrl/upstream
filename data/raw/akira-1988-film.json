@@ -1,0 +1,982 @@
+{
+ "work": {
+  "title": "Akira (1988 film)",
+  "qid": "Q1905968",
+  "description": "1988 Japanese animated film by Katsuhiro Otomo",
+  "instanceOf": [
+   "Q20650540"
+  ],
+  "year": 1988,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q378710"
+   ],
+   "screenwriter": [
+    "Q1284710",
+    "Q378710"
+   ],
+   "composer": [
+    "Q332929"
+   ],
+   "developer": [],
+   "performer": [
+    "Q840958"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "akira-1988-film#0",
+   "section": "Lead",
+   "text": "Akira (Japanese: アキラ, pronounced [aꜜkiɾa]) is a 1988 Japanese animated cyberpunk action thriller film directed by Katsuhiro Otomo, produced by Ryōhei Suzuki and Shunzō Katō, and written by Otomo and Izo Hashimoto, based on Otomo's 1982 manga Akira.",
+   "links": [
+    {
+     "text": "Japanese",
+     "title": "Japanese language",
+     "qid": "Q5287",
+     "description": "Japonic language",
+     "instanceOf": [
+      "Q33742",
+      "Q1288568",
+      "Q1322198"
+     ],
+     "year": null
+    },
+    {
+     "text": "Japanese animated",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "cyberpunk",
+     "title": "Cyberpunk",
+     "qid": "Q174526",
+     "description": "Science fiction subgenre in a futuristic dystopian setting",
+     "instanceOf": [
+      "Q1194240",
+      "Q1406161",
+      "Q11796169"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "action thriller film",
+     "title": "Action film",
+     "qid": "Q188473",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Katsuhiro Otomo",
+     "title": "Katsuhiro Otomo",
+     "qid": "Q378710",
+     "description": "Japanese manga artist and filmmaker (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Izo Hashimoto",
+     "title": "Izo Hashimoto",
+     "qid": "Q1284710",
+     "description": "Japanese screenwriter and film director (1954–2026)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Akira",
+     "title": "Akira (manga)",
+     "qid": "Q91486",
+     "description": "Japanese manga series by Katsuhiro Otomo",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#1",
+   "section": "Lead",
+   "text": "A landmark in Japanese animation, the film is widely cited as an influential work in the development of anime, adult animation, and Japanese cyberpunk.",
+   "links": [
+    {
+     "text": "Japanese cyberpunk",
+     "title": "Japanese cyberpunk",
+     "qid": "Q4538441",
+     "description": "Subgenre of science fiction produced in Japan",
+     "instanceOf": [
+      "Q5484828"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#2",
+   "section": "Lead",
+   "text": "The film had a massive impact on popular culture worldwide, paving the way for the growth of anime and Japanese popular culture in the Western world, as well as influencing numerous works in animation, comics, film, music, television, and video games.",
+   "links": [
+    {
+     "text": "Japanese popular culture",
+     "title": "Japanese popular culture",
+     "qid": "Q6158957",
+     "description": "",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#3",
+   "section": "Production",
+   "text": "He agreed to an anime film adaptation of the series on the condition that he retained creative control of the project – this insistence was based on his experiences working on Harmagedon.",
+   "links": [
+    {
+     "text": "Harmagedon",
+     "title": "Genma Wars",
+     "qid": "Q2070686",
+     "description": "Japanese science fiction media franchise",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#4",
+   "section": "Production",
+   "text": "He had great difficulty completing the manga; Otomo has stated that the inspiration for its conclusion arose from a conversation that he had with Alejandro Jodorowsky.",
+   "links": [
+    {
+     "text": "Alejandro Jodorowsky",
+     "title": "Alejandro Jodorowsky",
+     "qid": "Q263730",
+     "description": "Chilean and French filmmaker (born 1929)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#5",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, the film has an approval score of 88% based on 103 reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#6",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 68 out of 100, based on 22 critics, indicating \"generally favorable\" reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#7",
+   "section": "Critical response",
+   "text": "Nicholls identified influences from Theodore Sturgeon's More Than Human (1953), particularly in the relationship between adolescent alienation and psychic abilities, as well as the works of Philip K.",
+   "links": [
+    {
+     "text": "Theodore Sturgeon",
+     "title": "Theodore Sturgeon",
+     "qid": "Q240253",
+     "description": "American speculative fiction writer (1918–1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "More Than Human",
+     "title": "More Than Human",
+     "qid": "Q845613",
+     "description": "1953 novel by Theodore Sturgeon",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1953
+    },
+    {
+     "text": "Philip K. Dick",
+     "title": "Philip K. Dick",
+     "qid": "Q171091",
+     "description": "American science fiction author (1928–1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#8",
+   "section": "Video games",
+   "text": "International Computer Entertainment produced a video game based on Akira for the Amiga and Amiga CD32 in 1994.",
+   "links": [
+    {
+     "text": "Amiga",
+     "title": "Amiga",
+     "qid": "Q100047",
+     "description": "Family of personal computers sold by Commodore",
+     "instanceOf": [
+      "Q62008942"
+     ],
+     "year": 1985
+    },
+    {
+     "text": "Amiga CD32",
+     "title": "Amiga CD32",
+     "qid": "Q695161",
+     "description": "1993 video game console",
+     "instanceOf": [
+      "Q115187350"
+     ],
+     "year": 1993
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#9",
+   "section": "Legacy",
+   "text": "Phelim O'Neill of the Guardian drew a parallel on Akira's influence on the science-fiction genre to Blade Runner and Stanley Kubrick's 2001: A Space Odyssey.",
+   "links": [
+    {
+     "text": "Guardian",
+     "title": "The Guardian",
+     "qid": "Q11148",
+     "description": "British national daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q11032"
+     ],
+     "year": 1821
+    },
+    {
+     "text": "Blade Runner",
+     "title": "Blade Runner",
+     "qid": "Q184843",
+     "description": "1982 film by Ridley Scott",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Stanley Kubrick",
+     "title": "Stanley Kubrick",
+     "qid": "Q2001",
+     "description": "American filmmaker and photographer (1928–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#10",
+   "section": "Legacy",
+   "text": "Rob Garratt of South China Morning Post called Akira one of \"the most influential sci-fi visions ever realised\" on film, comparable to the influence of Blade Runner.",
+   "links": [
+    {
+     "text": "South China Morning Post",
+     "title": "South China Morning Post",
+     "qid": "Q1198574",
+     "description": "Hong Kong English-language newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1153191"
+     ],
+     "year": 1903
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#11",
+   "section": "Cultural influence",
+   "text": "Naruto author Masashi Kishimoto, for example, recalled being fascinated with the way the poster was made and wished to imitate series' creator Katsuhiro Otomo's style.",
+   "links": [
+    {
+     "text": "Naruto",
+     "title": "Naruto",
+     "qid": "Q26971382",
+     "description": "Japanese manga series by Masashi Kishimoto",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Masashi Kishimoto",
+     "title": "Masashi Kishimoto",
+     "qid": "Q1993",
+     "description": "Japanese manga artist (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#12",
+   "section": "Cultural influence",
+   "text": "It inspired a wave of Japanese science fiction and cyberpunk works, including manga and anime series such as Ghost in the Shell, Battle Angel Alita, Cowboy Bebop, Serial Experiments Lain, and Elfen Lied, live-action Japanese films such as Tetsuo: The Iron Man, and video games such as Hideo Kojima's Snatcher, Policenauts and Metal Gear Solid, and Square Enix's Final Fantasy VII.",
+   "links": [
+    {
+     "text": "Ghost in the Shell",
+     "title": "Ghost in the Shell",
+     "qid": "Q92580",
+     "description": "Japanese cyberpunk media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": null
+    },
+    {
+     "text": "Battle Angel Alita",
+     "title": "Battle Angel Alita",
+     "qid": "Q810987",
+     "description": "Japanese cyberpunk manga series and its adaptations",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Cowboy Bebop",
+     "title": "Cowboy Bebop",
+     "qid": "Q101244908",
+     "description": "1998 space western anime television series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Serial Experiments Lain",
+     "title": "Serial Experiments Lain",
+     "qid": "Q858387",
+     "description": "1998 television anime series",
+     "instanceOf": [
+      "Q63952888"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Elfen Lied",
+     "title": "Elfen Lied",
+     "qid": "Q214771",
+     "description": "Japanese manga series by Lynn Okamoto",
+     "instanceOf": [
+      "Q21198342"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Japanese films",
+     "title": "Cinema of Japan",
+     "qid": "Q850204",
+     "description": "",
+     "instanceOf": [
+      "Q67515288"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tetsuo: The Iron Man",
+     "title": "Tetsuo: The Iron Man",
+     "qid": "Q185884",
+     "description": "1989 film by Shinya Tsukamoto",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Hideo Kojima",
+     "title": "Hideo Kojima",
+     "qid": "Q315577",
+     "description": "Japanese video game designer (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Snatcher",
+     "title": "Snatcher (video game)",
+     "qid": "Q1288651",
+     "description": "1988 adventure game directed by Hideo Kojima",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Policenauts",
+     "title": "Policenauts",
+     "qid": "Q2632560",
+     "description": "1994 visual novel directed by Hideo Kojima",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Metal Gear Solid",
+     "title": "Metal Gear Solid (video game)",
+     "qid": "Q6582527",
+     "description": "1998 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Square Enix",
+     "title": "Square Enix",
+     "qid": "Q207784",
+     "description": "Japanese entertainment company",
+     "instanceOf": [
+      "Q210167",
+      "Q1320047",
+      "Q1137109",
+      "Q59284933",
+      "Q891723"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Final Fantasy VII",
+     "title": "Final Fantasy VII",
+     "qid": "Q214232",
+     "description": "1997 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#13",
+   "section": "Cultural influence",
+   "text": "Outside of Japan, Akira has been cited as a major influence on Hollywood films such as The Matrix, Dark City, Kill Bill, Chronicle, Looper, The Dark Knight, Midnight Special, Inception, Pacific Rim, Godzilla, Spider-Man: Into the Spider-Verse, Puss in Boots: The Last Wish, and Predator: Killer of Killers, television shows such as Stranger Things, and video games such as Core Design's Switchblade, Valve's Half-Life series, and Dontnod Entertainment's Remember Me.",
+   "links": [
+    {
+     "text": "Hollywood films",
+     "title": "Cinema of the United States",
+     "qid": "Q380675",
+     "description": "",
+     "instanceOf": [
+      "Q67515288"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Matrix",
+     "title": "The Matrix",
+     "qid": "Q83495",
+     "description": "1999 film by the Wachowskis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Dark City",
+     "title": "Dark City (1998 film)",
+     "qid": "Q1127281",
+     "description": "1998 film by Alex Proyas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "Kill Bill",
+     "title": "Kill Bill: Volume 1",
+     "qid": "Q165325",
+     "description": "2003 American film by Quentin Tarantino",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Chronicle",
+     "title": "Chronicle (film)",
+     "qid": "Q1087883",
+     "description": "2012 American found-footage psychological thriller superhero film by Josh Trank",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "Looper",
+     "title": "Looper (film)",
+     "qid": "Q53719",
+     "description": "2012 film by Rian Johnson",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2012
+    },
+    {
+     "text": "The Dark Knight",
+     "title": "The Dark Knight",
+     "qid": "Q163872",
+     "description": "2008 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Midnight Special",
+     "title": "Midnight Special (film)",
+     "qid": "Q17025594",
+     "description": "2016 film by Jeff Nichols",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Inception",
+     "title": "Inception",
+     "qid": "Q25188",
+     "description": "2010 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    },
+    {
+     "text": "Pacific Rim",
+     "title": "Pacific Rim (film)",
+     "qid": "Q1388653",
+     "description": "2013 American film by Guillermo del Toro",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2013
+    },
+    {
+     "text": "Godzilla",
+     "title": "Godzilla (2014 film)",
+     "qid": "Q7731172",
+     "description": "Film by Gareth Edwards",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2014
+    },
+    {
+     "text": "Spider-Man: Into the Spider-Verse",
+     "title": "Spider-Man: Into the Spider-Verse",
+     "qid": "Q29588607",
+     "description": "2018 animated superhero film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2018
+    },
+    {
+     "text": "Puss in Boots: The Last Wish",
+     "title": "Puss in Boots: The Last Wish",
+     "qid": "Q31271384",
+     "description": "2022 DreamWorks Animation film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2022
+    },
+    {
+     "text": "Predator: Killer of Killers",
+     "title": "Predator: Killer of Killers",
+     "qid": "Q130639284",
+     "description": "2025 film by Dan Trachtenberg",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2025
+    },
+    {
+     "text": "Stranger Things",
+     "title": "Stranger Things",
+     "qid": "Q19798734",
+     "description": "American television series (2016–2025)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Core Design",
+     "title": "Core Design",
+     "qid": "Q869104",
+     "description": "Former British video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Switchblade",
+     "title": "Switchblade (video game)",
+     "qid": "Q659990",
+     "description": "1989 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 1989
+    },
+    {
+     "text": "Valve",
+     "title": "Valve Corporation",
+     "qid": "Q193559",
+     "description": "American video game company",
+     "instanceOf": [
+      "Q210167",
+      "Q1058914",
+      "Q1137109",
+      "Q1055701"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Half-Life",
+     "title": "Half-Life (series)",
+     "qid": "Q752241",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    },
+    {
+     "text": "Dontnod Entertainment",
+     "title": "Don't Nod",
+     "qid": "Q3036861",
+     "description": "French video game developer",
+     "instanceOf": [
+      "Q210167",
+      "Q43229"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Remember Me",
+     "title": "Remember Me (video game)",
+     "qid": "Q2351397",
+     "description": "2013 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2013
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#14",
+   "section": "Cultural influence",
+   "text": "John Gaeta cited Akira as artistic inspiration for the bullet time effect in The Matrix films.",
+   "links": [
+    {
+     "text": "John Gaeta",
+     "title": "John Gaeta",
+     "qid": "Q11305",
+     "description": "American visual effects designer (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "bullet time",
+     "title": "Bullet time",
+     "qid": "Q1004422",
+     "description": "Visual effect",
+     "instanceOf": [
+      "Q125561428"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Matrix films",
+     "title": "The Matrix (franchise)",
+     "qid": "Q13014087",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#15",
+   "section": "Cultural influence",
+   "text": "Akira has also been credited with influencing the Star Wars franchise, including the prequel film trilogy and the Clone Wars film and television series.",
+   "links": [
+    {
+     "text": "Star Wars",
+     "title": "Star Wars",
+     "qid": "Q462",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q431289",
+      "Q130371093"
+     ],
+     "year": 1977
+    },
+    {
+     "text": "prequel film trilogy",
+     "title": "Star Wars prequel trilogy",
+     "qid": "Q25540924",
+     "description": "Second film trilogy in the Star Wars franchise",
+     "instanceOf": [
+      "Q13593818",
+      "Q678345"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "Clone Wars",
+     "title": "Clone Wars",
+     "qid": "Q1133061",
+     "description": "Fictional war in Star Wars",
+     "instanceOf": [
+      "Q17198419"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#16",
+   "section": "Cultural influence",
+   "text": "Todd McFarlane cited Akira as an influence on HBO animated television series Spawn.",
+   "links": [
+    {
+     "text": "Todd McFarlane",
+     "title": "Todd McFarlane",
+     "qid": "Q352460",
+     "description": "Canadian comic book creator and entrepreneur (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "HBO",
+     "title": "HBO",
+     "qid": "Q23633",
+     "description": "American pay television network",
+     "instanceOf": [
+      "Q1762059",
+      "Q92483361"
+     ],
+     "year": 1972
+    },
+    {
+     "text": "Spawn",
+     "title": "Todd McFarlane's Spawn",
+     "qid": "Q3106852",
+     "description": "American adult animated superhero television series",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1997
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#17",
+   "section": "Cultural influence",
+   "text": "Kanye West cited Akira as a major influence on his work, and he paid homage to the film in the \"Stronger\" (2007) music video.",
+   "links": [
+    {
+     "text": "Kanye West",
+     "title": "Kanye West",
+     "qid": "Q15935",
+     "description": "American rapper and producer (born 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Stronger",
+     "title": "Stronger (Kanye West song)",
+     "qid": "Q2018005",
+     "description": "2007 single by Kanye West",
+     "instanceOf": [
+      "Q134556",
+      "Q7366"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#18",
+   "section": "Cultural influence",
+   "text": "Deus Ex: Mankind Divided video game developer Eidos Montréal also paid homage to the film's poster.",
+   "links": [
+    {
+     "text": "Deus Ex: Mankind Divided",
+     "title": "Deus Ex: Mankind Divided",
+     "qid": "Q19772510",
+     "description": "2016 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2016
+    },
+    {
+     "text": "Eidos Montréal",
+     "title": "Eidos-Montréal",
+     "qid": "Q5348820",
+     "description": "Canadian video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 2007
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#19",
+   "section": "Cultural influence",
+   "text": "The 2000 South Park episode \"Trapper Keeper\" contains references to Akira, such as one of the characters transforming into a giant blob organism before absorbing several other characters, similar to the film.",
+   "links": [
+    {
+     "text": "South Park",
+     "title": "South Park",
+     "qid": "Q16538",
+     "description": "American animated sitcom",
+     "instanceOf": [
+      "Q117467246"
+     ],
+     "year": 1997
+    },
+    {
+     "text": "Trapper Keeper",
+     "title": "Trapper Keeper (South Park)",
+     "qid": "Q734641",
+     "description": "12th episode of the 4th season of South Park",
+     "instanceOf": [
+      "Q21191270"
+     ],
+     "year": 2000
+    }
+   ]
+  },
+  {
+   "id": "akira-1988-film#20",
+   "section": "Cultural influence",
+   "text": "The music video for Grimes's \"Delete Forever\" pays homage to Tetsuo's penultimate moments on the Olympic throne.",
+   "links": [
+    {
+     "text": "Grimes",
+     "title": "Grimes",
+     "qid": "Q117970",
+     "description": "Canadian musician (born 1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Delete Forever",
+     "title": "Delete Forever",
+     "qid": "Q95592719",
+     "description": "2020 single by Grimes",
+     "instanceOf": [
+      "Q134556",
+      "Q105543609"
+     ],
+     "year": 2020
+    }
+   ]
+  }
+ ]
+}

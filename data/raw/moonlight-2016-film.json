@@ -1,0 +1,191 @@
+{
+ "work": {
+  "title": "Moonlight (2016 film)",
+  "qid": "Q21527875",
+  "description": "American drama film by Barry Jenkins",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2016,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q26821227"
+   ],
+   "screenwriter": [
+    "Q26821227",
+    "Q2394090"
+   ],
+   "composer": [
+    "Q15429514"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "moonlight-2016-film#0",
+   "section": "Lead",
+   "text": "Moonlight is a 2016 American drama film written and directed by Barry Jenkins, based on Tarell Alvin McCraney's unpublished semi-autobiographical play In Moonlight Black Boys Look Blue.",
+   "links": [
+    {
+     "text": "drama film",
+     "title": "Drama (film and television)",
+     "qid": "Q130232",
+     "description": "Genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Barry Jenkins",
+     "title": "Barry Jenkins",
+     "qid": "Q26821227",
+     "description": "American filmmaker (born 1979)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Tarell Alvin McCraney",
+     "title": "Tarell Alvin McCraney",
+     "qid": "Q2394090",
+     "description": "American playwright (born 1980)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "moonlight-2016-film#1",
+   "section": "Lead",
+   "text": "Moonlight has been cited as one of the best films of the 2010s and 21st century.",
+   "links": [
+    {
+     "text": "best films",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "moonlight-2016-film#2",
+   "section": "Filming",
+   "text": "As a result, the three chapters of the film were designed to imitate different film stocks.",
+   "links": [
+    {
+     "text": "film stocks",
+     "title": "Film stock",
+     "qid": "Q1745370",
+     "description": "Medium used for recording motion pictures",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "moonlight-2016-film#3",
+   "section": "Filming",
+   "text": "The first chapter emulated the Fuji film stock to intensify the cast's skin tones.",
+   "links": [
+    {
+     "text": "Fuji",
+     "title": "Fujifilm",
+     "qid": "Q164740",
+     "description": "Japanese multinational conglomerate",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q11294827",
+      "Q891723"
+     ],
+     "year": 2006
+    }
+   ]
+  },
+  {
+   "id": "moonlight-2016-film#4",
+   "section": "Filming",
+   "text": "The second chapter imitated the Agfa film stock, which added cyan to the images, while the third chapter used a modified Kodak film stock.",
+   "links": [
+    {
+     "text": "Agfa",
+     "title": "Agfa",
+     "qid": "Q309245",
+     "description": "Belgian-German imaging company",
+     "instanceOf": [
+      "Q4830453",
+      "Q167270"
+     ],
+     "year": 1873
+    },
+    {
+     "text": "Kodak",
+     "title": "Kodak",
+     "qid": "Q486269",
+     "description": "American photographic and film company",
+     "instanceOf": [
+      "Q4830453",
+      "Q6881511",
+      "Q11294827",
+      "Q891723",
+      "Q219577"
+     ],
+     "year": 1880
+    }
+   ]
+  },
+  {
+   "id": "moonlight-2016-film#5",
+   "section": "Critical response",
+   "text": "On Rotten Tomatoes, the film holds an approval rating of 98% based on 402 reviews, with an average rating of 9/10.",
+   "links": [
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "moonlight-2016-film#6",
+   "section": "Critical response",
+   "text": "On Metacritic, the film holds a score of 99 out of 100, based on 53 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  }
+ ]
+}

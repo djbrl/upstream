@@ -1,0 +1,164 @@
+{
+ "work": {
+  "title": "Quake (video game)",
+  "qid": "Q217423",
+  "description": "1996 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1996,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q280045"
+   ],
+   "screenwriter": [],
+   "composer": [
+    "Q282722",
+    "Q16196508"
+   ],
+   "developer": [
+    "Q204474",
+    "Q18151782"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q465657",
+    "Q280045"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "quake-video-game#0",
+   "section": "Lead",
+   "text": "Lovecraft, and was originally inspired by a Dungeons & Dragons campaign among id Software staff.",
+   "links": [
+    {
+     "text": "Dungeons & Dragons",
+     "title": "Dungeons & Dragons",
+     "qid": "Q1375",
+     "description": "Fantasy role-playing game",
+     "instanceOf": [
+      "Q1643932",
+      "Q17489659"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "quake-video-game#1",
+   "section": "Lead",
+   "text": "Quake is often cited as one of the best video games ever made.",
+   "links": [
+    {
+     "text": "best video games",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "quake-video-game#2",
+   "section": "Lead",
+   "text": "Despite its acclaim and influence, its development was troubled – the team spent much of it under crunch, and after release, many id Software staff left the company; most employees, including co-founder John Romero, exited due to creative differences, burnout, and disagreements over leadership.",
+   "links": [
+    {
+     "text": "crunch",
+     "title": "Crunch (video games)",
+     "qid": "Q56739547",
+     "description": "Overwork in the video game industry",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "John Romero",
+     "title": "John Romero",
+     "qid": "Q280045",
+     "description": "American video game designer (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "burnout",
+     "title": "Occupational burnout",
+     "qid": "Q327988",
+     "description": "Type of occupational stress",
+     "instanceOf": [
+      "Q179630",
+      "Q205555",
+      "Q9690"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "quake-video-game#3",
+   "section": "Plot",
+   "text": "The game's setting is heavily influenced by dark fantasy, including H.",
+   "links": [
+    {
+     "text": "dark fantasy",
+     "title": "Dark fantasy",
+     "qid": "Q794912",
+     "description": "Subgenre of fantasy",
+     "instanceOf": [
+      "Q20644555",
+      "Q483394"
+     ],
+     "year": null
+    },
+    {
+     "text": "H. P. Lovecraft",
+     "title": "H. P. Lovecraft",
+     "qid": "Q169566",
+     "description": "American writer (1890–1937)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "quake-video-game#4",
+   "section": "Concept",
+   "text": "An Aztec-style texture set was developed but dropped after designers such as American McGee, who preferred a heavy-metal look, were not inspired by it.",
+   "links": [
+    {
+     "text": "Aztec",
+     "title": "Aztec architecture",
+     "qid": "Q4832964",
+     "description": "Structural remains of the Aztec civilization",
+     "instanceOf": [
+      "Q32880",
+      "Q99527323",
+      "Q65442304"
+     ],
+     "year": null
+    },
+    {
+     "text": "American McGee",
+     "title": "American McGee",
+     "qid": "Q465657",
+     "description": "American video game designer (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

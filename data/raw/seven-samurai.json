@@ -1,0 +1,483 @@
+{
+ "work": {
+  "title": "Seven Samurai",
+  "qid": "Q189540",
+  "description": "1954 Japanese film by Akira Kurosawa",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1954,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q8006"
+   ],
+   "screenwriter": [
+    "Q8006",
+    "Q3107382",
+    "Q3135269"
+   ],
+   "composer": [
+    "Q2632033"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "seven-samurai#0",
+   "section": "Lead",
+   "text": "Influential in world cinema, Seven Samurai is considered to be one of the greatest films ever made.",
+   "links": [
+    {
+     "text": "one of the greatest films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#1",
+   "section": "Lead",
+   "text": "Seven Samurai has been influential among Western filmmakers, with its story and approach to action remade and reiterated upon numerous times, most notably in the 1960 film The Magnificent Seven.",
+   "links": [
+    {
+     "text": "The Magnificent Seven",
+     "title": "The Magnificent Seven",
+     "qid": "Q19069",
+     "description": "1960 film directed by John Sturges",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1960
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#2",
+   "section": "Development and pre-production",
+   "text": "Kurosawa next proposed a project adapting the Hongō Bugei Shōden [ja], a collection of stories based on the biography of the Edo period martial artist Hinatsu Shigetaka.",
+   "links": [
+    {
+     "text": "Edo period",
+     "title": "Edo period",
+     "qid": "Q184963",
+     "description": "Japanese history from 1600 to 1868",
+     "instanceOf": [
+      "Q11514315"
+     ],
+     "year": 1603
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#3",
+   "section": "Retrospective opinion",
+   "text": "On the review aggregator website Rotten Tomatoes, the film has a perfect approval rating of 100% based on 104 reviews.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    },
+    {
+     "text": "perfect approval rating of 100%",
+     "title": "List of films with a 100% rating on Rotten Tomatoes",
+     "qid": "Q15298003",
+     "description": "A list of 100% rated films from the Rotten Tomatoes website",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#4",
+   "section": "Retrospective opinion",
+   "text": "On Metacritic, it received a 98 out of 100 based on seven critical reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#5",
+   "section": "Retrospective opinion",
+   "text": "Kasahara wrote that the film's main drama is based on the faith that the peasants and samurai would have shared contemporaneously, with the peasants seeing their identity within the group to embody an absolute principle, whereas the samurai place the absolute within the power of the individual.",
+   "links": [
+    {
+     "text": "absolute",
+     "title": "Absolute (philosophy)",
+     "qid": "Q481201",
+     "description": "Philosophical or theological concept",
+     "instanceOf": [
+      "Q33104279",
+      "Q35277",
+      "Q378078"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#6",
+   "section": "Legacy",
+   "text": "In an interview for the Criterion Collection, the director George Lucas cited Seven Samurai as his favorite film by Akira Kurosawa.",
+   "links": [
+    {
+     "text": "George Lucas",
+     "title": "George Lucas",
+     "qid": "Q38222",
+     "description": "American filmmaker and entrepreneur (born 1944)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#7",
+   "section": "Legacy",
+   "text": "Filmmaker Denis Villeneuve cited the film as one of his 29 favorite movies, and used Samurai as a reference for depicting violence when making Sicario (2015).",
+   "links": [
+    {
+     "text": "Denis Villeneuve",
+     "title": "Denis Villeneuve",
+     "qid": "Q548823",
+     "description": "Canadian filmmaker (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sicario",
+     "title": "Sicario (2015 film)",
+     "qid": "Q17337292",
+     "description": "2015 American film by Denis Villeneuve",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2015
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#8",
+   "section": "Legacy",
+   "text": "Wes Anderson has been influenced by the film, using the \"Samurai Theme\" from the movie's soundtrack for his film Isle of Dogs (2018).",
+   "links": [
+    {
+     "text": "Wes Anderson",
+     "title": "Wes Anderson",
+     "qid": "Q223687",
+     "description": "American filmmaker (born 1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Isle of Dogs",
+     "title": "Isle of Dogs (film)",
+     "qid": "Q28065409",
+     "description": "2018 film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#9",
+   "section": "Legacy",
+   "text": "The drum and bass artist Photek released a song named after Seven Samurai; and the video game Ghost of Tsushima was influenced by the film, including a \"Kurosawa Mode\" wherein players could play the game with a black and white filter as an homage to the director's movies.",
+   "links": [
+    {
+     "text": "drum and bass",
+     "title": "Drum and bass",
+     "qid": "Q188994",
+     "description": "Type of electronic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Photek",
+     "title": "Photek",
+     "qid": "Q1349876",
+     "description": "English composer, producer, and DJ (born 1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ghost of Tsushima",
+     "title": "Ghost of Tsushima",
+     "qid": "Q42564798",
+     "description": "2020 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2020
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#10",
+   "section": "Legacy",
+   "text": "In Japan, there have also been pachinko machines based on the film.",
+   "links": [
+    {
+     "text": "pachinko",
+     "title": "Pachinko",
+     "qid": "Q836661",
+     "description": "Japanese arcade gambling game",
+     "instanceOf": [
+      "Q107551175",
+      "Q63981612"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#11",
+   "section": "Remakes",
+   "text": "Magnificent Seven's success inspired an international movement to emulate samurai films that produced the spaghetti Western.",
+   "links": [
+    {
+     "text": "spaghetti Western",
+     "title": "Spaghetti Western",
+     "qid": "Q212781",
+     "description": "Italian Western subgenre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#12",
+   "section": "Remakes",
+   "text": "Martinez also notes similarities between Samurai and A Bug's Life, which she (along with Three Amigos (1986) and Galaxy Quest (1999)) identifies as a comic legacy of how the film's structure has been adapted, though she frames the influence of Samurai's narrative techniques through discussions of modern action and drama films, including The Matrix Revolutions (2003) and The Lord of the Rings trilogy (2001–2003).",
+   "links": [
+    {
+     "text": "Three Amigos",
+     "title": "Three Amigos",
+     "qid": "Q249288",
+     "description": "1986 American Western comedy film by John Landis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1986
+    },
+    {
+     "text": "Galaxy Quest",
+     "title": "Galaxy Quest",
+     "qid": "Q502067",
+     "description": "1999 film by Dean Parisot",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    },
+    {
+     "text": "comic",
+     "title": "Comedy",
+     "qid": "Q40831",
+     "description": "Genre of dramatic works intended to be humorous",
+     "instanceOf": [
+      "Q223393",
+      "Q627436"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Matrix Revolutions",
+     "title": "The Matrix Revolutions",
+     "qid": "Q207536",
+     "description": "2003 film by the Wachowskis",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "The Lord of the Rings trilogy",
+     "title": "The Lord of the Rings (film series)",
+     "qid": "Q190214",
+     "description": "2001–2003 films by Peter Jackson",
+     "instanceOf": [
+      "Q13593818"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#13",
+   "section": "Remakes",
+   "text": "The director Zack Snyder was inspired by the film when developing Rebel Moon (2023), which he initially pitched as a Star Wars film, describing his plan as \"Seven Samurai in space\".",
+   "links": [
+    {
+     "text": "Zack Snyder",
+     "title": "Zack Snyder",
+     "qid": "Q139890",
+     "description": "American filmmaker (born 1966)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Rebel Moon",
+     "title": "Rebel Moon",
+     "qid": "Q111629600",
+     "description": "2023 film by Zack Snyder",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2023
+    },
+    {
+     "text": "Star Wars",
+     "title": "Star Wars",
+     "qid": "Q462",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600",
+      "Q431289",
+      "Q130371093"
+     ],
+     "year": 1977
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#14",
+   "section": "Remakes",
+   "text": "The Indian action film Sholay (1975), a \"Curry Western\" written by Salim–Javed (Salim Khan and Javed Akhtar) and directed by Ramesh Sippy, was also inspired by Seven Samurai.",
+   "links": [
+    {
+     "text": "Sholay",
+     "title": "Sholay",
+     "qid": "Q949228",
+     "description": "1975 Indian film by Ramesh Sippy",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1975
+    },
+    {
+     "text": "Curry Western",
+     "title": "List of Western subgenres",
+     "qid": "Q115775801",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Salim–Javed",
+     "title": "Salim–Javed",
+     "qid": "Q7404544",
+     "description": "Indian screenwriting duo",
+     "instanceOf": [
+      "Q109288825"
+     ],
+     "year": null
+    },
+    {
+     "text": "Salim Khan",
+     "title": "Salim Khan",
+     "qid": "Q7404563",
+     "description": "Indian actor and screenwriter (born 1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Javed Akhtar",
+     "title": "Javed Akhtar",
+     "qid": "Q2319562",
+     "description": "Indian poet and lyricist (born 1945)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ramesh Sippy",
+     "title": "Ramesh Sippy",
+     "qid": "Q1386330",
+     "description": "Indian filmmaker",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "seven-samurai#15",
+   "section": "Web",
+   "text": "\"The Two Akira Kurosawa Films That Inspired Ghost Of Tsushima\". /Film.",
+   "links": [
+    {
+     "text": "/Film",
+     "title": "/Film",
+     "qid": "Q573998",
+     "description": "American film blog",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": 2005
+    }
+   ]
+  }
+ ]
+}

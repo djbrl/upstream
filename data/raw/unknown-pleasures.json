@@ -1,0 +1,141 @@
+{
+ "work": {
+  "title": "Unknown Pleasures",
+  "qid": "Q735573",
+  "description": "1979 studio album by Joy Division",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1979,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q172763"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "unknown-pleasures#0",
+   "section": "Lead",
+   "text": "It has since received sustained critical acclaim as an influential post-punk album, and has been named as one of the best albums of all time by publications such as NME, AllMusic, Select, Rolling Stone, and Spin.",
+   "links": [
+    {
+     "text": "post-punk",
+     "title": "Post-punk",
+     "qid": "Q598929",
+     "description": "Subgenre and period of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1978
+    },
+    {
+     "text": "NME",
+     "title": "NME",
+     "qid": "Q192632",
+     "description": "British music, film, gaming and culture website",
+     "instanceOf": [
+      "Q62470341",
+      "Q847906"
+     ],
+     "year": 1952
+    },
+    {
+     "text": "AllMusic",
+     "title": "AllMusic",
+     "qid": "Q31181",
+     "description": "American online music database",
+     "instanceOf": [
+      "Q59825643",
+      "Q35127"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Select",
+     "title": "Select (magazine)",
+     "qid": "Q7447637",
+     "description": "UK music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1990
+    },
+    {
+     "text": "Rolling Stone",
+     "title": "Rolling Stone",
+     "qid": "Q33511",
+     "description": "American monthly music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q35127"
+     ],
+     "year": 1967
+    },
+    {
+     "text": "Spin",
+     "title": "Spin (magazine)",
+     "qid": "Q1025912",
+     "description": "American music magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1985
+    }
+   ]
+  },
+  {
+   "id": "unknown-pleasures#1",
+   "section": "Artwork and packaging",
+   "text": "Sumner or Morris, depending on the account, chose the image used on the cover, which is based on an image of radio waves from pulsar CP 1919, from The Cambridge Encyclopaedia of Astronomy.",
+   "links": [
+    {
+     "text": "CP 1919",
+     "title": "PSR B1919+21",
+     "qid": "Q1319958",
+     "description": "Pulsar in the constellation Vulpecula",
+     "instanceOf": [
+      "Q4360",
+      "Q1931185"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "unknown-pleasures#2",
+   "section": "Iconic status",
+   "text": "The cover of Vince Staples' 2015 album Summertime '06 is based on the Unknown Pleasures image.",
+   "links": [
+    {
+     "text": "Vince Staples",
+     "title": "Vince Staples",
+     "qid": "Q16235863",
+     "description": "American rapper and actor (born 1993)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Summertime '06",
+     "title": "Summertime '06",
+     "qid": "Q20647980",
+     "description": "2015 studio album by Vince Staples",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 2015
+    }
+   ]
+  }
+ ]
+}

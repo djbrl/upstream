@@ -1,0 +1,288 @@
+{
+ "work": {
+  "title": "My Beautiful Dark Twisted Fantasy",
+  "qid": "Q547624",
+  "description": "2010 studio album by Kanye West",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2010,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q15935"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "my-beautiful-dark-twisted-fantasy#0",
+   "section": "Lead",
+   "text": "Critics noted the maximalist aesthetic and opulent production with elements from West's previous work, including soul, pop, baroque, electro, and symphonic, with progressive rock influences.",
+   "links": [
+    {
+     "text": "maximalist",
+     "title": "Maximalism",
+     "qid": "Q2246318",
+     "description": "Art movement",
+     "instanceOf": [
+      "Q968159"
+     ],
+     "year": null
+    },
+    {
+     "text": "soul",
+     "title": "Soul music",
+     "qid": "Q131272",
+     "description": "Genre of music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "pop",
+     "title": "Pop music",
+     "qid": "Q37073",
+     "description": "Genre of music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1950
+    },
+    {
+     "text": "baroque",
+     "title": "Baroque pop",
+     "qid": "Q46046",
+     "description": "Music genre",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1965
+    },
+    {
+     "text": "electro",
+     "title": "Electro (music)",
+     "qid": "Q217597",
+     "description": "Genre of electronic music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "symphonic",
+     "title": "Orchestra",
+     "qid": "Q42998",
+     "description": "Large instrumental ensemble",
+     "instanceOf": [
+      "Q105756498"
+     ],
+     "year": null
+    },
+    {
+     "text": "progressive rock",
+     "title": "Progressive rock",
+     "qid": "Q49451",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1967
+    }
+   ]
+  },
+  {
+   "id": "my-beautiful-dark-twisted-fantasy#1",
+   "section": "Recording and production",
+   "text": "He explained the initial recording process to Noah Callahan-Bever, the editor-in-chief of Complex and West's then-confidant, telling him he had resided in Hawaii accompanied by his favorite producers and artists to work on My Beautiful Dark Twisted Fantasy and provide inspiration.",
+   "links": [
+    {
+     "text": "Complex",
+     "title": "Complex Networks",
+     "qid": "Q5156550",
+     "description": "American media and entertainment company",
+     "instanceOf": [
+      "Q4830453",
+      "Q41298"
+     ],
+     "year": 2002
+    }
+   ]
+  },
+  {
+   "id": "my-beautiful-dark-twisted-fantasy#2",
+   "section": "Tracks 1–7",
+   "text": "The track's lyrics contain musical and popular culture references, including fellow rapper Nas, the 1820 short story \"The Legend of Sleepy Hollow\", British singer Leona Lewis, and the song \"Sex on Fire\" by Tennessee rock band Kings of Leon.",
+   "links": [
+    {
+     "text": "Nas",
+     "title": "Nas",
+     "qid": "Q194220",
+     "description": "American rapper and entrepreneur (born 1973)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Legend of Sleepy Hollow",
+     "title": "The Legend of Sleepy Hollow",
+     "qid": "Q72309",
+     "description": "1820 short story by Washington Irving",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1819
+    },
+    {
+     "text": "Leona Lewis",
+     "title": "Leona Lewis",
+     "qid": "Q183519",
+     "description": "British singer (born 1985)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sex on Fire",
+     "title": "Sex on Fire",
+     "qid": "Q580434",
+     "description": "2008 single by Kings of Leon",
+     "instanceOf": [
+      "Q134556"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Kings of Leon",
+     "title": "Kings of Leon",
+     "qid": "Q192486",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "my-beautiful-dark-twisted-fantasy#3",
+   "section": "Tracks 8–13",
+   "text": "Inspired by West's two-year relationship with model Amber Rose, \"Hell of a Life\" samples the Mojo Men's \"She's My Baby\" (1966) and follows a narrative of marrying a porn star that Graves calls \"pornographic anxiety\".",
+   "links": [
+    {
+     "text": "Amber Rose",
+     "title": "Amber Rose",
+     "qid": "Q290856",
+     "description": "American model and television personality (born 1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hell of a Life",
+     "title": "Hell of a Life (Kanye West song)",
+     "qid": "Q5706786",
+     "description": "2010 song by Kanye West",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": null
+    },
+    {
+     "text": "the Mojo Men",
+     "title": "The Mojo Men",
+     "qid": "Q7751911",
+     "description": "American rock band",
+     "instanceOf": [
+      "Q215380"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "my-beautiful-dark-twisted-fantasy#4",
+   "section": "Title and packaging",
+   "text": "He also suggested Walmart had rejected the cover and cited the case of rock band Nirvana's 1991 album Nevermind, which featured a photo of a naked baby.",
+   "links": [
+    {
+     "text": "Walmart",
+     "title": "Walmart",
+     "qid": "Q483551",
+     "description": "American multinational retail corporation",
+     "instanceOf": [
+      "Q507619",
+      "Q6881511",
+      "Q4830453",
+      "Q891723",
+      "Q105615608",
+      "Q43229"
+     ],
+     "year": 1962
+    },
+    {
+     "text": "Nirvana",
+     "title": "Nirvana (band)",
+     "qid": "Q11649",
+     "description": "American rock band (1987–1994)",
+     "instanceOf": [
+      "Q5741069",
+      "Q215380"
+     ],
+     "year": 1987
+    },
+    {
+     "text": "Nevermind",
+     "title": "Nevermind",
+     "qid": "Q17444",
+     "description": "1991 studio album by Nirvana",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "my-beautiful-dark-twisted-fantasy#5",
+   "section": "Critical reception",
+   "text": "According to the review aggregator Metacritic, My Beautiful Dark Twisted Fantasy received \"universal acclaim\" based on a weighted average score of 94 out of 100 from 45 critic scores.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

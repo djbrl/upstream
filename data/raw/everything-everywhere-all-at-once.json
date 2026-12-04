@@ -1,0 +1,347 @@
+{
+ "work": {
+  "title": "Everything Everywhere All at Once",
+  "qid": "Q83808444",
+  "description": "2022 film by Daniel Kwan and Daniel Scheinert",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2022,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q28746830",
+    "Q28746848"
+   ],
+   "screenwriter": [
+    "Q28746830",
+    "Q28746848"
+   ],
+   "composer": [
+    "Q30121836",
+    "Q28092354",
+    "Q99693632"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "everything-everywhere-all-at-once#0",
+   "section": "Lead",
+   "text": "The works of Hong Kong film director Wong Kar-wai, as well as the children's book Sylvester and the Magic Pebble and the video game Everything, served as inspiration for several scenes.",
+   "links": [
+    {
+     "text": "Hong Kong film",
+     "title": "Cinema of Hong Kong",
+     "qid": "Q1198185",
+     "description": "Cinema originating from the city of Hong Kong",
+     "instanceOf": [
+      "Q67515288"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wong Kar-wai",
+     "title": "Wong Kar-wai",
+     "qid": "Q55431",
+     "description": "Hong Kong filmmaker (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Sylvester and the Magic Pebble",
+     "title": "Sylvester and the Magic Pebble",
+     "qid": "Q3960741",
+     "description": "1969 picture book by William Steig",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Everything",
+     "title": "Everything (video game)",
+     "qid": "Q29057412",
+     "description": "2017 simulation video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "everything-everywhere-all-at-once#1",
+   "section": "Lead",
+   "text": "Also inspired by contemporary scholars such as philosopher Mary-Jane Rubenstein, the film explores philosophical themes such as existentialism, nihilism, surrealism, and absurdism, as well as themes such as neurodivergence, depression, generational trauma, and Asian American identity.",
+   "links": [
+    {
+     "text": "Mary-Jane Rubenstein",
+     "title": "Mary-Jane Rubenstein",
+     "qid": "Q105044534",
+     "description": "American philosopher",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "philosophical",
+     "title": "Philosophy",
+     "qid": "Q5891",
+     "description": "Study of general and fundamental questions",
+     "instanceOf": [
+      "Q11862829",
+      "Q4671286",
+      "Q2465832",
+      "Q627436",
+      "Q483394"
+     ],
+     "year": null
+    },
+    {
+     "text": "existentialism",
+     "title": "Existentialism",
+     "qid": "Q38066",
+     "description": "Philosophy dealing with absurdity of existence",
+     "instanceOf": [
+      "Q2198855",
+      "Q2915955"
+     ],
+     "year": null
+    },
+    {
+     "text": "nihilism",
+     "title": "Nihilism",
+     "qid": "Q80968",
+     "description": "Rejection of certain ideas about reality",
+     "instanceOf": [
+      "Q117850"
+     ],
+     "year": null
+    },
+    {
+     "text": "surrealism",
+     "title": "Surrealism",
+     "qid": "Q39427",
+     "description": "International cultural movement (1920s–1950s)",
+     "instanceOf": [
+      "Q968159",
+      "Q2198855",
+      "Q1792644"
+     ],
+     "year": 1920
+    },
+    {
+     "text": "absurdism",
+     "title": "Absurdism",
+     "qid": "Q333625",
+     "description": "Theory that life is meaningless",
+     "instanceOf": [
+      "Q33104279"
+     ],
+     "year": null
+    },
+    {
+     "text": "neurodivergence",
+     "title": "Neurodiversity",
+     "qid": "Q2915349",
+     "description": "Template for neurodiversity studies",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "depression",
+     "title": "Major depressive disorder",
+     "qid": "Q42844",
+     "description": "Mood disorder",
+     "instanceOf": [
+      "Q112193867"
+     ],
+     "year": null
+    },
+    {
+     "text": "generational trauma",
+     "title": "Transgenerational trauma",
+     "qid": "Q7834237",
+     "description": "Psychological trauma",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Asian American",
+     "title": "Asian Americans",
+     "qid": "Q727928",
+     "description": "People of Asian descent in the United States",
+     "instanceOf": [
+      "Q2531956",
+      "Q41710"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "everything-everywhere-all-at-once#2",
+   "section": "Development",
+   "text": "Kwan influenced Masaaki Yuasa's Mind Game (2004) and the film works of anime director Satoshi Kon, as well as the release of the animated film Spider-Man: Into the Spider-Verse (2018), which also deals with a multiversal concept, as \"a little upsetting because we were like, 'Oh shit, everyone's going to beat us to this thing we've been working on'.\"",
+   "links": [
+    {
+     "text": "Masaaki Yuasa",
+     "title": "Masaaki Yuasa",
+     "qid": "Q1385540",
+     "description": "Japanese anime director and writer (born 1965)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Mind Game",
+     "title": "Mind Game (film)",
+     "qid": "Q2660869",
+     "description": "2004 film by Masaaki Yuasa",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Satoshi Kon",
+     "title": "Satoshi Kon",
+     "qid": "Q333643",
+     "description": "Japanese anime director and manga artist (1963–2010)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Spider-Man: Into the Spider-Verse",
+     "title": "Spider-Man: Into the Spider-Verse",
+     "qid": "Q29588607",
+     "description": "2018 animated superhero film",
+     "instanceOf": [
+      "Q202866"
+     ],
+     "year": 2018
+    }
+   ]
+  },
+  {
+   "id": "everything-everywhere-all-at-once#3",
+   "section": "Development",
+   "text": "Scenes in which Evelyn trains in martial arts and becomes an action film star were visually and contextually inspired by the films of Wong Kar-wai.",
+   "links": [
+    {
+     "text": "Wong Kar-wai",
+     "title": "Wong Kar-wai",
+     "qid": "Q55431",
+     "description": "Hong Kong filmmaker (born 1958)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "everything-everywhere-all-at-once#4",
+   "section": "Development",
+   "text": "The universe in which Evelyn and Joy are rocks was influenced by the children's book Sylvester and the Magic Pebble (1969) and the video game Everything (2017).",
+   "links": [
+    {
+     "text": "Sylvester and the Magic Pebble",
+     "title": "Sylvester and the Magic Pebble",
+     "qid": "Q3960741",
+     "description": "1969 picture book by William Steig",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1969
+    },
+    {
+     "text": "Everything",
+     "title": "Everything (video game)",
+     "qid": "Q29057412",
+     "description": "2017 simulation video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2017
+    }
+   ]
+  },
+  {
+   "id": "everything-everywhere-all-at-once#5",
+   "section": "Thematic analysis",
+   "text": "It also becomes a rather heady vehicle for confronting and negotiating Asian-pessimism\", a term she uses in reference to Afro-pessimism.",
+   "links": [
+    {
+     "text": "Afro-pessimism",
+     "title": "Afro-pessimism (critical framework)",
+     "qid": "Q40890464",
+     "description": "Theoretical framework that connects Blackness and social death",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "everything-everywhere-all-at-once#6",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 81 out of 100, based on 55 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "everything-everywhere-all-at-once#7",
+   "section": "Critical response",
+   "text": "Adam Nayman of The Ringer referred to the film as \"a love letter to Yeoh [and] extremely poignant, giving its 59-year-old star a chance to flex unexpected acting muscles while revisiting the high-flying fight choreography that made her a global icon back in the 1990s\".",
+   "links": [
+    {
+     "text": "The Ringer",
+     "title": "The Ringer (website)",
+     "qid": "Q37470793",
+     "description": "American sports and pop culture website",
+     "instanceOf": [
+      "Q35127",
+      "Q39835986",
+      "Q24581379"
+     ],
+     "year": 2016
+    }
+   ]
+  }
+ ]
+}

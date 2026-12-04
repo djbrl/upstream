@@ -1,0 +1,6175 @@
+[
+ {
+  "work": {
+   "qid": "Q673517",
+   "title": "Batman: The Animated Series",
+   "year": 1992,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "batman-the-animated-series#0",
+    "section": "Lead",
+    "text": "Batman: The Animated Series (often shortened as Batman TAS or BTAS) is an American animated superhero television series based on the DC Comics superhero Batman.",
+    "links": [
+     {
+      "qid": "Q581714",
+      "title": "Animated series",
+      "description": "Set of animated works with a common series title",
+      "year": null
+     },
+     {
+      "qid": "Q7643432",
+      "title": "Superhero fiction",
+      "description": "Subgenre of speculative fiction",
+      "year": null
+     },
+     {
+      "qid": "Q2924461",
+      "title": "DC Comics",
+      "description": "American comic book publisher",
+      "year": 1977
+     },
+     {
+      "qid": "Q2695156",
+      "title": "Batman",
+      "description": "DC Comics superhero",
+      "year": 1939
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#1",
+    "section": "Series overview",
+    "text": "\"Moon of the Wolf\" sees Batman investigating werewolf attacks based on Batman #255.",
+    "links": [
+     {
+      "qid": "Q2633138",
+      "title": "Batman (comic book)",
+      "description": "American comic book series",
+      "year": 1940
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#2",
+    "section": "Development",
+    "text": "Radomski, who knew Batman primarily from the 1966 series and the 1989 Tim Burton film, was particularly inspired by the latter.",
+    "links": [
+     {
+      "qid": "Q1247201",
+      "title": "Batman (TV series)",
+      "description": "1966 American superhero comedy television series",
+      "year": 1966
+     },
+     {
+      "qid": "Q116852",
+      "title": "Batman (1989 film)",
+      "description": "1989 superhero film by Tim Burton",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#3",
+    "section": "Development",
+    "text": "They decided to draw inspiration from the 1940 Superman series and received assistance from the studio Lightbox Animation.",
+    "links": [
+     {
+      "qid": "Q1975401",
+      "title": "Superman (1940s animated film series)",
+      "description": "Series of animated short films",
+      "year": 1941
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#4",
+    "section": "Visual style and themes",
+    "text": "Originally, the series was partly inspired by Tim Burton's blockbuster Batman (1989), which portrayed Batman's universe as darker than in previous adaptations.",
+    "links": [
+     {
+      "qid": "Q56008",
+      "title": "Tim Burton",
+      "description": "American filmmaker (born 1958)",
+      "year": null
+     },
+     {
+      "qid": "Q116852",
+      "title": "Batman (1989 film)",
+      "description": "1989 superhero film by Tim Burton",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#5",
+    "section": "Visual style and themes",
+    "text": "The series also took influence from Burton's sequel film, Batman Returns (1992).",
+    "links": [
+     {
+      "qid": "Q189054",
+      "title": "Batman Returns",
+      "description": "1992 superhero film directed by Tim Burton",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#6",
+    "section": "Visual style and themes",
+    "text": "The creators abandoned some of the gothic aspects of the film, instead incorporating more Art Deco elements inspired by 1940s-era New York, coining this unique aesthetic \"Dark Deco.\"",
+    "links": [
+     {
+      "qid": "Q20669641",
+      "title": "Gothic fiction",
+      "description": "Romance, horror and death literary genre",
+      "year": null
+     },
+     {
+      "qid": "Q173782",
+      "title": "Art Deco",
+      "description": "20th-century architectural and art style",
+      "year": 1910
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#7",
+    "section": "Visual style and themes",
+    "text": "The series employs \"vintage\" colors, partly inspired by the 1940s Superman cartoons, as well as film noir classics like The Cabinet of Dr.",
+    "links": [
+     {
+      "qid": "Q48997611",
+      "title": "Vintage design",
+      "description": "Valued object from an earlier era",
+      "year": null
+     },
+     {
+      "qid": "Q1975401",
+      "title": "Superman (1940s animated film series)",
+      "description": "Series of animated short films",
+      "year": 1941
+     },
+     {
+      "qid": "Q185867",
+      "title": "Film noir",
+      "description": "Crime films with cynical atmosphere",
+      "year": null
+     },
+     {
+      "qid": "Q153886",
+      "title": "The Cabinet of Dr. Caligari",
+      "description": "1920 film by Robert Wiene",
+      "year": 1920
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#8",
+    "section": "Visual style and themes",
+    "text": "Background designer Ted Blackman cited Eyvind Earle and Bruce McCall as influences, particularly for their ability to depict \"cartoonish settings.\"",
+    "links": [
+     {
+      "qid": "Q436135",
+      "title": "Eyvind Earle",
+      "description": "American artist and author (1916–2000)",
+      "year": null
+     },
+     {
+      "qid": "Q4977974",
+      "title": "Bruce McCall",
+      "description": "Canadian author and illustrator (1935–2023)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#9",
+    "section": "Animation and character design",
+    "text": "He also mentioned that real people served as inspirations, such as Rhea Perlman for Jesse and George Will for The Ventriloquist.",
+    "links": [
+     {
+      "qid": "Q234058",
+      "title": "Rhea Perlman",
+      "description": "American actress (born 1948)",
+      "year": null
+     },
+     {
+      "qid": "Q2624426",
+      "title": "Ventriloquist (character)",
+      "description": "Comics character",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#10",
+    "section": "Animation and character design",
+    "text": "Initially, Nowlan designed The Penguin and The Riddler based on the 1966 Batman series, but his designs were ultimately rejected.",
+    "links": [
+     {
+      "qid": "Q384193",
+      "title": "Penguin (character)",
+      "description": "DC Comics supervillain",
+      "year": null
+     },
+     {
+      "qid": "Q836789",
+      "title": "Riddler",
+      "description": "Comic book supervillain",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#11",
+    "section": "Animation and character design",
+    "text": "Instead, The Penguin's appearance was modeled after his depiction in the film Batman Returns, featuring deformities and slicked-back black hair.",
+    "links": [
+     {
+      "qid": "Q189054",
+      "title": "Batman Returns",
+      "description": "1992 superhero film directed by Tim Burton",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#12",
+    "section": "Animation and character design",
+    "text": "Bruce Wayne's design was inspired by Walter M.",
+    "links": [
+     {
+      "qid": "Q7965512",
+      "title": "Walter M. Baumhofer",
+      "description": "American illustrator (1904–1987)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#13",
+    "section": "Animation and character design",
+    "text": "The appearance of the Gray Ghost was largely inspired by the hero The Shadow.",
+    "links": [
+     {
+      "qid": "Q967116",
+      "title": "The Shadow",
+      "description": "Fictional character",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#14",
+    "section": "Animation and character design",
+    "text": "Other character inspirations include the Mad Bomber, who was based on Timm, while Charlie Collins was based on Burnett.",
+    "links": [
+     {
+      "qid": "Q3101761",
+      "title": "George Metesky",
+      "description": "American electrician, mechanic, and bomber (1903–1994)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#15",
+    "section": "Animation and character design",
+    "text": "Harvey Bullock's appearance was inspired by one of the criminals Batman fights in the short film The Dark Knight's First Night.",
+    "links": [
+     {
+      "qid": "Q900829",
+      "title": "DC Animated Universe",
+      "description": "Shared fictional universe",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#16",
+    "section": "Writing and voice recording",
+    "text": "The character is partly based on the one played by Arleen Sorkin, a friend of Paul Dini, during a dream sequence in an episode of Days of Our Lives.",
+    "links": [
+     {
+      "qid": "Q185059",
+      "title": "Days of Our Lives",
+      "description": "American daytime television soap opera (since 1965)",
+      "year": 1965
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#17",
+    "section": "Writing and voice recording",
+    "text": "Her real name is Harleen Quinzel, and she is named Harley Quinn in reference to the character Harlequin from the commedia dell'arte, whose costume shape she is modeled after.",
+    "links": [
+     {
+      "qid": "Q191890",
+      "title": "Commedia dell'arte",
+      "description": "Form of theatre originating in Italy",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#18",
+    "section": "Soundtrack",
+    "text": "She crafted character-specific themes based on traits, voice acting, and design, mirroring the techniques of composers like John Williams and Howard Shore.",
+    "links": [
+     {
+      "qid": "Q131285",
+      "title": "John Williams",
+      "description": "American composer and conductor (born 1932)",
+      "year": null
+     },
+     {
+      "qid": "Q207773",
+      "title": "Howard Shore",
+      "description": "Canadian film score composer (born 1946)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#19",
+    "section": "Television broadcasts",
+    "text": "This shift also influenced planned storylines, including a scrapped episode featuring Catwoman and Black Canary due to Robin's absence.",
+    "links": [
+     {
+      "qid": "Q158952",
+      "title": "Catwoman",
+      "description": "Comic book character",
+      "year": null
+     },
+     {
+      "qid": "Q599124",
+      "title": "Black Canary",
+      "description": "DC comics superheroine",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#20",
+    "section": "Critical reception",
+    "text": "Maya Phillips' of The New York Times highlighted the series' impact on how Batman was portrayed in future media; much like the 1989 film Batman, the series departed from previous campy versions, embracing a darker, more mature narrative influenced by Frank Miller's comics while balancing serious themes with humor.",
+    "links": [
+     {
+      "qid": "Q9684",
+      "title": "The New York Times",
+      "description": "American daily newspaper",
+      "year": 1851
+     },
+     {
+      "qid": "Q116852",
+      "title": "Batman (1989 film)",
+      "description": "1989 superhero film by Tim Burton",
+      "year": 1989
+     },
+     {
+      "qid": "Q857784",
+      "title": "Camp (style)",
+      "description": "Ostentatious style and sensibility",
+      "year": null
+     },
+     {
+      "qid": "Q207676",
+      "title": "Frank Miller",
+      "description": "American writer, artist, and director (born 1957)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#21",
+    "section": "Critical reception",
+    "text": "The review applauded the series for revitalizing classic villains and introducing memorable characters like Harley Quinn, cementing its influence on subsequent Batman adaptations, and foreseeing the franchise's enduring popularity across different media platforms.",
+    "links": [
+     {
+      "qid": "Q849477",
+      "title": "Harley Quinn",
+      "description": "DC Comics character",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#22",
+    "section": "Legacy",
+    "text": "There are also Animated-inspired alternate skins for Catwoman, Nightwing, and Robin.",
+    "links": [
+     {
+      "qid": "Q158952",
+      "title": "Catwoman",
+      "description": "Comic book character",
+      "year": null
+     },
+     {
+      "qid": "Q686623",
+      "title": "Nightwing",
+      "description": "DC Comics superhero",
+      "year": null
+     },
+     {
+      "qid": "Q59996",
+      "title": "Robin (character)",
+      "description": "DC Comics superhero",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#23",
+    "section": "Legacy",
+    "text": "Actor Robert Pattinson, who portrays Batman in The Batman (2022), has cited Batman: Mask of the Phantasm as an example of Batman media that effectively captured the character's psyche in a fashion he hoped his interpretation would emulate.",
+    "links": [
+     {
+      "qid": "Q36767",
+      "title": "Robert Pattinson",
+      "description": "English actor (born 1986)",
+      "year": null
+     },
+     {
+      "qid": "Q61117344",
+      "title": "The Batman (film)",
+      "description": "2022 superhero film by Matt Reeves",
+      "year": 2022
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#24",
+    "section": "Legacy",
+    "text": "The series is a key inspiration for the 2024 animated series Batman: Caped Crusader, again developed by Bruce Timm.",
+    "links": [
+     {
+      "qid": "Q125988942",
+      "title": "Batman: Caped Crusader",
+      "description": "American animated superhero series",
+      "year": 2024
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#25",
+    "section": "Canceled projects",
+    "text": "A Catwoman spin-off series based on Batman: The Animated Series was briefly considered by the Fox network in the early 1990s.",
+    "links": [
+     {
+      "qid": "Q1186399",
+      "title": "Spin-off (media)",
+      "description": "Narrative work derived from existing works",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#26",
+    "section": "Feature films",
+    "text": "Batman: Mask of the Phantasm (1993) – based on The Animated Series; the film started production as a direct-to-video release, but was ultimately changed into a theatrical release.",
+    "links": [
+     {
+      "qid": "Q810858",
+      "title": "Batman: Mask of the Phantasm",
+      "description": "1993 film by Eric Radomski and Bruce Timm",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#27",
+    "section": "Comic adaptations",
+    "text": "This new series is based on the animated series and follows shortly after its conclusion, featuring Tim Drake as he adjusts to his role as the new Robin alongside Batman.",
+    "links": [
+     {
+      "qid": "Q1076696",
+      "title": "Tim Drake",
+      "description": "DC Comics character",
+      "year": null
+     },
+     {
+      "qid": "Q59996",
+      "title": "Robin (character)",
+      "description": "DC Comics superhero",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#28",
+    "section": "Video games",
+    "text": "Several video games based on the animated continuity were released during the 16-bit game-machine era, using The Adventures of Batman & Robin second season branding.",
+    "links": [
+     {
+      "qid": "Q129585",
+      "title": "Fourth generation of video game consoles",
+      "description": "Gaming generation from 1987 to 2004",
+      "year": 1987
+     },
+     {
+      "qid": "Q890852",
+      "title": "The Adventures of Batman & Robin (video game)",
+      "description": "1994 video game",
+      "year": 1994
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#29",
+    "section": "Video games",
+    "text": "There was also a game made for the Game Boy based on the series and created around the same time.",
+    "links": [
+     {
+      "qid": "Q186437",
+      "title": "Game Boy",
+      "description": "Handheld Nintendo game console",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "batman-the-animated-series#30",
+    "section": "Video games",
+    "text": "In Lego DC Super-Villains, a downloadable content level was released, based on the Batman: Mask of the Phantasm film, and contained some characters from the show, including the Batman: The Animated Series version of Batman, The Joker, Harley Quinn, Two-Face, Andrea Beaumont as The Phantasm, The Mad Hatter, Man-Bat, and Captain Clown.",
+    "links": [
+     {
+      "qid": "Q54554238",
+      "title": "Lego DC Super-Villains",
+      "description": "2018 video game",
+      "year": 2018
+     },
+     {
+      "qid": "Q1066707",
+      "title": "Downloadable content",
+      "description": "Additional content for a video game",
+      "year": null
+     },
+     {
+      "qid": "Q810858",
+      "title": "Batman: Mask of the Phantasm",
+      "description": "1993 film by Eric Radomski and Bruce Timm",
+      "year": 1993
+     },
+     {
+      "qid": "Q217533",
+      "title": "Joker (character)",
+      "description": "Supervillain appearing in DC Comics",
+      "year": 1940
+     },
+     {
+      "qid": "Q849477",
+      "title": "Harley Quinn",
+      "description": "DC Comics character",
+      "year": null
+     },
+     {
+      "qid": "Q295599",
+      "title": "Two-Face",
+      "description": "DC Comics supervillain",
+      "year": null
+     },
+     {
+      "qid": "Q3547709",
+      "title": "Andrea Beaumont",
+      "description": "Comics character",
+      "year": null
+     },
+     {
+      "qid": "Q83629",
+      "title": "Mad Hatter (DC Comics)",
+      "description": "Fictional DC Comics character",
+      "year": null
+     },
+     {
+      "qid": "Q1471053",
+      "title": "Man-Bat",
+      "description": "DC Comics character",
+      "year": 1970
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q11572",
+   "title": "Avatar: The Last Airbender",
+   "year": 2005,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "avatar-the-last-airbender#0",
+    "section": "Lead",
+    "text": "The series is set in a largely Asian-inspired world in which some people can telekinetically manipulate one of the four elements—water, earth, fire or air—through practices known as \"bending\", inspired by Chinese martial arts.",
+    "links": [
+     {
+      "qid": "Q186446",
+      "title": "Telekinesis",
+      "description": "Manipulation of objects without physical interaction, with one's mind",
+      "year": null
+     },
+     {
+      "qid": "Q188520",
+      "title": "Classical element",
+      "description": "Earth, water, air, fire, and (later) aether",
+      "year": null
+     },
+     {
+      "qid": "Q3705105",
+      "title": "Chinese martial arts",
+      "description": "Variety of fighting styles developed in China",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#1",
+    "section": "Lead",
+    "text": "Avatar: The Last Airbender is presented and animated in a style that combines Japanese anime influences with those of American cartoons and relies on the imagery of primarily Chinese culture, with various other influences from different East Asian, Southeast Asian, South Asian, North Asian, and indigenous American cultures.",
+    "links": [
+     {
+      "qid": "Q1107",
+      "title": "Anime",
+      "description": "Japanese animation",
+      "year": null
+     },
+     {
+      "qid": "Q1038653",
+      "title": "Modern animation in the United States",
+      "description": "Period of U.S. animation when the animation medium experienced a revival",
+      "year": null
+     },
+     {
+      "qid": "Q645917",
+      "title": "Chinese culture",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q27231",
+      "title": "East Asia",
+      "description": "Subregion of the Asian continent",
+      "year": null
+     },
+     {
+      "qid": "Q11708",
+      "title": "Southeast Asia",
+      "description": "Subregion of Asia",
+      "year": null
+     },
+     {
+      "qid": "Q771405",
+      "title": "South Asia",
+      "description": "Sub-region of the Asian continent",
+      "year": null
+     },
+     {
+      "qid": "Q27329",
+      "title": "North Asia",
+      "description": "Subregion of Asia",
+      "year": null
+     },
+     {
+      "qid": "Q36747",
+      "title": "Indigenous peoples of the Americas",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#2",
+    "section": "Setting",
+    "text": "In each nation, certain people, known as \"benders\" (waterbenders, earthbenders, firebenders, and airbenders), have the ability to telekinetically manipulate and control the element corresponding to their nation, using gestures based on Chinese martial arts.",
+    "links": [
+     {
+      "qid": "Q186446",
+      "title": "Telekinesis",
+      "description": "Manipulation of objects without physical interaction, with one's mind",
+      "year": null
+     },
+     {
+      "qid": "Q3705105",
+      "title": "Chinese martial arts",
+      "description": "Variety of fighting styles developed in China",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#3",
+    "section": "Conception and production",
+    "text": "During Konietzko's stint as an art director on Invader Zim, he and DiMartino formulated the idea of pitching a coming-to-age series based on their childhoods, but were too busy with their respective jobs to solidify the concept.",
+    "links": [
+     {
+      "qid": "Q607346",
+      "title": "Invader Zim",
+      "description": "American animated television series",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#4",
+    "section": "Conception and production",
+    "text": "Konietzko's sketch, a \"half-baked\" sci-fi adventure, was primarily influenced by Cowboy Bebop.",
+    "links": [
+     {
+      "qid": "Q101244908",
+      "title": "Cowboy Bebop",
+      "description": "1998 space western anime television series",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#5",
+    "section": "Conception and production",
+    "text": "The sketch was influenced by the works of renowned anime film director Hayao Miyazaki, of whom Konietzko and DiMartino were fans.",
+    "links": [
+     {
+      "qid": "Q1107",
+      "title": "Anime",
+      "description": "Japanese animation",
+      "year": null
+     },
+     {
+      "qid": "Q55400",
+      "title": "Hayao Miyazaki",
+      "description": "Japanese animator and artist (born 1941)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#6",
+    "section": "Conception and production",
+    "text": "DiMartino drew inspiration for what would become the Southern Water Tribe from a documentary on the Imperial Trans-Antarctic Expedition, and he pitched Konietzko the idea of a group of people similarly trapped in the South Pole.",
+    "links": [
+     {
+      "qid": "Q1162294",
+      "title": "Imperial Trans-Antarctic Expedition",
+      "description": "1914–17 British Expedition led by Sir Ernest Shackleton",
+      "year": 1914
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#7",
+    "section": "Conception and production",
+    "text": "Although DiMartino and Konietzko were themselves fans of the two successful British fantasy series that Nickelodeon sought to emulate, the pair chose to differentiate their own series by inserting influences from Asian cultures and philosophies, traditional martial arts, yoga, anime, and Hong Kong cinema.",
+    "links": [
+     {
+      "qid": "Q11417",
+      "title": "Martial arts",
+      "description": "Codified systems and traditions of combat",
+      "year": null
+     },
+     {
+      "qid": "Q9350",
+      "title": "Yoga",
+      "description": "Spiritual practices from ancient India",
+      "year": null
+     },
+     {
+      "qid": "Q1198185",
+      "title": "Cinema of Hong Kong",
+      "description": "Cinema originating from the city of Hong Kong",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#8",
+    "section": "Influences",
+    "text": "The series is notable for its extensive influence from East Asian culture, art and mythology for its universe, especially Chinese culture.",
+    "links": [
+     {
+      "qid": "Q27231",
+      "title": "East Asia",
+      "description": "Subregion of the Asian continent",
+      "year": null
+     },
+     {
+      "qid": "Q27231",
+      "title": "East Asia",
+      "description": "Subregion of the Asian continent",
+      "year": null
+     },
+     {
+      "qid": "Q149444",
+      "title": "Asian art",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q4817868",
+      "title": "List of Asian mythologies",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q645917",
+      "title": "Chinese culture",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#9",
+    "section": "Influences",
+    "text": "The creators have cited Chinese art and history, Hinduism, Taoism and Buddhism, and yoga as the strongest influences on the series.",
+    "links": [
+     {
+      "qid": "Q756615",
+      "title": "Chinese art",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q82972",
+      "title": "History of China",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q9089",
+      "title": "Hinduism",
+      "description": "Range of Indian religious traditions",
+      "year": null
+     },
+     {
+      "qid": "Q9598",
+      "title": "Taoism",
+      "description": "Traditionally Chinese religious and philosophical tradition",
+      "year": null
+     },
+     {
+      "qid": "Q748",
+      "title": "Buddhism",
+      "description": "Indian religion and philosophy",
+      "year": null
+     },
+     {
+      "qid": "Q9350",
+      "title": "Yoga",
+      "description": "Spiritual practices from ancient India",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#10",
+    "section": "Influences",
+    "text": "They experimented with a wide range of instruments, including the guzheng, pipa, and duduk, to match the show's Asian-influenced setting.",
+    "links": [
+     {
+      "qid": "Q726303",
+      "title": "Guzheng",
+      "description": "Chinese musical instrument",
+      "year": null
+     },
+     {
+      "qid": "Q6685124",
+      "title": "Pipa",
+      "description": "Chinese plucked lute",
+      "year": null
+     },
+     {
+      "qid": "Q737917",
+      "title": "Duduk",
+      "description": "Armenian woodwind musical instrument",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#11",
+    "section": "Influences",
+    "text": "Sites such as the Forbidden City and the Great Wall of China in Beijing were inspirations for the Earth Kingdom city of Ba Sing Se, and Water Tribe locations were based on Inuit and Sireniki cultures.",
+    "links": [
+     {
+      "qid": "Q80290",
+      "title": "Forbidden City",
+      "description": "Imperial palace complex in Beijing, China",
+      "year": 1420
+     },
+     {
+      "qid": "Q12501",
+      "title": "Great Wall of China",
+      "description": "Series of fortifications in northern China",
+      "year": 700
+     },
+     {
+      "qid": "Q956",
+      "title": "Beijing",
+      "description": "Capital city of China",
+      "year": null
+     },
+     {
+      "qid": "Q189975",
+      "title": "Inuit",
+      "description": "Ethnic group",
+      "year": null
+     },
+     {
+      "qid": "Q4811111",
+      "title": "Sireniks",
+      "description": "Extinct Siberian language",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#12",
+    "section": "Influences",
+    "text": "For instance, the Fire Temple was based on the Yellow Crane Tower, as its flame-like architectural elements were considered a perfect motif for the Fire Nation architecture, according to the creators.",
+    "links": [
+     {
+      "qid": "Q462372",
+      "title": "Yellow Crane Tower",
+      "description": "Building in Wuhan of ancient Chinese origin",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#13",
+    "section": "Influences",
+    "text": "The gestures used by the \"bender\" characters are derived from Chinese martial arts, for which the creators employed Sifu Kisu of the Harmonious Fist Chinese Athletic Association as a consultant.",
+    "links": [
+     {
+      "qid": "Q3705105",
+      "title": "Chinese martial arts",
+      "description": "Variety of fighting styles developed in China",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#14",
+    "section": "Influences",
+    "text": "For example, practitioners of \"waterbending\" use movements influenced by tai chi and focus on alignment, body structure, breath, and visualization.",
+    "links": [
+     {
+      "qid": "Q167987",
+      "title": "Tai chi",
+      "description": "Chinese martial art",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#15",
+    "section": "Influences",
+    "text": "Hung Gar was the inspiration for practitioners of \"earthbending\", and was chosen for its firmly rooted stances and powerful strikes as a representation of the solidity of earth.",
+    "links": [
+     {
+      "qid": "Q863141",
+      "title": "Hung Ga",
+      "description": "Chinese martial art",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#16",
+    "section": "Influences",
+    "text": "Asian cinema also influenced the presentation of these martial-art bending moves.",
+    "links": [
+     {
+      "qid": "Q1969166",
+      "title": "Cinema of Asia",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#17",
+    "section": "Ratings",
+    "text": "The finale's popularity was reflected in online media; Rise of the Phoenix King, a Nick.com online game based on \"Sozin's Comet\", had almost 815,000 plays in three days.",
+    "links": [
+     {
+      "qid": "Q3244027",
+      "title": "Nick.com",
+      "description": "Website owned and developed by Nickelodeon",
+      "year": 1995
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#18",
+    "section": "Critical response",
+    "text": "As of July 2020, the show has a critics score of 100% on Rotten Tomatoes based on 23 reviews.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#19",
+    "section": "Critical response",
+    "text": "Joshua Miller of CHUD.com called it \"phenomenal\" and \"one of the most well animated programs (children's or adult) American TV has ever had\"; according to Miller, the series is heavily influenced by anime.",
+    "links": [
+     {
+      "qid": "Q23680068",
+      "title": "CHUD.com",
+      "description": "American film review website",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#20",
+    "section": "Critical response",
+    "text": "Scott Thill of Wired called the series engaging and its setting, influenced by the Eastern world, \"fantastic\".",
+    "links": [
+     {
+      "qid": "Q520154",
+      "title": "Wired (magazine)",
+      "description": "American technology magazine",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#21",
+    "section": "Critical response",
+    "text": "Steven Pearce of The Encyclopedia of Science Fiction described Avatar: The Last Airbender as a landmark of Western children's animation, praising its intelligent writing, character development, thoughtful and sometimes dark storylines, humor, strong female characters, and incorporation of Asian and Pacific cultural and philosophical influences.",
+    "links": [
+     {
+      "qid": "Q5099499",
+      "title": "The Encyclopedia of Science Fiction",
+      "description": "English language reference work",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "avatar-the-last-airbender#22",
+    "section": "Critical response",
+    "text": "According to Amaya, elements were influenced by the work of Hayao Miyazaki.",
+    "links": [
+     {
+      "qid": "Q55400",
+      "title": "Hayao Miyazaki",
+      "description": "Japanese animator and artist (born 1941)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q53093",
+   "title": "Adventure Time",
+   "year": 2010,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "adventure-time#0",
+    "section": "Lead",
+    "text": "Ward's creation is based on his 2007 short film that aired on Nicktoons as a pilot on Frederator's Random!",
+    "links": [
+     {
+      "qid": "Q7194327",
+      "title": "Adventure Time (2007 TV film)",
+      "description": "2007 TV series or program",
+      "year": 2007
+     },
+     {
+      "qid": "Q18878",
+      "title": "Nicktoons (American TV channel)",
+      "description": "American kids channel",
+      "year": 2002
+     },
+     {
+      "qid": "Q653916",
+      "title": "Television pilot",
+      "description": "Trial episode made to sell a television series",
+      "year": null
+     },
+     {
+      "qid": "Q15711109",
+      "title": "Random! Cartoons",
+      "description": "Television series",
+      "year": 2008
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#1",
+    "section": "Lead",
+    "text": "The series drew inspiration from a variety of sources, including the fantasy role-playing game Dungeons & Dragons and video games.",
+    "links": [
+     {
+      "qid": "Q160738",
+      "title": "Role-playing game",
+      "description": "Game in which players assume the roles of characters in a fictional setting",
+      "year": null
+     },
+     {
+      "qid": "Q1375",
+      "title": "Dungeons & Dragons",
+      "description": "Fantasy role-playing game",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#2",
+    "section": "Lead",
+    "text": "It was produced using hand-drawn animation; action and dialogue for episodes were decided by storyboard artists based on rough outlines.",
+    "links": [
+     {
+      "qid": "Q2505082",
+      "title": "List of Adventure Time episodes",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q5762300",
+      "title": "Storyboard artist",
+      "description": "Person who creates storyboards for advertising agencies and film productions",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#3",
+    "section": "Lead",
+    "text": "Of the many comic book spin-offs based on the series, one received an Eisner Award and two Harvey Awards.",
+    "links": [
+     {
+      "qid": "Q842614",
+      "title": "Eisner Awards",
+      "description": "American comic book award",
+      "year": 1988
+     },
+     {
+      "qid": "Q512814",
+      "title": "Harvey Awards",
+      "description": "American comic book award",
+      "year": 1988
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#4",
+    "section": "Premise",
+    "text": "Jake, on the other hand, is based on Tripper Harrison, Bill Murray's character in Meatballs.",
+    "links": [
+     {
+      "qid": "Q29250",
+      "title": "Bill Murray",
+      "description": "American actor and comedian (born 1950)",
+      "year": null
+     },
+     {
+      "qid": "Q2601425",
+      "title": "Meatballs (film)",
+      "description": "1979 comedy film by Ivan Reitman",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#5",
+    "section": "Concept and creation",
+    "text": "According to series creator Pendleton Ward, the show's style was influenced by his time attending the California Institute of the Arts (CalArts) and his experiences working as a writer and storyboard artist on The Marvelous Misadventures of Flapjack, a series that ran on Cartoon Network from 2008 until 2010.",
+    "links": [
+     {
+      "qid": "Q1026827",
+      "title": "California Institute of the Arts",
+      "description": "American private art school",
+      "year": 1961
+     },
+     {
+      "qid": "Q334667",
+      "title": "Storyboard",
+      "description": "Use of graphics to plan a film or story",
+      "year": null
+     },
+     {
+      "qid": "Q367313",
+      "title": "The Marvelous Misadventures of Flapjack",
+      "description": "American animated television series",
+      "year": 2008
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#6",
+    "section": "Concept and creation",
+    "text": "In an interview with Animation World Network, Ward said he strove to combine Adventure Time's subversive humor with \"beautiful\" moments, using Hayao Miyazaki's film My Neighbor Totoro as inspiration for the latter.",
+    "links": [
+     {
+      "qid": "Q2850045",
+      "title": "Animation World Network",
+      "description": "Online publishing agency dedicated to animation",
+      "year": 1996
+     },
+     {
+      "qid": "Q55400",
+      "title": "Hayao Miyazaki",
+      "description": "Japanese animator and artist (born 1941)",
+      "year": null
+     },
+     {
+      "qid": "Q39571",
+      "title": "My Neighbor Totoro",
+      "description": "1988 film by Hayao Miyazaki",
+      "year": 1988
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#7",
+    "section": "Concept and creation",
+    "text": "Rob Sorcher, the chief content officer at Cartoon Network, was influential in getting the network to take a chance on the show; he recognized the series as \"something that felt really indie ... comic book-y [and] new\".",
+    "links": [
+     {
+      "qid": "Q24007487",
+      "title": "Rob Sorcher",
+      "description": "American television producer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#8",
+    "section": "Concept and creation",
+    "text": "After Cartoon Network rejected the initial story, Ward, McHale, and Muto storyboarded \"The Enchiridion!\" to emulate the original Nicktoons short.",
+    "links": [
+     {
+      "qid": "Q17060457",
+      "title": "The Enchiridion!",
+      "description": "5th episode of the 1st season of Adventure Time",
+      "year": 2010
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#9",
+    "section": "Writing and storyboarding",
+    "text": "He has also cited the fantasy role-playing game Dungeons & Dragons—of which many of the show's writers are devotees—as an inspiration for the show.",
+    "links": [
+     {
+      "qid": "Q160738",
+      "title": "Role-playing game",
+      "description": "Game in which players assume the roles of characters in a fictional setting",
+      "year": null
+     },
+     {
+      "qid": "Q1375",
+      "title": "Dungeons & Dragons",
+      "description": "Fantasy role-playing game",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#10",
+    "section": "Writing and storyboarding",
+    "text": "Former storyboard artist and creative director Cole Sanchez said episode scripts are either created by expanding the good ideas produced by these writing games, or are based on an idea proposed by a storyboard artist in the hope it can be developed into an episode.",
+    "links": [
+     {
+      "qid": "Q16875275",
+      "title": "Cole Sanchez",
+      "description": "American artist and voice actor",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#11",
+    "section": "Writing and storyboarding",
+    "text": "While many cartoons are based on script pitches to network executives, Cartoon Network allowed Adventure Time to \"build their own teams organically\" and communicate using storyboards and animatics.",
+    "links": [
+     {
+      "qid": "Q334667",
+      "title": "Storyboard",
+      "description": "Use of graphics to plan a film or story",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#12",
+    "section": "Animation",
+    "text": "Executive producer Fred Seibert compared the show's animation style to that of Felix the Cat and various Max Fleischer cartoons, but said its world was equally inspired by \"the world of videogames [sic]\".",
+    "links": [
+     {
+      "qid": "Q3086955",
+      "title": "Fred Seibert",
+      "description": "American television producer and media proprietor",
+      "year": null
+     },
+     {
+      "qid": "Q5442384",
+      "title": "Felix the Cat (TV series)",
+      "description": "American animated television series",
+      "year": 1958
+     },
+     {
+      "qid": "Q93788",
+      "title": "Max Fleischer",
+      "description": "American animator and inventor (1883–1972)",
+      "year": null
+     },
+     {
+      "qid": "Q192003",
+      "title": "Sic",
+      "description": "Indicates an intentional reproduction in quotation",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#13",
+    "section": "Animation",
+    "text": "For instance, the second-season episode \"Guardians of Sunshine\" was partly rendered in 3D to emulate the style of a video game.",
+    "links": [
+     {
+      "qid": "Q4686549",
+      "title": "Adventure Time season 2",
+      "description": "Season of television series",
+      "year": null
+     },
+     {
+      "qid": "Q21006941",
+      "title": "Guardians of Sunshine",
+      "description": "16th episode of the 2nd season of Adventure Time",
+      "year": 2011
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#14",
+    "section": "Title sequence and music",
+    "text": "Inspired by the title sequences of The Simpsons and Pee-wee's Playhouse, Ward developed a new title sequence featuring a panning sweep of the Land of Ooo while a synthesizer note rose slowly until the main theme was played.",
+    "links": [
+     {
+      "qid": "Q886",
+      "title": "The Simpsons",
+      "description": "American animated sitcom",
+      "year": 1989
+     },
+     {
+      "qid": "Q7160103",
+      "title": "Pee-wee's Playhouse",
+      "description": "American television series (1986–1990)",
+      "year": 1986
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#15",
+    "section": "Title sequence and music",
+    "text": "For this part of the sequence, Ward was inspired by the \"simple\" aspects of the introduction to the 2007 comedy film Superbad.",
+    "links": [
+     {
+      "qid": "Q679611",
+      "title": "Superbad",
+      "description": "2007 film by Greg Mottola",
+      "year": 2007
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#16",
+    "section": "Setting and mythology",
+    "text": "Ward has said the series' post-apocalyptic elements were influenced by the 1979 film Mad Max.",
+    "links": [
+     {
+      "qid": "Q248775",
+      "title": "Mad Max (film)",
+      "description": "1979 Australian dystopian action film",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#17",
+    "section": "Critical reception",
+    "text": "The newspaper Metro cited the show's frightening situations, occasional adult themes, and use of innuendo as reasons why parents might not want their young children watching it.",
+    "links": [
+     {
+      "qid": "Q3307433",
+      "title": "Metro (British newspaper)",
+      "description": "British tabloid newspaper",
+      "year": 1999
+     },
+     {
+      "qid": "Q1499811",
+      "title": "Innuendo",
+      "description": "Suggestive remark",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#18",
+    "section": "Other literature",
+    "text": "Two volumes with collections of the show's title cards have also been released, as has a cookbook with recipes inspired by the show, and a series of prose novels published under the header \"Epic Tales from Adventure Time\" (which includes The Untamed Scoundrel, Queen of Rogues, The Lonesome Outlaw, and The Virtue of Ardor, all of which were published under the pseudonym \"T.",
+    "links": [
+     {
+      "qid": "Q245069",
+      "title": "Intertitle",
+      "description": "Piece of filmed, printed text",
+      "year": null
+     },
+     {
+      "qid": "Q61002",
+      "title": "Pseudonym",
+      "description": "Fictitious name used for a particular purpose",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#19",
+    "section": "Video games",
+    "text": "The first game based on the series, Adventure Time: Hey Ice King!",
+    "links": [
+     {
+      "qid": "Q620733",
+      "title": "Adventure Time: Hey Ice King! Why'd You Steal Our Garbage?!!",
+      "description": "2012 video game",
+      "year": 2012
+     }
+    ]
+   },
+   {
+    "id": "adventure-time#20",
+    "section": "Other appearances",
+    "text": "A collectible card game called Card Wars, inspired by the fourth-season episode of the same name, has also been released.",
+    "links": [
+     {
+      "qid": "Q734698",
+      "title": "Collectible card game",
+      "description": "Game played using specialized playing cards",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q2744",
+   "title": "The X-Files",
+   "year": 1993,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "the-x-files#0",
+    "section": "Lead",
+    "text": "The X-Files drew inspiration from earlier television series that combined elements of suspense, horror, and speculative science fiction, including The Twilight Zone, Night Gallery, Tales from the Darkside, Twin Peaks and, most notably, Kolchak: The Night Stalker.",
+    "links": [
+     {
+      "qid": "Q742103",
+      "title": "The Twilight Zone",
+      "description": "American TV anthology series (1959–1964)",
+      "year": 1959
+     },
+     {
+      "qid": "Q639433",
+      "title": "Night Gallery",
+      "description": "American anthology TV series (1970–1973)",
+      "year": 1969
+     },
+     {
+      "qid": "Q1759140",
+      "title": "Tales from the Darkside",
+      "description": "American horror anthology television series (1983–1988)",
+      "year": 1984
+     },
+     {
+      "qid": "Q2085",
+      "title": "Twin Peaks",
+      "description": "American drama television series (1990–91, 2017)",
+      "year": 1990
+     },
+     {
+      "qid": "Q1290328",
+      "title": "Kolchak: The Night Stalker",
+      "description": "American television series (1974–1975)",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#1",
+    "section": "Conception",
+    "text": "Carter worked with NYPD Blue producer Daniel Sackheim to further develop the pilot, drawing stylistic inspiration from the 1988 documentary The Thin Blue Line and the British television series Prime Suspect.",
+    "links": [
+     {
+      "qid": "Q609274",
+      "title": "NYPD Blue",
+      "description": "American television police procedural (1993–2005)",
+      "year": 1993
+     },
+     {
+      "qid": "Q3014648",
+      "title": "Daniel Sackheim",
+      "description": "American director (born 1962)",
+      "year": null
+     },
+     {
+      "qid": "Q162997",
+      "title": "The Thin Blue Line (1988 film)",
+      "description": "1988 documentary directed by Errol Morris",
+      "year": 1988
+     },
+     {
+      "qid": "Q1518758",
+      "title": "Prime Suspect",
+      "description": "British police procedural TV series (1991–2006)",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#2",
+    "section": "Conception",
+    "text": "Inspiration also came from Carter's memories of The Twilight Zone as well as from The Silence of the Lambs, which provided the impetus for framing the series around agents from the FBI, to provide the characters with a more plausible reason for being involved in each case than Carter believed was present in Kolchak.",
+    "links": [
+     {
+      "qid": "Q14329491",
+      "title": "The Twilight Zone (franchise)",
+      "description": "Media franchise based on an American television anthology series",
+      "year": null
+     },
+     {
+      "qid": "Q133654",
+      "title": "The Silence of the Lambs (film)",
+      "description": "1991 horror film by Jonathan Demme",
+      "year": 1991
+     },
+     {
+      "qid": "Q8333",
+      "title": "Federal Bureau of Investigation",
+      "description": "U.S. federal law enforcement agency",
+      "year": 1908
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#3",
+    "section": "Conception",
+    "text": "The early 1990s series Twin Peaks was a major influence on the show's dark atmosphere and its often surreal blend of drama and irony.",
+    "links": [
+     {
+      "qid": "Q2085",
+      "title": "Twin Peaks",
+      "description": "American drama television series (1990–91, 2017)",
+      "year": 1990
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#4",
+    "section": "Conception",
+    "text": "The producers and writers cited All the President's Men, Three Days of the Condor, Close Encounters of the Third Kind, Raiders of the Lost Ark, Rashomon, The Thing, The Boys from Brazil, The Silence of the Lambs and JFK as other influences.",
+    "links": [
+     {
+      "qid": "Q466781",
+      "title": "All the President's Men (film)",
+      "description": "1976 film by Alan J. Pakula",
+      "year": 1976
+     },
+     {
+      "qid": "Q458033",
+      "title": "Three Days of the Condor",
+      "description": "1975 film by Sydney Pollack",
+      "year": 1975
+     },
+     {
+      "qid": "Q320588",
+      "title": "Close Encounters of the Third Kind",
+      "description": "1977 science fiction film by Steven Spielberg",
+      "year": 1977
+     },
+     {
+      "qid": "Q174284",
+      "title": "Raiders of the Lost Ark",
+      "description": "1981 adventure film by Steven Spielberg",
+      "year": 1981
+     },
+     {
+      "qid": "Q135465",
+      "title": "Rashomon",
+      "description": "1950 film by Akira Kurosawa",
+      "year": 1950
+     },
+     {
+      "qid": "Q210756",
+      "title": "The Thing (1982 film)",
+      "description": "1982 film directed by John Carpenter",
+      "year": 1982
+     },
+     {
+      "qid": "Q464111",
+      "title": "The Boys from Brazil (film)",
+      "description": "1978 film by Franklin J. Schaffner",
+      "year": 1978
+     },
+     {
+      "qid": "Q741823",
+      "title": "JFK (film)",
+      "description": "1991 American political thriller film directed by Oliver Stone",
+      "year": 1991
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#5",
+    "section": "Minor recurring characters",
+    "text": "Glen Morgan and James Wong's early influence on The X-Files mythology led to their introduction of popular secondary characters who continued for years in episodes written by others: Scully's father, William (Don S.",
+    "links": [
+     {
+      "qid": "Q954319",
+      "title": "Glen Morgan",
+      "description": "American television producer, writer, and director (born 1961)",
+      "year": null
+     },
+     {
+      "qid": "Q698951",
+      "title": "James Wong (filmmaker)",
+      "description": "American film and television director, screenwriter and producer",
+      "year": null
+     },
+     {
+      "qid": "Q13443130",
+      "title": "List of The X-Files characters",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q313814",
+      "title": "Don S. Davis",
+      "description": "American actor (1942–2008)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#6",
+    "section": "Minor recurring characters",
+    "text": "The conspiracy-inspired trio The Lone Gunmen were also secondary characters.",
+    "links": [
+     {
+      "qid": "Q1415412",
+      "title": "The Lone Gunmen",
+      "description": "Trio of fictional characters from The X-Files and their own eponymous series",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#7",
+    "section": "Music",
+    "text": "The theme song's famous whistle effect was inspired by the track \"How Soon Is Now?\" from the US edition of The Smiths' 1985 album Meat Is Murder.",
+    "links": [
+     {
+      "qid": "Q1302678",
+      "title": "How Soon Is Now?",
+      "description": "1985 single by the Smiths",
+      "year": 1984
+     },
+     {
+      "qid": "Q180598",
+      "title": "The Smiths",
+      "description": "English rock band (1982–1987)",
+      "year": 1984
+     },
+     {
+      "qid": "Q1065599",
+      "title": "Meat Is Murder",
+      "description": "1985 studio album by the Smiths",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#8",
+    "section": "Music",
+    "text": "Snow commented that the fast percussion featured in some tracks was inspired by the track \"Prospectors Quartet\" from the There Will Be Blood soundtrack.",
+    "links": [
+     {
+      "qid": "Q244315",
+      "title": "There Will Be Blood",
+      "description": "2007 film by Paul Thomas Anderson",
+      "year": 2007
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#9",
+    "section": "Nielsen ratings",
+    "text": "While news outlets cited declining ratings because of lackluster stories and poor writing, The X-Files production crew blamed September 11 terrorist attacks as the main factor.",
+    "links": [
+     {
+      "qid": "Q10806",
+      "title": "September 11 attacks",
+      "description": "2001 terror attacks in the United States",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#10",
+    "section": "Films",
+    "text": "The X-Files: I Want to Believe became the second film based on the series, after 1998's The X-Files: Fight the Future.",
+    "links": [
+     {
+      "qid": "Q421875",
+      "title": "The X-Files: I Want to Believe",
+      "description": "2008 science fiction film",
+      "year": 2008
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#11",
+    "section": "Films",
+    "text": "Metacritic, which assigns a rating out of 100 reviews from mainstream film critics, reported \"mixed or average\" reviews, with an average score of 47 based on 33 reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q729113",
+      "title": "Weighted arithmetic mean",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#12",
+    "section": "Critical reception",
+    "text": "The Evening Herald said the show had \"overwhelming influence\" on television, in front of such shows as The Simpsons.",
+    "links": [
+     {
+      "qid": "Q5416608",
+      "title": "The Herald (Ireland)",
+      "description": "Tabloid newspaper published in Ireland",
+      "year": null
+     },
+     {
+      "qid": "Q886",
+      "title": "The Simpsons",
+      "description": "American animated sitcom",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#13",
+    "section": "Fandom",
+    "text": "Other groups arose to pay tribute to the stars or their characters, while others joined the subculture of \"slash\" fiction.",
+    "links": [
+     {
+      "qid": "Q1075191",
+      "title": "Slash fiction",
+      "description": "Genre of same-sex romantic fan fiction",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#14",
+    "section": "Merchandise",
+    "text": "The X-Files has inspired four video games.",
+    "links": [
+     {
+      "qid": "Q7889",
+      "title": "Video game",
+      "description": "Electronic game with user interface and visual feedback",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#15",
+    "section": "Legacy",
+    "text": "The X-Files directly inspired other TV series, including Strange World, The Burning Zone, Special Unit 2, Mysterious Ways, Lost, Dark Skies, The Visitor, Fringe, Warehouse 13, Supernatural, and Gravity Falls, with key aspects carried over to more standard crime dramas, such as Eleventh Hour and Bones.",
+    "links": [
+     {
+      "qid": "Q3500043",
+      "title": "Strange World (TV series)",
+      "description": "American sci-fi crime drama television series",
+      "year": 1999
+     },
+     {
+      "qid": "Q1016803",
+      "title": "The Burning Zone",
+      "description": "American television series (1996–97 season)",
+      "year": 1996
+     },
+     {
+      "qid": "Q475202",
+      "title": "Special Unit 2",
+      "description": "2001 American TV series or program",
+      "year": 2001
+     },
+     {
+      "qid": "Q722086",
+      "title": "Mysterious Ways (TV series)",
+      "description": "2000 drama series",
+      "year": 2000
+     },
+     {
+      "qid": "Q23567",
+      "title": "Lost (TV series)",
+      "description": "American television series (2004–2010)",
+      "year": 2004
+     },
+     {
+      "qid": "Q1166230",
+      "title": "Dark Skies (TV series)",
+      "description": "Television series",
+      "year": 1996
+     },
+     {
+      "qid": "Q2336020",
+      "title": "The Visitor (TV series)",
+      "description": "1997 American TV series or program",
+      "year": 1997
+     },
+     {
+      "qid": "Q3815",
+      "title": "Fringe (TV series)",
+      "description": "American science fiction television series (2008–2013)",
+      "year": 2008
+     },
+     {
+      "qid": "Q595889",
+      "title": "Warehouse 13",
+      "description": "American science fiction television series (2009–2014)",
+      "year": 2009
+     },
+     {
+      "qid": "Q130585",
+      "title": "Supernatural (American TV series)",
+      "description": "Dark fantasy television series (2005–2020)",
+      "year": 2005
+     },
+     {
+      "qid": "Q550555",
+      "title": "Gravity Falls",
+      "description": "American animated television series",
+      "year": 2012
+     },
+     {
+      "qid": "Q1116894",
+      "title": "Eleventh Hour (American TV series)",
+      "description": "2008 American TV series or program",
+      "year": 2008
+     },
+     {
+      "qid": "Q207803",
+      "title": "Bones (TV series)",
+      "description": "American procedural drama television series (2005–2017)",
+      "year": 2005
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#16",
+    "section": "Legacy",
+    "text": "Russell T Davies said The X-Files had been an inspiration on his series Torchwood, describing it as \"dark, wild and sexy...",
+    "links": [
+     {
+      "qid": "Q361981",
+      "title": "Russell T Davies",
+      "description": "Welsh screenwriter and television producer (born 1963)",
+      "year": null
+     },
+     {
+      "qid": "Q390120",
+      "title": "Torchwood",
+      "description": "British science fiction television series (2006–2011)",
+      "year": 2006
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#17",
+    "section": "Legacy",
+    "text": "For example, Buffy the Vampire Slayer drew from the mood and coloring of The X-Files, as well as from its occasional blend of horror and humor; creator Joss Whedon described his show as \"a cross between The X-Files and My So-Called Life\".",
+    "links": [
+     {
+      "qid": "Q183513",
+      "title": "Buffy the Vampire Slayer",
+      "description": "American supernatural television series (1997–2003)",
+      "year": 1997
+     },
+     {
+      "qid": "Q298025",
+      "title": "Joss Whedon",
+      "description": "American filmmaker, comic book writer, and composer (born 1964)",
+      "year": null
+     },
+     {
+      "qid": "Q1161822",
+      "title": "My So-Called Life",
+      "description": "American drama",
+      "year": 1994
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#18",
+    "section": "Legacy",
+    "text": "It also inspired themes in video games Deus Ex and Perfect Dark.",
+    "links": [
+     {
+      "qid": "Q644793",
+      "title": "Deus Ex (video game)",
+      "description": "2000 video game",
+      "year": 2000
+     },
+     {
+      "qid": "Q1408723",
+      "title": "Perfect Dark",
+      "description": "2000 Nintendo 64 video game",
+      "year": 2000
+     }
+    ]
+   },
+   {
+    "id": "the-x-files#19",
+    "section": "Legacy",
+    "text": "American singer and songwriter Bree Sharp wrote a song in 1999 called \"David Duchovny\" about the actor that heavily references the show.",
+    "links": [
+     {
+      "qid": "Q4960165",
+      "title": "Bree Sharp",
+      "description": "American singer-songwriter",
+      "year": null
+     },
+     {
+      "qid": "Q16989188",
+      "title": "David Duchovny (song)",
+      "description": "1999 single by Bree Sharp",
+      "year": 1999
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q71693825",
+   "title": "Disco Elysium",
+   "year": 2019,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "disco-elysium#0",
+    "section": "Lead",
+    "text": "The game is based on a tabletop role-playing game setting that Kurvitz had created before forming ZA/UM in 2016 to adapt it into a video game.",
+    "links": [
+     {
+      "qid": "Q1643932",
+      "title": "Tabletop role-playing game",
+      "description": "Form of role-playing game for leisure",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#1",
+    "section": "Gameplay",
+    "text": "Upgrading these skills helps the player character pass skill checks, which are based on a random roll of two six-sided dice, but potentially result in negative effects and character quirks, discouraging minmaxing.",
+    "links": [
+     {
+      "qid": "Q8023663",
+      "title": "Glossary of video game terms",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#2",
+    "section": "Development",
+    "text": "The group then created a collective of artists and musicians, which included oil painter Aleksander Rostov, the lead artist of Disco Elysium, to expand upon the work of that night and developed a tabletop role-playing game based on Dungeons & Dragons on this steampunk-like concept.",
+    "links": [
+     {
+      "qid": "Q1375",
+      "title": "Dungeons & Dragons",
+      "description": "Fantasy role-playing game",
+      "year": 1974
+     },
+     {
+      "qid": "Q223685",
+      "title": "Steampunk",
+      "description": "Subgenre of science fiction",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#3",
+    "section": "Development",
+    "text": "Kurvitz established the ZA/UM team to create the game, using the name \"za um\", a reference to the Zaum constructed language created by Russian avant-garde poets in the early 1900s.",
+    "links": [
+     {
+      "qid": "Q2543744",
+      "title": "Zaum",
+      "description": "Linguistic experiments in sound symbolism and language creation",
+      "year": 1913
+     },
+     {
+      "qid": "Q33215",
+      "title": "Constructed language",
+      "description": "Intentionally devised human language",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#4",
+    "section": "Influences and inspirations",
+    "text": "Additionally, the name of the in-game hostel-cafeteria Whirling-in-Rags is derived from a lyric in the song \"Hail Holy Queen\" from the 2013 album Machineries of Joy.",
+    "links": [
+     {
+      "qid": "Q6723736",
+      "title": "Machineries of Joy",
+      "description": "2013 studio album by British Sea Power",
+      "year": 2013
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#5",
+    "section": "Influences and inspirations",
+    "text": "One major influence is the 1999 video game Planescape: Torment, which, like Disco Elysium, features an amnesiac player character, heavily emphasises dialogue, and is rendered isometrically.",
+    "links": [
+     {
+      "qid": "Q847638",
+      "title": "Planescape: Torment",
+      "description": "1999 video game",
+      "year": 1999
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#6",
+    "section": "Influences and inspirations",
+    "text": "The television show The Wire was also used as an influence for the game's working class setting, while Émile Zola's writings shared stories on the misery of human life that narrative writer Helen Hindpere said she felt resonated within the game.",
+    "links": [
+     {
+      "qid": "Q478360",
+      "title": "The Wire",
+      "description": "American crime drama television series (2002–2008)",
+      "year": 2002
+     },
+     {
+      "qid": "Q191159",
+      "title": "Working class",
+      "description": "Social class of people working for a living",
+      "year": null
+     },
+     {
+      "qid": "Q504",
+      "title": "Émile Zola",
+      "description": "French writer (1840–1902)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#7",
+    "section": "Influences and inspirations",
+    "text": "Other works that influenced Disco Elysium included the video game Kentucky Route Zero; television shows True Detective and The Shield; literary references include Émile Zola's Germinal, Dashiell Hammett's The Glass Key, China Miéville's The City & The City (although this influence was denied by Kurvitz in an interview), and the Soviet sci-fi authors Arkady and Boris Strugatsky.",
+    "links": [
+     {
+      "qid": "Q6392377",
+      "title": "Kentucky Route Zero",
+      "description": "2020 adventure video game",
+      "year": 2013
+     },
+     {
+      "qid": "Q7847400",
+      "title": "True Detective",
+      "description": "American anthology crime drama TV series",
+      "year": 2014
+     },
+     {
+      "qid": "Q265152",
+      "title": "The Shield",
+      "description": "American crime drama television series",
+      "year": 2002
+     },
+     {
+      "qid": "Q504",
+      "title": "Émile Zola",
+      "description": "French writer (1840–1902)",
+      "year": null
+     },
+     {
+      "qid": "Q137869",
+      "title": "Germinal (novel)",
+      "description": "1885 novel by Émile Zola",
+      "year": 1885
+     },
+     {
+      "qid": "Q186335",
+      "title": "Dashiell Hammett",
+      "description": "American writer (1894–1961)",
+      "year": null
+     },
+     {
+      "qid": "Q6035197",
+      "title": "The Glass Key",
+      "description": "1931 novel by Dashiell Hammett",
+      "year": 1931
+     },
+     {
+      "qid": "Q319196",
+      "title": "China Miéville",
+      "description": "English author and critic (born 1972)",
+      "year": null
+     },
+     {
+      "qid": "Q3520291",
+      "title": "The City & the City",
+      "description": "2009 science fiction novel by China Miéville",
+      "year": 2009
+     },
+     {
+      "qid": "Q15180",
+      "title": "Soviet Union",
+      "description": "Country in Eurasia from 1922 to 1991",
+      "year": 1922
+     },
+     {
+      "qid": "Q153796",
+      "title": "Arkady and Boris Strugatsky",
+      "description": "Soviet and Russian brothers, writer duo",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#8",
+    "section": "Influences and inspirations",
+    "text": "For visual references, the developers mentioned painters Rembrandt, Ilya Repin, Jenny Saville, Alex Kanevsky, and Wassily Kandinsky.",
+    "links": [
+     {
+      "qid": "Q5598",
+      "title": "Rembrandt",
+      "description": "Dutch painter and printmaker (1606–1669)",
+      "year": null
+     },
+     {
+      "qid": "Q172911",
+      "title": "Ilya Repin",
+      "description": "Ukrainian-born Russian painter (1844–1930)",
+      "year": null
+     },
+     {
+      "qid": "Q441461",
+      "title": "Jenny Saville",
+      "description": "British painter (born 1970)",
+      "year": null
+     },
+     {
+      "qid": "Q28655128",
+      "title": "Alex Kanevsky",
+      "description": "American painter",
+      "year": null
+     },
+     {
+      "qid": "Q61064",
+      "title": "Wassily Kandinsky",
+      "description": "Russian painter and art theorist (1866–1944)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#9",
+    "section": "Influences and inspirations",
+    "text": "Soviet artists Vladimir Mayakovsky and Viktor Tsoi as well as German philosophers Karl Marx and Friedrich Engels were notable political influences on the developers, with Hindpere thanking the four figures in her team's acceptance speech at The Game Awards.",
+    "links": [
+     {
+      "qid": "Q132964",
+      "title": "Vladimir Mayakovsky",
+      "description": "Russian poet (1893–1930)",
+      "year": null
+     },
+     {
+      "qid": "Q487125",
+      "title": "Viktor Tsoi",
+      "description": "Soviet musician and actor (1962–1990)",
+      "year": null
+     },
+     {
+      "qid": "Q9061",
+      "title": "Karl Marx",
+      "description": "German philosopher and socialist (1818–1883)",
+      "year": null
+     },
+     {
+      "qid": "Q34787",
+      "title": "Friedrich Engels",
+      "description": "German philosopher and socialist (1820–1895)",
+      "year": null
+     },
+     {
+      "qid": "Q70329347",
+      "title": "The Game Awards 2019",
+      "description": "American video game awards",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#10",
+    "section": "Influences and inspirations",
+    "text": "Émile Zola is a significant literary influence on Disco Elysium.",
+    "links": [
+     {
+      "qid": "Q504",
+      "title": "Émile Zola",
+      "description": "French writer (1840–1902)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#11",
+    "section": "Influences and inspirations",
+    "text": "Studio founder Robert Kurvitz has similarly acknowledged Zola's impact, stating during a conference in France that he does not consider himself a writer, as he prefers not to draw comparisons with literary figures of Zola's stature: “You are not going to be a better writer than Émile Zola.”",
+    "links": [
+     {
+      "qid": "Q16404726",
+      "title": "Robert Kurvitz",
+      "description": "Estonian novelist, musician, and game designer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#12",
+    "section": "Influences and inspirations",
+    "text": "The main protagonist of Disco Elysium was directly inspired by producer Kaur Kender's father, who served as a detective in the Soviet police.",
+    "links": [
+     {
+      "qid": "Q384298",
+      "title": "Kaur Kender",
+      "description": "Estonian author and entrepreneur (born 1971)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#13",
+    "section": "Influences and inspirations",
+    "text": "During a livestream, Robert Kurvitz cited Fallout as an influence, describing Disco Elysium as being “from the Fallout school of RPG.”",
+    "links": [
+     {
+      "qid": "Q125507102",
+      "title": "Fallout (franchise)",
+      "description": "Video game seriеs",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#14",
+    "section": "Reception",
+    "text": "In June 2020, ZA/UM and dj2 Entertainment announced that a television series based on the game was under development.",
+    "links": [
+     {
+      "qid": "Q136036743",
+      "title": "Dmitri M. Johnson",
+      "description": "American film producer (born 1980)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#15",
+    "section": "Legacy",
+    "text": "After leaving ZA/UM, Kurvitz and Rostov launched Red Info in June 2022, a development studio to work on a spiritual successor to Disco Elysium.",
+    "links": [
+     {
+      "qid": "Q1155016",
+      "title": "Spiritual successor",
+      "description": "Follow-up work that does not continue the canon of its predecessor",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#16",
+    "section": "Legacy",
+    "text": "Disco Elysium's non-traditional approach to a role-playing game has inspired at least one developer to follow a similar path for Esoteric Ebb.",
+    "links": [
+     {
+      "qid": "Q131438861",
+      "title": "Esoteric Ebb",
+      "description": "2026 video game",
+      "year": 2026
+     }
+    ]
+   },
+   {
+    "id": "disco-elysium#17",
+    "section": "Legacy",
+    "text": "The game was inspired by both Disco Elysium and Planescape: Torment, taking place in a more traditional fantasy setting, and like Disco Elysium does not have direct combat but instead skill checks made against the player-character's various internal voices representing different character attributes.",
+    "links": [
+     {
+      "qid": "Q847638",
+      "title": "Planescape: Torment",
+      "description": "1999 video game",
+      "year": 1999
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q19798734",
+   "title": "Stranger Things",
+   "year": 2016,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "stranger-things#0",
+    "section": "Lead",
+    "text": "The Duffer Brothers developed Stranger Things as a blend of investigative drama and supernatural horror, infused with childlike wonder and references to the popular culture of the 1980s.",
+    "links": [
+     {
+      "qid": "Q43911809",
+      "title": "Supernatural horror film",
+      "description": "Film genre that combines aspects of horror film and supernatural film",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#1",
+    "section": "Lead",
+    "text": "Several thematic and directorial elements were inspired by the works of Steven Spielberg, John Carpenter, David Lynch, Stephen King, Wes Craven, H.",
+    "links": [
+     {
+      "qid": "Q8877",
+      "title": "Steven Spielberg",
+      "description": "American filmmaker (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q95008",
+      "title": "John Carpenter",
+      "description": "American filmmaker (born 1948)",
+      "year": null
+     },
+     {
+      "qid": "Q2071",
+      "title": "David Lynch",
+      "description": "American filmmaker (1946–2025)",
+      "year": null
+     },
+     {
+      "qid": "Q39829",
+      "title": "Stephen King",
+      "description": "American author (born 1947)",
+      "year": null
+     },
+     {
+      "qid": "Q223992",
+      "title": "Wes Craven",
+      "description": "American filmmaker (1939–2015)",
+      "year": null
+     },
+     {
+      "qid": "Q169566",
+      "title": "H. P. Lovecraft",
+      "description": "American writer (1890–1937)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#2",
+    "section": "Lead",
+    "text": "The show also drew inspiration from Cold War-era experiments and conspiracy theories involving secret government programs.",
+    "links": [
+     {
+      "qid": "Q8683",
+      "title": "Cold War",
+      "description": "1947–1991 geopolitical rivalry between US and USSR",
+      "year": 1945
+     },
+     {
+      "qid": "Q159535",
+      "title": "Conspiracy theory",
+      "description": "Attributing events to an improbable conspiracy",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#3",
+    "section": "Lead",
+    "text": "Stranger Things has received positive reviews throughout its run, with praise for its characterization, atmosphere, acting, direction, writing, and homage to 1980s cinema, making it a touchstone of 1980s nostalgia.",
+    "links": [
+     {
+      "qid": "Q28456047",
+      "title": "1980s nostalgia",
+      "description": "Sentimentality for the 1980s",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#4",
+    "section": "Lead",
+    "text": "It has also inspired several books, comics, tie-in media, a pop-up shop, and a Dungeons & Dragons role-playing starter set game based on the series.",
+    "links": [
+     {
+      "qid": "Q1638773",
+      "title": "Pop-up retail",
+      "description": "Retail tactic of opening shops for short periods",
+      "year": null
+     },
+     {
+      "qid": "Q1375",
+      "title": "Dungeons & Dragons",
+      "description": "Fantasy role-playing game",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#5",
+    "section": "Development",
+    "text": "They wrote and produced their 2015 film Hidden, in which they emulated the style of M.",
+    "links": [
+     {
+      "qid": "Q20649582",
+      "title": "Hidden (2015 film)",
+      "description": "2015 American film",
+      "year": 2015
+     },
+     {
+      "qid": "Q51489",
+      "title": "M. Night Shyamalan",
+      "description": "American filmmaker (born 1970)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#6",
+    "section": "Writing",
+    "text": "Other influences cited by the Duffers include: Stephen King novels; films produced by Steven Spielberg, John Carpenter, David Lynch, Wes Craven, and Guillermo del Toro; films such as Star Wars, Alien, and Stand by Me; Japanese anime such as Akira and Elfen Lied; and several video games including Silent Hill, Dark Souls and The Last of Us.",
+    "links": [
+     {
+      "qid": "Q39829",
+      "title": "Stephen King",
+      "description": "American author (born 1947)",
+      "year": null
+     },
+     {
+      "qid": "Q8877",
+      "title": "Steven Spielberg",
+      "description": "American filmmaker (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q95008",
+      "title": "John Carpenter",
+      "description": "American filmmaker (born 1948)",
+      "year": null
+     },
+     {
+      "qid": "Q2071",
+      "title": "David Lynch",
+      "description": "American filmmaker (1946–2025)",
+      "year": null
+     },
+     {
+      "qid": "Q223992",
+      "title": "Wes Craven",
+      "description": "American filmmaker (1939–2015)",
+      "year": null
+     },
+     {
+      "qid": "Q219124",
+      "title": "Guillermo del Toro",
+      "description": "Mexican filmmaker (born 1964)",
+      "year": null
+     },
+     {
+      "qid": "Q462",
+      "title": "Star Wars",
+      "description": "American media franchise",
+      "year": 1977
+     },
+     {
+      "qid": "Q103569",
+      "title": "Alien (film)",
+      "description": "1979 film by Ridley Scott",
+      "year": 1979
+     },
+     {
+      "qid": "Q494722",
+      "title": "Stand by Me (film)",
+      "description": "1986 American coming-of-age film directed by Rob Reiner",
+      "year": 1986
+     },
+     {
+      "qid": "Q1107",
+      "title": "Anime",
+      "description": "Japanese animation",
+      "year": null
+     },
+     {
+      "qid": "Q1905968",
+      "title": "Akira (1988 film)",
+      "description": "1988 Japanese animated film by Katsuhiro Otomo",
+      "year": 1988
+     },
+     {
+      "qid": "Q214771",
+      "title": "Elfen Lied",
+      "description": "Japanese manga series by Lynn Okamoto",
+      "year": 2002
+     },
+     {
+      "qid": "Q236821",
+      "title": "Silent Hill",
+      "description": "Video game franchise",
+      "year": null
+     },
+     {
+      "qid": "Q1166232",
+      "title": "Dark Souls (video game)",
+      "description": "2011 video game",
+      "year": 2011
+     },
+     {
+      "qid": "Q1986744",
+      "title": "The Last of Us (video game)",
+      "description": "2013 video game",
+      "year": 2013
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#7",
+    "section": "Writing",
+    "text": "The Duffers believe that they may have brought influences from other works unintentionally, including Beyond the Black Rainbow and D.A.R.Y.L., discovered by reviewing fan feedback on the series.",
+    "links": [
+     {
+      "qid": "Q4900081",
+      "title": "Beyond the Black Rainbow",
+      "description": "2010 film by Panos Cosmatos",
+      "year": 2010
+     },
+     {
+      "qid": "Q537834",
+      "title": "D.A.R.Y.L.",
+      "description": "1985 film by Simon Wincer",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#8",
+    "section": "Writing",
+    "text": "The primary antagonist for the final two seasons, Vecna, was inspired by the villains that scared the brothers when they watched the movies and miniseries as children: Freddy Krueger, Pinhead, and Pennywise.",
+    "links": [
+     {
+      "qid": "Q114667519",
+      "title": "Vecna (Stranger Things)",
+      "description": "Stranger Things antagonist",
+      "year": null
+     },
+     {
+      "qid": "Q329466",
+      "title": "Freddy Krueger",
+      "description": "Character from A Nightmare on Elm Street",
+      "year": null
+     },
+     {
+      "qid": "Q2518973",
+      "title": "Pinhead (Hellraiser)",
+      "description": "Main antagonist in Hellraiser",
+      "year": null
+     },
+     {
+      "qid": "Q3899150",
+      "title": "Pennywise",
+      "description": "Antagonist of Stephen King's 1986 novel \"It\"",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#9",
+    "section": "Visual effects",
+    "text": "They took inspiration from several title sequences of works from the 1980s that were previously designed by Richard Greenberg under R/GA, such as Altered States and The Dead Zone.",
+    "links": [
+     {
+      "qid": "Q1194524",
+      "title": "Altered States",
+      "description": "1980 film by Ken Russell",
+      "year": 1980
+     },
+     {
+      "qid": "Q466792",
+      "title": "The Dead Zone (film)",
+      "description": "1983 film by David Cronenberg",
+      "year": 1983
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#10",
+    "section": "Music",
+    "text": "It makes extensive use of synthesizers in homage to 1980s artists and film composers including Jean-Michel Jarre, Tangerine Dream, Vangelis, Goblin, John Carpenter, Giorgio Moroder, and Fabio Frizzi.",
+    "links": [
+     {
+      "qid": "Q163829",
+      "title": "Synthesizer",
+      "description": "Electronic musical instrument",
+      "year": null
+     },
+     {
+      "qid": "Q104326",
+      "title": "Jean-Michel Jarre",
+      "description": "French musician (born 1948)",
+      "year": null
+     },
+     {
+      "qid": "Q153616",
+      "title": "Tangerine Dream",
+      "description": "German electronic music group",
+      "year": 1967
+     },
+     {
+      "qid": "Q153172",
+      "title": "Vangelis",
+      "description": "Greek composer and musician (1943–2022)",
+      "year": null
+     },
+     {
+      "qid": "Q1317474",
+      "title": "Goblin (band)",
+      "description": "Italian progressive rock band",
+      "year": 1972
+     },
+     {
+      "qid": "Q95008",
+      "title": "John Carpenter",
+      "description": "American filmmaker (born 1948)",
+      "year": null
+     },
+     {
+      "qid": "Q312674",
+      "title": "Giorgio Moroder",
+      "description": "Italian composer and music producer (born 1940)",
+      "year": null
+     },
+     {
+      "qid": "Q1390537",
+      "title": "Fabio Frizzi",
+      "description": "Italian musician and composer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#11",
+    "section": "Release",
+    "text": "The Duffers said in an interview that they could rectify the matter by changing its month, which they called \"George Lucas-ing the situation\", in reference to the canon changes that George Lucas had made to the original Star Wars trilogy to match what the prequel trilogy had added.",
+    "links": [
+     {
+      "qid": "Q6609330",
+      "title": "Changes in Star Wars re-releases",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q38222",
+      "title": "George Lucas",
+      "description": "American filmmaker and entrepreneur (born 1944)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#12",
+    "section": "Home media",
+    "text": "The first season was released on a Blu-ray/DVD combo pack exclusively to Target retailers on October 17, 2017, and the same for the 4K/Blu-ray combo pack on November 15, 2017, both of which includes vintage CBS-FOX VHS-inspired packaging.",
+    "links": [
+     {
+      "qid": "Q1046951",
+      "title": "Target Corporation",
+      "description": "American retail corporation and discount department store chain",
+      "year": 1902
+     },
+     {
+      "qid": "Q2084961",
+      "title": "20th Century Home Entertainment",
+      "description": "American home video distributor",
+      "year": 1976
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#13",
+    "section": "Audience viewership",
+    "text": "Netflix did not initially reveal subscriber viewership numbers for their original series, and Symphony Technology Group compiled data for the season based on people using software on their phones that measures television viewing by detecting a program's sound.",
+    "links": [
+     {
+      "qid": "Q17089337",
+      "title": "Symphony Technology Group",
+      "description": "American private equity firm",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#14",
+    "section": "Critical response",
+    "text": "Review aggregator Rotten Tomatoes gave the series an overall score of 90% based on 658 critic reviews, while Metacritic, which uses a weighted average, gave an overall score of 74 based on 174 critic reviews.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     },
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q729113",
+      "title": "Weighted arithmetic mean",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#15",
+    "section": "Critical response",
+    "text": "The site's critical consensus states, \"Exciting, heartbreaking, and sometimes scary, Stranger Things acts as an addictive homage to Spielberg films and vintage 1980s television.\"",
+    "links": [
+     {
+      "qid": "Q8877",
+      "title": "Steven Spielberg",
+      "description": "American filmmaker (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q1088288",
+      "title": "List of years in television",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#16",
+    "section": "Critical response",
+    "text": "Metacritic gave the season a normalized score of 74 out of 100 based on 142 critics, indicating \"generally favorable reviews\".",
+    "links": [
+     {
+      "qid": "Q1050272",
+      "title": "Standard score",
+      "description": "How many standard deviations apart from the mean an observed datum is",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "stranger-things#17",
+    "section": "Controversies",
+    "text": "Protesters pointed out the prison's involvement in the Holocaust and its role in the Ponary massacre; denounced Netflix's partnering with local tourism board Go Vilnius to rent out a refurbished Stranger Things-themed prison cell on Airbnb; and criticized Netflix's decision to repost images of fans' Eleven-inspired numerical tattoos on their Instagram, saying it \"desecrates the living memories of Holocaust survivors\".",
+    "links": [
+     {
+      "qid": "Q2763",
+      "title": "The Holocaust",
+      "description": "Genocide of European Jews by Nazi Germany",
+      "year": 1933
+     },
+     {
+      "qid": "Q2005090",
+      "title": "Ponary massacre",
+      "description": "1941–1944 Nazi murders in Vilnius, Lithuania",
+      "year": 1941
+     },
+     {
+      "qid": "Q63327",
+      "title": "Airbnb",
+      "description": "Online platform for short-term housing rentals",
+      "year": 2008
+     },
+     {
+      "qid": "Q169799",
+      "title": "Identification of inmates in Nazi concentration camps",
+      "description": "Prisoners' camp identification numbers, cloth emblems, and armbands",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q682846",
+   "title": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+   "year": 1972,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#0",
+    "section": "Lead",
+    "text": "The character was inspired by numerous musicians, including Vince Taylor.",
+    "links": [
+     {
+      "qid": "Q1417221",
+      "title": "Vince Taylor",
+      "description": "English rock and roll singer (1939–1991)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#1",
+    "section": "Lead",
+    "text": "The glam rock and proto-punk musical styles were influenced by Marc Bolan, Iggy Pop and the Velvet Underground.",
+    "links": [
+     {
+      "qid": "Q76092",
+      "title": "Glam rock",
+      "description": "Genre of rock music",
+      "year": 1969
+     },
+     {
+      "qid": "Q27190",
+      "title": "Proto-punk",
+      "description": "Music that foreshadowed the punk rock genre",
+      "year": 1965
+     },
+     {
+      "qid": "Q287514",
+      "title": "Marc Bolan",
+      "description": "English guitarist and singer (1947–1977)",
+      "year": null
+     },
+     {
+      "qid": "Q182665",
+      "title": "Iggy Pop",
+      "description": "American rock musician (born 1947)",
+      "year": null
+     },
+     {
+      "qid": "Q103550",
+      "title": "The Velvet Underground",
+      "description": "American rock band",
+      "year": 1965
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#2",
+    "section": "Lead",
+    "text": "Bowie had ideas for a musical based on the album, although this project never came to fruition; ideas were later used for Diamond Dogs (1974).",
+    "links": [
+     {
+      "qid": "Q1629619",
+      "title": "Diamond Dogs",
+      "description": "1974 studio album by David Bowie",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#3",
+    "section": "Background",
+    "text": "After his promotional tour of the United States in February 1971, David Bowie returned to Haddon Hall in England and began writing songs, many of which were inspired by the diverse musical genres that were present in America.",
+    "links": [
+     {
+      "qid": "Q5383",
+      "title": "David Bowie",
+      "description": "English musician and actor (1947–2016)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#4",
+    "section": "Inspirations",
+    "text": "One of the main inspirations for Ziggy Stardust was the English singer Vince Taylor, whom Bowie met after Taylor had a mental breakdown and believed himself to be a cross between a god and an alien.",
+    "links": [
+     {
+      "qid": "Q1417221",
+      "title": "Vince Taylor",
+      "description": "English rock and roll singer (1939–1991)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#5",
+    "section": "Inspirations",
+    "text": "Iggy Pop, the singer of the proto-punk band the Stooges, provided another main inspiration.",
+    "links": [
+     {
+      "qid": "Q182665",
+      "title": "Iggy Pop",
+      "description": "American rock musician (born 1947)",
+      "year": null
+     },
+     {
+      "qid": "Q208767",
+      "title": "The Stooges",
+      "description": "American punk rock band",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#6",
+    "section": "Inspirations",
+    "text": "Other influences for the character included Bowie's earlier album The Man Who Sold the World, Lou Reed, the singer and guitarist of the Velvet Underground; Marc Bolan, the singer and guitarist of the glam rock band T.",
+    "links": [
+     {
+      "qid": "Q189080",
+      "title": "Lou Reed",
+      "description": "American rock musician (1942–2013)",
+      "year": null
+     },
+     {
+      "qid": "Q103550",
+      "title": "The Velvet Underground",
+      "description": "American rock band",
+      "year": 1965
+     },
+     {
+      "qid": "Q287514",
+      "title": "Marc Bolan",
+      "description": "English guitarist and singer (1947–1977)",
+      "year": null
+     },
+     {
+      "qid": "Q211770",
+      "title": "T. Rex (band)",
+      "description": "English rock band (1967–1977)",
+      "year": 1967
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#7",
+    "section": "Inspirations",
+    "text": "Woodmansey also cited the guitarist and singer Jimi Hendrix and the progressive rock band King Crimson as being influences.",
+    "links": [
+     {
+      "qid": "Q5928",
+      "title": "Jimi Hendrix",
+      "description": "American guitarist (1942–1970)",
+      "year": null
+     },
+     {
+      "qid": "Q189382",
+      "title": "King Crimson",
+      "description": "English progressive rock band",
+      "year": 1968
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#8",
+    "section": "Inspirations",
+    "text": "In 2015, Tanja Stark proposed that due to Bowie's well-known fascination with esoterica and his self-identification as 'Jungian', the Ziggy character may be a neologism influenced by Carl Jung, Greek and Gnostic concepts of Syzygy with their connotations of androgyny, the conjunction of male and female, and union of celestial bodies \"hinting perhaps, at 'Syzygy' Stardust as futuristic alchemical theatre ... foreshadow[ing] the double-headed mannequin of 'Where Are We Now?' (2013)\".",
+    "links": [
+     {
+      "qid": "Q41532",
+      "title": "Carl Jung",
+      "description": "Swiss psychiatrist and psychotherapist (1875–1961)",
+      "year": null
+     },
+     {
+      "qid": "Q130989",
+      "title": "Neologism",
+      "description": "Recent term gaining acceptance",
+      "year": null
+     },
+     {
+      "qid": "Q41532",
+      "title": "Carl Jung",
+      "description": "Swiss psychiatrist and psychotherapist (1875–1961)",
+      "year": null
+     },
+     {
+      "qid": "Q13567909",
+      "title": "Syzygy (astronomy)",
+      "description": "Alignment of celestial bodies",
+      "year": null
+     },
+     {
+      "qid": "Q2855714",
+      "title": "Where Are We Now?",
+      "description": "2013 song by David Bowie",
+      "year": 2013
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#9",
+    "section": "Musical styles",
+    "text": "Iain Ellis of PopMatters wrote that, by comparison with Bowie's earlier music, \"here, Mick Ronson’s crunching guitar rounded into faster, catchier riffs, while the song structures tightened into three-minute pop-rock anthems",
+    "links": [
+     {
+      "qid": "Q1322364",
+      "title": "PopMatters",
+      "description": "International online pop culture magazine",
+      "year": 1999
+     },
+     {
+      "qid": "Q484641",
+      "title": "Pop rock",
+      "description": "Music genre",
+      "year": 1965
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#10",
+    "section": "Musical styles",
+    "text": "The songwriting includes a wide variety of influences, from singer Elton John and poet Lord Alfred Douglas (\"Lady Stardust\"), Little Richard (\"Suffragette City\"), \"Over the Rainbow\" from the 1939 film The Wizard of Oz (\"Starman\"), and the Velvet Underground (\"Suffragette City\" and \"Velvet Goldmine\").",
+    "links": [
+     {
+      "qid": "Q2808",
+      "title": "Elton John",
+      "description": "British musician and songwriter (born 1947)",
+      "year": null
+     },
+     {
+      "qid": "Q460660",
+      "title": "Lord Alfred Douglas",
+      "description": "English poet and journalist (1870–1945)",
+      "year": null
+     },
+     {
+      "qid": "Q82222",
+      "title": "Little Richard",
+      "description": "American musician (1932–2020)",
+      "year": null
+     },
+     {
+      "qid": "Q161402",
+      "title": "Over the Rainbow",
+      "description": "1939 song by Harold Arlen and Yip Harburg",
+      "year": 1939
+     },
+     {
+      "qid": "Q193695",
+      "title": "The Wizard of Oz",
+      "description": "1939 film based on L. Frank Baum's book",
+      "year": 1939
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#11",
+    "section": "Musical styles",
+    "text": "As well as covering Chuck Berry's \"Around and Around\" during the sessions, Berry and Eddie Cochran influence the straightforward rock songs \"Hang On to Yourself\" and \"Suffragette City\".",
+    "links": [
+     {
+      "qid": "Q5921",
+      "title": "Chuck Berry",
+      "description": "American musician (1926–2017)",
+      "year": null
+     },
+     {
+      "qid": "Q5969",
+      "title": "Eddie Cochran",
+      "description": "American rock and roll pioneer (1938–1960)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#12",
+    "section": "Release and promotion",
+    "text": "The album returned to the UK chart on 31 January 1981, peaking at No. 73, amid the New Romantic era that Bowie had helped inspire.",
+    "links": [
+     {
+      "qid": "Q597240",
+      "title": "New Romantic",
+      "description": "1970s popular culture movement originating in the UK",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#13",
+    "section": "Influence and legacy",
+    "text": "In retrospectives for The Independent and Record Collector, Barney Hoskyns and Mark Paytress respectively, contrasted Bowie against Marc Bolan, who became a star a year before Bowie and influenced his glam persona of Ziggy Stardust, but who was unable to stay in a position of stardom in the long run due to a lack of adaptability.",
+    "links": [
+     {
+      "qid": "Q11149",
+      "title": "The Independent",
+      "description": "British online daily newspaper",
+      "year": 1986
+     },
+     {
+      "qid": "Q1246561",
+      "title": "Record Collector",
+      "description": "British music magazine",
+      "year": 1980
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#14",
+    "section": "Influence and legacy",
+    "text": "The American singer Chappell Roan's stage name and persona has been compared to the Ziggy Stardust character and the title of her album The Rise and Fall of a Midwest Princess (2023) was inspired by The Rise and Fall of Ziggy Stardust and the Spiders from Mars.",
+    "links": [
+     {
+      "qid": "Q110281146",
+      "title": "Chappell Roan",
+      "description": "American singer and songwriter (born 1998)",
+      "year": null
+     },
+     {
+      "qid": "Q122955702",
+      "title": "The Rise and Fall of a Midwest Princess",
+      "description": "2023 studio album by Chappell Roan",
+      "year": 2023
+     }
+    ]
+   },
+   {
+    "id": "the-rise-and-fall-of-ziggy-stardust-and-the-spiders-from-mars#15",
+    "section": "Reissues",
+    "text": "Two years later, the label announced the release of Waiting in the Sky, an alternate version of the album based on a tracklist made before the recording of \"Starman\", for Record Store Day 2024.",
+    "links": [
+     {
+      "qid": "Q2222130",
+      "title": "Record Store Day",
+      "description": "Annual event to celebrate independent record stores",
+      "year": 2007
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q11168",
+   "title": "Super Mario Bros.",
+   "year": 1985,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "super-mario-bros#0",
+    "section": "Lead",
+    "text": "Super Mario Bros. is frequently cited as one of the greatest and most influential video games of all time, and is particularly admired for its precise controls.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#1",
+    "section": "Development",
+    "text": "Pac-Man creator Toru Iwatani has stated that Miyamoto had told him personally that an earlier scrolling platformer using Iwatani's character, Pac-Land, was an influence on Super Mario Bros.",
+    "links": [
+     {
+      "qid": "Q173626",
+      "title": "Pac-Man",
+      "description": "1980 video game",
+      "year": 1980
+     },
+     {
+      "qid": "Q956020",
+      "title": "Tōru Iwatani",
+      "description": "Japanese video game designer (born 1955)",
+      "year": null
+     },
+     {
+      "qid": "Q2752616",
+      "title": "Pac-Land",
+      "description": "1984 video game",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#2",
+    "section": "Development",
+    "text": "Miyamoto initially imagined Bowser as an ox, inspired by the Ox King from the Toei Animation film Alakazam the Great (1960).",
+    "links": [
+     {
+      "qid": "Q845864",
+      "title": "Bowser",
+      "description": "Video game character",
+      "year": null
+     },
+     {
+      "qid": "Q473194",
+      "title": "Ox",
+      "description": "Common bovine draft and riding animal",
+      "year": null
+     },
+     {
+      "qid": "Q730179",
+      "title": "Toei Animation",
+      "description": "Japanese animation studio",
+      "year": 1948
+     },
+     {
+      "qid": "Q2626114",
+      "title": "Alakazam the Great",
+      "description": "1960 Japanese anime musical film",
+      "year": 1960
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#3",
+    "section": "Development",
+    "text": "The use of mushrooms to change size was influenced by Japanese folktales in which people wander into forests and eat magical mushrooms; this also resulted in the game world being named the \"Mushroom Kingdom\".",
+    "links": [
+     {
+      "qid": "Q2349495",
+      "title": "Japanese folktales",
+      "description": "Classic Japanese tales",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#4",
+    "section": "Music",
+    "text": "The music was further adjusted based on the expectations and feedback of Nintendo's playtesters.",
+    "links": [
+     {
+      "qid": "Q7203549",
+      "title": "Playtest",
+      "description": "Process of testing in game design",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#5",
+    "section": "VS. Super Mario Bros.",
+    "text": "The arcade version was re-released in emulation for the Nintendo Switch by Hamster Corporation via its Arcade Archives collection on December 22, 2017.",
+    "links": [
+     {
+      "qid": "Q19610114",
+      "title": "Nintendo Switch",
+      "description": "Hybrid video game console",
+      "year": 2017
+     },
+     {
+      "qid": "Q11326720",
+      "title": "Hamster Corporation",
+      "description": "Japanese video game publisher",
+      "year": 1999
+     },
+     {
+      "qid": "Q16485509",
+      "title": "Arcade Archives",
+      "description": "Video game series",
+      "year": 2014
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#6",
+    "section": "Super Mario Bros. Special",
+    "text": "Though featuring similar controls and graphics, the game lacks screen scrolling due to hardware limitations, has different level designs and new items, and new enemies based on Mario Bros. and Donkey Kong.",
+    "links": [
+     {
+      "qid": "Q610968",
+      "title": "Mario Bros.",
+      "description": "1983 video game",
+      "year": 1984
+     },
+     {
+      "qid": "Q12384",
+      "title": "Donkey Kong (1981 video game)",
+      "description": "1981 video game",
+      "year": 1981
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#7",
+    "section": "Modified versions",
+    "text": "Super Luigi Bros. is a redux of the game featured within NES Remix 2, based on a mission in NES Remix.",
+    "links": [
+     {
+      "qid": "Q15381821",
+      "title": "NES Remix",
+      "description": "Video game series",
+      "year": 2013
+     },
+     {
+      "qid": "Q15381821",
+      "title": "NES Remix",
+      "description": "Video game series",
+      "year": 2013
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#8",
+    "section": "Super Mario Bros. Deluxe",
+    "text": "Based on the original Super Mario Bros., it features an overworld level map, simultaneous multiplayer, a Challenge mode in which the player finds hidden objects and achieves a certain score in addition to normally completing the level, and eight additional worlds based on the main worlds of the Japanese 1986 game Super Mario Bros. 2.",
+    "links": [
+     {
+      "qid": "Q860310",
+      "title": "Overworld",
+      "description": "Multilevel area in video game design",
+      "year": null
+     },
+     {
+      "qid": "Q631331",
+      "title": "Super Mario Bros.: The Lost Levels",
+      "description": "1986 video game",
+      "year": 1986
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#9",
+    "section": "Virtual Console",
+    "text": "The game has been re-released for several of Nintendo's game systems as a part of their Virtual Console line of emulated classic video game releases.",
+    "links": [
+     {
+      "qid": "Q821067",
+      "title": "Virtual Console",
+      "description": "Line of downloadable video games for several Nintendo platforms",
+      "year": 2004
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#10",
+    "section": "Legacy",
+    "text": "The brief cited social research that declared several games, including Super Mario Bros., to contain cartoon violence similar to that of children's programs such as Mighty Mouse and Road Runner that garnered little negative reaction from the public.",
+    "links": [
+     {
+      "qid": "Q49677",
+      "title": "Mighty Mouse",
+      "description": "American animated anthropomorphic superhero mouse",
+      "year": 1942
+     },
+     {
+      "qid": "Q141823267",
+      "title": "Wile E. Coyote and the Road Runner",
+      "description": "Warner Bros. cartoon characters",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#11",
+    "section": "Legacy",
+    "text": "Video game developer Yuji Naka has cited Super Mario Bros. as a large inspiration toward the concept for the immensely successful 1991 Genesis game, Sonic the Hedgehog; according to Naka, the game was conceived when he was speedrunning World 1-1 of Super Mario Bros., and considered a platformer based on moving as fast as possible.",
+    "links": [
+     {
+      "qid": "Q726119",
+      "title": "Yuji Naka",
+      "description": "Japanese video game designer (born 1965)",
+      "year": null
+     },
+     {
+      "qid": "Q10676",
+      "title": "Sega Genesis",
+      "description": "Home video game console",
+      "year": 1988
+     },
+     {
+      "qid": "Q37123",
+      "title": "Sonic the Hedgehog (1991 video game)",
+      "description": "1991 video game",
+      "year": 1991
+     },
+     {
+      "qid": "Q23868766",
+      "title": "World 1-1",
+      "description": "Video game level",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#12",
+    "section": "Fan games",
+    "text": "Super Mario Bros. inspired several fangames.",
+    "links": [
+     {
+      "qid": "Q1395577",
+      "title": "Fan game",
+      "description": "Video game created by fans of a franchise",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-mario-bros#13",
+    "section": "Other media",
+    "text": "Movie, an animated feature film based on the series and created by Illumination Entertainment, was released.",
+    "links": [
+     {
+      "qid": "Q1189512",
+      "title": "Illumination (company)",
+      "description": "American computer animation studio",
+      "year": 2007
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q644793",
+   "title": "Deus Ex (video game)",
+   "year": 2000,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "deus-ex-video-game#0",
+    "section": "Lead",
+    "text": "The story is inspired by popular conspiracy theory motifs, incorporating groups including the Illuminati and Majestic 12.",
+    "links": [
+     {
+      "qid": "Q159535",
+      "title": "Conspiracy theory",
+      "description": "Attributing events to an improbable conspiracy",
+      "year": null
+     },
+     {
+      "qid": "Q2496456",
+      "title": "Illuminati in popular culture",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q959796",
+      "title": "Majestic 12",
+      "description": "Purported organization that appears in UFO conspiracy theories",
+      "year": 1947
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#1",
+    "section": "Lead",
+    "text": "It has also been cited as a prominent example of the \"immersive sim\" genre.",
+    "links": [
+     {
+      "qid": "Q30680823",
+      "title": "Immersive sim",
+      "description": "Video game genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#2",
+    "section": "Game design",
+    "text": "The original design document cited the gameplay inspirations as Half-Life, Fallout, Thief: The Dark Project, and GoldenEye 007; the game as a whole was meant to be \"genre-busting\" with combined elements of role-playing, first-person shooter, adventure and stealth.",
+    "links": [
+     {
+      "qid": "Q279744",
+      "title": "Half-Life (video game)",
+      "description": "1998 video game",
+      "year": 1998
+     },
+     {
+      "qid": "Q60102",
+      "title": "Fallout (video game)",
+      "description": "1997 video game",
+      "year": 1997
+     },
+     {
+      "qid": "Q369086",
+      "title": "GoldenEye 007",
+      "description": "1997 video game",
+      "year": 1997
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#3",
+    "section": "Game design",
+    "text": "Spector later cited the limited choices available in the first Suikoden game as an inspiration for the broad range of story and gameplay options in Deus Ex.",
+    "links": [
+     {
+      "qid": "Q3091499",
+      "title": "Suikoden (video game)",
+      "description": "1995 video game",
+      "year": 1995
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#4",
+    "section": "Scenario",
+    "text": "The storyline drew from multiple sources, including The X-Files, Colossus: The Forbin Project, The Manchurian Candidate, RoboCop, and Men in Black.",
+    "links": [
+     {
+      "qid": "Q2744",
+      "title": "The X-Files",
+      "description": "American television series",
+      "year": 1993
+     },
+     {
+      "qid": "Q1111873",
+      "title": "Colossus: The Forbin Project",
+      "description": "1970 film by Joseph Sargent",
+      "year": 1969
+     },
+     {
+      "qid": "Q3278431",
+      "title": "The Manchurian Candidate",
+      "description": "1959 novel by Richard Condon",
+      "year": 1959
+     },
+     {
+      "qid": "Q372514",
+      "title": "RoboCop",
+      "description": "1987 film by Paul Verhoeven",
+      "year": 1987
+     },
+     {
+      "qid": "Q2759785",
+      "title": "The Men in Black (comics)",
+      "description": "Comic book",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#5",
+    "section": "Scenario",
+    "text": "The approach towards a player-driven storyline was inspired by a Dungeons & Dragons session he was part of in 1978 with science fiction author Bruce Sterling, one of the credited originators of the cyberpunk genre.",
+    "links": [
+     {
+      "qid": "Q1375",
+      "title": "Dungeons & Dragons",
+      "description": "Fantasy role-playing game",
+      "year": 1974
+     },
+     {
+      "qid": "Q312995",
+      "title": "Bruce Sterling",
+      "description": "American author, speaker and futurist (born 1954)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#6",
+    "section": "Scenario",
+    "text": "The game's content, which included terrorism and cybernetically-enhanced soldiers, was also directly inspired by news stories that were starting to appear regularly in 1997.",
+    "links": [
+     {
+      "qid": "Q123637",
+      "title": "Cybernetics",
+      "description": "Study of circular causal processes",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#7",
+    "section": "Scenario",
+    "text": "Some of the plot's references were described as being \"literally ripped from the headlines\" such as references to the Trilateral Commission and modern protest groups.",
+    "links": [
+     {
+      "qid": "Q218868",
+      "title": "Trilateral Commission",
+      "description": "International political and economic discussion group",
+      "year": 1973
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#8",
+    "section": "Release",
+    "text": "Eidos Interactive published Deus Ex for Microsoft Windows in 2000, with the final release date varying based on location: June 23 in North America, July 27 in Australia, and August 4 in the United Kingdom.",
+    "links": [
+     {
+      "qid": "Q1406",
+      "title": "Microsoft Windows",
+      "description": "Computer operating system",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#9",
+    "section": "Deus Ex: Remastered",
+    "text": "It includes updated graphics, adjustments to the gameplay including autosave, and controller support inspired by later Deus Ex titles.",
+    "links": [
+     {
+      "qid": "Q2872501",
+      "title": "Autosave",
+      "description": "Automatic saving function",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#10",
+    "section": "Critical response",
+    "text": "Deus Ex met with very positive reception, with review aggregation website Metacritic giving it a score of 90 out of 100 based on 28 critic reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#11",
+    "section": "Legacy",
+    "text": "The game has also ranked high in lists of the best video games of all time compiled by various publications. 1UP.com listed it as one of the most important games of all time, calling its influence \"too massive to properly gauge\".",
+    "links": [
+     {
+      "qid": "Q4595902",
+      "title": "1Up Network",
+      "description": "American entertainment network",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "deus-ex-video-game#12",
+    "section": "Legacy",
+    "text": "Several articles and retrospectives have cited Deus Ex as a prominent example of the \"immersive sim\", a type of video game that promotes realism and freedom of player choice.",
+    "links": [
+     {
+      "qid": "Q30680823",
+      "title": "Immersive sim",
+      "description": "Video game genre",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q163038",
+   "title": "Psycho (1960 film)",
+   "year": 1960,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "psycho-1960-film#0",
+    "section": "Lead",
+    "text": "The screenplay, written by Joseph Stefano, is based on the 1959 novel by Robert Bloch.",
+    "links": [
+     {
+      "qid": "Q326681",
+      "title": "Joseph Stefano",
+      "description": "American screenwriter and producer (1922–2006)",
+      "year": null
+     },
+     {
+      "qid": "Q1275361",
+      "title": "Psycho (novel)",
+      "description": "1959 novel by Robert Bloch",
+      "year": 1959
+     },
+     {
+      "qid": "Q355879",
+      "title": "Robert Bloch",
+      "description": "American fiction writer (1917–1994)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#1",
+    "section": "Development",
+    "text": "Psycho is based on Robert Bloch's 1959 novel of the same name, loosely inspired by the case of convicted Wisconsin murderer and grave robber Ed Gein.",
+    "links": [
+     {
+      "qid": "Q355879",
+      "title": "Robert Bloch",
+      "description": "American fiction writer (1917–1994)",
+      "year": null
+     },
+     {
+      "qid": "Q1275361",
+      "title": "Psycho (novel)",
+      "description": "1959 novel by Robert Bloch",
+      "year": 1959
+     },
+     {
+      "qid": "Q309643",
+      "title": "Ed Gein",
+      "description": "American murderer and body snatcher (1906–1984)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#2",
+    "section": "Filming",
+    "text": "The look of the Bates house was modeled on Edward Hopper's painting House by the Railroad, a fanciful portrait of the Second Empire Victorian home at 18 Conger Avenue in Haverstraw, New York.",
+    "links": [
+     {
+      "qid": "Q203401",
+      "title": "Edward Hopper",
+      "description": "American painter and printmaker (1882–1967)",
+      "year": null
+     },
+     {
+      "qid": "Q15734146",
+      "title": "House by the Railroad",
+      "description": "1925 painting by Edward Hopper",
+      "year": 1925
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#3",
+    "section": "Critical reception",
+    "text": "Crowther called the \"slow buildups to sudden shocks\" reliably melodramatic but contested Hitchcock's psychological points, reminiscent of Krafft-Ebing's studies, as less effective.",
+    "links": [
+     {
+      "qid": "Q77082",
+      "title": "Richard von Krafft-Ebing",
+      "description": "Austrian neurologist, psychiatrist, and nobleman (1840–1902)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#4",
+    "section": "Critical reception",
+    "text": "Psycho was criticized for inspiring other filmmakers to show gory content; three years later, Blood Feast, considered to be the first \"splatter film\", was released.",
+    "links": [
+     {
+      "qid": "Q885117",
+      "title": "Blood Feast",
+      "description": "1963 American independent splatter film by Herschell Gordon Lewis",
+      "year": 1963
+     },
+     {
+      "qid": "Q909586",
+      "title": "Splatter film",
+      "description": "Horror genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#5",
+    "section": "Critical reception",
+    "text": "Inspired by Psycho, Hammer Film Productions launched a series of mystery thrillers including The Nanny (1965) starring Bette Davis and William Castle's Homicidal (1961) was followed by more than 13 other splatter films.",
+    "links": [
+     {
+      "qid": "Q1433745",
+      "title": "Hammer Film Productions",
+      "description": "British horror film studio",
+      "year": 1934
+     },
+     {
+      "qid": "Q1891905",
+      "title": "The Nanny (1965 film)",
+      "description": "1965 British film by Seth Holt",
+      "year": 1965
+     },
+     {
+      "qid": "Q71206",
+      "title": "Bette Davis",
+      "description": "American actress (1908–1989)",
+      "year": null
+     },
+     {
+      "qid": "Q934087",
+      "title": "William Castle",
+      "description": "American filmmaker (1914–1977)",
+      "year": null
+     },
+     {
+      "qid": "Q1456124",
+      "title": "Homicidal",
+      "description": "1961 film by William Castle",
+      "year": 1961
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#6",
+    "section": "Accolades",
+    "text": "In 2012, the Motion Picture Editors Guild listed the film as the twelfth best-edited film of all time based on a survey of its membership.",
+    "links": [
+     {
+      "qid": "Q6917753",
+      "title": "Motion Picture Editors Guild",
+      "description": "American guild for film editors and others",
+      "year": 1937
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#7",
+    "section": "Legacy",
+    "text": "In 2018, Zachary Paul of Bloody Disgusting said Psycho inspired subsequent horror films that had gender bender reveals, citing Terror Train (1980), Sleepaway Camp (1983), and the Insidious franchise (2011-) as examples.",
+    "links": [
+     {
+      "qid": "Q768340",
+      "title": "Terror Train",
+      "description": "1980 Canadian horror film by Roger Spottiswoode",
+      "year": 1980
+     },
+     {
+      "qid": "Q886669",
+      "title": "Sleepaway Camp",
+      "description": "1983 film by Robert Hiltzik",
+      "year": 1983
+     },
+     {
+      "qid": "Q16997013",
+      "title": "Insidious (film series)",
+      "description": "Horror film franchise",
+      "year": 2010
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#8",
+    "section": "Legacy",
+    "text": "Psycho has been referenced in other films numerous times: examples include the 1974 musical comedy horror film Phantom of the Paradise; the 1978 horror film Halloween (which starred Jamie Lee Curtis, Janet Leigh's daughter, and which featured a character named Sam Loomis); the 1977 Mel Brooks tribute to many of Hitchcock's thrillers, High Anxiety; the 1980 Fade to Black; the 1980 Dressed to Kill; and Wes Craven's 1996 horror satire Scream.",
+    "links": [
+     {
+      "qid": "Q1170086",
+      "title": "Phantom of the Paradise",
+      "description": "1974 film by Brian De Palma",
+      "year": 1974
+     },
+     {
+      "qid": "Q221103",
+      "title": "Halloween (1978 film)",
+      "description": "Film by John Carpenter",
+      "year": 1978
+     },
+     {
+      "qid": "Q106997",
+      "title": "Jamie Lee Curtis",
+      "description": "American actress and author (born 1958)",
+      "year": null
+     },
+     {
+      "qid": "Q3169222",
+      "title": "Samuel Loomis",
+      "description": "Fictional character",
+      "year": null
+     },
+     {
+      "qid": "Q104266",
+      "title": "Mel Brooks",
+      "description": "American filmmaker, actor and comedian (born 1926)",
+      "year": null
+     },
+     {
+      "qid": "Q1449248",
+      "title": "High Anxiety",
+      "description": "1977 film by Mel Brooks",
+      "year": 1977
+     },
+     {
+      "qid": "Q515251",
+      "title": "Fade to Black (1980 film)",
+      "description": "1980 film by Vernon Zimmerman",
+      "year": 1980
+     },
+     {
+      "qid": "Q980308",
+      "title": "Dressed to Kill (1980 film)",
+      "description": "1980 film by Brian De Palma",
+      "year": 1980
+     },
+     {
+      "qid": "Q223992",
+      "title": "Wes Craven",
+      "description": "American filmmaker (1939–2015)",
+      "year": null
+     },
+     {
+      "qid": "Q27411",
+      "title": "Scream (1996 film)",
+      "description": "American slasher film",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#9",
+    "section": "Legacy",
+    "text": "In the 2003 animated film Finding Nemo, the Psycho theme song is played in reference to Dr.",
+    "links": [
+     {
+      "qid": "Q132863",
+      "title": "Finding Nemo",
+      "description": "2003 film by Andrew Stanton",
+      "year": 2003
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#10",
+    "section": "Music",
+    "text": "According to composer and producer Michael Vincent Waller, Herrmann's score for Psycho has had a broad cultural influence beyond film music.",
+    "links": [
+     {
+      "qid": "Q6835192",
+      "title": "Michael Waller",
+      "description": "Musical artist",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "psycho-1960-film#11",
+    "section": "Music",
+    "text": "Waller also states that Psycho influenced cinematic storytelling more broadly, particularly in the use of music to build tension, and had an impact on later composers such as John Williams in Jaws.",
+    "links": [
+     {
+      "qid": "Q131285",
+      "title": "John Williams",
+      "description": "American composer and conductor (born 1932)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q1079",
+   "title": "Breaking Bad",
+   "year": 2008,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "breaking-bad#0",
+    "section": "Main characters",
+    "text": "Odenkirk drew inspiration for Saul Goodman's vocal delivery from film producer Robert Evans.",
+    "links": [
+     {
+      "qid": "Q1826885",
+      "title": "Robert Evans",
+      "description": "American film producer (1930–2019)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#1",
+    "section": "Music",
+    "text": "He connected this to Gilligan's references to the use of sound in films such as Once Upon a Time in the West, as well as to sparse orchestration, short solo motifs, deliberate tempos, and the desert landscape.",
+    "links": [
+     {
+      "qid": "Q168154",
+      "title": "Once Upon a Time in the West",
+      "description": "1968 film by Sergio Leone",
+      "year": 1968
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#2",
+    "section": "Music",
+    "text": "Golubić cited TV on the Radio's \"DLZ\", used during Walter's confrontation with another methamphetamine dealer, as a song choice that helped mark a turning point in Walter's transformation.",
+    "links": [
+     {
+      "qid": "Q829138",
+      "title": "TV on the Radio",
+      "description": "American rock band",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#3",
+    "section": "Technical aspects",
+    "text": "Gilligan cited Sergio Leone's Westerns as a reference for the visual style he wanted for the series.",
+    "links": [
+     {
+      "qid": "Q164562",
+      "title": "Sergio Leone",
+      "description": "Italian filmmaker (1929–1989)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#4",
+    "section": "Season 3 (2010)",
+    "text": "Walt dismisses it as being a reference to author Walt Whitman, being one of Gale's favorite authors.",
+    "links": [
+     {
+      "qid": "Q81438",
+      "title": "Walt Whitman",
+      "description": "American poet, essayist and journalist (1819–1892)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#5",
+    "section": "Western influences",
+    "text": "Scholar Amanda Knopf argues that the series draws on Western motifs while reworking the genre through Walter White's transformation into a violent antihero and through the show's use of desert landscapes, moral ambiguity, and masculine identity.",
+    "links": [
+     {
+      "qid": "Q23554",
+      "title": "Walter White (Breaking Bad)",
+      "description": "Breaking Bad character",
+      "year": null
+     },
+     {
+      "qid": "Q110910",
+      "title": "Antihero",
+      "description": "Type of fictional character",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#6",
+    "section": "Pride",
+    "text": "The critically acclaimed episode \"Ozymandias\" references Percy Bysshe Shelley's sonnet of the same name, which depicts the remnants of an ancient king's prideful legacy lying broken in the desert.",
+    "links": [
+     {
+      "qid": "Q15015260",
+      "title": "Ozymandias (Breaking Bad)",
+      "description": "14th episode of the 5th season of Breaking Bad",
+      "year": 2013
+     },
+     {
+      "qid": "Q93343",
+      "title": "Percy Bysshe Shelley",
+      "description": "English poet (1792–1822)",
+      "year": null
+     },
+     {
+      "qid": "Q662166",
+      "title": "Ozymandias",
+      "description": "1818 sonnet by Percy Shelley",
+      "year": 1818
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#7",
+    "section": "Pink teddy bear",
+    "text": "The flashforwards are shot in black and white (a practice that is continued in Better Call Saul), with the sole exception of the pink teddy bear, which is an homage to the film Schindler's List, where the color red is used to distinguish the coat of a very young girl.",
+    "links": [
+     {
+      "qid": "Q14925221",
+      "title": "Better Call Saul",
+      "description": "American legal crime drama television series (2015–2022)",
+      "year": 2015
+     },
+     {
+      "qid": "Q483941",
+      "title": "Schindler's List",
+      "description": "1993 film by Steven Spielberg",
+      "year": 1993
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#8",
+    "section": "Walt Whitman",
+    "text": "The name \"Walter White\" is heavily reminiscent of the American poet Walt Whitman.",
+    "links": [
+     {
+      "qid": "Q81438",
+      "title": "Walt Whitman",
+      "description": "American poet, essayist and journalist (1819–1892)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#9",
+    "section": "Home media",
+    "text": "The set contains various features, including a two-hour documentary and a humorous alternative ending that features Cranston and his Malcolm in the Middle co-star Jane Kaczmarek playing their characters Hal and Lois, in a nod to the final scene from Newhart.",
+    "links": [
+     {
+      "qid": "Q242596",
+      "title": "Malcolm in the Middle",
+      "description": "American television sitcom (2000–2006)",
+      "year": 2000
+     },
+     {
+      "qid": "Q235214",
+      "title": "Jane Kaczmarek",
+      "description": "American actress (born 1955)",
+      "year": null
+     },
+     {
+      "qid": "Q290272",
+      "title": "List of Malcolm in the Middle characters",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q3643961",
+      "title": "Newhart",
+      "description": "American television sitcom (1982–1990)",
+      "year": 1982
+     }
+    ]
+   },
+   {
+    "id": "breaking-bad#10",
+    "section": "Audience response to Skyler",
+    "text": "She compared Skyler to similar television wives who seemed to inspire venom from audience members that their respective husbands did not, in particular Carmela Soprano from The Sopranos and Betty Draper from Mad Men.",
+    "links": [
+     {
+      "qid": "Q2463185",
+      "title": "Carmela Soprano",
+      "description": "Fictional character on the TV series The Sopranos",
+      "year": null
+     },
+     {
+      "qid": "Q23628",
+      "title": "The Sopranos",
+      "description": "American crime drama television series by David Chase",
+      "year": 1999
+     },
+     {
+      "qid": "Q3639189",
+      "title": "Betty Draper",
+      "description": "Fictional character on American TV series \"Mad Men\"",
+      "year": null
+     },
+     {
+      "qid": "Q223977",
+      "title": "Mad Men",
+      "description": "American period drama television series (2007–2015)",
+      "year": 2007
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q17572811",
+   "title": "Westworld (TV series)",
+   "year": 2016,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "westworld-tv-series#0",
+    "section": "Lead",
+    "text": "It is based upon the 1973 film written and directed by Michael Crichton and loosely upon its 1976 sequel, Futureworld.",
+    "links": [
+     {
+      "qid": "Q503343",
+      "title": "Westworld (film)",
+      "description": "1973 science fiction film directed by Michael Crichton",
+      "year": 1973
+     },
+     {
+      "qid": "Q172140",
+      "title": "Michael Crichton",
+      "description": "American author and filmmaker (1942–2008)",
+      "year": null
+     },
+     {
+      "qid": "Q261636",
+      "title": "Sequel",
+      "description": "Continuation of a previous work",
+      "year": null
+     },
+     {
+      "qid": "Q1475648",
+      "title": "Futureworld",
+      "description": "1976 film by Richard T. Heffron",
+      "year": 1976
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#1",
+    "section": "Development",
+    "text": "The series is based on the 1973 film of the same name (which was written and directed by Michael Crichton) and to a lesser extent on its 1976 sequel, Futureworld.",
+    "links": [
+     {
+      "qid": "Q503343",
+      "title": "Westworld (film)",
+      "description": "1973 science fiction film directed by Michael Crichton",
+      "year": 1973
+     },
+     {
+      "qid": "Q172140",
+      "title": "Michael Crichton",
+      "description": "American author and filmmaker (1942–2008)",
+      "year": null
+     },
+     {
+      "qid": "Q1475648",
+      "title": "Futureworld",
+      "description": "1976 film by Richard T. Heffron",
+      "year": 1976
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#2",
+    "section": "Development",
+    "text": "It is the second series based on Crichton's original story after Beyond Westworld (1980), which aired on CBS for only three episodes before being cancelled.",
+    "links": [
+     {
+      "qid": "Q853301",
+      "title": "Beyond Westworld",
+      "description": "Television series",
+      "year": 1980
+     },
+     {
+      "qid": "Q43380",
+      "title": "CBS",
+      "description": "American broadcast television and radio network",
+      "year": 1927
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#3",
+    "section": "Development",
+    "text": "Crichton received a \"based on\" credit, which his estate took issue with in a 2024 lawsuit against Warner Bros. concerning a different project (The Pitt), arguing his contributions warranted a \"created by\" credit for the Westworld series.",
+    "links": [
+     {
+      "qid": "Q131431817",
+      "title": "The Pitt",
+      "description": "American medical television drama series",
+      "year": 2025
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#4",
+    "section": "Writing and themes",
+    "text": "Nolan took inspiration from video games like BioShock Infinite, Red Dead Redemption and The Elder Scrolls V: Skyrim where the writer must create a narrative 'in which the hero's moral component exists on a spectrum.' During research, the films of Sergio Leone provided the writers with reference points for the characters and visuals, and novels by Philip K.",
+    "links": [
+     {
+      "qid": "Q2074746",
+      "title": "BioShock Infinite",
+      "description": "2013 video game",
+      "year": 2013
+     },
+     {
+      "qid": "Q548203",
+      "title": "Red Dead Redemption",
+      "description": "2010 video game",
+      "year": 2010
+     },
+     {
+      "qid": "Q323862",
+      "title": "The Elder Scrolls V: Skyrim",
+      "description": "2011 video game",
+      "year": 2011
+     },
+     {
+      "qid": "Q164562",
+      "title": "Sergio Leone",
+      "description": "Italian filmmaker (1929–1989)",
+      "year": null
+     },
+     {
+      "qid": "Q171091",
+      "title": "Philip K. Dick",
+      "description": "American science fiction author (1928–1982)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#5",
+    "section": "Writing and themes",
+    "text": "The autonomous existence of non-player characters in video games influenced the approach to the individual storylines in Westworld that are reset in a continuous loop.",
+    "links": [
+     {
+      "qid": "Q466466",
+      "title": "Non-player character",
+      "description": "Tabletop and video game character not controlled by a player",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#6",
+    "section": "Filming",
+    "text": "For the series' large-scale exterior look, the producers drew inspiration from the work of John Ford, who shot four of his Western films in Castle Valley, east of Moab.",
+    "links": [
+     {
+      "qid": "Q51114",
+      "title": "John Ford",
+      "description": "American film director (1894–1973)",
+      "year": null
+     },
+     {
+      "qid": "Q482882",
+      "title": "Castle Valley, Utah",
+      "description": "Unincorporated community in Utah, United States",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#7",
+    "section": "Costumes",
+    "text": "Costume designer Ane Crabtree approached her work by taking as inspiration the historical attire of the Wild West from the 1850s to the 1890s, as opposed to looking purely at Western films.",
+    "links": [
+     {
+      "qid": "Q21590660",
+      "title": "Western (genre)",
+      "description": "Multimedia genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#8",
+    "section": "Title sequence",
+    "text": "Nolan also applied the self-playing instrument as a reference to Kurt Vonnegut's first novel, Player Piano.",
+    "links": [
+     {
+      "qid": "Q49074",
+      "title": "Kurt Vonnegut",
+      "description": "American author (1922–2007)",
+      "year": null
+     },
+     {
+      "qid": "Q649267",
+      "title": "Player Piano (novel)",
+      "description": "First novel published by Kurt Vonnegut in 1952",
+      "year": 1952
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#9",
+    "section": "Season 1",
+    "text": "On review aggregation website Rotten Tomatoes, the first season has an approval rating of 87% based on 384 reviews, with an average rating of 8.15/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "westworld-tv-series#10",
+    "section": "Season 1",
+    "text": "On Metacritic, the first season has a score of 74 out of 100, based on reviews from 43 critics, indicating \"generally favorable reviews\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q25136235",
+   "title": "Get Out",
+   "year": 2017,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "get-out#0",
+    "section": "Development",
+    "text": "He cited The Stepford Wives (1975) as an influence on its satirical premise.",
+    "links": [
+     {
+      "qid": "Q764639",
+      "title": "The Stepford Wives (1975 film)",
+      "description": "1975 film by Bryan Forbes",
+      "year": 1975
+     }
+    ]
+   },
+   {
+    "id": "get-out#1",
+    "section": "Filming",
+    "text": "Lil Rel Howery has said the film's allegory draws on the historical fears and traumas experienced by African Americans, and he cited events such as racial segregation and the murder of Emmett Till as part of that cultural context.",
+    "links": [
+     {
+      "qid": "Q21067271",
+      "title": "Lil Rel Howery",
+      "description": "American comedian and actor (born 1979)",
+      "year": null
+     },
+     {
+      "qid": "Q2652357",
+      "title": "Racial segregation in the United States",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q506878",
+      "title": "Emmett Till",
+      "description": "American lynching victim (1941–1955)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "get-out#2",
+    "section": "Music",
+    "text": "Peele has said he wanted the music to foreground Black voices and musical traditions, while avoiding genre shorthand such as a \"voodoo\" motif, and Abels incorporated Swahili vocals along with a blues influence.",
+    "links": [
+     {
+      "qid": "Q7838",
+      "title": "Swahili",
+      "description": "Indigenous Bantu language",
+      "year": null
+     },
+     {
+      "qid": "Q9759",
+      "title": "Blues",
+      "description": "Music genre originating in 1860s",
+      "year": 1890
+     }
+    ]
+   },
+   {
+    "id": "get-out#3",
+    "section": "Themes and interpretations",
+    "text": "Ryan Poll cited the film as an example of Afro-pessimism.",
+    "links": [
+     {
+      "qid": "Q40890464",
+      "title": "Afro-pessimism (critical framework)",
+      "description": "Theoretical framework that connects Blackness and social death",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "get-out#4",
+    "section": "Box office",
+    "text": "Domestically, Get Out is also the highest-grossing debut film based on an original screenplay in Hollywood history, beating the two-decade-long record of 1999's The Blair Witch Project ($140.5 million).",
+    "links": [
+     {
+      "qid": "Q6616757",
+      "title": "List of directorial debuts",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q644554",
+      "title": "The Blair Witch Project",
+      "description": "1999 film by Daniel Myrick and Eduardo Sánchez",
+      "year": 1999
+     }
+    ]
+   },
+   {
+    "id": "get-out#5",
+    "section": "Box office",
+    "text": "By the end of March, Los Angeles Times had declared the film's success a \"cultural phenomenon\" noting that in addition to its box office success, \"moviegoers have shared countless 'sunken place' Internet memes and other Get Out-inspired fan art across social media.\"",
+    "links": [
+     {
+      "qid": "Q1053619",
+      "title": "Fan art",
+      "description": "Artwork featuring aspects of a work of fiction created by a fan",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "get-out#6",
+    "section": "Critical response",
+    "text": "On review aggregation website Rotten Tomatoes, the film has an approval rating of 98% based on 403 reviews, and an average rating of 8.30/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "get-out#7",
+    "section": "Critical response",
+    "text": "On Metacritic, the film has an average weighted score of 85 out of 100, based on 48 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "get-out#8",
+    "section": "Critical response",
+    "text": "Richard Roeper gave the film 3+1⁄2 stars, saying: \"the real star of the film is writer-director Jordan Peele, who has created a work that addresses the myriad levels of racism, pays homage to some great horror films, carves out its own creative path, has a distinctive visual style—and is flat-out funny as well.\"",
+    "links": [
+     {
+      "qid": "Q201882",
+      "title": "Richard Roeper",
+      "description": "American writer and film critic (born 1959)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q151895",
+   "title": "Nosferatu",
+   "year": 1922,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "nosferatu#0",
+    "section": "Lead",
+    "text": "However, several prints of Nosferatu survived, and the German Expressionist film came to be regarded as an influential masterpiece of cinema and the horror genre.",
+    "links": [
+     {
+      "qid": "Q160476",
+      "title": "German expressionist cinema",
+      "description": "German art movement during the 1910s–1930s",
+      "year": 1910
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#1",
+    "section": "The Other",
+    "text": "Nosferatu has been noted for its themes regarding fear of the Other, as well as for possible antisemitic undertones, both of which may have been partially derived from the Bram Stoker novel Dracula, upon which the film was based.",
+    "links": [
+     {
+      "qid": "Q1433373",
+      "title": "Other (philosophy)",
+      "description": "Concept in philosophy and psychology",
+      "year": null
+     },
+     {
+      "qid": "Q22649",
+      "title": "Antisemitism",
+      "description": "Hostility, prejudice, or discrimination against Jews",
+      "year": null
+     },
+     {
+      "qid": "Q36184",
+      "title": "Bram Stoker",
+      "description": "Irish author (1847–1912)",
+      "year": null
+     },
+     {
+      "qid": "Q41542",
+      "title": "Dracula",
+      "description": "1897 novel by Bram Stoker",
+      "year": 1897
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#2",
+    "section": "Occultism",
+    "text": "The character of Professor Bulwer in the film is named in reference to English occult novelist Edward Bulwer-Lytton.",
+    "links": [
+     {
+      "qid": "Q318462",
+      "title": "Edward Bulwer-Lytton",
+      "description": "British statesman and writer (1803–1873)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#3",
+    "section": "World War I",
+    "text": "He claimed he was inspired to shoot a vampire film by a war experience: in his apocryphal tale, during the winter of 1916, a Serbian farmer told him that his father was a vampire and one of the undead.",
+    "links": [
+     {
+      "qid": "Q3092752",
+      "title": "Apocrypha",
+      "description": "Works of unknown authorship or of doubtful origin",
+      "year": null
+     },
+     {
+      "qid": "Q241748",
+      "title": "Kingdom of Serbia",
+      "description": "Country in Southeastern Europe (1882–1918)",
+      "year": 1882
+     },
+     {
+      "qid": "Q239872",
+      "title": "Undead",
+      "description": "Beings in mythology and fiction",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#4",
+    "section": "Production",
+    "text": "Grau's visual style was also deeply influenced by work of the artist Hugo Steiner-Prag, who had illustrated other texts with esoteric subjects such as Gustav Meyrink's Golem and E.",
+    "links": [
+     {
+      "qid": "Q78511",
+      "title": "Gustav Meyrink",
+      "description": "Austrian writer and translator (1868–1932)",
+      "year": null
+     },
+     {
+      "qid": "Q673861",
+      "title": "The Golem (Meyrink novel)",
+      "description": "1915 novel by Gustav Meyrink",
+      "year": 1915
+     },
+     {
+      "qid": "Q150471",
+      "title": "E. T. A. Hoffmann",
+      "description": "German author (1776–1822)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#5",
+    "section": "Production",
+    "text": "Diekmann and Grau gave Henrik Galeen, a disciple of Hanns Heinz Ewers, the task to write a screenplay inspired by the Dracula novel, although Prana Film had not obtained the film rights.",
+    "links": [
+     {
+      "qid": "Q97411",
+      "title": "Henrik Galeen",
+      "description": "Austrian-born actor and screenwriter",
+      "year": null
+     },
+     {
+      "qid": "Q67169",
+      "title": "Hanns Heinz Ewers",
+      "description": "German actor, poet, philosopher and writer",
+      "year": null
+     },
+     {
+      "qid": "Q3709045",
+      "title": "Film rights",
+      "description": "Rights to produce a film as a derivative work",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#6",
+    "section": "Production",
+    "text": "Galeen's Expressionist style screenplay was poetically rhythmic without being so dismembered as other books influenced by literary Expressionism, such as those by Carl Mayer.",
+    "links": [
+     {
+      "qid": "Q160476",
+      "title": "German expressionist cinema",
+      "description": "German art movement during the 1910s–1930s",
+      "year": 1910
+     },
+     {
+      "qid": "Q80113",
+      "title": "Expressionism",
+      "description": "Modernist art movement",
+      "year": 1900
+     },
+     {
+      "qid": "Q78758",
+      "title": "Carl Mayer",
+      "description": "Austrian screenwriter",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#7",
+    "section": "Reception",
+    "text": "On review aggregator website Rotten Tomatoes, the film holds an approval rating of 97% based on 72 reviews, with an average rating of 9.05/10.",
+    "links": [
+     {
+      "qid": "Q3491832",
+      "title": "Review aggregator",
+      "description": "System that collects reviews of products and services",
+      "year": null
+     },
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "nosferatu#8",
+    "section": "Remakes",
+    "text": "His adaptation or détournement, titled Manuscrito encontrato en Zarazwela or Nos fera tu la pugnete, was based on a Super 8 mm print of the English version.",
+    "links": [
+     {
+      "qid": "Q3045377",
+      "title": "Détournement",
+      "description": "Artistic style",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q16685323",
+   "title": "True Detective season 1",
+   "year": null,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "true-detective-season-1#0",
+    "section": "Lead",
+    "text": "Further discourse addresses the story's comic and horror fiction influences, the show's artistic merits under the framework of auteur theory, and its depiction of women.",
+    "links": [
+     {
+      "qid": "Q1004",
+      "title": "Comics",
+      "description": "Creative work in which pictures and text convey information",
+      "year": null
+     },
+     {
+      "qid": "Q16575965",
+      "title": "Horror fiction",
+      "description": "Literary genre",
+      "year": null
+     },
+     {
+      "qid": "Q788514",
+      "title": "Auteur",
+      "description": "Leader of a collaborative work comparable to the author of a book",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#1",
+    "section": "Recurring and guest",
+    "text": "Sanders as Billy Lee Tuttle, an influential reverend",
+    "links": [
+     {
+      "qid": "Q841594",
+      "title": "The Reverend",
+      "description": "Christian religious honorific style",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#2",
+    "section": "Conception",
+    "text": "His first commercial writing venture was a short story collection he published as Between Here and the Yellow Sea in 2006, inspired by HBO's series The Wire, The Sopranos, and Deadwood.",
+    "links": [
+     {
+      "qid": "Q23633",
+      "title": "HBO",
+      "description": "American pay television network",
+      "year": 1972
+     },
+     {
+      "qid": "Q478360",
+      "title": "The Wire",
+      "description": "American crime drama television series (2002–2008)",
+      "year": 2002
+     },
+     {
+      "qid": "Q23628",
+      "title": "The Sopranos",
+      "description": "American crime drama television series by David Chase",
+      "year": 1999
+     },
+     {
+      "qid": "Q1050603",
+      "title": "Deadwood (TV series)",
+      "description": "American television series (2004–2006)",
+      "year": 2004
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#3",
+    "section": "Art design",
+    "text": "DiGerlando cited voodoo art and the work of Henry Darger and James Charles Castle as strong stylistic influences and sought a primitive look for the figurines, one that revealed the workings of a man with \"some deep inner urge to express himself\".",
+    "links": [
+     {
+      "qid": "Q24906608",
+      "title": "Vodun art",
+      "description": "",
+      "year": null
+     },
+     {
+      "qid": "Q721013",
+      "title": "Henry Darger",
+      "description": "American artist and writer (1892–1973)",
+      "year": null
+     },
+     {
+      "qid": "Q1680153",
+      "title": "James Charles Castle",
+      "description": "American artist (1899–1977)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#4",
+    "section": "Philosophical pessimism and influences",
+    "text": "Critics have offered many readings of the influence of weird and horror fiction on True Detective's narrative, often examining the influence of Robert W.",
+    "links": [
+     {
+      "qid": "Q732782",
+      "title": "Weird fiction",
+      "description": "Subgenre of speculative fiction",
+      "year": null
+     },
+     {
+      "qid": "Q16575965",
+      "title": "Horror fiction",
+      "description": "Literary genre",
+      "year": null
+     },
+     {
+      "qid": "Q1349144",
+      "title": "Robert W. Chambers",
+      "description": "American artist and author (1865–1933)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#5",
+    "section": "Philosophical pessimism and influences",
+    "text": "Pizzolatto was accused of plagiarizing Ligotti because of close similarities between lines in True Detective and text from Ligotti's nonfiction book The Conspiracy Against the Human Race (2010)—accusations Pizzolatto denied, while acknowledging Ligotti's influence.",
+    "links": [
+     {
+      "qid": "Q65045853",
+      "title": "The Conspiracy Against the Human Race",
+      "description": "2010 book by Thomas Ligotti",
+      "year": 2010
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#6",
+    "section": "Philosophical pessimism and influences",
+    "text": "Other philosophers and writers identified as influences include Arthur Schopenhauer, Friedrich Nietzsche, Gilles Deleuze, Ray Brassier, Emil Cioran, and Eugene Thacker.",
+    "links": [
+     {
+      "qid": "Q38193",
+      "title": "Arthur Schopenhauer",
+      "description": "German philosopher (1788–1860)",
+      "year": null
+     },
+     {
+      "qid": "Q9358",
+      "title": "Friedrich Nietzsche",
+      "description": "German philosopher (1844–1900)",
+      "year": null
+     },
+     {
+      "qid": "Q184226",
+      "title": "Gilles Deleuze",
+      "description": "French philosopher (1925–1995)",
+      "year": null
+     },
+     {
+      "qid": "Q7297230",
+      "title": "Ray Brassier",
+      "description": "British philosopher (born August 1965)",
+      "year": null
+     },
+     {
+      "qid": "Q193405",
+      "title": "Emil Cioran",
+      "description": "Romanian philosopher, aphorist, and essayist (1911–1995)",
+      "year": null
+     },
+     {
+      "qid": "Q17154156",
+      "title": "Eugene Thacker",
+      "description": "American author",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#7",
+    "section": "Philosophical pessimism and influences",
+    "text": "ComicsAlliance and New York columnist Abraham Riesman cited Top 10 as the inspiration for the season finale based on dialogue from the episode's closing scene.",
+    "links": [
+     {
+      "qid": "Q28228108",
+      "title": "ComicsAlliance",
+      "description": "Defunct website about comic books",
+      "year": null
+     },
+     {
+      "qid": "Q1507987",
+      "title": "New York (magazine)",
+      "description": "American lifestyle and politics magazine",
+      "year": 1968
+     },
+     {
+      "qid": "Q1091891",
+      "title": "Top 10 (comics)",
+      "description": "Comic book series",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "true-detective-season-1#8",
+    "section": "Critical response",
+    "text": "On Rotten Tomatoes, the first season has an approval rating of 92% based on 100 reviews, with a critics consensus stating: \"In True Detective, performances by Woody Harrelson and Matthew McConaughey reel the viewer in, while the style, vision and direction make it hard to turn away.\"",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q1205051",
+   "title": "Perfect Blue",
+   "year": 1997,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "perfect-blue#0",
+    "section": "Lead",
+    "text": "It is loosely based on the novel Perfect Blue: Complete Metamorphosis (パーフェクトブルー：完全変態, Pāfekuto Burū: Kanzen Hentai) by Yoshikazu Takeuchi, with a screenplay by Sadayuki Murai.",
+    "links": [
+     {
+      "qid": "Q5610225",
+      "title": "Yoshikazu Takeuchi",
+      "description": "Japanese author",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "perfect-blue#1",
+    "section": "Production",
+    "text": "The original author, Yoshikazu Takeuchi, allegedly first planned a live-action film based on his novel.",
+    "links": [
+     {
+      "qid": "Q517386",
+      "title": "Live action",
+      "description": "Cinematography, videography not produced using animation",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "perfect-blue#2",
+    "section": "Production",
+    "text": "To find the film's core motif, Kon came up with the motif of two things that should have a \"borderline\", such as \"dream and reality\", \"memory and fact\", and \"oneself and others\", becoming borderless and blending together, based on the short film Magnetic Rose (from Memories), for which he had written a script, and the suspended manga Opus.",
+    "links": [
+     {
+      "qid": "Q564403",
+      "title": "Memories (1995 film)",
+      "description": "1995 Japanese animated science fiction anthology film",
+      "year": 1995
+     },
+     {
+      "qid": "Q564403",
+      "title": "Memories (1995 film)",
+      "description": "1995 Japanese animated science fiction anthology film",
+      "year": 1995
+     }
+    ]
+   },
+   {
+    "id": "perfect-blue#3",
+    "section": "Production",
+    "text": "The concept of \"memory and fact\" in the plot was inspired by the album Sim City by Susumu Hirasawa.",
+    "links": [
+     {
+      "qid": "Q7517257",
+      "title": "Sim City (album)",
+      "description": "1995 studio album by Susumu Hirasawa",
+      "year": 1995
+     },
+     {
+      "qid": "Q930143",
+      "title": "Susumu Hirasawa",
+      "description": "Japanese musician (born 1954)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "perfect-blue#4",
+    "section": "Reception and legacy",
+    "text": "As of October 2026, the film holds an 88% approval rating on Rotten Tomatoes based on 59 reviews, with an average score of 7.6/10.",
+    "links": [
+     {
+      "qid": "Q105584",
+      "title": "Rotten Tomatoes",
+      "description": "American review aggregator for film and television",
+      "year": 1998
+     }
+    ]
+   },
+   {
+    "id": "perfect-blue#5",
+    "section": "Reception and legacy",
+    "text": "On Metacritic, the film has a score of 67 based on 17 reviews, indicating \"generally favorable reviews\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "perfect-blue#6",
+    "section": "Reception and legacy",
+    "text": "His 2000 film Requiem for a Dream pays homage to Perfect Blue in some of its angles and shots, including a remake of the bathtub scene.",
+    "links": [
+     {
+      "qid": "Q487181",
+      "title": "Requiem for a Dream",
+      "description": "2000 film by Darren Aronofsky",
+      "year": 2000
+     }
+    ]
+   },
+   {
+    "id": "perfect-blue#7",
+    "section": "Reception and legacy",
+    "text": "Aronofsky acknowledged the similarities to Perfect Blue in his 2010 film Black Swan, but denied that Black Swan was inspired by Perfect Blue.",
+    "links": [
+     {
+      "qid": "Q180214",
+      "title": "Black Swan (film)",
+      "description": "2010 film by Darren Aronofsky",
+      "year": 2010
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q5106",
+   "title": "A Love Supreme",
+   "year": 1965,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "a-love-supreme#0",
+    "section": "Composition",
+    "text": "Coltrane's home in Dix Hills, Long Island, may have inspired the album.",
+    "links": [
+     {
+      "qid": "Q6226775",
+      "title": "John Coltrane Home",
+      "description": "Historic house in New York, United States",
+      "year": null
+     },
+     {
+      "qid": "Q3459205",
+      "title": "Dix Hills, New York",
+      "description": "Hamlet and census-designated place in New York, United States",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "a-love-supreme#1",
+    "section": "Composition",
+    "text": "Another influence may have been Ahmadiyya Islam.",
+    "links": [
+     {
+      "qid": "Q171764",
+      "title": "Ahmadiyya",
+      "description": "Islamic messianic movement founded by Mirza Ghulam Ahmad",
+      "year": 1889
+     }
+    ]
+   },
+   {
+    "id": "a-love-supreme#2",
+    "section": "Composition",
+    "text": "Some scholars have suggested that this performance is an homage to the sermons of African-American preachers.",
+    "links": [
+     {
+      "qid": "Q60797",
+      "title": "Sermon",
+      "description": "Oration by a preacher",
+      "year": null
+     },
+     {
+      "qid": "Q49085",
+      "title": "African Americans",
+      "description": "Ethnic and cultural group in the United States",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "a-love-supreme#3",
+    "section": "Reception and legacy",
+    "text": "Miles Davis, Coltrane's former bandleader, said the record \"reached out and influenced those people who were into peace.",
+    "links": [
+     {
+      "qid": "Q93341",
+      "title": "Miles Davis",
+      "description": "American jazz musician (1926–1991)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "a-love-supreme#4",
+    "section": "Legacy",
+    "text": "Musicians such as Joshua Redman and U2, who mention the album in their song \"Angel of Harlem\", have mentioned the influence of the album on their own work.",
+    "links": [
+     {
+      "qid": "Q361927",
+      "title": "Joshua Redman",
+      "description": "American jazz saxophonist and composer (born 1969)",
+      "year": null
+     },
+     {
+      "qid": "Q396",
+      "title": "U2",
+      "description": "Irish rock band",
+      "year": 1976
+     },
+     {
+      "qid": "Q1822502",
+      "title": "Angel of Harlem",
+      "description": "1988 single by U2",
+      "year": 1988
+     }
+    ]
+   },
+   {
+    "id": "a-love-supreme#5",
+    "section": "Legacy",
+    "text": "Guitarists Carlos Santana and John McLaughlin called the album one of their biggest early influences, and they teamed up to record Love Devotion Surrender in 1973 as a tribute.",
+    "links": [
+     {
+      "qid": "Q819016",
+      "title": "Carlos Santana",
+      "description": "Mexican and American guitarist (born 1947)",
+      "year": null
+     },
+     {
+      "qid": "Q164757",
+      "title": "John McLaughlin (musician)",
+      "description": "English jazz fusion guitarist (born 1942)",
+      "year": null
+     },
+     {
+      "qid": "Q1112343",
+      "title": "Love Devotion Surrender",
+      "description": "1973 studio album by Santana & McLaughlin",
+      "year": 1973
+     }
+    ]
+   },
+   {
+    "id": "a-love-supreme#6",
+    "section": "Legacy",
+    "text": "The American singer Will Downing's debut single, \"A Love Supreme\", (1988) was inspired by the vocal section at the end of \"A Love Supreme, Pt.",
+    "links": [
+     {
+      "qid": "Q3568284",
+      "title": "Will Downing",
+      "description": "American singer and songwriter (born 1963)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q761815",
+   "title": "Chrono Trigger",
+   "year": 1995,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "chrono-trigger#0",
+    "section": "Development",
+    "text": "Yasuhiko Kamata programmed graphics, and cited Ridley Scott's visual work in the film Alien as an inspiration for the game's lighting.",
+    "links": [
+     {
+      "qid": "Q56005",
+      "title": "Ridley Scott",
+      "description": "English filmmaker (born 1937)",
+      "year": null
+     },
+     {
+      "qid": "Q103569",
+      "title": "Alien (film)",
+      "description": "1979 film by Ridley Scott",
+      "year": 1979
+     }
+    ]
+   },
+   {
+    "id": "chrono-trigger#1",
+    "section": "Development",
+    "text": "Sakaguchi later cited the unusual desire of beta testers to play the game a second time or \"travel through time again\" as an affirmation of the New Game Plus feature: \"Wherever we could, we tried to make it so that a slight change in your behavior caused subtle differences in people's reactions, even down to the smallest details [...] I think the second playthrough will hold a whole new interest.\"",
+    "links": [
+     {
+      "qid": "Q1100847",
+      "title": "New Game Plus",
+      "description": "Unlockable video game mode in some games",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "chrono-trigger#2",
+    "section": "Release",
+    "text": "Nintendo of America censored certain dialogue, including references to breastfeeding, consumption of alcohol, and religion.",
+    "links": [
+     {
+      "qid": "Q8093",
+      "title": "Nintendo",
+      "description": "Japanese video game company",
+      "year": 1889
+     }
+    ]
+   },
+   {
+    "id": "chrono-trigger#3",
+    "section": "SNES release",
+    "text": "Both magazines and Super Play cited the visibility of enemies in the overworld map and the use of combos as reasons for their enjoyment.",
+    "links": [
+     {
+      "qid": "Q3504253",
+      "title": "Super Play",
+      "description": "British video game magazine",
+      "year": 1992
+     }
+    ]
+   },
+   {
+    "id": "chrono-trigger#4",
+    "section": "Add-ons",
+    "text": "Chrono Trigger inspired several related releases; the first were three games released for the Satellaview on July 31, 1995.",
+    "links": [
+     {
+      "qid": "Q1193565",
+      "title": "Satellaview",
+      "description": "Video game console peripheral",
+      "year": 1995
+     }
+    ]
+   },
+   {
+    "id": "chrono-trigger#5",
+    "section": "Add-ons",
+    "text": "They included Chrono Trigger: Jet Bike Special, a racing video game based on a minigame from the original; Chrono Trigger: Character Library, featuring profiles on characters and monsters from the game; and Chrono Trigger: Music Library, a collection of music from the game's soundtrack.",
+    "links": [
+     {
+      "qid": "Q860750",
+      "title": "Racing video game",
+      "description": "Video game genre",
+      "year": null
+     },
+     {
+      "qid": "Q1192658",
+      "title": "Minigame",
+      "description": "Game often contained within a video game",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "chrono-trigger#6",
+    "section": "Sequels",
+    "text": "In Electronic Gaming Monthly's June 2008 \"Retro Issue\", writer Jeremy Parish cited Chrono as the franchise video game fans would be most thrilled to see a sequel to.",
+    "links": [
+     {
+      "qid": "Q793981",
+      "title": "Electronic Gaming Monthly",
+      "description": "American video game magazine",
+      "year": 1988
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q1194825",
+   "title": "Super Metroid",
+   "year": 1994,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "super-metroid#0",
+    "section": "Lead",
+    "text": "It is often cited as one of the greatest video games of all time.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-metroid#1",
+    "section": "Lead",
+    "text": "Alongside Castlevania: Symphony of the Night, Super Metroid is credited for establishing the Metroidvania genre, inspiring numerous indie games and developers.",
+    "links": [
+     {
+      "qid": "Q2007022",
+      "title": "Castlevania: Symphony of the Night",
+      "description": "1997 video game",
+      "year": 1997
+     },
+     {
+      "qid": "Q19643088",
+      "title": "Metroidvania",
+      "description": "Video game sub-genre",
+      "year": null
+     },
+     {
+      "qid": "Q2762504",
+      "title": "Indie game",
+      "description": "Class of video game, generally independently published",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-metroid#2",
+    "section": "Reception",
+    "text": "GamePro criticized the controls as often awkward or difficult and said that many of the power-ups are either lifted from other Super NES games or simple upgrades of other power-ups in the game, but praised the game's massive size along with the auto-mapping feature.",
+    "links": [
+     {
+      "qid": "Q315718",
+      "title": "GamePro",
+      "description": "American video game magazine",
+      "year": 1989
+     }
+    ]
+   },
+   {
+    "id": "super-metroid#3",
+    "section": "Reception",
+    "text": "Super Play critic Tony Mott cited the atmosphere as its best aspect, and described it as a mixture of Aliens, Turrican, Exile, and Nodes of Yesod.",
+    "links": [
+     {
+      "qid": "Q20707439",
+      "title": "Aliens (1990 video game)",
+      "description": "1990 video game",
+      "year": 1990
+     },
+     {
+      "qid": "Q1929662",
+      "title": "Turrican",
+      "description": "1990 video game",
+      "year": 1990
+     },
+     {
+      "qid": "Q3061960",
+      "title": "Exile (1988 video game series)",
+      "description": "Video game series",
+      "year": 1988
+     },
+     {
+      "qid": "Q600797",
+      "title": "Nodes of Yesod",
+      "description": "1985 video game",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "super-metroid#4",
+    "section": "Reception",
+    "text": "In his review for GameSpot, Frank Provo found it \"absolutely astonishing that Nintendo let 13 years go by before making Super Metroid readily available again\", but considered the most important thing was that the player \"can now play this masterpiece without having to track down the original Super Nintendo Entertainment System cartridge or fumble with legally questionable emulators\".",
+    "links": [
+     {
+      "qid": "Q45836",
+      "title": "GameSpot",
+      "description": "American video game website",
+      "year": 1996
+     }
+    ]
+   },
+   {
+    "id": "super-metroid#5",
+    "section": "Legacy",
+    "text": "As Super Metroid gives the player awards based on how long it took them to complete the game, and because its open-ended structure lends well to sequence breaking, it has become a popular choice for speedrunning, a style of play in which the player intends to complete the game as quickly as possible.",
+    "links": [
+     {
+      "qid": "Q7452460",
+      "title": "Sequence breaking",
+      "description": "Act of performing actions in a video game out of order",
+      "year": null
+     },
+     {
+      "qid": "Q1500337",
+      "title": "Speedrunning",
+      "description": "Act of playing a video game as quickly as possible",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "super-metroid#6",
+    "section": "Legacy",
+    "text": "It was cited as an influence on other Metroidvania games, including Shadow Complex and Axiom Verge.",
+    "links": [
+     {
+      "qid": "Q2276233",
+      "title": "Shadow Complex",
+      "description": "2009 video game",
+      "year": 2009
+     },
+     {
+      "qid": "Q4830546",
+      "title": "Axiom Verge",
+      "description": "2015 video game",
+      "year": 2015
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q2700296",
+   "title": "Spelunky",
+   "year": 2008,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "spelunky#0",
+    "section": "Lead",
+    "text": "Spelunky was one of the first games to borrow concepts from roguelikes and combine them with real-time side-scrolling platformer elements.",
+    "links": [
+     {
+      "qid": "Q1143132",
+      "title": "Roguelike",
+      "description": "Subgenre of role-playing video games",
+      "year": null
+     },
+     {
+      "qid": "Q1223895",
+      "title": "Side-scrolling video game",
+      "description": "Video game genre",
+      "year": null
+     },
+     {
+      "qid": "Q828322",
+      "title": "Platformer",
+      "description": "Video game genre",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spelunky#1",
+    "section": "Lead",
+    "text": "Due to its popularity, it was the influence for many later \"roguelite\" games.",
+    "links": [
+     {
+      "qid": "Q1143132",
+      "title": "Roguelike",
+      "description": "Subgenre of role-playing video games",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spelunky#2",
+    "section": "Development",
+    "text": "Based on this source code the game community created a community patch which added support for Mac OS X.",
+    "links": [
+     {
+      "qid": "Q1645952",
+      "title": "Unofficial patch",
+      "description": "Software update created by a third party",
+      "year": null
+     },
+     {
+      "qid": "Q14116",
+      "title": "MacOS",
+      "description": "Operating system for Apple computers",
+      "year": 2001
+     }
+    ]
+   },
+   {
+    "id": "spelunky#3",
+    "section": "Influences",
+    "text": "Spelunky draws from La-Mulana, Rick Dangerous, and Spelunker for its visual styling, character design, gameplay elements and general mechanics.",
+    "links": [
+     {
+      "qid": "Q3206240",
+      "title": "La-Mulana",
+      "description": "2006 video game",
+      "year": 2005
+     },
+     {
+      "qid": "Q1872394",
+      "title": "Rick Dangerous",
+      "description": "1989 video game",
+      "year": 1989
+     },
+     {
+      "qid": "Q1184959",
+      "title": "Spelunker (video game)",
+      "description": "1983 video game",
+      "year": 1985
+     }
+    ]
+   },
+   {
+    "id": "spelunky#4",
+    "section": "Influences",
+    "text": "According to Yu, the Super Mario series of video games was one of the game's biggest inspirations, especially in \"feel and physics\".",
+    "links": [
+     {
+      "qid": "Q4802838",
+      "title": "Super Mario",
+      "description": "Video game series",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "spelunky#5",
+    "section": "Influences",
+    "text": "Aztec, Balding's Quest, Kagirinaki Tatakai, NetHack, Indiana Jones, and Cave Story have also been credited as influences.",
+    "links": [
+     {
+      "qid": "Q4832931",
+      "title": "Aztec (video game)",
+      "description": "1982 video game",
+      "year": 1982
+     },
+     {
+      "qid": "Q126176172",
+      "title": "Kagirinaki Tatakai",
+      "description": "Sharp X1 platformer/shooter game",
+      "year": 1983
+     },
+     {
+      "qid": "Q856904",
+      "title": "NetHack",
+      "description": "1987 text-based roguelike video game",
+      "year": 1987
+     },
+     {
+      "qid": "Q1051853",
+      "title": "Cave Story",
+      "description": "2004 video game",
+      "year": 2004
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q526196",
+   "title": "Funeral (Arcade Fire album)",
+   "year": 2004,
+   "medium": "album"
+  },
+  "sentences": [
+   {
+    "id": "funeral-arcade-fire-album#0",
+    "section": "Lead",
+    "text": "The first half of the album, dubbed the 'Neighborhood' suite, centres around a town struggling with a power outage in the middle of winter, based on personal experience during the North American ice storm of 1998.",
+    "links": [
+     {
+      "qid": "Q828827",
+      "title": "Power outage",
+      "description": "Loss of electric power to an area",
+      "year": null
+     },
+     {
+      "qid": "Q2090886",
+      "title": "January 1998 North American ice storm",
+      "description": "Major ice storm that affected Eastern Canada and northeastern US in 1998",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "funeral-arcade-fire-album#1",
+    "section": "Artwork",
+    "text": "The design was inspired by Maurice's own collection of antique photographs and early 20th-century illustrated books, as well as the aesthetics of Japanese woodblock prints and Donovan's album Barabajagal.",
+    "links": [
+     {
+      "qid": "Q1261053",
+      "title": "Woodblock printing",
+      "description": "Early printing technique using carved wooden blocks",
+      "year": 800
+     },
+     {
+      "qid": "Q317427",
+      "title": "Donovan",
+      "description": "Scottish musician (born 1946)",
+      "year": null
+     },
+     {
+      "qid": "Q2883746",
+      "title": "Barabajagal",
+      "description": "1969 studio album by Donovan",
+      "year": 1969
+     }
+    ]
+   },
+   {
+    "id": "funeral-arcade-fire-album#2",
+    "section": "Release",
+    "text": "A highly positive review from Pitchfork, which gave the album a 9.7 out of 10 rating, was frequently cited as a key factor that propelled Funeral into widespread recognition and commercial success.",
+    "links": [
+     {
+      "qid": "Q721140",
+      "title": "Pitchfork (website)",
+      "description": "American online music magazine",
+      "year": 1995
+     }
+    ]
+   },
+   {
+    "id": "funeral-arcade-fire-album#3",
+    "section": "Critical reception",
+    "text": "At Metacritic, the album has received an average score of 90, based on 33 reviews.",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q729113",
+      "title": "Weighted arithmetic mean",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "funeral-arcade-fire-album#4",
+    "section": "Impact and legacy",
+    "text": "Stereogum ranked it as \"arguably the most influential indie-rock album\" of its time, while Guitar.com saw it house \"some of the most deliriously euphoric anthems\" of the 2000s.",
+    "links": [
+     {
+      "qid": "Q2532689",
+      "title": "Stereogum",
+      "description": "News site and weblog for indie music",
+      "year": 2002
+     },
+     {
+      "qid": "Q183504",
+      "title": "Indie rock",
+      "description": "Genre of rock music",
+      "year": 1981
+     },
+     {
+      "qid": "Q104871568",
+      "title": "BandLab Technologies",
+      "description": "Singaporean multi-brand music company",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q217423",
+   "title": "Quake (video game)",
+   "year": 1996,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "quake-video-game#0",
+    "section": "Lead",
+    "text": "Lovecraft, and was originally inspired by a Dungeons & Dragons campaign among id Software staff.",
+    "links": [
+     {
+      "qid": "Q1375",
+      "title": "Dungeons & Dragons",
+      "description": "Fantasy role-playing game",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "quake-video-game#1",
+    "section": "Lead",
+    "text": "Quake is often cited as one of the best video games ever made.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "quake-video-game#2",
+    "section": "Lead",
+    "text": "Despite its acclaim and influence, its development was troubled – the team spent much of it under crunch, and after release, many id Software staff left the company; most employees, including co-founder John Romero, exited due to creative differences, burnout, and disagreements over leadership.",
+    "links": [
+     {
+      "qid": "Q56739547",
+      "title": "Crunch (video games)",
+      "description": "Overwork in the video game industry",
+      "year": null
+     },
+     {
+      "qid": "Q280045",
+      "title": "John Romero",
+      "description": "American video game designer (born 1967)",
+      "year": null
+     },
+     {
+      "qid": "Q327988",
+      "title": "Occupational burnout",
+      "description": "Type of occupational stress",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "quake-video-game#3",
+    "section": "Plot",
+    "text": "The game's setting is heavily influenced by dark fantasy, including H.",
+    "links": [
+     {
+      "qid": "Q794912",
+      "title": "Dark fantasy",
+      "description": "Subgenre of fantasy",
+      "year": null
+     },
+     {
+      "qid": "Q169566",
+      "title": "H. P. Lovecraft",
+      "description": "American writer (1890–1937)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "quake-video-game#4",
+    "section": "Concept",
+    "text": "An Aztec-style texture set was developed but dropped after designers such as American McGee, who preferred a heavy-metal look, were not inspired by it.",
+    "links": [
+     {
+      "qid": "Q4832964",
+      "title": "Aztec architecture",
+      "description": "Structural remains of the Aztec civilization",
+      "year": null
+     },
+     {
+      "qid": "Q465657",
+      "title": "American McGee",
+      "description": "American video game designer (born 1972)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q1757288",
+   "title": "Mad Max: Fury Road",
+   "year": 2015,
+   "medium": "film"
+  },
+  "sentences": [
+   {
+    "id": "mad-max-fury-road#0",
+    "section": "Development",
+    "text": "On 5 March 2009, it was announced that an R-rated animated feature film inspired by Japanese anime, but adapted for Western audiences, was in pre-production that would be taking much of the plot from Fury Road and would not feature Gibson's voice.",
+    "links": [
+     {
+      "qid": "Q1987792",
+      "title": "Motion Picture Association film rating system",
+      "description": "American film rating system",
+      "year": 1968
+     },
+     {
+      "qid": "Q1107",
+      "title": "Anime",
+      "description": "Japanese animation",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "mad-max-fury-road#1",
+    "section": "Development",
+    "text": "Miller was also developing an action-adventure tie-in video game based on the fourth film with God of War II designer Cory Barlog.",
+    "links": [
+     {
+      "qid": "Q1187053",
+      "title": "Tie-in",
+      "description": "Work of fiction",
+      "year": null
+     },
+     {
+      "qid": "Q2252689",
+      "title": "God of War II",
+      "description": "2007 video game",
+      "year": 2007
+     },
+     {
+      "qid": "Q5173545",
+      "title": "Cory Barlog",
+      "description": "American video game developer",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "mad-max-fury-road#2",
+    "section": "Critical response",
+    "text": "Metacritic, which uses a weighted average, assigned the film a score of 91 out of 100, based on 53 critics, indicating \"universal acclaim\".",
+    "links": [
+     {
+      "qid": "Q150248",
+      "title": "Metacritic",
+      "description": "American review aggregation website",
+      "year": 2001
+     },
+     {
+      "qid": "Q729113",
+      "title": "Weighted arithmetic mean",
+      "description": "Statistical amount",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "mad-max-fury-road#3",
+    "section": "Accolades and recognition",
+    "text": "It also appeared (unranked) on The New York Times' \"The 10 Most Influential Films of the Decade (and 20 Other Favorites)\", Wired's \"The 24 Absolute Best Movies of the 2010s\", and the Los Angeles Times' \"The Best Movies of the Decade: Kenneth Turan and Justin Chang's Essential Picks\".",
+    "links": [
+     {
+      "qid": "Q520154",
+      "title": "Wired (magazine)",
+      "description": "American technology magazine",
+      "year": 1993
+     },
+     {
+      "qid": "Q188515",
+      "title": "Los Angeles Times",
+      "description": "American daily newspaper",
+      "year": 1881
+     },
+     {
+      "qid": "Q2353410",
+      "title": "Kenneth Turan",
+      "description": "American film critic",
+      "year": null
+     },
+     {
+      "qid": "Q30687995",
+      "title": "Justin Chang",
+      "description": "American film critic (born 1983)",
+      "year": null
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q64441774",
+   "title": "Baldur's Gate 3",
+   "year": 2020,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "baldur-s-gate-3#0",
+    "section": "Gameplay",
+    "text": "Based on the fifth edition rules of the tabletop game Dungeons & Dragons (D&D 5e), several mechanics are identical between the two.",
+    "links": [
+     {
+      "qid": "Q5338719",
+      "title": "Editions of Dungeons & Dragons",
+      "description": "Fantasy role-playing game history",
+      "year": null
+     },
+     {
+      "qid": "Q3244175",
+      "title": "Tabletop game",
+      "description": "Social activity played on a flat surface",
+      "year": null
+     },
+     {
+      "qid": "Q1375",
+      "title": "Dungeons & Dragons",
+      "description": "Fantasy role-playing game",
+      "year": 1974
+     }
+    ]
+   },
+   {
+    "id": "baldur-s-gate-3#1",
+    "section": "Writing and motion capture",
+    "text": "Writer Adam Smith said Wizards had not documented the process of transforming into one, so Larian produced a 7-day timeline, inspired by body horror and the films of David Cronenberg.",
+    "links": [
+     {
+      "qid": "Q3641550",
+      "title": "Body horror",
+      "description": "Subgenre of horror fiction",
+      "year": null
+     },
+     {
+      "qid": "Q55422",
+      "title": "David Cronenberg",
+      "description": "Canadian filmmaker (born 1943)",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "baldur-s-gate-3#2",
+    "section": "Other media",
+    "text": "In April 2026, Penguin Random House announced an upcoming publishing program based on Baldur's Gate 3.",
+    "links": [
+     {
+      "qid": "Q2908540",
+      "title": "Penguin Random House",
+      "description": "British-American publishing company",
+      "year": 2013
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q48987695",
+   "title": "Return of the Obra Dinn",
+   "year": 2018,
+   "medium": "game"
+  },
+  "sentences": [
+   {
+    "id": "return-of-the-obra-dinn#0",
+    "section": "Lead",
+    "text": "The game, played in first-person perspective, uses a \"1-bit\" monochromatic graphical style inspired by games on early Macintosh computers.",
+    "links": [
+     {
+      "qid": "Q1299049",
+      "title": "First-person (video games)",
+      "description": "Graphical perspective in video games",
+      "year": null
+     },
+     {
+      "qid": "Q864118",
+      "title": "Binary image",
+      "description": "Image comprising exactly two colors, typically black and white",
+      "year": null
+     },
+     {
+      "qid": "Q75687",
+      "title": "Mac (computer)",
+      "description": "Family of personal computers made by Apple",
+      "year": 1984
+     }
+    ]
+   },
+   {
+    "id": "return-of-the-obra-dinn#1",
+    "section": "Lead",
+    "text": "It was cited by several outlets as among the best video games of 2018, and retrospectively, one of the greatest of all time.",
+    "links": [
+     {
+      "qid": "Q17042483",
+      "title": "List of video games listed among the best",
+      "description": "",
+      "year": null
+     }
+    ]
+   },
+   {
+    "id": "return-of-the-obra-dinn#2",
+    "section": "Legacy",
+    "text": "Return of the Obra Dinn is credited with inspiring a wave of deduction-based games over the following years, such as The Case of the Golden Idol (2022) and The Roottrees are Dead (2023).",
+    "links": [
+     {
+      "qid": "Q114661375",
+      "title": "The Case of the Golden Idol",
+      "description": "2022 video game",
+      "year": 2022
+     },
+     {
+      "qid": "Q130731883",
+      "title": "The Roottrees are Dead",
+      "description": "2023 video game",
+      "year": 2025
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "work": {
+   "qid": "Q112761982",
+   "title": "The Bear (TV series)",
+   "year": 2022,
+   "medium": "tv"
+  },
+  "sentences": [
+   {
+    "id": "the-bear-tv-series#0",
+    "section": "Writing",
+    "text": "The Bear of the title refers to an actual bear that appears in a dream sequence in the pilot episode, Carmy's nickname \"Bear\" (derived from his surname), the Chicago Bears and the Chicago Cubs, maybe the whole city metonymically, the name of the new restaurant, Carmy's girlfriend's nickname, the collective noun for the extended family, and can be interpreted as a metaphor for trauma.",
+    "links": [
+     {
+      "qid": "Q11788",
+      "title": "Bear",
+      "description": "Family of carnivoran mammals",
+      "year": 3800
+     },
+     {
+      "qid": "Q998854",
+      "title": "Dream sequence",
+      "description": "Storytelling technique",
+      "year": null
+     },
+     {
+      "qid": "Q653916",
+      "title": "Television pilot",
+      "description": "Trial episode made to sell a television series",
+      "year": null
+     },
+     {
+      "qid": "Q205033",
+      "title": "Chicago Bears",
+      "description": "NFL team in Chicago, Illinois",
+      "year": 1919
+     },
+     {
+      "qid": "Q246782",
+      "title": "Chicago Cubs",
+      "description": "Major League Baseball franchise",
+      "year": 1870
+     },
+     {
+      "qid": "Q41966",
+      "title": "Metonymy",
+      "description": "Figure of speech",
+      "year": null
+     },
+     {
+      "qid": "Q504952",
+      "title": "Collective noun",
+      "description": "Type of noun referring to collections as a unit",
+      "year": null
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,2210 @@
+[
+ {
+  "sentence": "twin-peaks#0",
+  "from": "Q2085",
+  "to": "Q186424",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "draws on the characteristics of detective fiction"
+ },
+ {
+  "sentence": "twin-peaks#0",
+  "from": "Q2085",
+  "to": "Q200092",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "draw from American horror and soap opera tropes"
+ },
+ {
+  "sentence": "twin-peaks#0",
+  "from": "Q2085",
+  "to": "Q23739",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "draw from American horror and soap opera tropes"
+ },
+ {
+  "sentence": "twin-peaks#2",
+  "from": "Q2085",
+  "to": "Q3708689",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired, in part, by the unsolved 1908 murder of Hazel Irene Drew in Sand Lake, New York"
+ },
+ {
+  "sentence": "twin-peaks#3",
+  "from": "Q2085",
+  "to": "Q5459917",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "A handful of the motifs were borrowed from Julee Cruise's 1989 album Floating into the Night"
+ },
+ {
+  "sentence": "twin-peaks#8",
+  "from": "Q2744",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "takes major inspiration from Twin Peaks"
+ },
+ {
+  "sentence": "twin-peaks#10",
+  "from": "Q48758",
+  "to": "Q2085",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "paid tribute to the series"
+ },
+ {
+  "sentence": "twin-peaks#11",
+  "from": "Q323722",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Twin Peaks as a key inspiration for his series"
+ },
+ {
+  "sentence": "twin-peaks#12",
+  "from": "Q23567",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited both Twin Peaks and David Lynch as a major influence on their work"
+ },
+ {
+  "sentence": "twin-peaks#13",
+  "from": "Q15931555",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Twin Peaks as a major inspiration on his work, particularly Fargo"
+ },
+ {
+  "sentence": "twin-peaks#14",
+  "from": "Q23016639",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "has been cited by its creator, Donald Glover, as being inspired by the show"
+ },
+ {
+  "sentence": "twin-peaks#15",
+  "from": "Q28214",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics have also noted similarities and borrowed elements from Lynch's Fire Walk with Me and Twin Peaks"
+ },
+ {
+  "sentence": "twin-peaks#16",
+  "from": "Q106830311",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Twin Peaks, as well as Lynch's balance of depth and whimsical elements, as influential for their work on Yellowjackets"
+ },
+ {
+  "sentence": "twin-peaks#18",
+  "from": "Q37150",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Cruise's compositions inspired the likes of Lana Del Rey"
+ },
+ {
+  "sentence": "twin-peaks#18",
+  "from": "Q812842",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the score of the show was a direct inspiration for dream pop duo Beach House"
+ },
+ {
+  "sentence": "twin-peaks#18",
+  "from": "Q134932627",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was also inspired by the show to write one of the lyrics to their 2010 song"
+ },
+ {
+  "sentence": "twin-peaks#20",
+  "from": "Q13530282",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "which was influenced by the \"slightly weird, eerie\" atmosphere of the show"
+ },
+ {
+  "sentence": "twin-peaks#21",
+  "from": "Q23044974",
+  "to": "Q2085",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "performed several tracks from the show's main soundtrack"
+ },
+ {
+  "sentence": "twin-peaks#22",
+  "from": "Q575505",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "which includes the Alan Wake series, and the game Control"
+ },
+ {
+  "sentence": "twin-peaks#22",
+  "from": "Q54935655",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "which includes the Alan Wake series, and the game Control"
+ },
+ {
+  "sentence": "twin-peaks#23",
+  "from": "Q108417001",
+  "to": "Q23971551",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the developers took heavy inspiration specifically from the third season of Twin Peaks"
+ },
+ {
+  "sentence": "twin-peaks#24",
+  "from": "Q238015",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "The Remedy-produced Max Payne series also takes inspiration"
+ },
+ {
+  "sentence": "twin-peaks#25",
+  "from": "Q1180940",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "take heavy inspiration include Deadly Premonition, and the Silent Hill series"
+ },
+ {
+  "sentence": "twin-peaks#25",
+  "from": "Q236821",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "take heavy inspiration include Deadly Premonition, and the Silent Hill series"
+ },
+ {
+  "sentence": "twin-peaks#26",
+  "from": "Q1060323",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Twin Peaks served as an inspiration for the 1993 video game The Legend of Zelda: Link's Awakening, with director Takashi Tezuka citing the series"
+ },
+ {
+  "sentence": "twin-peaks#27",
+  "from": "Q11341980",
+  "to": "Q2085",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "highly reminiscent and an homage to Twin Peaks"
+ },
+ {
+  "sentence": "twin-peaks#28",
+  "from": "Q1083352",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "is inspired by the Black Lodge"
+ },
+ {
+  "sentence": "twin-peaks#28",
+  "from": "Q1083352",
+  "to": "Q660950",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "is also a reference to a previous Lynch film, Blue Velvet"
+ },
+ {
+  "sentence": "twin-peaks#29",
+  "from": "Q18536861",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other games and video game series influenced by Twin Peaks include the Life Is Strange series, and the indie games Disco Elysium, Virginia, Kentucky Route Zero, Thimbleweed Park, and Puzzle Agent"
+ },
+ {
+  "sentence": "twin-peaks#29",
+  "from": "Q71693825",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other games and video game series influenced by Twin Peaks include the Life Is Strange series, and the indie games Disco Elysium, Virginia, Kentucky Route Zero, Thimbleweed Park, and Puzzle Agent"
+ },
+ {
+  "sentence": "twin-peaks#29",
+  "from": "Q26996719",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other games and video game series influenced by Twin Peaks include the Life Is Strange series, and the indie games Disco Elysium, Virginia, Kentucky Route Zero, Thimbleweed Park, and Puzzle Agent"
+ },
+ {
+  "sentence": "twin-peaks#29",
+  "from": "Q6392377",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other games and video game series influenced by Twin Peaks include the Life Is Strange series, and the indie games Disco Elysium, Virginia, Kentucky Route Zero, Thimbleweed Park, and Puzzle Agent"
+ },
+ {
+  "sentence": "twin-peaks#29",
+  "from": "Q18558295",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other games and video game series influenced by Twin Peaks include the Life Is Strange series, and the indie games Disco Elysium, Virginia, Kentucky Route Zero, Thimbleweed Park, and Puzzle Agent"
+ },
+ {
+  "sentence": "twin-peaks#29",
+  "from": "Q2127932",
+  "to": "Q2085",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Other games and video game series influenced by Twin Peaks include the Life Is Strange series, and the indie games Disco Elysium, Virginia, Kentucky Route Zero, Thimbleweed Park, and Puzzle Agent"
+ },
+ {
+  "sentence": "alien-film#1",
+  "from": "Q103569",
+  "to": "Q1138425",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The Thing from Another World (1951) inspired the idea of professionals being pursued by a deadly alien creature"
+ },
+ {
+  "sentence": "alien-film#2",
+  "from": "Q103569",
+  "to": "Q1757747",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "this influenced the Nostromo crew's discovery of the alien creature in the derelict spacecraft"
+ },
+ {
+  "sentence": "alien-film#3",
+  "from": "Q103569",
+  "to": "Q294625",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "O'Bannon has also noted the influence of \"Junkyard\" (1953), a short story by Clifford D."
+ },
+ {
+  "sentence": "alien-film#4",
+  "from": "Q103569",
+  "to": "Q296256",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He has also cited as influences Strange Relations by Philip José Farmer (1960), which covers alien reproduction and various EC Comics horror titles"
+ },
+ {
+  "sentence": "alien-film#4",
+  "from": "Q103569",
+  "to": "Q1274252",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He has also cited as influences Strange Relations by Philip José Farmer (1960), which covers alien reproduction and various EC Comics horror titles"
+ },
+ {
+  "sentence": "alien-film#6",
+  "from": "Q103569",
+  "to": "Q987711",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The \"chestburster\" design was inspired by Francis Bacon's 1944 painting Three Studies for Figures at the Base of a Crucifixion"
+ },
+ {
+  "sentence": "alien-film#7",
+  "from": "Q103569",
+  "to": "Q1472",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "credits his experiences with Crohn's disease for inspiring the chest-bursting scene"
+ },
+ {
+  "sentence": "alien-film#9",
+  "from": "Q103569",
+  "to": "Q430248",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "The final name was derived from the title of Joseph Conrad's 1904 novel Nostromo"
+ },
+ {
+  "sentence": "alien-film#9",
+  "from": "Q103569",
+  "to": "Q478537",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "named after Conrad's 1897 novella The Nigger of the 'Narcissus'"
+ },
+ {
+  "sentence": "alien-film#11",
+  "from": "Q103569",
+  "to": "Q1757747",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Several critics have suggested that the film was inspired by Italian filmmaker Mario Bava's cult classic Planet of the Vampires (1965)"
+ },
+ {
+  "sentence": "alien-film#17",
+  "from": "Q2636180",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "borrowed elements from Alien include Galaxy of Terror (1981), Inseminoid (1981), Forbidden World (1982), Xtro (1982), and Dead Space (1991)"
+ },
+ {
+  "sentence": "alien-film#17",
+  "from": "Q743463",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "borrowed elements from Alien include Galaxy of Terror (1981), Inseminoid (1981), Forbidden World (1982), Xtro (1982), and Dead Space (1991)"
+ },
+ {
+  "sentence": "alien-film#17",
+  "from": "Q3330919",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "borrowed elements from Alien include Galaxy of Terror (1981), Inseminoid (1981), Forbidden World (1982), Xtro (1982), and Dead Space (1991)"
+ },
+ {
+  "sentence": "alien-film#17",
+  "from": "Q2364089",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "borrowed elements from Alien include Galaxy of Terror (1981), Inseminoid (1981), Forbidden World (1982), Xtro (1982), and Dead Space (1991)"
+ },
+ {
+  "sentence": "alien-film#17",
+  "from": "Q4424401",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "borrowed elements from Alien include Galaxy of Terror (1981), Inseminoid (1981), Forbidden World (1982), Xtro (1982), and Dead Space (1991)"
+ },
+ {
+  "sentence": "alien-film#18",
+  "from": "Q12397",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was significantly influenced by Alien"
+ },
+ {
+  "sentence": "alien-film#19",
+  "from": "Q2530723",
+  "to": "Q103569",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "As an homage to Alien, villains in the first Metroid installment were named Ridley and Mother Brain"
+ },
+ {
+  "sentence": "alien-film#20",
+  "from": "Q358714",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Eli Roth cites Alien as his primary influence"
+ },
+ {
+  "sentence": "alien-film#21",
+  "from": "Q18389644",
+  "to": "Q103569",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "credits Alien as one of his major inspirations"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#0",
+  "from": "Q183513",
+  "to": "Q39970",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "The show's concept is based on the 1992 film written by Whedon"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#4",
+  "from": "Q183513",
+  "to": "Q1166225",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by McIntosh's love for shows like the Gothic soap opera Dark Shadows"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#5",
+  "from": "Q183513",
+  "to": "Q743872",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Whedon has cited cult film Night of the Comet as a \"big influence\""
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#5",
+  "from": "Q183513",
+  "to": "Q547306",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "credited the X-Men character Kitty Pryde as a significant influence on the character of Buffy"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#16",
+  "from": "Q34316",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the lessons learned from the impact of Buffy influenced the revived Doctor Who series (2005–present), as well as its spinoff series Torchwood"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#16",
+  "from": "Q390120",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the lessons learned from the impact of Buffy influenced the revived Doctor Who series (2005–present), as well as its spinoff series Torchwood"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#17",
+  "from": "Q53375767",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "shows such as Legacies and Riverdale took inspiration from Buffy"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#17",
+  "from": "Q23001951",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "shows such as Legacies and Riverdale took inspiration from Buffy"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#18",
+  "from": "Q242329",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The series also served as inspiration for television writers such as Shonda Rhimes, Eric Kripke, Rob Thomas and Amy Sherman-Palladino"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#18",
+  "from": "Q336075",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The series also served as inspiration for television writers such as Shonda Rhimes, Eric Kripke, Rob Thomas and Amy Sherman-Palladino"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#18",
+  "from": "Q2154158",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The series also served as inspiration for television writers such as Shonda Rhimes, Eric Kripke, Rob Thomas and Amy Sherman-Palladino"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#18",
+  "from": "Q436780",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The series also served as inspiration for television writers such as Shonda Rhimes, Eric Kripke, Rob Thomas and Amy Sherman-Palladino"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#19",
+  "from": "Q18155806",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "how Buffy was a big influence on writing their books"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#19",
+  "from": "Q54358296",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "how Buffy was a big influence on writing their books"
+ },
+ {
+  "sentence": "buffy-the-vampire-slayer#19",
+  "from": "Q17986282",
+  "to": "Q183513",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "how Buffy was a big influence on writing their books"
+ },
+ {
+  "sentence": "apocalypse-now#0",
+  "from": "Q182692",
+  "to": "Q129778",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "is inspired by Joseph Conrad's 1899 novella Heart of Darkness"
+ },
+ {
+  "sentence": "apocalypse-now#1",
+  "from": "Q182692",
+  "to": "Q325662",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by Werner Herzog's Aguirre, the Wrath of God (1972)"
+ },
+ {
+  "sentence": "apocalypse-now#3",
+  "from": "Q182692",
+  "to": "Q129778",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Although inspired by Joseph Conrad's Heart of Darkness, it is not a direct adaptation"
+ },
+ {
+  "sentence": "apocalypse-now#5",
+  "from": "Q182692",
+  "to": "Q1964376",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Coppola's interpretation of the Kurtz character was modeled on Tony Poe"
+ },
+ {
+  "sentence": "apocalypse-now#6",
+  "from": "Q182692",
+  "to": "Q7341746",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the character was loosely based on Special Forces Colonel Robert Rheault"
+ },
+ {
+  "sentence": "apocalypse-now#7",
+  "from": "Q182692",
+  "to": "Q5505497",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Two books seen opened on Kurtz's desk in the film are From Ritual to Romance by Jessie Weston and The Golden Bough by Sir James Frazer"
+ },
+ {
+  "sentence": "apocalypse-now#7",
+  "from": "Q182692",
+  "to": "Q651283",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "Two books seen opened on Kurtz's desk in the film are From Ritual to Romance by Jessie Weston and The Golden Bough by Sir James Frazer"
+ },
+ {
+  "sentence": "apocalypse-now#7",
+  "from": "Q581458",
+  "to": "Q5505497",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the two books that Eliot cited as the chief sources and inspiration for his poem"
+ },
+ {
+  "sentence": "apocalypse-now#7",
+  "from": "Q581458",
+  "to": "Q651283",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the two books that Eliot cited as the chief sources and inspiration for his poem"
+ },
+ {
+  "sentence": "apocalypse-now#9",
+  "from": "Q182692",
+  "to": "Q937835",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He was influenced by an article by Michael Herr"
+ },
+ {
+  "sentence": "apocalypse-now#10",
+  "from": "Q182692",
+  "to": "Q105702",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He was also inspired by such films as Dr."
+ },
+ {
+  "sentence": "apocalypse-now#11",
+  "from": "Q182692",
+  "to": "Q60206",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Milius says the classic line \"Charlie don't surf\" was inspired by a comment Ariel Sharon made"
+ },
+ {
+  "sentence": "apocalypse-now#12",
+  "from": "Q182692",
+  "to": "Q4801413",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "write the film's narration based on his well-received book about Vietnam, Dispatches"
+ },
+ {
+  "sentence": "super-mario-64#2",
+  "from": "Q858391",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Its influence can be seen in 3D platformers such as Spyro the Dragon, Banjo-Kazooie, and Psychonauts"
+ },
+ {
+  "sentence": "super-mario-64#2",
+  "from": "Q129000",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Its influence can be seen in 3D platformers such as Spyro the Dragon, Banjo-Kazooie, and Psychonauts"
+ },
+ {
+  "sentence": "super-mario-64#2",
+  "from": "Q1277009",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Its influence can be seen in 3D platformers such as Spyro the Dragon, Banjo-Kazooie, and Psychonauts"
+ },
+ {
+  "sentence": "super-mario-64#9",
+  "from": "Q369086",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its mission-based level design inspired game designers such as GoldenEye 007 (1997) producer and director Martin Hollis and the development team of Tony Hawk's Pro Skater"
+ },
+ {
+  "sentence": "super-mario-64#9",
+  "from": "Q2264782",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its mission-based level design inspired game designers such as GoldenEye 007 (1997) producer and director Martin Hollis and the development team of Tony Hawk's Pro Skater"
+ },
+ {
+  "sentence": "super-mario-64#10",
+  "from": "Q132730",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Anyone who makes 3D games who says they've not borrowed something from Mario or Zelda"
+ },
+ {
+  "sentence": "super-mario-64#11",
+  "from": "Q755167",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "inspired by Super Mario 64's use of 3D environments and exploration"
+ },
+ {
+  "sentence": "super-mario-64#12",
+  "from": "Q858391",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Super Mario 64's controls and environmental design as influences"
+ },
+ {
+  "sentence": "super-mario-64#13",
+  "from": "Q1277009",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited the game as \"the biggest single influence\" in developing Psychonauts"
+ },
+ {
+  "sentence": "super-mario-64#14",
+  "from": "Q279744",
+  "to": "Q216995",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Super Mario 64 as an inspiration for Half-Life"
+ },
+ {
+  "sentence": "super-mario-64#16",
+  "from": "Q28234671",
+  "to": "Q216995",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "it includes numerous references to the latter"
+ },
+ {
+  "sentence": "ico-video-game#0",
+  "from": "Q846051",
+  "to": "Q1324448",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "its spiritual successor, Shadow of the Colossus"
+ },
+ {
+  "sentence": "ico-video-game#3",
+  "from": "Q1324448",
+  "to": "Q92576",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He was also inspired by the manga series Galaxy Express 999"
+ },
+ {
+  "sentence": "ico-video-game#4",
+  "from": "Q1324448",
+  "to": "Q2182389",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He also cited his work as an animator on Kenji Eno's Sega Saturn game Enemy Zero, which influenced Ico's animation"
+ },
+ {
+  "sentence": "ico-video-game#5",
+  "from": "Q1324448",
+  "to": "Q257469",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ueda was also inspired by the video game Another World"
+ },
+ {
+  "sentence": "ico-video-game#6",
+  "from": "Q1324448",
+  "to": "Q2415274",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He also cited Sega Mega Drive games, Virtua Fighter, Lemmings, Flashback, and the original Prince of Persia games as influences"
+ },
+ {
+  "sentence": "ico-video-game#6",
+  "from": "Q1324448",
+  "to": "Q864177",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He also cited Sega Mega Drive games, Virtua Fighter, Lemmings, Flashback, and the original Prince of Persia games as influences"
+ },
+ {
+  "sentence": "ico-video-game#6",
+  "from": "Q1324448",
+  "to": "Q1001925",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He also cited Sega Mega Drive games, Virtua Fighter, Lemmings, Flashback, and the original Prince of Persia games as influences"
+ },
+ {
+  "sentence": "ico-video-game#6",
+  "from": "Q1324448",
+  "to": "Q157387",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He also cited Sega Mega Drive games, Virtua Fighter, Lemmings, Flashback, and the original Prince of Persia games as influences"
+ },
+ {
+  "sentence": "ico-video-game#7",
+  "from": "Q1324448",
+  "to": "Q156622",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The cover is inspired by the Italian artist Giorgio de Chirico and his work The Nostalgia of the Infinite"
+ },
+ {
+  "sentence": "ico-video-game#7",
+  "from": "Q1324448",
+  "to": "Q3798257",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The cover is inspired by the Italian artist Giorgio de Chirico and his work The Nostalgia of the Infinite"
+ },
+ {
+  "sentence": "ico-video-game#8",
+  "from": "Q735613",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "have cited Ico as having influenced the visual appearance of their games, including The Legend of Zelda: Twilight Princess, Metal Gear Solid 3: Snake Eater, and Prince of Persia: The Sands of Time"
+ },
+ {
+  "sentence": "ico-video-game#8",
+  "from": "Q247935",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "have cited Ico as having influenced the visual appearance of their games, including The Legend of Zelda: Twilight Princess, Metal Gear Solid 3: Snake Eater, and Prince of Persia: The Sands of Time"
+ },
+ {
+  "sentence": "ico-video-game#8",
+  "from": "Q715292",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "have cited Ico as having influenced the visual appearance of their games, including The Legend of Zelda: Twilight Princess, Metal Gear Solid 3: Snake Eater, and Prince of Persia: The Sands of Time"
+ },
+ {
+  "sentence": "ico-video-game#9",
+  "from": "Q3894893",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other games inspired by Ico include Papo & Yo, Uncharted 3, Fez, Brothers: A Tale of Two Sons, and Rime"
+ },
+ {
+  "sentence": "ico-video-game#9",
+  "from": "Q17138",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other games inspired by Ico include Papo & Yo, Uncharted 3, Fez, Brothers: A Tale of Two Sons, and Rime"
+ },
+ {
+  "sentence": "ico-video-game#9",
+  "from": "Q2581523",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other games inspired by Ico include Papo & Yo, Uncharted 3, Fez, Brothers: A Tale of Two Sons, and Rime"
+ },
+ {
+  "sentence": "ico-video-game#9",
+  "from": "Q4975646",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other games inspired by Ico include Papo & Yo, Uncharted 3, Fez, Brothers: A Tale of Two Sons, and Rime"
+ },
+ {
+  "sentence": "ico-video-game#9",
+  "from": "Q16742875",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other games inspired by Ico include Papo & Yo, Uncharted 3, Fez, Brothers: A Tale of Two Sons, and Rime"
+ },
+ {
+  "sentence": "ico-video-game#10",
+  "from": "Q11454590",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ico as a key influence to him becoming involved in game development"
+ },
+ {
+  "sentence": "ico-video-game#11",
+  "from": "Q1071092",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ico's saving method, where the player has Ico and Yorda sit on a bench to save the game, inspired the saving method in No More Heroes"
+ },
+ {
+  "sentence": "ico-video-game#12",
+  "from": "Q604942",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ico as an influence on its game design"
+ },
+ {
+  "sentence": "ico-video-game#13",
+  "from": "Q710724",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited Ico as one of his biggest influences"
+ },
+ {
+  "sentence": "ico-video-game#14",
+  "from": "Q16214449",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Ico was also cited as an influence by Halo 4 creative director Josh Holmes"
+ },
+ {
+  "sentence": "ico-video-game#15",
+  "from": "Q1986744",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Naughty Dog said The Last of Us was influenced by Ico"
+ },
+ {
+  "sentence": "ico-video-game#16",
+  "from": "Q219124",
+  "to": "Q1324448",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited both Ico and Shadow of the Colossus as \"masterpieces\" and part of his directorial influence"
+ },
+ {
+  "sentence": "robocop#0",
+  "from": "Q372514",
+  "to": "Q163038",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "influenced to kill off his main character early by the psychological horror film Psycho (1960)"
+ },
+ {
+  "sentence": "robocop#2",
+  "from": "Q372514",
+  "to": "Q151803",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "He was influenced by Piet Mondrian's art"
+ },
+ {
+  "sentence": "robocop#3",
+  "from": "Q372514",
+  "to": "Q2069757",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Emil's melting condition was inspired by the 1977 science-fiction film The Incredible Melting Man"
+ },
+ {
+  "sentence": "robocop#4",
+  "from": "Q372514",
+  "to": "Q151599",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Bottin was also influenced by robot designs in Metropolis (1927), The Day the Earth Stood Still (1951)"
+ },
+ {
+  "sentence": "robocop#4",
+  "from": "Q372514",
+  "to": "Q425992",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Bottin was also influenced by robot designs in Metropolis (1927), The Day the Earth Stood Still (1951)"
+ },
+ {
+  "sentence": "robocop#5",
+  "from": "Q372514",
+  "to": "Q276692",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "settling on a sleek aesthetic inspired by the work of Japanese illustrator Hajime Sorayama"
+ },
+ {
+  "sentence": "robocop#6",
+  "from": "Q372514",
+  "to": "Q26843",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Davies was influenced by killer whales and a United States Air Force LTV A-7 Corsair II"
+ },
+ {
+  "sentence": "robocop#6",
+  "from": "Q372514",
+  "to": "Q248224",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Davies was influenced by killer whales and a United States Air Force LTV A-7 Corsair II"
+ },
+ {
+  "sentence": "robocop#8",
+  "from": "Q372514",
+  "to": "Q104814",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics noticed influences in the film from the action of The Terminator (1984) and Aliens (1986), and the narratives of Frankenstein (1931), Repo Man (1984) and the television series Miami Vice"
+ },
+ {
+  "sentence": "robocop#8",
+  "from": "Q372514",
+  "to": "Q546829",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics noticed influences in the film from the action of The Terminator (1984) and Aliens (1986), and the narratives of Frankenstein (1931), Repo Man (1984) and the television series Miami Vice"
+ },
+ {
+  "sentence": "robocop#8",
+  "from": "Q372514",
+  "to": "Q1280565",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics noticed influences in the film from the action of The Terminator (1984) and Aliens (1986), and the narratives of Frankenstein (1931), Repo Man (1984) and the television series Miami Vice"
+ },
+ {
+  "sentence": "robocop#8",
+  "from": "Q372514",
+  "to": "Q559321",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Critics noticed influences in the film from the action of The Terminator (1984) and Aliens (1986), and the narratives of Frankenstein (1931), Repo Man (1984) and the television series Miami Vice"
+ },
+ {
+  "sentence": "robocop#10",
+  "from": "Q55662649",
+  "to": "Q372514",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Doom Eternal (2020) creative director Hugo Martin cited it as an inspiration"
+ },
+ {
+  "sentence": "robocop#11",
+  "from": "Q1326011",
+  "to": "Q372514",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The character was a design inspiration for the Nintendo Power Glove (1989)"
+ },
+ {
+  "sentence": "robocop#15",
+  "from": "Q33093747",
+  "to": "Q372514",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Anna Boden and Ryan Fleck, Neill Blomkamp, Leigh Whannell"
+ },
+ {
+  "sentence": "robocop#15",
+  "from": "Q715838",
+  "to": "Q372514",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Anna Boden and Ryan Fleck, Neill Blomkamp, Leigh Whannell"
+ },
+ {
+  "sentence": "robocop#15",
+  "from": "Q471215",
+  "to": "Q372514",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an inspiration in their own careers, including Anna Boden and Ryan Fleck, Neill Blomkamp, Leigh Whannell"
+ },
+ {
+  "sentence": "drive-2011-film#0",
+  "from": "Q732960",
+  "to": "Q16630058",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "is based on James Sallis's 2005 novel"
+ },
+ {
+  "sentence": "drive-2011-film#1",
+  "from": "Q732960",
+  "to": "Q272608",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "reminiscent of David Lynch's Mulholland Drive"
+ },
+ {
+  "sentence": "drive-2011-film#3",
+  "from": "Q732960",
+  "to": "Q1325589",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "which was inspired by Risky Business (1983)"
+ },
+ {
+  "sentence": "drive-2011-film#4",
+  "from": "Q732960",
+  "to": "Q311263",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the film's romance was partly inspired by the films of writer-director John Hughes"
+ },
+ {
+  "sentence": "drive-2011-film#5",
+  "from": "Q732960",
+  "to": "Q163027",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Refn's inspiration for Drive came partly from reading Grimms' Fairy Tales"
+ },
+ {
+  "sentence": "drive-2011-film#6",
+  "from": "Q732960",
+  "to": "Q595047",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "he was also inspired by films such as Point Blank (1967), Two-Lane Blacktop (1971), The Driver (1978), and Thief (1981)"
+ },
+ {
+  "sentence": "drive-2011-film#6",
+  "from": "Q732960",
+  "to": "Q737109",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "he was also inspired by films such as Point Blank (1967), Two-Lane Blacktop (1971), The Driver (1978), and Thief (1981)"
+ },
+ {
+  "sentence": "drive-2011-film#6",
+  "from": "Q732960",
+  "to": "Q1259427",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "he was also inspired by films such as Point Blank (1967), Two-Lane Blacktop (1971), The Driver (1978), and Thief (1981)"
+ },
+ {
+  "sentence": "drive-2011-film#6",
+  "from": "Q732960",
+  "to": "Q1193098",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "he was also inspired by films such as Point Blank (1967), Two-Lane Blacktop (1971), The Driver (1978), and Thief (1981)"
+ },
+ {
+  "sentence": "drive-2011-film#7",
+  "from": "Q732960",
+  "to": "Q168693",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Jean-Pierre Melville's crime productions influenced the cinematography"
+ },
+ {
+  "sentence": "drive-2011-film#8",
+  "from": "Q732960",
+  "to": "Q124179",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by the band Kiss, and Kenneth Anger's 1964 experimental film Scorpio Rising"
+ },
+ {
+  "sentence": "drive-2011-film#8",
+  "from": "Q732960",
+  "to": "Q647939",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was inspired by the band Kiss, and Kenneth Anger's 1964 experimental film Scorpio Rising"
+ },
+ {
+  "sentence": "drive-2011-film#9",
+  "from": "Q732960",
+  "to": "Q1202969",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "the jacket is a reference to the fable of the Scorpion and the Frog"
+ },
+ {
+  "sentence": "drive-2011-film#9",
+  "from": "Q732960",
+  "to": "Q1877554",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "which evokes its use in the Orson Welles film Mr."
+ },
+ {
+  "sentence": "drive-2011-film#10",
+  "from": "Q3389836",
+  "to": "Q732960",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Drive would later serve as a major influence for many elements of the 2012 game Hotline Miami"
+ },
+ {
+  "sentence": "abbey-road#1",
+  "from": "Q210482",
+  "to": "Q4022964",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "was admittedly lifted from a line in Chuck Berry's \"You Can't Catch Me\""
+ },
+ {
+  "sentence": "abbey-road#2",
+  "from": "Q210485",
+  "to": "Q17036486",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Harrison was inspired to write \"Something\" during sessions for the White Album by listening to his label-mate James Taylor's \"Something in the Way She Moves\""
+ },
+ {
+  "sentence": "abbey-road#5",
+  "from": "Q210395",
+  "to": "Q12008",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "\"Because\" was inspired by Lennon listening to Ono playing Ludwig van Beethoven's \"Moonlight Sonata\""
+ },
+ {
+  "sentence": "abbey-road#7",
+  "from": "Q210406",
+  "to": "Q336189",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "based on Thomas Dekker's 17th-century poem set to new music"
+ },
+ {
+  "sentence": "abbey-road#11",
+  "from": "Q313749",
+  "to": "Q173643",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "it was the feeling that side two was \"one complete idea\" that inspired him to create long-form pieces of music"
+ },
+ {
+  "sentence": "abbey-road#11",
+  "from": "Q184386",
+  "to": "Q185121",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "his group were constantly influenced by the Beatles from Revolver onwards"
+ },
+ {
+  "sentence": "abbey-road#12",
+  "from": "Q144622",
+  "to": "Q173643",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Several artists have covered some or all of the side-two medley"
+ },
+ {
+  "sentence": "abbey-road#12",
+  "from": "Q493697",
+  "to": "Q173643",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Several artists have covered some or all of the side-two medley"
+ },
+ {
+  "sentence": "abbey-road#12",
+  "from": "Q845515",
+  "to": "Q173643",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Several artists have covered some or all of the side-two medley"
+ },
+ {
+  "sentence": "abbey-road#12",
+  "from": "Q205780",
+  "to": "Q173643",
+  "kind": "ADAPTS",
+  "evidence": "fact",
+  "quote": "Several artists have covered some or all of the side-two medley"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#0",
+  "from": "Q17185964",
+  "to": "Q12395",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "EPD drew inspiration from the original Legend of Zelda (1986), Shadow of the Colossus (2005) and The Elder Scrolls V: Skyrim (2011)"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#0",
+  "from": "Q17185964",
+  "to": "Q846051",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "EPD drew inspiration from the original Legend of Zelda (1986), Shadow of the Colossus (2005) and The Elder Scrolls V: Skyrim (2011)"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#0",
+  "from": "Q17185964",
+  "to": "Q323862",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "EPD drew inspiration from the original Legend of Zelda (1986), Shadow of the Colossus (2005) and The Elder Scrolls V: Skyrim (2011)"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#1",
+  "from": "Q17185964",
+  "to": "Q1107",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the team drew inspiration from various Japanese anime"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#2",
+  "from": "Q17185964",
+  "to": "Q204330",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Aonuma said the art design was inspired by gouache and en plein air art"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#2",
+  "from": "Q17185964",
+  "to": "Q829298",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Aonuma said the art design was inspired by gouache and en plein air art"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#3",
+  "from": "Q17185964",
+  "to": "Q52824",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Takizawa has also cited the Jōmon period as an inspiration for the ancient Sheikah technology and architecture"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#4",
+  "from": "Q17185964",
+  "to": "Q34600",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The landscape was based on locations in and around Kyoto"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q65059474",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q42564798",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q125341756",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q64549401",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q62529754",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q54913666",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q64826862",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q96240948",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q112617712",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "the-legend-of-zelda-breath-of-the-wild#9",
+  "from": "Q126462072",
+  "to": "Q17185964",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Multiple games and developers have cited Breath of the Wild as an inspiration"
+ },
+ {
+  "sentence": "kind-of-blue#8",
+  "from": "Q526812",
+  "to": "Q283221",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "the chord progressions on the album influenced the structure of the introductory chords to the song \"Breathe\""
+ },
+ {
+  "sentence": "heat-1995-film#1",
+  "from": "Q42198",
+  "to": "Q618499",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drawing inspiration from the minimalist and detached style of Alain Delon in Le Samouraï"
+ },
+ {
+  "sentence": "heat-1995-film#1",
+  "from": "Q110203",
+  "to": "Q618499",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drawing inspiration from the minimalist and detached style of Alain Delon in Le Samouraï"
+ },
+ {
+  "sentence": "heat-1995-film#1",
+  "from": "Q1193098",
+  "to": "Q618499",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "drawing inspiration from the minimalist and detached style of Alain Delon in Le Samouraï"
+ },
+ {
+  "sentence": "heat-1995-film#2",
+  "from": "Q42198",
+  "to": "Q5115323",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Heat is based on the true story of Neil McCauley, a calculating criminal and ex-Alcatraz inmate who was tracked down by Detective Chuck Adamson in 1964"
+ },
+ {
+  "sentence": "heat-1995-film#3",
+  "from": "Q42198",
+  "to": "Q250539",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "The character of Nate, played by Jon Voight, is based on criminal-turned-author Edward Bunker"
+ },
+ {
+  "sentence": "heat-1995-film#7",
+  "from": "Q163872",
+  "to": "Q42198",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "director Christopher Nolan drew inspiration in his portrayal of Gotham City from Heat"
+ },
+ {
+  "sentence": "heat-1995-film#8",
+  "from": "Q132730",
+  "to": "Q42198",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Heat inspired the crime video game series Grand Theft Auto, influencing Grand Theft Auto III (2001), Grand Theft Auto IV (2008), and Grand Theft Auto V (2013)"
+ },
+ {
+  "sentence": "heat-1995-film#8",
+  "from": "Q149106",
+  "to": "Q42198",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Heat inspired the crime video game series Grand Theft Auto, influencing Grand Theft Auto III (2001), Grand Theft Auto IV (2008), and Grand Theft Auto V (2013)"
+ },
+ {
+  "sentence": "heat-1995-film#8",
+  "from": "Q94797",
+  "to": "Q42198",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Heat inspired the crime video game series Grand Theft Auto, influencing Grand Theft Auto III (2001), Grand Theft Auto IV (2008), and Grand Theft Auto V (2013)"
+ },
+ {
+  "sentence": "heat-1995-film#8",
+  "from": "Q17452",
+  "to": "Q42198",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Heat inspired the crime video game series Grand Theft Auto, influencing Grand Theft Auto III (2001), Grand Theft Auto IV (2008), and Grand Theft Auto V (2013)"
+ },
+ {
+  "sentence": "heat-1995-film#9",
+  "from": "Q618266",
+  "to": "Q42198",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "takes heavy inspiration from Heat"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#0",
+  "from": "Q19602856",
+  "to": "Q192493",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "inspired by Lamar's tour of historic sites during his visit to South Africa, such as Nelson Mandela's jail cell on Robben Island"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#1",
+  "from": "Q19602856",
+  "to": "Q192493",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "visiting historic sites such as Nelson Mandela's jail cell on Robben Island heavily influenced the direction of the record"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#2",
+  "from": "Q19602856",
+  "to": "Q164444",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "draws on funk, hard bop, spoken word and soul"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#2",
+  "from": "Q19602856",
+  "to": "Q181010",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "draws on funk, hard bop, spoken word and soul"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#2",
+  "from": "Q19602856",
+  "to": "Q1428637",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "draws on funk, hard bop, spoken word and soul"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#2",
+  "from": "Q19602856",
+  "to": "Q131272",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "draws on funk, hard bop, spoken word and soul"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#2",
+  "from": "Q19602856",
+  "to": "Q429264",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "critics also noted elements of West Coast hip-hop and avant-garde"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#2",
+  "from": "Q19602856",
+  "to": "Q102932",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "critics also noted elements of West Coast hip-hop and avant-garde"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#4",
+  "from": "Q19602856",
+  "to": "Q189694",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "is a reference to Wesley Snipes"
+ },
+ {
+  "sentence": "to-pimp-a-butterfly#9",
+  "from": "Q21450442",
+  "to": "Q19602856",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "To Pimp a Butterfly was an influence on David Bowie's 2016 album Blackstar"
+ },
+ {
+  "sentence": "silent-hill-video-game#0",
+  "from": "Q753164",
+  "to": "Q2071",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by UFOs, the occult, and the works of David Lynch"
+ },
+ {
+  "sentence": "silent-hill-video-game#3",
+  "from": "Q753164",
+  "to": "Q785255",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "based on books enjoyed by the character Alessa, including The Lost World by Arthur Conan Doyle and Lewis Carroll's Alice's Adventures in Wonderland"
+ },
+ {
+  "sentence": "silent-hill-video-game#3",
+  "from": "Q753164",
+  "to": "Q92640",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "based on books enjoyed by the character Alessa, including The Lost World by Arthur Conan Doyle and Lewis Carroll's Alice's Adventures in Wonderland"
+ },
+ {
+  "sentence": "silent-hill-video-game#4",
+  "from": "Q753164",
+  "to": "Q233593",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "first name is based on actress Sheryl Lee"
+ },
+ {
+  "sentence": "silent-hill-video-game#4",
+  "from": "Q753164",
+  "to": "Q11637",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "surname is taken from actress Judy Garland"
+ },
+ {
+  "sentence": "silent-hill-video-game#5",
+  "from": "Q753164",
+  "to": "Q123006",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "is based on a similarly named herb in the Kabbalah"
+ },
+ {
+  "sentence": "silent-hill-video-game#5",
+  "from": "Q753164",
+  "to": "Q651204",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "references the angels Metatron and Samael"
+ },
+ {
+  "sentence": "silent-hill-video-game#5",
+  "from": "Q753164",
+  "to": "Q779725",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "references the angels Metatron and Samael"
+ },
+ {
+  "sentence": "silent-hill-video-game#5",
+  "from": "Q753164",
+  "to": "Q1992642",
+  "kind": "REFERENCES",
+  "evidence": "fact",
+  "quote": "the name \"Flauros\" was taken from a demon in the Lemegeton"
+ },
+ {
+  "sentence": "silent-hill-video-game#6",
+  "from": "Q753164",
+  "to": "Q357014",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "His compositions were influenced by Angelo Badalamenti"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#0",
+  "from": "Q83808444",
+  "to": "Q55431",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "served as inspiration for several scenes"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#0",
+  "from": "Q83808444",
+  "to": "Q3960741",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "served as inspiration for several scenes"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#0",
+  "from": "Q83808444",
+  "to": "Q29057412",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "served as inspiration for several scenes"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#1",
+  "from": "Q83808444",
+  "to": "Q105044534",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Also inspired by contemporary scholars such as philosopher Mary-Jane Rubenstein"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#2",
+  "from": "Q83808444",
+  "to": "Q2660869",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kwan influenced Masaaki Yuasa's Mind Game (2004) and the film works of anime director Satoshi Kon"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#2",
+  "from": "Q83808444",
+  "to": "Q333643",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Kwan influenced Masaaki Yuasa's Mind Game (2004) and the film works of anime director Satoshi Kon"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#3",
+  "from": "Q83808444",
+  "to": "Q55431",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "visually and contextually inspired by the films of Wong Kar-wai"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#4",
+  "from": "Q83808444",
+  "to": "Q3960741",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by the children's book Sylvester and the Magic Pebble (1969) and the video game Everything (2017)"
+ },
+ {
+  "sentence": "everything-everywhere-all-at-once#4",
+  "from": "Q83808444",
+  "to": "Q29057412",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "was influenced by the children's book Sylvester and the Magic Pebble (1969) and the video game Everything (2017)"
+ },
+ {
+  "sentence": "homogenic#1",
+  "from": "Q617046",
+  "to": "Q154556",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "If I were to say who has influenced me most it would be Stockhausen, Kraftwerk, Brian Eno and Mark Bell"
+ },
+ {
+  "sentence": "homogenic#1",
+  "from": "Q617046",
+  "to": "Q44892",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "If I were to say who has influenced me most it would be Stockhausen, Kraftwerk, Brian Eno and Mark Bell"
+ },
+ {
+  "sentence": "homogenic#1",
+  "from": "Q617046",
+  "to": "Q569003",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "If I were to say who has influenced me most it would be Stockhausen, Kraftwerk, Brian Eno and Mark Bell"
+ },
+ {
+  "sentence": "homogenic#5",
+  "from": "Q220726",
+  "to": "Q617046",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Björk inspired them to change their musical style for their fourth studio album Kid A (2000)"
+ },
+ {
+  "sentence": "homogenic#7",
+  "from": "Q271308",
+  "to": "Q617046",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "Homogenic has also been noted to have had influence on Kanye West"
+ },
+ {
+  "sentence": "rumours-album#1",
+  "from": "Q695405",
+  "to": "Q2738219",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a four-to-the-floor dance beat influenced by the Rolling Stones' \"Street Fighting Man\""
+ },
+ {
+  "sentence": "rumours-album#2",
+  "from": "Q695405",
+  "to": "Q45981",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Inspired by R&B, \"You Make Loving Fun\""
+ },
+ {
+  "sentence": "rumours-album#3",
+  "from": "Q695405",
+  "to": "Q5977",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Influenced by the music of Buddy Holly"
+ },
+ {
+  "sentence": "rumours-album#4",
+  "from": "Q695405",
+  "to": "Q211781",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a song inspired by free jazz"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q841514",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q482444",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q730046",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q192915",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q483810",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q2808",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q1265451",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#6",
+  "from": "Q229018",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "an act influenced by it"
+ },
+ {
+  "sentence": "rumours-album#7",
+  "from": "Q193744",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other acts influenced by Rumours include Tori Amos, hard rock group Saliva, indie rock band Death Cab for Cutie, and art pop singer Lorde"
+ },
+ {
+  "sentence": "rumours-album#7",
+  "from": "Q1753914",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other acts influenced by Rumours include Tori Amos, hard rock group Saliva, indie rock band Death Cab for Cutie, and art pop singer Lorde"
+ },
+ {
+  "sentence": "rumours-album#7",
+  "from": "Q16414",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other acts influenced by Rumours include Tori Amos, hard rock group Saliva, indie rock band Death Cab for Cutie, and art pop singer Lorde"
+ },
+ {
+  "sentence": "rumours-album#7",
+  "from": "Q13476175",
+  "to": "Q695405",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Other acts influenced by Rumours include Tori Amos, hard rock group Saliva, indie rock band Death Cab for Cutie, and art pop singer Lorde"
+ },
+ {
+  "sentence": "highway-61-revisited#1",
+  "from": "Q217211",
+  "to": "Q232340",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "It was suggested that Miss Lonely, the song's central character, is based on Edie Sedgwick"
+ },
+ {
+  "sentence": "highway-61-revisited#2",
+  "from": "Q217211",
+  "to": "Q8740",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "the reality behind the song is the then-escalating Vietnam War"
+ },
+ {
+  "sentence": "highway-61-revisited#2",
+  "from": "Q217211",
+  "to": "Q9640",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "reference to President Lyndon B."
+ },
+ {
+  "sentence": "highway-61-revisited#3",
+  "from": "Q217211",
+  "to": "Q950313",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "from \"Solid Road\" by bluesmen Brownie McGhee and Leroy Carr"
+ },
+ {
+  "sentence": "highway-61-revisited#3",
+  "from": "Q217211",
+  "to": "Q729444",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "from \"Solid Road\" by bluesmen Brownie McGhee and Leroy Carr"
+ },
+ {
+  "sentence": "highway-61-revisited#4",
+  "from": "Q217211",
+  "to": "Q580205",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Partially based on Sleepy John Estes' 1930 song \"Milk Cow Blues\""
+ },
+ {
+  "sentence": "highway-61-revisited#4",
+  "from": "Q217211",
+  "to": "Q519289",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "the guitar part is patterned after older blues riffs by Robert Johnson, Charlie Patton and Big Joe Williams"
+ },
+ {
+  "sentence": "highway-61-revisited#5",
+  "from": "Q217211",
+  "to": "Q1570020",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "critics have heard literary references to Malcolm Lowry's Under the Volcano, Edgar Allan Poe's \"The Murders in the Rue Morgue\" and Jack Kerouac's Desolation Angels"
+ },
+ {
+  "sentence": "highway-61-revisited#5",
+  "from": "Q217211",
+  "to": "Q459667",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "critics have heard literary references to Malcolm Lowry's Under the Volcano, Edgar Allan Poe's \"The Murders in the Rue Morgue\" and Jack Kerouac's Desolation Angels"
+ },
+ {
+  "sentence": "highway-61-revisited#5",
+  "from": "Q217211",
+  "to": "Q282223",
+  "kind": "REFERENCES",
+  "evidence": "critic",
+  "quote": "critics have heard literary references to Malcolm Lowry's Under the Volcano, Edgar Allan Poe's \"The Murders in the Rue Morgue\" and Jack Kerouac's Desolation Angels"
+ },
+ {
+  "sentence": "bitches-brew#2",
+  "from": "Q804096",
+  "to": "Q110477",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Davis was influenced by contemporary rock and funk music, Zawinul's playing with Cannonball Adderley, and the work of English composer Paul Buckmaster"
+ },
+ {
+  "sentence": "bitches-brew#2",
+  "from": "Q804096",
+  "to": "Q374682",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Davis was influenced by contemporary rock and funk music, Zawinul's playing with Cannonball Adderley, and the work of English composer Paul Buckmaster"
+ },
+ {
+  "sentence": "bitches-brew#3",
+  "from": "Q804096",
+  "to": "Q823560",
+  "kind": "INSPIRED_BY",
+  "evidence": "critic",
+  "quote": "most likely inspired by '50s and '60s French musique concrète experiments"
+ },
+ {
+  "sentence": "bitches-brew#4",
+  "from": "Q202996",
+  "to": "Q804096",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "cited it as an influence on their 1997 album OK Computer"
+ },
+ {
+  "sentence": "bitches-brew#5",
+  "from": "Q569003",
+  "to": "Q804096",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Brian Eno, along with Aphex Twin, Tricky, Can, Portishead, and Flying Lotus, have all cited it as an influence"
+ },
+ {
+  "sentence": "bitches-brew#5",
+  "from": "Q223161",
+  "to": "Q804096",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Brian Eno, along with Aphex Twin, Tricky, Can, Portishead, and Flying Lotus, have all cited it as an influence"
+ },
+ {
+  "sentence": "bitches-brew#5",
+  "from": "Q313627",
+  "to": "Q804096",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Brian Eno, along with Aphex Twin, Tricky, Can, Portishead, and Flying Lotus, have all cited it as an influence"
+ },
+ {
+  "sentence": "bitches-brew#5",
+  "from": "Q170132",
+  "to": "Q804096",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Brian Eno, along with Aphex Twin, Tricky, Can, Portishead, and Flying Lotus, have all cited it as an influence"
+ },
+ {
+  "sentence": "bitches-brew#5",
+  "from": "Q191352",
+  "to": "Q804096",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Brian Eno, along with Aphex Twin, Tricky, Can, Portishead, and Flying Lotus, have all cited it as an influence"
+ },
+ {
+  "sentence": "bitches-brew#5",
+  "from": "Q139121",
+  "to": "Q804096",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Brian Eno, along with Aphex Twin, Tricky, Can, Portishead, and Flying Lotus, have all cited it as an influence"
+ },
+ {
+  "sentence": "katamari-damacy#0",
+  "from": "Q6375076",
+  "to": "Q1206519",
+  "kind": "SUCCEEDS",
+  "evidence": "fact",
+  "quote": "Its success led to the creation of the greater Katamari franchise"
+ },
+ {
+  "sentence": "katamari-damacy#2",
+  "from": "Q1206519",
+  "to": "Q1207347",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "heavy jazz, Shibuya-Kei and samba influences"
+ },
+ {
+  "sentence": "katamari-damacy#3",
+  "from": "Q19881902",
+  "to": "Q1206519",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a number of other games have been inspired by Katamari, such as The Wonderful End of the World and Donut County"
+ },
+ {
+  "sentence": "katamari-damacy#3",
+  "from": "Q19627412",
+  "to": "Q1206519",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "a number of other games have been inspired by Katamari, such as The Wonderful End of the World and Donut County"
+ },
+ {
+  "sentence": "street-fighter-ii#1",
+  "from": "Q1133204",
+  "to": "Q79031",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "designed as a pastiche of real-life boxer Mike Tyson"
+ },
+ {
+  "sentence": "street-fighter-ii#3",
+  "from": "Q16267645",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its success inspired a wave of other fighting games"
+ },
+ {
+  "sentence": "street-fighter-ii#3",
+  "from": "Q705837",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its success inspired a wave of other fighting games"
+ },
+ {
+  "sentence": "street-fighter-ii#3",
+  "from": "Q3007341",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its success inspired a wave of other fighting games"
+ },
+ {
+  "sentence": "street-fighter-ii#3",
+  "from": "Q241163",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its success inspired a wave of other fighting games"
+ },
+ {
+  "sentence": "street-fighter-ii#3",
+  "from": "Q3196634",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Its success inspired a wave of other fighting games"
+ },
+ {
+  "sentence": "street-fighter-ii#4",
+  "from": "Q2569030",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "Street Fighter II also influenced the development of the combat mechanics of beat 'em up game Streets of Rage 2"
+ },
+ {
+  "sentence": "street-fighter-ii#5",
+  "from": "Q189784",
+  "to": "Q1133204",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "John Romero, for example, cited the competitive multiplayer of Street Fighter II as an influence on the deathmatch mode of seminal first-person shooter Doom"
+ },
+ {
+  "sentence": "andor-tv-series#1",
+  "from": "Q60462338",
+  "to": "Q603162",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "which was inspired by the road movie Paper Moon (1973)"
+ },
+ {
+  "sentence": "currents-tame-impala-album#1",
+  "from": "Q19824616",
+  "to": "Q63327183",
+  "kind": "INSPIRED_BY",
+  "evidence": "fact",
+  "quote": "where Parker found inspiration during the writing process for the album"
+ },
+ {
+  "sentence": "currents-tame-impala-album#2",
+  "from": "Q19824616",
+  "to": "Q28129961",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Currents' designs are based on a diagram of vortex shedding"
+ },
+ {
+  "sentence": "oldboy-2003-film#3",
+  "from": "Q475693",
+  "to": "Q905",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "Park Chan-wook has said there is a deep influence from author Franz Kafka in this movie"
+ },
+ {
+  "sentence": "stardew-valley#0",
+  "from": "Q23013817",
+  "to": "Q1195594",
+  "kind": "INSPIRED_BY",
+  "evidence": "creator",
+  "quote": "He was heavily inspired by the Harvest Moon series"
+ }
+]

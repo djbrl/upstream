@@ -1,0 +1,178 @@
+{
+ "work": {
+  "title": "Funeral (Arcade Fire album)",
+  "qid": "Q526196",
+  "description": "2004 studio album by Arcade Fire",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 2004,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q58608"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "funeral-arcade-fire-album#0",
+   "section": "Lead",
+   "text": "The first half of the album, dubbed the 'Neighborhood' suite, centres around a town struggling with a power outage in the middle of winter, based on personal experience during the North American ice storm of 1998.",
+   "links": [
+    {
+     "text": "power outage",
+     "title": "Power outage",
+     "qid": "Q828827",
+     "description": "Loss of electric power to an area",
+     "instanceOf": [
+      "Q100151658"
+     ],
+     "year": null
+    },
+    {
+     "text": "North American ice storm of 1998",
+     "title": "January 1998 North American ice storm",
+     "qid": "Q2090886",
+     "description": "Major ice storm that affected Eastern Canada and northeastern US in 1998",
+     "instanceOf": [
+      "Q304958"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "funeral-arcade-fire-album#1",
+   "section": "Artwork",
+   "text": "The design was inspired by Maurice's own collection of antique photographs and early 20th-century illustrated books, as well as the aesthetics of Japanese woodblock prints and Donovan's album Barabajagal.",
+   "links": [
+    {
+     "text": "Japanese woodblock prints",
+     "title": "Woodblock printing",
+     "qid": "Q1261053",
+     "description": "Early printing technique using carved wooden blocks",
+     "instanceOf": [
+      "Q11034"
+     ],
+     "year": 800
+    },
+    {
+     "text": "Donovan",
+     "title": "Donovan",
+     "qid": "Q317427",
+     "description": "Scottish musician (born 1946)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Barabajagal",
+     "title": "Barabajagal",
+     "qid": "Q2883746",
+     "description": "1969 studio album by Donovan",
+     "instanceOf": [
+      "Q482994"
+     ],
+     "year": 1969
+    }
+   ]
+  },
+  {
+   "id": "funeral-arcade-fire-album#2",
+   "section": "Release",
+   "text": "A highly positive review from Pitchfork, which gave the album a 9.7 out of 10 rating, was frequently cited as a key factor that propelled Funeral into widespread recognition and commercial success.",
+   "links": [
+    {
+     "text": "Pitchfork",
+     "title": "Pitchfork (website)",
+     "qid": "Q721140",
+     "description": "American online music magazine",
+     "instanceOf": [
+      "Q41298",
+      "Q1327300",
+      "Q35127",
+      "Q1591288"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "funeral-arcade-fire-album#3",
+   "section": "Critical reception",
+   "text": "At Metacritic, the album has received an average score of 90, based on 33 reviews.",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "funeral-arcade-fire-album#4",
+   "section": "Impact and legacy",
+   "text": "Stereogum ranked it as \"arguably the most influential indie-rock album\" of its time, while Guitar.com saw it house \"some of the most deliriously euphoric anthems\" of the 2000s.",
+   "links": [
+    {
+     "text": "Stereogum",
+     "title": "Stereogum",
+     "qid": "Q2532689",
+     "description": "News site and weblog for indie music",
+     "instanceOf": [
+      "Q847906"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "indie-rock",
+     "title": "Indie rock",
+     "qid": "Q183504",
+     "description": "Genre of rock music",
+     "instanceOf": [
+      "Q188451"
+     ],
+     "year": 1981
+    },
+    {
+     "text": "Guitar.com",
+     "title": "BandLab Technologies",
+     "qid": "Q104871568",
+     "description": "Singaporean multi-brand music company",
+     "instanceOf": [
+      "Q4830453",
+      "Q3220391"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,271 @@
+{
+ "work": {
+  "title": "Metal Gear Solid (video game)",
+  "qid": "Q6582527",
+  "description": "1998 video game",
+  "instanceOf": [
+   "Q7889"
+  ],
+  "year": 1998,
+  "medium": "game",
+  "credits": {
+   "director": [
+    "Q315577"
+   ],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [
+    "Q45700"
+   ],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": [
+    "Q315577",
+    "Q509721"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "metal-gear-solid-1998-video-game#0",
+   "section": "Lead",
+   "text": "Artist Yoji Shinkawa designed the majority of characters, including Solid Snake, who was physically based on Jean-Claude Van Damme and Christopher Walken.",
+   "links": [
+    {
+     "text": "Yoji Shinkawa",
+     "title": "Yoji Shinkawa",
+     "qid": "Q509721",
+     "description": "Japanese artist and illustrator",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Jean-Claude Van Damme",
+     "title": "Jean-Claude Van Damme",
+     "qid": "Q308840",
+     "description": "Belgian actor and martial artist (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Christopher Walken",
+     "title": "Christopher Walken",
+     "qid": "Q185051",
+     "description": "American actor (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#1",
+   "section": "Lead",
+   "text": "Regarded as one of the greatest and most influential video games ever made, it is often considered the founding father of the stealth game genre, one of the best PlayStation games, and credited with popularizing cinematic style in video games.",
+   "links": [
+    {
+     "text": "one of the greatest and most influential video games",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#2",
+   "section": "Development",
+   "text": "The word \"Solid,\" derived from the codename of series's protagonist Solid Snake (as well as the title of the second MSX2 game), was chosen not only to represent the fact that it was the third entry of the series, but also the transition from 2D to 3D computer graphics.",
+   "links": [
+    {
+     "text": "3D computer graphics",
+     "title": "3D computer graphics",
+     "qid": "Q189177",
+     "description": "Graphics that use a three-dimensional representation of geometric data",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#3",
+   "section": "Development",
+   "text": "The characters and mecha designs were made by artist Yoji Shinkawa based on Kojima's concepts.",
+   "links": [
+    {
+     "text": "Yoji Shinkawa",
+     "title": "Yoji Shinkawa",
+     "qid": "Q509721",
+     "description": "Japanese artist and illustrator",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#4",
+   "section": "Development",
+   "text": "According to Shinkawa, Solid Snake's physique in this particular installment was based on Jean-Claude Van Damme, while his facial appearance was based on Christopher Walken.",
+   "links": [
+    {
+     "text": "Jean-Claude Van Damme",
+     "title": "Jean-Claude Van Damme",
+     "qid": "Q308840",
+     "description": "Belgian actor and martial artist (born 1960)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Christopher Walken",
+     "title": "Christopher Walken",
+     "qid": "Q185051",
+     "description": "American actor (born 1943)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#5",
+   "section": "Master Collection version",
+   "text": "In the Master Collection, the game runs on an emulator developed by M2, with the option to play any of the seven regional versions (Japanese, North American, European English, German, French, Italian and Spanish) of the game via additional downloads, as well as the Integral/VR Missions/Special Missions expansions.",
+   "links": [
+    {
+     "text": "emulator",
+     "title": "Video game console emulator",
+     "qid": "Q1196126",
+     "description": "Program that reproduces video game console's behavior",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "M2",
+     "title": "M2 (game developer)",
+     "qid": "Q6713732",
+     "description": "Video game developer",
+     "instanceOf": [
+      "Q210167"
+     ],
+     "year": 1991
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#6",
+   "section": "Related media",
+   "text": "A novelization based on the original Metal Gear Solid was written by Raymond Benson and published by Del Rey.",
+   "links": [
+    {
+     "text": "novelization",
+     "title": "Novelization",
+     "qid": "Q2421000",
+     "description": "Adaptation of another work into a novel",
+     "instanceOf": [
+      "Q108317211"
+     ],
+     "year": null
+    },
+    {
+     "text": "Raymond Benson",
+     "title": "Raymond Benson",
+     "qid": "Q721999",
+     "description": "American writer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#7",
+   "section": "Legacy",
+   "text": "In 2010, PC Magazine ranked it as seventh in the list of most influential video games of all time, citing its influence on \"such stealthy titles as Assassin's Creed and Splinter Cell.\"",
+   "links": [
+    {
+     "text": "PC Magazine",
+     "title": "PCMag",
+     "qid": "Q631830",
+     "description": "Computer magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Assassin's Creed",
+     "title": "Assassin's Creed",
+     "qid": "Q420292",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 2007
+    },
+    {
+     "text": "Splinter Cell",
+     "title": "Tom Clancy's Splinter Cell",
+     "qid": "Q2514735",
+     "description": "Stealth video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "metal-gear-solid-1998-video-game#8",
+   "section": "Legacy",
+   "text": "According to 1UP.com, Metal Gear Solid's cinematic style continues to influence modern action games such as Call of Duty.",
+   "links": [
+    {
+     "text": "1UP.com",
+     "title": "1Up Network",
+     "qid": "Q4595902",
+     "description": "American entertainment network",
+     "instanceOf": [
+      "Q526877",
+      "Q2668072"
+     ],
+     "year": null
+    },
+    {
+     "text": "action games",
+     "title": "Action game",
+     "qid": "Q270948",
+     "description": "Video game genre",
+     "instanceOf": [
+      "Q659563"
+     ],
+     "year": null
+    },
+    {
+     "text": "Call of Duty",
+     "title": "Call of Duty",
+     "qid": "Q192156",
+     "description": "Video game franchise",
+     "instanceOf": [
+      "Q141546978"
+     ],
+     "year": 2003
+    }
+   ]
+  }
+ ]
+}

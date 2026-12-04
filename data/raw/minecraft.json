@@ -1,0 +1,221 @@
+{
+ "work": {
+  "title": "Minecraft",
+  "qid": "Q49740",
+  "description": "2011 video game",
+  "instanceOf": [
+   "Q7889",
+   "Q112144412"
+  ],
+  "year": 2009,
+  "medium": "game",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [
+    "Q1847436",
+    "Q86351247",
+    "Q63278244",
+    "Q4451168",
+    "Q127476092",
+    "Q134454669"
+   ],
+   "developer": [
+    "Q1129295",
+    "Q2283"
+   ],
+   "performer": [],
+   "creator": [
+    "Q266224"
+   ],
+   "author": [],
+   "designer": [
+    "Q266224",
+    "Q167056"
+   ]
+  }
+ },
+ "sentences": [
+  {
+   "id": "minecraft#0",
+   "section": "Lead",
+   "text": "Minecraft has received critical acclaim, winning several awards and being cited as one of the most influential and best video games ever made.",
+   "links": [
+    {
+     "text": "best video games ever made",
+     "title": "List of video games listed among the best",
+     "qid": "Q17042483",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "minecraft#1",
+   "section": "Development",
+   "text": "During his free time, he prototyped his own games, often drawing inspiration from other titles, and was an active participant on the TIGSource forums for independent developers.",
+   "links": [
+    {
+     "text": "TIGSource",
+     "title": "TIGSource",
+     "qid": "Q107657488",
+     "description": "Indie game blog and online community",
+     "instanceOf": [
+      "Q35127"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "minecraft#2",
+   "section": "Development",
+   "text": "One such project was RubyDung, a base-building game inspired by Dwarf Fortress, but with an isometric, three-dimensional perspective similar to RollerCoaster Tycoon.",
+   "links": [
+    {
+     "text": "Dwarf Fortress",
+     "title": "Dwarf Fortress",
+     "qid": "Q248810",
+     "description": "2006 management simulation game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2006
+    },
+    {
+     "text": "RollerCoaster Tycoon",
+     "title": "RollerCoaster Tycoon",
+     "qid": "Q828749",
+     "description": "Video game series",
+     "instanceOf": [
+      "Q7058673"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "minecraft#3",
+   "section": "Development",
+   "text": "Infiniminer, a block-based open-ended mining game first released in April 2009, inspired Persson's vision for RubyDung's future direction.",
+   "links": [
+    {
+     "text": "Infiniminer",
+     "title": "Infiniminer",
+     "qid": "Q18202464",
+     "description": "2009 video game",
+     "instanceOf": [
+      "Q7889"
+     ],
+     "year": 2009
+    }
+   ]
+  },
+  {
+   "id": "minecraft#4",
+   "section": "Pocket Edition and Bedrock Edition",
+   "text": "During a Nintendo Direct presentation on 13 September 2017, Nintendo announced that Minecraft: New Nintendo 3DS Edition, based on the Pocket Edition, would be available for download immediately after the livestream, and a physical copy available on a later date.",
+   "links": [
+    {
+     "text": "Nintendo Direct",
+     "title": "Nintendo Direct",
+     "qid": "Q1190246",
+     "description": "Series of online presentations by Nintendo",
+     "instanceOf": [
+      "Q11578774",
+      "Q15275719",
+      "Q124326999"
+     ],
+     "year": 2011
+    }
+   ]
+  },
+  {
+   "id": "minecraft#5",
+   "section": "Controversies",
+   "text": "Others took issue to what they saw as Microsoft increasing control over its player base and exercising censorship, leading some to start a hashtag #saveminecraft and dub the version \"1.19.84\", a reference to the dystopian novel Nineteen Eighty-Four.",
+   "links": [
+    {
+     "text": "Nineteen Eighty-Four",
+     "title": "Nineteen Eighty-Four",
+     "qid": "Q208460",
+     "description": "1949 dystopian novel by George Orwell",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1949
+    }
+   ]
+  },
+  {
+   "id": "minecraft#6",
+   "section": "Mob Vote",
+   "text": "The petition received approximately 445,000 signatures by 13 October and was joined by calls to boycott the Mob Vote, as well as a partially tongue-in-cheek \"revolutionary\" propaganda campaign in which sympathizers created anti-Mojang and pro-boycott posters in the vein of real 20th century propaganda posters.",
+   "links": [
+    {
+     "text": "propaganda posters",
+     "title": "Poster",
+     "qid": "Q429785",
+     "description": "Type of graphic advertisement",
+     "instanceOf": [
+      "Q140311475"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "minecraft#7",
+   "section": "Sales",
+   "text": "Minecraft surpassed over a million purchases less than a month after entering its beta phase in December 2010, despite having no publisher backing or commercial advertisement except through word of mouth and unpaid references in popular media such as the Penny Arcade webcomic.",
+   "links": [
+    {
+     "text": "publisher",
+     "title": "Video game publisher",
+     "qid": "Q1137109",
+     "description": "Company that publishes video games",
+     "instanceOf": [
+      "Q6881511"
+     ],
+     "year": null
+    },
+    {
+     "text": "word of mouth",
+     "title": "Word of mouth",
+     "qid": "Q15737157",
+     "description": "Passing information orally from person to person",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Penny Arcade",
+     "title": "Penny Arcade",
+     "qid": "Q2069159",
+     "description": "Webcomic by Holkins and Krahulik and its related products",
+     "instanceOf": [
+      "Q213369"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "minecraft#8",
+   "section": "Clones",
+   "text": "Following the surge in Minecraft's popularity from 2010 onward, numerous other games were characterized as \"clones\" of it, whether due to direct inspiration or superficial visual similarity.",
+   "links": [
+    {
+     "text": "clones",
+     "title": "Video game clone",
+     "qid": "Q3288281",
+     "description": "Video game that resembles another video game",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

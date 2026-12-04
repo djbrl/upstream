@@ -1,0 +1,300 @@
+{
+ "work": {
+  "title": "Highway 61 Revisited",
+  "qid": "Q217211",
+  "description": "1965 studio album by Bob Dylan",
+  "instanceOf": [
+   "Q482994"
+  ],
+  "year": 1965,
+  "medium": "album",
+  "credits": {
+   "director": [],
+   "screenwriter": [],
+   "composer": [],
+   "developer": [],
+   "performer": [
+    "Q392"
+   ],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "highway-61-revisited#0",
+   "section": "Dylan and Highway 61",
+   "text": "Along the way, the route passed near the birthplaces and homes of influential musicians such as Muddy Waters, Son House, Elvis Presley and Charley Patton.",
+   "links": [
+    {
+     "text": "Muddy Waters",
+     "title": "Muddy Waters",
+     "qid": "Q220707",
+     "description": "American blues/foundational rock and roll musician (1913–1983)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Son House",
+     "title": "Son House",
+     "qid": "Q352999",
+     "description": "American Delta blues singer-guitarist (1902–1988)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Elvis Presley",
+     "title": "Elvis Presley",
+     "qid": "Q303",
+     "description": "American singer and actor (1935–1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Charley Patton",
+     "title": "Charley Patton",
+     "qid": "Q354519",
+     "description": "American Delta blues musician (1891–1934)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "highway-61-revisited#1",
+   "section": "\"Like a Rolling Stone\"",
+   "text": "It was suggested that Miss Lonely, the song's central character, is based on Edie Sedgwick, a socialite and actress in the Factory scene of pop artist Andy Warhol.",
+   "links": [
+    {
+     "text": "Edie Sedgwick",
+     "title": "Edie Sedgwick",
+     "qid": "Q232340",
+     "description": "American model and actress (1943–1971)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Factory",
+     "title": "The Factory",
+     "qid": "Q767700",
+     "description": "Andy Warhol's New York City studio",
+     "instanceOf": [
+      "Q746628"
+     ],
+     "year": null
+    },
+    {
+     "text": "pop artist",
+     "title": "Pop art",
+     "qid": "Q134147",
+     "description": "Art movement emerging in the mid-1950s",
+     "instanceOf": [
+      "Q968159",
+      "Q32880"
+     ],
+     "year": 1950
+    },
+    {
+     "text": "Andy Warhol",
+     "title": "Andy Warhol",
+     "qid": "Q5603",
+     "description": "American artist and filmmaker (1928–1987)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "highway-61-revisited#2",
+   "section": "\"Tombstone Blues\"",
+   "text": "For critics Mark Polizzotti and Andy Gill, the reality behind the song is the then-escalating Vietnam War; both writers hear the \"king of the Philistines\" who sends his slaves \"out to the jungle\" as a reference to President Lyndon B.",
+   "links": [
+    {
+     "text": "Vietnam War",
+     "title": "Vietnam War",
+     "qid": "Q8740",
+     "description": "1955–1975 war in Southeast Asia",
+     "instanceOf": [
+      "Q864113",
+      "Q8465"
+     ],
+     "year": 1955
+    },
+    {
+     "text": "Lyndon B. Johnson",
+     "title": "Lyndon B. Johnson",
+     "qid": "Q9640",
+     "description": "President of the United States from 1963 to 1969",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "highway-61-revisited#3",
+   "section": "\"It Takes a Lot to Laugh, It Takes a Train to Cry\"",
+   "text": "Gill points out that the lyrics reveal the singer's talent for borrowing from old blues numbers, adapting the lines \"Don't the clouds look lonesome shining across the sea/ Don't my gal look good when she's coming after me\" from \"Solid Road\" by bluesmen Brownie McGhee and Leroy Carr.",
+   "links": [
+    {
+     "text": "Brownie McGhee",
+     "title": "Brownie McGhee",
+     "qid": "Q950313",
+     "description": "American folk-blues musician (1915–1996)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Leroy Carr",
+     "title": "Leroy Carr",
+     "qid": "Q729444",
+     "description": "American blues singer, songwriter and pianist (1904/5–1935)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "highway-61-revisited#4",
+   "section": "\"From a Buick 6\"",
+   "text": "Partially based on Sleepy John Estes' 1930 song \"Milk Cow Blues\", the guitar part is patterned after older blues riffs by Robert Johnson, Charlie Patton and Big Joe Williams.",
+   "links": [
+    {
+     "text": "Sleepy John Estes",
+     "title": "Sleepy John Estes",
+     "qid": "Q1754823",
+     "description": "American blues singer-songwriter (d. 1977)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Milk Cow Blues",
+     "title": "Milk Cow Blues",
+     "qid": "Q580205",
+     "description": "1934 single by Kokomo Arnold",
+     "instanceOf": [
+      "Q105543609"
+     ],
+     "year": 1934
+    },
+    {
+     "text": "Big Joe Williams",
+     "title": "Big Joe Williams",
+     "qid": "Q519289",
+     "description": "American Delta blues guitarist, singer and songwriter (1903–1982)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "highway-61-revisited#5",
+   "section": "\"Just Like Tom Thumb's Blues\"",
+   "text": "In this song, critics have heard literary references to Malcolm Lowry's Under the Volcano, Edgar Allan Poe's \"The Murders in the Rue Morgue\" and Jack Kerouac's Desolation Angels.",
+   "links": [
+    {
+     "text": "Malcolm Lowry",
+     "title": "Malcolm Lowry",
+     "qid": "Q357120",
+     "description": "English poet and novelist",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Under the Volcano",
+     "title": "Under the Volcano",
+     "qid": "Q1570020",
+     "description": "1947 novel by Malcolm Lowry",
+     "instanceOf": [
+      "Q47461344"
+     ],
+     "year": 1947
+    },
+    {
+     "text": "Edgar Allan Poe",
+     "title": "Edgar Allan Poe",
+     "qid": "Q16867",
+     "description": "American writer and critic (1809–1849)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Murders in the Rue Morgue",
+     "title": "The Murders in the Rue Morgue",
+     "qid": "Q459667",
+     "description": "1841 short story by Edgar Allan Poe",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1841
+    },
+    {
+     "text": "Jack Kerouac",
+     "title": "Jack Kerouac",
+     "qid": "Q160534",
+     "description": "American writer (1922–1969)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Desolation Angels",
+     "title": "Desolation Angels (novel)",
+     "qid": "Q282223",
+     "description": "1965 novel by Jack Kerouac",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1965
+    }
+   ]
+  },
+  {
+   "id": "highway-61-revisited#6",
+   "section": "Reception and legacy",
+   "text": "In September 1965, the American trade journal Billboard also praised the album, and predicted big sales for it: \"Based upon his singles hit 'Like a Rolling Stone', Dylan has a top-of-the-chart-winner in this package of his off-beat, commercial material.\"",
+   "links": [
+    {
+     "text": "Billboard",
+     "title": "Billboard (magazine)",
+     "qid": "Q485240",
+     "description": "American weekly music magazine",
+     "instanceOf": [
+      "Q1002697",
+      "Q12340140",
+      "Q2085381",
+      "Q35127"
+     ],
+     "year": 1894
+    }
+   ]
+  }
+ ]
+}

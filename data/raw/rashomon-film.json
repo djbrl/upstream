@@ -1,0 +1,374 @@
+{
+ "work": {
+  "title": "Rashomon",
+  "qid": "Q135465",
+  "description": "1950 film by Akira Kurosawa",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1950,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q8006"
+   ],
+   "screenwriter": [
+    "Q3107382",
+    "Q8006",
+    "Q186326"
+   ],
+   "composer": [
+    "Q2632033"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [
+    "Q8006"
+   ],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "rashomon-film#0",
+   "section": "Lead",
+   "text": "The plot and characters are based upon Ryūnosuke Akutagawa's short story \"In a Grove\", with the title and framing story taken from Akutagawa's \"Rashōmon\".",
+   "links": [
+    {
+     "text": "Ryūnosuke Akutagawa",
+     "title": "Ryūnosuke Akutagawa",
+     "qid": "Q186326",
+     "description": "Japanese writer (1892–1927)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "In a Grove",
+     "title": "In a Grove",
+     "qid": "Q3015488",
+     "description": "1922 short story by Ryūnosuke Akutagawa",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1922
+    },
+    {
+     "text": "Rashōmon",
+     "title": "Rashōmon (short story)",
+     "qid": "Q1076912",
+     "description": "1915 short story by Ryūnosuke Akutagawa",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1915
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#1",
+   "section": "Lead",
+   "text": "Rashomon is now considered one of the greatest films ever made and among the most influential movies from the 20th century.",
+   "links": [
+    {
+     "text": "greatest films ever made",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#2",
+   "section": "Development",
+   "text": "Reports on the budget in Western currency vary: The Guinness Book of Movie Facts and Feats cited it as $40,000, The New York Times and Stuart Galbraith IV noted a reputed $140,000 figure, and a handful of other sources have claimed that it cost as high as $250,000.",
+   "links": [
+    {
+     "text": "The New York Times",
+     "title": "The New York Times",
+     "qid": "Q9684",
+     "description": "American daily newspaper",
+     "instanceOf": [
+      "Q1110794",
+      "Q1331793",
+      "Q35127"
+     ],
+     "year": 1851
+    },
+    {
+     "text": "Stuart Galbraith IV",
+     "title": "Stuart Galbraith IV",
+     "qid": "Q7626562",
+     "description": "American film historian and critic",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#3",
+   "section": "Home media",
+   "text": "The Criterion Collection later issued a Blu-ray and DVD edition of the film based on the 2008 restoration, accompanied by a number of additional features.",
+   "links": [
+    {
+     "text": "The Criterion Collection",
+     "title": "The Criterion Collection",
+     "qid": "Q1204187",
+     "description": "American home video distribution company",
+     "instanceOf": [
+      "Q1331793",
+      "Q35127",
+      "Q130735522"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#4",
+   "section": "Japanese reviews",
+   "text": "Akira Iwasaki later cited how he and his contemporaries were \"impressed by the boldness and excellence of director Akira Kurosawa's experimental approach within this movie, but couldn't help but notice that there was some confusion in its expression\" adding that \"I found it difficult to resonate with the agnostic philosophy that the film contains wholeheartedly\".",
+   "links": [
+    {
+     "text": "Akira Iwasaki",
+     "title": "Akira Iwasaki",
+     "qid": "Q3848248",
+     "description": "",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#5",
+   "section": "Cultural impact",
+   "text": "It has since been cited as an inspiration for numerous films from around the world, including Andha Naal (1954), Valerie (1957), Last Year at Marienbad (1961), Yavanika (1982), Quentin Tarantino's Reservoir Dogs (1992) and Pulp Fiction (1994), The Usual Suspects (1995), Courage Under Fire (1996), Tape (2001), Hero (2002), and Fast X (2023).",
+   "links": [
+    {
+     "text": "Andha Naal",
+     "title": "Andha Naal",
+     "qid": "Q3429494",
+     "description": "1954 film by S. Balachander",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1954
+    },
+    {
+     "text": "Valerie",
+     "title": "Valerie (film)",
+     "qid": "Q7911233",
+     "description": "1957 film by Gerd Oswald nice",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1957
+    },
+    {
+     "text": "Last Year at Marienbad",
+     "title": "Last Year at Marienbad",
+     "qid": "Q225355",
+     "description": "1961 film by Alain Resnais",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1961
+    },
+    {
+     "text": "Yavanika",
+     "title": "Yavanika",
+     "qid": "Q8050364",
+     "description": "1982 film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Quentin Tarantino",
+     "title": "Quentin Tarantino",
+     "qid": "Q3772",
+     "description": "American filmmaker (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Reservoir Dogs",
+     "title": "Reservoir Dogs",
+     "qid": "Q72962",
+     "description": "1992 American crime film by Quentin Tarantino",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1992
+    },
+    {
+     "text": "Pulp Fiction",
+     "title": "Pulp Fiction",
+     "qid": "Q104123",
+     "description": "1994 film by Quentin Tarantino",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "The Usual Suspects",
+     "title": "The Usual Suspects",
+     "qid": "Q132351",
+     "description": "1995 film by Bryan Singer",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Courage Under Fire",
+     "title": "Courage Under Fire",
+     "qid": "Q1339523",
+     "description": "1996 film by Edward Zwick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1996
+    },
+    {
+     "text": "Tape",
+     "title": "Tape (2001 film)",
+     "qid": "Q193981",
+     "description": "2001 film by Richard Linklater",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "Hero",
+     "title": "Hero (2002 film)",
+     "qid": "Q260379",
+     "description": "Chinese-Hong Kong wuxia film by Zhang Yimou",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Fast X",
+     "title": "Fast X",
+     "qid": "Q31271369",
+     "description": "2023 film by Louis Leterrier",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2023
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#6",
+   "section": "Cultural impact",
+   "text": "Various television shows, including All in the Family (1971–1979), Frasier (1993–2004), and The Acolyte (2024) have made episodes inspired by the film.",
+   "links": [
+    {
+     "text": "All in the Family",
+     "title": "All in the Family",
+     "qid": "Q1048856",
+     "description": "American sitcom (1971–1979)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1971
+    },
+    {
+     "text": "Frasier",
+     "title": "Frasier",
+     "qid": "Q209282",
+     "description": "American television sitcom (1993–2004)",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "The Acolyte",
+     "title": "Star Wars: The Acolyte",
+     "qid": "Q104161310",
+     "description": "American television series",
+     "instanceOf": [
+      "Q5398426"
+     ],
+     "year": 2024
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#7",
+   "section": "Retrospective reassessment",
+   "text": "In the years following its release, several publications have named Rashomon one of the greatest films of all time, and it is also cited in the book 1001 Movies You Must See Before You Die.",
+   "links": [
+    {
+     "text": "greatest films of all time",
+     "title": "List of films voted the best",
+     "qid": "Q1898121",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "1001 Movies You Must See Before You Die",
+     "title": "1001 Movies You Must See Before You Die",
+     "qid": "Q929091",
+     "description": "2003 book edited by Steven Jay Schneider",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 2003
+    }
+   ]
+  },
+  {
+   "id": "rashomon-film#8",
+   "section": "Retrospective reassessment",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 98 out of 100, based on 18 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

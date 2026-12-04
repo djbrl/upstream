@@ -1,0 +1,211 @@
+{
+ "work": {
+  "title": "Blade Runner 2049",
+  "qid": "Q21500755",
+  "description": "2017 film by Denis Villeneuve",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 2017,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q548823"
+   ],
+   "screenwriter": [
+    "Q1372703",
+    "Q6830765"
+   ],
+   "composer": [
+    "Q76364",
+    "Q6056440"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "blade-runner-2049#0",
+   "section": "Lead",
+   "text": "Blade Runner 2049 is a 2017 American science fiction thriller film directed by Denis Villeneuve from a screenplay by Hampton Fancher and Michael Green, based on a story by Fancher.",
+   "links": [
+    {
+     "text": "science fiction thriller film",
+     "title": "List of science fiction thriller films",
+     "qid": "Q25712076",
+     "description": "",
+     "instanceOf": [
+      "Q13406463"
+     ],
+     "year": null
+    },
+    {
+     "text": "Denis Villeneuve",
+     "title": "Denis Villeneuve",
+     "qid": "Q548823",
+     "description": "Canadian filmmaker (born 1967)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hampton Fancher",
+     "title": "Hampton Fancher",
+     "qid": "Q1372703",
+     "description": "American actor and director (born 1938)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Michael Green",
+     "title": "Michael Green (writer)",
+     "qid": "Q6830765",
+     "description": "American television and film writer, as well as a comic book scripter",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Fancher",
+     "title": "Hampton Fancher",
+     "qid": "Q1372703",
+     "description": "American actor and director (born 1938)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner-2049#1",
+   "section": "Development",
+   "text": "Consequently, Spielberg opted to replace the scene for one based on The Shining (1980) owing to his friendship with Stanley Kubrick.",
+   "links": [
+    {
+     "text": "The Shining",
+     "title": "The Shining (film)",
+     "qid": "Q186341",
+     "description": "1980 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Stanley Kubrick",
+     "title": "Stanley Kubrick",
+     "qid": "Q2001",
+     "description": "American filmmaker and photographer (1928–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner-2049#2",
+   "section": "Cinematography",
+   "text": "The two were inspired by the architecture of several global cities to develop a hostile, imposing brutalist style for their fictionalized Los Angeles, among them the appearance of Beijing's cityscape in dense smog, the foothills of southern Spain, Bangladeshi shipyards, and certain mid-twentieth-century landmarks in London (such as the Barbican Estate and Trellick Tower).",
+   "links": [
+    {
+     "text": "brutalist",
+     "title": "Brutalist architecture",
+     "qid": "Q994776",
+     "description": "Architectural style",
+     "instanceOf": [
+      "Q32880"
+     ],
+     "year": 1950
+    },
+    {
+     "text": "Barbican Estate",
+     "title": "Barbican Estate",
+     "qid": "Q2319878",
+     "description": "Residential complex in London, England",
+     "instanceOf": [
+      "Q1406988",
+      "Q2755753",
+      "Q11303",
+      "Q47012103"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Trellick Tower",
+     "title": "Trellick Tower",
+     "qid": "Q1571416",
+     "description": "Brutalist tower block in Kensal Town, London",
+     "instanceOf": [
+      "Q18142"
+     ],
+     "year": 1972
+    }
+   ]
+  },
+  {
+   "id": "blade-runner-2049#3",
+   "section": "Costumes",
+   "text": "April initially researched the fashion styles of the 1960s and 1970s, but elected to research various decades for influence as well as both Eastern and Western culture.",
+   "links": [
+    {
+     "text": "Eastern",
+     "title": "Culture of Asia",
+     "qid": "Q149806",
+     "description": "",
+     "instanceOf": [
+      "Q19958368"
+     ],
+     "year": null
+    },
+    {
+     "text": "Western culture",
+     "title": "Western culture",
+     "qid": "Q478958",
+     "description": "",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "blade-runner-2049#4",
+   "section": "Critical response",
+   "text": "Metacritic, which uses a weighted average, assigned the film a score of 81 out of 100, based on 54 critics, indicating \"universal acclaim\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    },
+    {
+     "text": "weighted average",
+     "title": "Weighted arithmetic mean",
+     "qid": "Q729113",
+     "description": "Statistical amount",
+     "instanceOf": [
+      "Q47103999"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

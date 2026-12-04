@@ -1,0 +1,1047 @@
+{
+ "work": {
+  "title": "The Matrix",
+  "qid": "Q83495",
+  "description": "1999 film by the Wachowskis",
+  "instanceOf": [
+   "Q11424"
+  ],
+  "year": 1999,
+  "medium": "film",
+  "credits": {
+   "director": [
+    "Q9545711",
+    "Q9544977"
+   ],
+   "screenwriter": [
+    "Q195719"
+   ],
+   "composer": [
+    "Q207859"
+   ],
+   "developer": [],
+   "performer": [],
+   "creator": [],
+   "author": [],
+   "designer": []
+  }
+ },
+ "sentences": [
+  {
+   "id": "the-matrix#0",
+   "section": "Lead",
+   "text": "The film's action scenes were influenced by anime and martial arts films, particularly fight choreography and wire fu techniques from Hong Kong action cinema.",
+   "links": [
+    {
+     "text": "anime",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "martial arts films",
+     "title": "Martial arts film",
+     "qid": "Q1033891",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "fight choreography",
+     "title": "Stage combat",
+     "qid": "Q1020604",
+     "description": "Technique used in theatre to create the illusion of physical combat",
+     "instanceOf": [
+      "Q2695280"
+     ],
+     "year": null
+    },
+    {
+     "text": "wire fu",
+     "title": "Wire fu",
+     "qid": "Q964061",
+     "description": "Mix of Chinese martial arts and cinematic visual effects",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Hong Kong action cinema",
+     "title": "Hong Kong action cinema",
+     "qid": "Q845641",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#1",
+   "section": "Lead",
+   "text": "Other influences include Plato's cave, 1990's Telnet hacker communities, and William Gibson's cyberpunk novel Neuromancer.",
+   "links": [
+    {
+     "text": "Plato's cave",
+     "title": "Allegory of the cave",
+     "qid": "Q22738",
+     "description": "Allegory by Plato",
+     "instanceOf": [
+      "Q18535",
+      "Q7725634"
+     ],
+     "year": 400
+    },
+    {
+     "text": "Telnet",
+     "title": "Telnet",
+     "qid": "Q160470",
+     "description": "Network protocol for virtual terminals",
+     "instanceOf": [
+      "Q132364",
+      "Q37071"
+     ],
+     "year": null
+    },
+    {
+     "text": "William Gibson",
+     "title": "William Gibson",
+     "qid": "Q188987",
+     "description": "American-Canadian speculative fiction novelist (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "cyberpunk",
+     "title": "Cyberpunk",
+     "qid": "Q174526",
+     "description": "Science fiction subgenre in a futuristic dystopian setting",
+     "instanceOf": [
+      "Q1194240",
+      "Q1406161",
+      "Q11796169"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Neuromancer",
+     "title": "Neuromancer",
+     "qid": "Q662029",
+     "description": "1984 science fiction novel by William Gibson",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1984
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#2",
+   "section": "Production design",
+   "text": "The portrayal resembles the opening credits of the 1995 Japanese cyberpunk film, Ghost in the Shell, which had a strong influence on the Matrix series.",
+   "links": [
+    {
+     "text": "Japanese cyberpunk",
+     "title": "Japanese cyberpunk",
+     "qid": "Q4538441",
+     "description": "Subgenre of science fiction produced in Japan",
+     "instanceOf": [
+      "Q5484828"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ghost in the Shell",
+     "title": "Ghost in the Shell (1995 film)",
+     "qid": "Q1066948",
+     "description": "1995 film by Mamoru Oshii",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1995
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#3",
+   "section": "Visual effects",
+   "text": "As for artistic inspiration for bullet time, I would credit Otomo Katsuhiro, who co-wrote and directed Akira, which definitely blew me away, along with director Michel Gondry.",
+   "links": [
+    {
+     "text": "Otomo Katsuhiro",
+     "title": "Katsuhiro Otomo",
+     "qid": "Q378710",
+     "description": "Japanese manga artist and filmmaker (born 1954)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Akira",
+     "title": "Akira (1988 film)",
+     "qid": "Q1905968",
+     "description": "1988 Japanese animated film by Katsuhiro Otomo",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1988
+    },
+    {
+     "text": "Michel Gondry",
+     "title": "Michel Gondry",
+     "qid": "Q126098",
+     "description": "French film director",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#4",
+   "section": "Visual effects",
+   "text": "The photo-realistic surroundings generated by this method were incorporated into the bullet time scene, and algorithms based on optical flow were used to interpolate between the still images to produce a fluent dynamic motion; the computer-generated \"lead in\" and \"lead out\" slides were filled in between frames in sequence to get an illusion of orbiting the scene.",
+   "links": [
+    {
+     "text": "optical flow",
+     "title": "Optical flow",
+     "qid": "Q736111",
+     "description": "Pattern of motion in a visual scene due to relative motion of the observer",
+     "instanceOf": [],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#5",
+   "section": "Critical response",
+   "text": "Some have described The Matrix as one of the best science fiction films of all time; Entertainment Weekly called The Matrix \"the most influential action movie of the generation\".",
+   "links": [
+    {
+     "text": "science fiction films",
+     "title": "Science fiction film",
+     "qid": "Q471839",
+     "description": "Film genre",
+     "instanceOf": [
+      "Q201658",
+      "Q108329096"
+     ],
+     "year": null
+    },
+    {
+     "text": "Entertainment Weekly",
+     "title": "Entertainment Weekly",
+     "qid": "Q275033",
+     "description": "American digital magazine",
+     "instanceOf": [
+      "Q41298"
+     ],
+     "year": 1990
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#6",
+   "section": "Critical response",
+   "text": "On review aggregator Rotten Tomatoes, the film holds an approval rating of 83% based on 210 reviews, with an average score of 7.7/10.",
+   "links": [
+    {
+     "text": "review aggregator",
+     "title": "Review aggregator",
+     "qid": "Q3491832",
+     "description": "System that collects reviews of products and services",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Rotten Tomatoes",
+     "title": "Rotten Tomatoes",
+     "qid": "Q105584",
+     "description": "American review aggregator for film and television",
+     "instanceOf": [
+      "Q130735522",
+      "Q1340449",
+      "Q4830453"
+     ],
+     "year": 1998
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#7",
+   "section": "Critical response",
+   "text": "At Metacritic, which assigns a rating out of 100 to reviews from mainstream critics, the film received a score of 73 based on 35 reviews, indicating \"generally favorable reviews\".",
+   "links": [
+    {
+     "text": "Metacritic",
+     "title": "Metacritic",
+     "qid": "Q150248",
+     "description": "American review aggregation website",
+     "instanceOf": [
+      "Q3491832",
+      "Q59825643",
+      "Q1340449",
+      "Q55341040"
+     ],
+     "year": 2001
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#8",
+   "section": "Critical response",
+   "text": "Simon Pegg said that The Matrix provided \"the excitement and satisfaction that The Phantom Menace failed to inspire.",
+   "links": [
+    {
+     "text": "Simon Pegg",
+     "title": "Simon Pegg",
+     "qid": "Q238464",
+     "description": "English actor (born 1970)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "The Phantom Menace",
+     "title": "Star Wars: Episode I – The Phantom Menace",
+     "qid": "Q165713",
+     "description": "1999 film by George Lucas",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1999
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#9",
+   "section": "Thematic analysis",
+   "text": "The Matrix draws from and alludes to numerous cinematic and literary works, and concepts from mythology, religion and philosophy, including the ideas of Hinduism, Buddhism, Christianity, Gnosticism and Judaism.",
+   "links": [
+    {
+     "text": "Hinduism",
+     "title": "Hinduism",
+     "qid": "Q9089",
+     "description": "Range of Indian religious traditions",
+     "instanceOf": [
+      "Q9174",
+      "Q6957341",
+      "Q32090",
+      "Q11042",
+      "Q81639"
+     ],
+     "year": null
+    },
+    {
+     "text": "Buddhism",
+     "title": "Buddhism",
+     "qid": "Q748",
+     "description": "Indian religion and philosophy",
+     "instanceOf": [
+      "Q9174",
+      "Q6957341",
+      "Q2915955",
+      "Q49447",
+      "Q32090"
+     ],
+     "year": null
+    },
+    {
+     "text": "Christianity",
+     "title": "Christianity",
+     "qid": "Q5043",
+     "description": "Abrahamic monotheistic religion",
+     "instanceOf": [
+      "Q6957341",
+      "Q47280",
+      "Q9174",
+      "Q19842652"
+     ],
+     "year": 33
+    },
+    {
+     "text": "Gnosticism",
+     "title": "Gnosticism",
+     "qid": "Q48420",
+     "description": "Early Christian and Jewish religious systems",
+     "instanceOf": [],
+     "year": null
+    },
+    {
+     "text": "Judaism",
+     "title": "Judaism",
+     "qid": "Q9268",
+     "description": "Religion of the Jewish people",
+     "instanceOf": [
+      "Q9174",
+      "Q1189816",
+      "Q32090",
+      "Q19842652"
+     ],
+     "year": 500
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#10",
+   "section": "Film and television",
+   "text": "The Wachowskis have described Stanley Kubrick's 2001: A Space Odyssey as a formative cinematic influence, and as a major inspiration on the visual style they aimed for when making The Matrix.",
+   "links": [
+    {
+     "text": "Stanley Kubrick",
+     "title": "Stanley Kubrick",
+     "qid": "Q2001",
+     "description": "American filmmaker and photographer (1928–1999)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "2001: A Space Odyssey",
+     "title": "2001: A Space Odyssey",
+     "qid": "Q103474",
+     "description": "1968 film by Stanley Kubrick",
+     "instanceOf": [
+      "Q11424",
+      "Q196600"
+     ],
+     "year": 1968
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#11",
+   "section": "Film and television",
+   "text": "The action scenes of The Matrix were also strongly influenced by live-action films such as those of director John Woo.",
+   "links": [
+    {
+     "text": "John Woo",
+     "title": "John Woo",
+     "qid": "Q55432",
+     "description": "Hong Kong filmmaker (born 1947)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#12",
+   "section": "Film and television",
+   "text": "The martial arts sequences were inspired by Fist of Legend, a critically acclaimed 1995 martial arts film starring Jet Li.",
+   "links": [
+    {
+     "text": "Fist of Legend",
+     "title": "Fist of Legend",
+     "qid": "Q1001759",
+     "description": "1994 Hong Kong martial arts film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Jet Li",
+     "title": "Jet Li",
+     "qid": "Q159577",
+     "description": "Martial artist and actor (born 1963)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#13",
+   "section": "Film and television",
+   "text": "The Wachowskis' approach to action scenes drew upon their admiration for Japanese animation such as Ninja Scroll and Akira.",
+   "links": [
+    {
+     "text": "Japanese animation",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ninja Scroll",
+     "title": "Ninja Scroll",
+     "qid": "Q1052531",
+     "description": "1993 film by Yoshiaki Kawajiri",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1993
+    },
+    {
+     "text": "Akira",
+     "title": "Akira (1988 film)",
+     "qid": "Q1905968",
+     "description": "1988 Japanese animated film by Katsuhiro Otomo",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1988
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#14",
+   "section": "Film and television",
+   "text": "Director Mamoru Oshii's 1995 animated film Ghost in the Shell was a particularly strong influence; producer Joel Silver has stated that the Wachowskis first described their intentions for The Matrix by showing him that anime and saying, \"We wanna do that for real\".",
+   "links": [
+    {
+     "text": "Mamoru Oshii",
+     "title": "Mamoru Oshii",
+     "qid": "Q285084",
+     "description": "Japanese filmmaker, television director, and writer (born 1951)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Ghost in the Shell",
+     "title": "Ghost in the Shell (1995 film)",
+     "qid": "Q1066948",
+     "description": "1995 film by Mamoru Oshii",
+     "instanceOf": [
+      "Q20650540"
+     ],
+     "year": 1995
+    },
+    {
+     "text": "Joel Silver",
+     "title": "Joel Silver",
+     "qid": "Q539718",
+     "description": "American film producer (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#15",
+   "section": "Film and television",
+   "text": "Mitsuhisa Ishikawa of Production I.G, which produced Ghost in the Shell, noted that the anime's high-quality visuals were a strong source of inspiration for the Wachowskis.",
+   "links": [
+    {
+     "text": "Mitsuhisa Ishikawa",
+     "title": "Mitsuhisa Ishikawa",
+     "qid": "Q6883235",
+     "description": "Japanese anime producer",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Production I.G",
+     "title": "Production I.G",
+     "qid": "Q735670",
+     "description": "Japanese animation studio",
+     "instanceOf": [
+      "Q1107679"
+     ],
+     "year": 1987
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#16",
+   "section": "Literary works",
+   "text": "The film makes several references to Lewis Carroll's Alice's Adventures in Wonderland.",
+   "links": [
+    {
+     "text": "Lewis Carroll",
+     "title": "Lewis Carroll",
+     "qid": "Q38082",
+     "description": "British author and scholar (1832–1898)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Alice's Adventures in Wonderland",
+     "title": "Alice's Adventures in Wonderland",
+     "qid": "Q92640",
+     "description": "1865 children's novel by Lewis Carroll",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1865
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#17",
+   "section": "Literary works",
+   "text": "The Matrix belongs to the cyberpunk genre of science fiction, and draws from earlier works in the genre such as the 1984 novel Neuromancer by William Gibson.",
+   "links": [
+    {
+     "text": "cyberpunk",
+     "title": "Cyberpunk",
+     "qid": "Q174526",
+     "description": "Science fiction subgenre in a futuristic dystopian setting",
+     "instanceOf": [
+      "Q1194240",
+      "Q1406161",
+      "Q11796169"
+     ],
+     "year": 1980
+    },
+    {
+     "text": "Neuromancer",
+     "title": "Neuromancer",
+     "qid": "Q662029",
+     "description": "1984 science fiction novel by William Gibson",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1984
+    },
+    {
+     "text": "William Gibson",
+     "title": "William Gibson",
+     "qid": "Q188987",
+     "description": "American-Canadian speculative fiction novelist (born 1948)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#18",
+   "section": "Philosophy",
+   "text": "The influence of The Matrixial Gaze, the philosophical-psychoanalytical concept of Bracha L.",
+   "links": [
+    {
+     "text": "The Matrixial Gaze",
+     "title": "The Matrixial Gaze",
+     "qid": "Q7750684",
+     "description": "1995 book by Bracha L. Ettinger",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": null
+    },
+    {
+     "text": "Bracha L. Ettinger",
+     "title": "Bracha L. Ettinger",
+     "qid": "Q516614",
+     "description": "Israeli-French artist, painter, philosopher, theorist, and psychoanalyst",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#19",
+   "section": "Philosophy",
+   "text": "In addition to Baudrillard and Ettinger, the Wachowskis were also significantly influenced by Kevin Kelly's Out of Control: The New Biology of Machines, Social Systems, and the Economic World, and Dylan Evans's ideas on evolutionary psychology.",
+   "links": [
+    {
+     "text": "Kevin Kelly",
+     "title": "Kevin Kelly (editor)",
+     "qid": "Q2707355",
+     "description": "American magazine editor (born 1952)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Out of Control: The New Biology of Machines, Social Systems, and the Economic World",
+     "title": "Out of Control (Kelly book)",
+     "qid": "Q7111520",
+     "description": "1992 book by Kevin Kelly",
+     "instanceOf": [
+      "Q7725634"
+     ],
+     "year": 1994
+    },
+    {
+     "text": "Dylan Evans",
+     "title": "Dylan Evans",
+     "qid": "Q5318715",
+     "description": "British academic and author",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "evolutionary psychology",
+     "title": "Evolutionary psychology",
+     "qid": "Q219695",
+     "description": "Branch of psychology",
+     "instanceOf": [
+      "Q11862829"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#20",
+   "section": "Philosophy",
+   "text": "The philosophy of Immanuel Kant has also been claimed as another influence on the film, and in particular how individuals within the Matrix interact with one another and with the system.",
+   "links": [
+    {
+     "text": "Immanuel Kant",
+     "title": "Immanuel Kant",
+     "qid": "Q9312",
+     "description": "German philosopher (1724–1804)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#21",
+   "section": "Religion and mythology",
+   "text": "Andrew Godoski sees allusions to Christ, including Neo's \"virgin birth\", his doubt in himself, the prophecy of his coming, along with many other Christian references.",
+   "links": [
+    {
+     "text": "Christ",
+     "title": "Jesus",
+     "qid": "Q302",
+     "description": "1st-century Jewish preacher and religious leader",
+     "instanceOf": [
+      "Q178885",
+      "Q20643955",
+      "Q4271324",
+      "Q18563360",
+      "Q5",
+      "Q825",
+      "Q51625"
+     ],
+     "year": null
+    },
+    {
+     "text": "virgin birth",
+     "title": "Miraculous birth",
+     "qid": "Q490846",
+     "description": "Conceptions and births by miraculous circumstances",
+     "instanceOf": [
+      "Q1697305",
+      "Q116518880"
+     ],
+     "year": null
+    },
+    {
+     "text": "Christian",
+     "title": "Christianity",
+     "qid": "Q5043",
+     "description": "Abrahamic monotheistic religion",
+     "instanceOf": [
+      "Q6957341",
+      "Q47280",
+      "Q9174",
+      "Q19842652"
+     ],
+     "year": 33
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#22",
+   "section": "Filmmaking",
+   "text": "It also inspired films featuring a black-clad hero, a sexy yet deadly heroine, and bullets ripping slowly through the air; these included Charlie's Angels (2000) featuring Cameron Diaz floating through the air while the cameras flo-mo around her; Equilibrium (2002), starring Christian Bale, whose character wore long black leather coats like Reeves' Neo; Night Watch (2004), a Russian megahit heavily influenced by The Matrix and directed by Timur Bekmambetov, who later made Wanted (2008), which also features bullets ripping through air; and Inception (2010), which centers on a team of sharply dressed rogues who are able to enter other people's dreams by \"wiring in\".",
+   "links": [
+    {
+     "text": "Charlie's Angels",
+     "title": "Charlie's Angels (2000 film)",
+     "qid": "Q229599",
+     "description": "2000 American film by McG",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2000
+    },
+    {
+     "text": "Cameron Diaz",
+     "title": "Cameron Diaz",
+     "qid": "Q44380",
+     "description": "American actress (born 1972)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Equilibrium",
+     "title": "Equilibrium (film)",
+     "qid": "Q507461",
+     "description": "2002 film by Kurt Wimmer",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2002
+    },
+    {
+     "text": "Christian Bale",
+     "title": "Christian Bale",
+     "qid": "Q45772",
+     "description": "English actor (born 1974)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Night Watch",
+     "title": "Night Watch (2004 film)",
+     "qid": "Q1045388",
+     "description": "2004 Russian film",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2004
+    },
+    {
+     "text": "Russian",
+     "title": "Russia",
+     "qid": "Q159",
+     "description": "Country in Eastern Europe and North Asia",
+     "instanceOf": [
+      "Q3624078",
+      "Q859563",
+      "Q6256",
+      "Q1323642",
+      "Q127693126"
+     ],
+     "year": 1991
+    },
+    {
+     "text": "Timur Bekmambetov",
+     "title": "Timur Bekmambetov",
+     "qid": "Q344854",
+     "description": "Russian-Kazakh filmmaker (born 1961)",
+     "instanceOf": [
+      "Q5"
+     ],
+     "year": null
+    },
+    {
+     "text": "Wanted",
+     "title": "Wanted (2008 film)",
+     "qid": "Q4444",
+     "description": "Film by Timur Bekmambetov",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2008
+    },
+    {
+     "text": "Inception",
+     "title": "Inception",
+     "qid": "Q25188",
+     "description": "2010 film by Christopher Nolan",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#23",
+   "section": "Filmmaking",
+   "text": "The original Tron (1982) paved the way for The Matrix, and The Matrix, in turn, inspired Disney to make its own Matrix with a Tron sequel, Tron: Legacy (2010).",
+   "links": [
+    {
+     "text": "Tron",
+     "title": "Tron",
+     "qid": "Q626483",
+     "description": "1982 film by Steven Lisberger",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 1982
+    },
+    {
+     "text": "Disney",
+     "title": "The Walt Disney Company",
+     "qid": "Q7414",
+     "description": "American media and entertainment conglomerate",
+     "instanceOf": [
+      "Q1762059",
+      "Q21980538",
+      "Q1916382",
+      "Q4830453",
+      "Q891723"
+     ],
+     "year": 1923
+    },
+    {
+     "text": "Tron: Legacy",
+     "title": "Tron: Legacy",
+     "qid": "Q18954",
+     "description": "2010 film by Joseph Kosinski",
+     "instanceOf": [
+      "Q11424"
+     ],
+     "year": 2010
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#24",
+   "section": "Choreographers and actors",
+   "text": "Chad Stahelski, who had been a stunt double on The Matrix prior to directing Reeves in the John Wick series, acknowledged the film's strong influence on the Wick films, and commented, \"The Matrix literally changed the industry.",
+   "links": [
+    {
+     "text": "John Wick series",
+     "title": "John Wick",
+     "qid": "Q29554576",
+     "description": "American media franchise",
+     "instanceOf": [
+      "Q196600"
+     ],
+     "year": 2014
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#25",
+   "section": "Choreographers and actors",
+   "text": "Stephen Dowling from the BBC noted that The Matrix's success in taking complex philosophical ideas and presenting them in ways palatable for impressionable minds might be its most influential aspect.",
+   "links": [
+    {
+     "text": "BBC",
+     "title": "BBC",
+     "qid": "Q9531",
+     "description": "British public service broadcaster",
+     "instanceOf": [
+      "Q1126006",
+      "Q141255352"
+     ],
+     "year": 1922
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#26",
+   "section": "Cultural impact",
+   "text": "The Matrix was also influential for its impact on superhero films.",
+   "links": [
+    {
+     "text": "superhero films",
+     "title": "Superhero film",
+     "qid": "Q1535153",
+     "description": "Film genre revolving around superheroes",
+     "instanceOf": [
+      "Q201658",
+      "Q59825918"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#27",
+   "section": "Cultural impact",
+   "text": "Adam Sternbergh of Vulture.com credits The Matrix with reinventing and setting the template for modern superhero blockbusters, and inspiring the superhero renaissance in the early 21st century.",
+   "links": [
+    {
+     "text": "Vulture.com",
+     "title": "Vulture (website)",
+     "qid": "Q27881700",
+     "description": "American pop culture website, founded 2007",
+     "instanceOf": [
+      "Q847906"
+     ],
+     "year": null
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#28",
+   "section": "Modern reception",
+   "text": "The Matrix was voted as the fourth best science fiction film in the 2011 list Best in Film: The Greatest Movies of Our Time, based on a poll conducted by ABC and People.",
+   "links": [
+    {
+     "text": "ABC",
+     "title": "American Broadcasting Company",
+     "qid": "Q169889",
+     "description": "American broadcast television network",
+     "instanceOf": [
+      "Q1616075",
+      "Q1254874",
+      "Q1061197",
+      "Q1762059"
+     ],
+     "year": 1943
+    },
+    {
+     "text": "People",
+     "title": "People (magazine)",
+     "qid": "Q33659",
+     "description": "American weekly magazine",
+     "instanceOf": [
+      "Q12340140",
+      "Q35127"
+     ],
+     "year": 1974
+    }
+   ]
+  },
+  {
+   "id": "the-matrix#29",
+   "section": "Sequels and adaptations",
+   "text": "Also released was The Animatrix, a collection of nine animated short films, many of which were created in the same Japanese animation style that was a strong influence on the live action trilogy.",
+   "links": [
+    {
+     "text": "The Animatrix",
+     "title": "The Animatrix",
+     "qid": "Q335340",
+     "description": "2003 American-Japanese-South Korean anthology anime film",
+     "instanceOf": [
+      "Q56884562",
+      "Q11424"
+     ],
+     "year": 2003
+    },
+    {
+     "text": "Japanese animation",
+     "title": "Anime",
+     "qid": "Q1107",
+     "description": "Japanese animation",
+     "instanceOf": [
+      "Q201658"
+     ],
+     "year": null
+    }
+   ]
+  }
+ ]
+}

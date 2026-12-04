@@ -165,7 +165,7 @@ function drawRoom(r, status) {
 const STAGES = {
   article: (e) => `Opening ${e.title}`,
   sentences: (e) => (e.count ? `${e.count} sentences about influence` : "No influence mentioned"),
-  thinking: () => "Reading them",
+  thinking: () => "Reading",
   done: (e) => `${e.kept} new ${e.kept === 1 ? "link" : "links"}`,
 };
 
@@ -174,12 +174,26 @@ function readRoom(r) {
   const line = h("span", {}, "Opening the article");
   const status = h("div", { class: "status" }, h("span", { class: "pulse" }), line);
   drawRoom(r, status);
+  const lists = { up: app.querySelector(".side.up .doors"), down: app.querySelector(".side.down .doors") };
+  const known = new Set([...r.up, ...r.down].map((d) => d.qid));
+  let found = 0;
   const source = new EventSource(`/api/read/${r.work.qid}`);
   source.onmessage = async (m) => {
     const e = JSON.parse(m.data);
     if (e.stage === "error") {
       source.close();
       status.replaceChildren(e.message);
+      return;
+    }
+    if (e.stage === "door") {
+      // A door the agent just found slides into its column; ghosts make way for the first ones.
+      if (known.has(e.door.qid)) return;
+      known.add(e.door.qid);
+      const list = lists[e.dir];
+      list.querySelector(".ghost")?.remove();
+      list.querySelector(".empty")?.remove();
+      list.append(door(e.door, 0, e.dir === "down"));
+      line.textContent = `${++found} found`;
       return;
     }
     line.textContent = STAGES[e.stage]?.(e) ?? "";

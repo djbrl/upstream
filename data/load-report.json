@@ -3,26 +3,12 @@
  "kept": 2029,
  "rejected": {},
  "nodes": 4615,
- "relationships": [
-  {
-   "type": "INSPIRED_BY",
-   "n": 1673
-  },
-  {
-   "type": "CREDITS",
-   "n": 854
-  },
-  {
-   "type": "REFERENCES",
-   "n": 250
-  },
-  {
-   "type": "ADAPTS",
-   "n": 74
-  },
-  {
-   "type": "SUCCEEDS",
-   "n": 32
-  }
- ]
+ "hubs": 341,
+ "relationships": {
+  "INSPIRED_BY": 1673,
+  "CREDITS": 854,
+  "REFERENCES": 250,
+  "ADAPTS": 74,
+  "SUCCEEDS": 32
+ }
 }

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Upstream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <header class="bar">
+    <a class="mark" href="/" data-link>Upstream</a>
+    <form class="find" role="search">
+      <input name="q" type="search" placeholder="A film, game, album or show" autocomplete="off" aria-label="Find a work" />
+      <ul class="hits" hidden></ul>
+    </form>
+  </header>
+  <nav class="trail" aria-label="Your walk"></nav>
+  <main id="app"></main>
+  <div class="quote" role="tooltip" hidden></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

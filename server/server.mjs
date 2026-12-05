@@ -95,7 +95,7 @@ async function api(req, res, url) {
     for (let i = 0; i < missing.length; i += 4) {
       await Promise.all(
         missing.slice(i, i + 4).map(async (r) => {
-          r.poster = await posterOf(r.title);
+          r.poster = await posterOf(r.title, r.qid);
           conn.query("MATCH (e:Entity {qid: $qid}) SET e.poster = $poster", { qid: r.qid, poster: r.poster });
         }),
       );

@@ -3,20 +3,18 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Upstream</title>
+  <!-- One dark theme whatever the OS says, so controls, scrollbars and autofill never turn light. -->
+  <meta name="color-scheme" content="dark" />
+  <title>rabbit hole</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="stylesheet" href="/static/app.css" />
 </head>
-<body>
-  <header class="bar">
-    <a class="mark" href="/" data-link>Upstream</a>
-    <div class="find"></div>
-  </header>
-  <nav class="trail" aria-label="Your walk"></nav>
+<body class="landing">
+  <header class="bar"><a class="mark" href="/" data-home>rabbit hole</a></header>
   <main id="app"></main>
-  <div class="quote" role="tooltip" hidden></div>
-  <script type="module" src="/static/app.js"></script>
+  <div class="quote" hidden></div>
+  <script type="module" src="/static/js/main.js"></script>
 </body>
 </html>

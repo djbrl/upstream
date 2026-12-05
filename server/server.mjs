@@ -9,7 +9,8 @@ import { summaryOf, mediaOf, posterOf } from "../lib/wiki.mjs";
 import { readInto, canRead } from "./read.mjs";
 
 const PORT = Number(process.env.PORT ?? 4500);
-const db = Database.open(new URL("../graph/upstream.rl", import.meta.url).pathname);
+// STORE points the tests at a copy, so they never write to the real file.
+const db = Database.open(process.env.STORE ?? new URL("../graph/upstream.rl", import.meta.url).pathname);
 const conn = db.connect();
 const PUBLIC = new URL("../public/", import.meta.url);
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml" };
@@ -131,6 +132,9 @@ createServer(async (req, res) => {
   const url = new URL(req.url ?? "/", "http://localhost");
   try {
     if (url.pathname.startsWith("/api/")) return await api(req, res, url);
+    // Links shared while the app was a concept page still arrive; the page itself rewrites them.
+    if (url.pathname.startsWith("/static/concept/")) return res.writeHead(301, { location: `/${url.search}` }).end();
+    // Every other address is a screen of the app, drawn in the browser from the same page.
     const file = url.pathname.startsWith("/static/") ? url.pathname.slice(8) : "index.html";
     if (file.includes("..")) return json(res, 400, { error: "Bad path." });
     const body = await readFile(new URL(file, PUBLIC));
@@ -141,4 +145,4 @@ createServer(async (req, res) => {
     console.error(error);
     json(res, 500, { error: "Something broke." });
   }
-}).listen(PORT, () => console.log(`Upstream → http://localhost:${PORT}  (live reading ${canRead() ? "on" : "off: no ANTHROPIC_API_KEY"})`));
+}).listen(PORT, () => console.log(`rabbit hole → http://localhost:${PORT}  (live reading ${canRead() ? "on" : "off: no ANTHROPIC_API_KEY"})`));

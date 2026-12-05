@@ -8,7 +8,9 @@
     "dev": "node --env-file-if-exists=.env server/server.mjs",
     "start": "node --env-file-if-exists=.env server/server.mjs",
     "fetch": "node scripts/fetch.mjs",
-    "load": "node scripts/load.mjs"
+    "load": "node scripts/load.mjs",
+    "motif-text": "node scripts/motif-text.mjs",
+    "motifs": "node scripts/load-motifs.mjs"
   },
   "keywords": [],
   "author": "",

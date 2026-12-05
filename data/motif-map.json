@@ -1,0 +1,4239 @@
+{
+  "themes": [
+    {
+      "name": "Mortality",
+      "blurb": "Death, dying, the afterlife and the wish to escape them."
+    },
+    {
+      "name": "Grief & guilt",
+      "blurb": "Loss, regret, trauma and the long work of carrying them."
+    },
+    {
+      "name": "Identity",
+      "blurb": "Who people are: selves divided, hidden, discovered and shaped by gender and race."
+    },
+    {
+      "name": "Mind",
+      "blurb": "Madness, fear, addiction and the inner workings of the psyche."
+    },
+    {
+      "name": "Meaning",
+      "blurb": "The search for purpose, and the cynicism and boredom when it fails."
+    },
+    {
+      "name": "Memory & time",
+      "blurb": "Remembering, forgetting and time that loops, passes or is rewritten."
+    },
+    {
+      "name": "Choice & fate",
+      "blurb": "Free will, consequences and the people forced to choose."
+    },
+    {
+      "name": "Morality",
+      "blurb": "Good and evil, betrayal and revenge, and the grey ground between."
+    },
+    {
+      "name": "Love",
+      "blurb": "Romance, longing and heartbreak."
+    },
+    {
+      "name": "Family",
+      "blurb": "Parents, children and siblings, and the families that hold or break them."
+    },
+    {
+      "name": "Youth",
+      "blurb": "Childhood, growing up and the loss of innocence."
+    },
+    {
+      "name": "Belonging",
+      "blurb": "Friendship, home and the isolation of being without them."
+    },
+    {
+      "name": "Power",
+      "blurb": "Who holds power, how it corrupts and those who rise against it."
+    },
+    {
+      "name": "Money & class",
+      "blurb": "Wealth, work, consumption and the gap between rich and poor."
+    },
+    {
+      "name": "Society",
+      "blurb": "Race, media, places and the changing customs of a society."
+    },
+    {
+      "name": "Violence",
+      "blurb": "Crime, cruelty and bloodshed outside the battlefield."
+    },
+    {
+      "name": "War",
+      "blurb": "Armed conflict, invasion and the scars it leaves."
+    },
+    {
+      "name": "Faith & myth",
+      "blurb": "Religion, belief, the occult and the myths people live by."
+    },
+    {
+      "name": "The unknown",
+      "blurb": "Cosmic horror, monsters, the supernatural and knowledge best left alone."
+    },
+    {
+      "name": "Technology",
+      "blurb": "Machines, artificial minds and science that outruns its makers."
+    },
+    {
+      "name": "Nature & apocalypse",
+      "blurb": "The natural world, its destruction and the end of civilisations."
+    },
+    {
+      "name": "Art & fame",
+      "blurb": "Artists, music, celebrity and works that play with their own form."
+    },
+    {
+      "name": "Reality & dreams",
+      "blurb": "Dreams, illusions and worlds that blur what is real."
+    },
+    {
+      "name": "Adventure",
+      "blurb": "Exploration, quests, escapes and the will to survive."
+    }
+  ],
+  "motifs": {
+    "mortality": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "death": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "confronting death": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "life and death": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "illness and mortality": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "failure and death": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "denial of death": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "the ephemerality of life": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "death and emptiness": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "endings": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "life force": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "aging and obsolescence": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "illness and caregiving": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "recovery without a cure": {
+      "motif": "mortality",
+      "theme": "Mortality"
+    },
+    "death and rebirth": {
+      "motif": "death and rebirth",
+      "theme": "Mortality"
+    },
+    "rebirth": {
+      "motif": "death and rebirth",
+      "theme": "Mortality"
+    },
+    "death and resurrection": {
+      "motif": "death and rebirth",
+      "theme": "Mortality"
+    },
+    "sacrifice and resurrection": {
+      "motif": "death and rebirth",
+      "theme": "Mortality"
+    },
+    "regeneration": {
+      "motif": "death and rebirth",
+      "theme": "Mortality"
+    },
+    "immortality": {
+      "motif": "immortality",
+      "theme": "Mortality"
+    },
+    "extending life": {
+      "motif": "immortality",
+      "theme": "Mortality"
+    },
+    "choosing pain or immortality": {
+      "motif": "immortality",
+      "theme": "Mortality"
+    },
+    "the cost of immortality": {
+      "motif": "the cost of immortality",
+      "theme": "Mortality"
+    },
+    "the afterlife": {
+      "motif": "the afterlife",
+      "theme": "Mortality"
+    },
+    "death and the afterlife": {
+      "motif": "the afterlife",
+      "theme": "Mortality"
+    },
+    "purgatory": {
+      "motif": "the afterlife",
+      "theme": "Mortality"
+    },
+    "the underworld": {
+      "motif": "the afterlife",
+      "theme": "Mortality"
+    },
+    "the spirit world": {
+      "motif": "the afterlife",
+      "theme": "Mortality"
+    },
+    "time frozen at death": {
+      "motif": "the afterlife",
+      "theme": "Mortality"
+    },
+    "history told by the dead": {
+      "motif": "the afterlife",
+      "theme": "Mortality"
+    },
+    "suicide": {
+      "motif": "suicide",
+      "theme": "Mortality"
+    },
+    "suicide and loss": {
+      "motif": "suicide",
+      "theme": "Mortality"
+    },
+    "plague": {
+      "motif": "plague",
+      "theme": "Mortality"
+    },
+    "plague and contagion": {
+      "motif": "plague",
+      "theme": "Mortality"
+    },
+    "pandemic": {
+      "motif": "plague",
+      "theme": "Mortality"
+    },
+    "contagion": {
+      "motif": "plague",
+      "theme": "Mortality"
+    },
+    "zombie outbreak": {
+      "motif": "plague",
+      "theme": "Mortality"
+    },
+    "parasitism and disease": {
+      "motif": "plague",
+      "theme": "Mortality"
+    },
+    "grief": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "tragedy": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "stages of grief": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "loss and grief": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "grief and trauma": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "joy in mourning": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "hope amid loss": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "anger and loss": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "absence and loss": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "giving voice to pain": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "hidden pain": {
+      "motif": "grief",
+      "theme": "Grief & guilt"
+    },
+    "regret": {
+      "motif": "regret",
+      "theme": "Grief & guilt"
+    },
+    "missed opportunities": {
+      "motif": "regret",
+      "theme": "Grief & guilt"
+    },
+    "the road not taken": {
+      "motif": "regret",
+      "theme": "Grief & guilt"
+    },
+    "repeating mistakes": {
+      "motif": "regret",
+      "theme": "Grief & guilt"
+    },
+    "the hero's mistake": {
+      "motif": "regret",
+      "theme": "Grief & guilt"
+    },
+    "guilt": {
+      "motif": "guilt",
+      "theme": "Grief & guilt"
+    },
+    "guilt and self-doubt": {
+      "motif": "guilt",
+      "theme": "Grief & guilt"
+    },
+    "sin and guilt": {
+      "motif": "guilt",
+      "theme": "Grief & guilt"
+    },
+    "survivor's guilt": {
+      "motif": "guilt",
+      "theme": "Grief & guilt"
+    },
+    "guilt and consequence": {
+      "motif": "guilt",
+      "theme": "Grief & guilt"
+    },
+    "sin and sympathy": {
+      "motif": "guilt",
+      "theme": "Grief & guilt"
+    },
+    "grief and guilt": {
+      "motif": "guilt",
+      "theme": "Grief & guilt"
+    },
+    "trauma and resilience": {
+      "motif": "trauma",
+      "theme": "Grief & guilt"
+    },
+    "bearing witness": {
+      "motif": "trauma",
+      "theme": "Grief & guilt"
+    },
+    "childhood trauma": {
+      "motif": "trauma",
+      "theme": "Grief & guilt"
+    },
+    "family trauma": {
+      "motif": "trauma",
+      "theme": "Grief & guilt"
+    },
+    "haunting by the past": {
+      "motif": "trauma",
+      "theme": "Grief & guilt"
+    },
+    "the weight of the past": {
+      "motif": "trauma",
+      "theme": "Grief & guilt"
+    },
+    "despair": {
+      "motif": "despair",
+      "theme": "Grief & guilt"
+    },
+    "depression and despair": {
+      "motif": "despair",
+      "theme": "Grief & guilt"
+    },
+    "gloom": {
+      "motif": "despair",
+      "theme": "Grief & guilt"
+    },
+    "melancholy": {
+      "motif": "despair",
+      "theme": "Grief & guilt"
+    },
+    "hope": {
+      "motif": "hope",
+      "theme": "Grief & guilt"
+    },
+    "optimism": {
+      "motif": "hope",
+      "theme": "Grief & guilt"
+    },
+    "hope and renewal": {
+      "motif": "hope",
+      "theme": "Grief & guilt"
+    },
+    "cynicism and renewal": {
+      "motif": "hope",
+      "theme": "Grief & guilt"
+    },
+    "identity": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "midlife crisis": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "self and identity": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "finding identity": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "identity crisis": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "names and identity": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "suspended identity": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "loss of self": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "loss of individuality": {
+      "motif": "identity",
+      "theme": "Identity"
+    },
+    "self-discovery": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "being yourself": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "self-acceptance": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "self-love": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "awakening": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "personal transformation": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "reinvention": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "authenticity": {
+      "motif": "self-discovery",
+      "theme": "Identity"
+    },
+    "the double": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "duality": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "divided self": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "divided selves": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "duality of the self": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "duality and inner conflict": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "the shadow self": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "the darkness within": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "the enemy within": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "internal conflict": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "fractured identity": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "fragmented identity": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "past selves": {
+      "motif": "the double",
+      "theme": "Identity"
+    },
+    "personas and alter egos": {
+      "motif": "masks and personas",
+      "theme": "Identity"
+    },
+    "masks and identity": {
+      "motif": "masks and personas",
+      "theme": "Identity"
+    },
+    "the self as performance": {
+      "motif": "masks and personas",
+      "theme": "Identity"
+    },
+    "lies and self-image": {
+      "motif": "masks and personas",
+      "theme": "Identity"
+    },
+    "theatricality": {
+      "motif": "masks and personas",
+      "theme": "Identity"
+    },
+    "hidden identity": {
+      "motif": "hidden identity",
+      "theme": "Identity"
+    },
+    "mistaken identity": {
+      "motif": "hidden identity",
+      "theme": "Identity"
+    },
+    "blending in": {
+      "motif": "hidden identity",
+      "theme": "Identity"
+    },
+    "infiltration": {
+      "motif": "hidden identity",
+      "theme": "Identity"
+    },
+    "stealth and infiltration": {
+      "motif": "hidden identity",
+      "theme": "Identity"
+    },
+    "gender roles": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "gender equality": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "sexism and prejudice": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "strong women": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "the capable heroine": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "male control and the gaze": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "masculinity and femininity": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "gender and the body": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "confused young woman": {
+      "motif": "gender roles",
+      "theme": "Identity"
+    },
+    "masculinity": {
+      "motif": "masculinity",
+      "theme": "Identity"
+    },
+    "crisis of masculinity": {
+      "motif": "masculinity",
+      "theme": "Identity"
+    },
+    "redefining manhood": {
+      "motif": "masculinity",
+      "theme": "Identity"
+    },
+    "gender identity": {
+      "motif": "gender identity",
+      "theme": "Identity"
+    },
+    "gender transition": {
+      "motif": "gender identity",
+      "theme": "Identity"
+    },
+    "black identity": {
+      "motif": "black identity",
+      "theme": "Identity"
+    },
+    "black womanhood": {
+      "motif": "black identity",
+      "theme": "Identity"
+    },
+    "black masculinity": {
+      "motif": "black identity",
+      "theme": "Identity"
+    },
+    "african american adversity": {
+      "motif": "black identity",
+      "theme": "Identity"
+    },
+    "national identity": {
+      "motif": "national identity",
+      "theme": "Identity"
+    },
+    "national pride": {
+      "motif": "national identity",
+      "theme": "Identity"
+    },
+    "national self-deception": {
+      "motif": "national identity",
+      "theme": "Identity"
+    },
+    "immigrant experience": {
+      "motif": "immigration",
+      "theme": "Identity"
+    },
+    "immigrant identity": {
+      "motif": "immigration",
+      "theme": "Identity"
+    },
+    "migration": {
+      "motif": "immigration",
+      "theme": "Identity"
+    },
+    "borders and immigration": {
+      "motif": "immigration",
+      "theme": "Identity"
+    },
+    "sexuality": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "sexual awakening": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "sexual repression": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "sexual anxiety": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "sexuality and danger": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "sadomasochism": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "sex and reproduction": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "voyeurism": {
+      "motif": "sexuality",
+      "theme": "Identity"
+    },
+    "madness": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "descent into madness": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "mental breakdown": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "losing grip on reality": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "solitude and madness": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "spiralling out of control": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "emotional crisis": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "emotional turmoil": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "mounting pressure": {
+      "motif": "madness",
+      "theme": "Mind"
+    },
+    "mental illness": {
+      "motif": "mental illness",
+      "theme": "Mind"
+    },
+    "mental illness and therapy": {
+      "motif": "mental illness",
+      "theme": "Mind"
+    },
+    "mental institutions": {
+      "motif": "mental illness",
+      "theme": "Mind"
+    },
+    "psychopathy": {
+      "motif": "mental illness",
+      "theme": "Mind"
+    },
+    "depression": {
+      "motif": "depression",
+      "theme": "Mind"
+    },
+    "depression and anxiety": {
+      "motif": "depression",
+      "theme": "Mind"
+    },
+    "living on autopilot": {
+      "motif": "depression",
+      "theme": "Mind"
+    },
+    "passivity": {
+      "motif": "depression",
+      "theme": "Mind"
+    },
+    "numbness and conformity": {
+      "motif": "depression",
+      "theme": "Mind"
+    },
+    "paranoia": {
+      "motif": "paranoia",
+      "theme": "Mind"
+    },
+    "paranoia and delusion": {
+      "motif": "paranoia",
+      "theme": "Mind"
+    },
+    "trust and paranoia": {
+      "motif": "paranoia",
+      "theme": "Mind"
+    },
+    "distrust": {
+      "motif": "paranoia",
+      "theme": "Mind"
+    },
+    "global distrust": {
+      "motif": "paranoia",
+      "theme": "Mind"
+    },
+    "depression and paranoia": {
+      "motif": "paranoia",
+      "theme": "Mind"
+    },
+    "cold war paranoia": {
+      "motif": "paranoia",
+      "theme": "Mind"
+    },
+    "obsession": {
+      "motif": "obsession",
+      "theme": "Mind"
+    },
+    "obsessive practice": {
+      "motif": "obsession",
+      "theme": "Mind"
+    },
+    "perfectionism": {
+      "motif": "obsession",
+      "theme": "Mind"
+    },
+    "idealized woman": {
+      "motif": "obsession",
+      "theme": "Mind"
+    },
+    "the spiral": {
+      "motif": "obsession",
+      "theme": "Mind"
+    },
+    "the unconscious": {
+      "motif": "the unconscious",
+      "theme": "Mind"
+    },
+    "the unconscious mind": {
+      "motif": "the unconscious",
+      "theme": "Mind"
+    },
+    "human psyche in space": {
+      "motif": "the unconscious",
+      "theme": "Mind"
+    },
+    "unconscious desire": {
+      "motif": "the unconscious",
+      "theme": "Mind"
+    },
+    "human nature": {
+      "motif": "the unconscious",
+      "theme": "Mind"
+    },
+    "mind control": {
+      "motif": "mind control",
+      "theme": "Mind"
+    },
+    "conditioning": {
+      "motif": "mind control",
+      "theme": "Mind"
+    },
+    "implanted ideas": {
+      "motif": "mind control",
+      "theme": "Mind"
+    },
+    "insecurity": {
+      "motif": "insecurity",
+      "theme": "Mind"
+    },
+    "vulnerability": {
+      "motif": "insecurity",
+      "theme": "Mind"
+    },
+    "emotional vulnerability": {
+      "motif": "insecurity",
+      "theme": "Mind"
+    },
+    "humiliation": {
+      "motif": "insecurity",
+      "theme": "Mind"
+    },
+    "self-destruction": {
+      "motif": "insecurity",
+      "theme": "Mind"
+    },
+    "anger and self-hatred": {
+      "motif": "insecurity",
+      "theme": "Mind"
+    },
+    "addiction": {
+      "motif": "addiction",
+      "theme": "Mind"
+    },
+    "drug addiction": {
+      "motif": "addiction",
+      "theme": "Mind"
+    },
+    "drug abuse": {
+      "motif": "addiction",
+      "theme": "Mind"
+    },
+    "addiction and recovery": {
+      "motif": "addiction",
+      "theme": "Mind"
+    },
+    "drugs and alcohol": {
+      "motif": "addiction",
+      "theme": "Mind"
+    },
+    "gambling": {
+      "motif": "addiction",
+      "theme": "Mind"
+    },
+    "introspection": {
+      "motif": "introspection",
+      "theme": "Mind"
+    },
+    "calm and solace": {
+      "motif": "introspection",
+      "theme": "Mind"
+    },
+    "calm and relaxation": {
+      "motif": "introspection",
+      "theme": "Mind"
+    },
+    "supernatural dread": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "lurking menace": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "constant danger": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "fear and suspense": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "technology and dread": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "pre-millennial angst": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "indiscriminate menace": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "horror and exhilaration": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "fear of heights": {
+      "motif": "dread",
+      "theme": "Mind"
+    },
+    "existentialism": {
+      "motif": "existentialism",
+      "theme": "Meaning"
+    },
+    "finding meaning": {
+      "motif": "existentialism",
+      "theme": "Meaning"
+    },
+    "philosophical and spiritual questions": {
+      "motif": "existentialism",
+      "theme": "Meaning"
+    },
+    "smallness and wonder": {
+      "motif": "existentialism",
+      "theme": "Meaning"
+    },
+    "serious ideas": {
+      "motif": "existentialism",
+      "theme": "Meaning"
+    },
+    "life as a journey": {
+      "motif": "existentialism",
+      "theme": "Meaning"
+    },
+    "objectivism": {
+      "motif": "existentialism",
+      "theme": "Meaning"
+    },
+    "nihilism": {
+      "motif": "nihilism",
+      "theme": "Meaning"
+    },
+    "philosophical pessimism": {
+      "motif": "nihilism",
+      "theme": "Meaning"
+    },
+    "human evil": {
+      "motif": "nihilism",
+      "theme": "Meaning"
+    },
+    "disillusionment": {
+      "motif": "disillusionment",
+      "theme": "Meaning"
+    },
+    "modern cynicism": {
+      "motif": "disillusionment",
+      "theme": "Meaning"
+    },
+    "lost and cynical": {
+      "motif": "disillusionment",
+      "theme": "Meaning"
+    },
+    "political cynicism": {
+      "motif": "disillusionment",
+      "theme": "Meaning"
+    },
+    "illusion of contentment": {
+      "motif": "disillusionment",
+      "theme": "Meaning"
+    },
+    "existential boredom": {
+      "motif": "ennui",
+      "theme": "Meaning"
+    },
+    "everyday triviality": {
+      "motif": "ennui",
+      "theme": "Meaning"
+    },
+    "no growth": {
+      "motif": "ennui",
+      "theme": "Meaning"
+    },
+    "slacker abiding": {
+      "motif": "ennui",
+      "theme": "Meaning"
+    },
+    "memory": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "memory and forgetting": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "memory and identity": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "lost memory": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "amnesia": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "memory manipulation": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "memory and time": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "forgotten origins": {
+      "motif": "memory",
+      "theme": "Memory & time"
+    },
+    "nostalgia": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "childhood nostalgia": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "memory and nostalgia": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "childhood and nostalgia": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "retro nostalgia": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "80s nostalgia": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "nostalgia for old movies": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "nostalgia for childhood stories": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "childhood memory": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "salvaging the past": {
+      "motif": "nostalgia",
+      "theme": "Memory & time"
+    },
+    "time travel": {
+      "motif": "time travel",
+      "theme": "Memory & time"
+    },
+    "altering history": {
+      "motif": "time travel",
+      "theme": "Memory & time"
+    },
+    "changing the past": {
+      "motif": "time travel",
+      "theme": "Memory & time"
+    },
+    "time and reversal": {
+      "motif": "time travel",
+      "theme": "Memory & time"
+    },
+    "the past in the future": {
+      "motif": "time travel",
+      "theme": "Memory & time"
+    },
+    "the unlived future": {
+      "motif": "time travel",
+      "theme": "Memory & time"
+    },
+    "time loop": {
+      "motif": "time loop",
+      "theme": "Memory & time"
+    },
+    "repeating loops": {
+      "motif": "time loop",
+      "theme": "Memory & time"
+    },
+    "cycles and repetition": {
+      "motif": "time loop",
+      "theme": "Memory & time"
+    },
+    "cycles": {
+      "motif": "time loop",
+      "theme": "Memory & time"
+    },
+    "history repeating": {
+      "motif": "time loop",
+      "theme": "Memory & time"
+    },
+    "seasons and cycles": {
+      "motif": "time loop",
+      "theme": "Memory & time"
+    },
+    "the passage of time": {
+      "motif": "the passage of time",
+      "theme": "Memory & time"
+    },
+    "decay and time": {
+      "motif": "the passage of time",
+      "theme": "Memory & time"
+    },
+    "space and time": {
+      "motif": "the passage of time",
+      "theme": "Memory & time"
+    },
+    "perception of time": {
+      "motif": "the passage of time",
+      "theme": "Memory & time"
+    },
+    "the fading of an age": {
+      "motif": "the passage of time",
+      "theme": "Memory & time"
+    },
+    "change": {
+      "motif": "the passage of time",
+      "theme": "Memory & time"
+    },
+    "fate and free will": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "destiny": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "predestination": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "time and fate": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "fate and the future": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "choice of fate": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "human destiny": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "free will and control": {
+      "motif": "fate and free will",
+      "theme": "Choice & fate"
+    },
+    "fate and coincidence": {
+      "motif": "chance",
+      "theme": "Choice & fate"
+    },
+    "interwoven fates": {
+      "motif": "chance",
+      "theme": "Choice & fate"
+    },
+    "cruel coincidence": {
+      "motif": "chance",
+      "theme": "Choice & fate"
+    },
+    "chance encounters": {
+      "motif": "chance",
+      "theme": "Choice & fate"
+    },
+    "chance and randomness": {
+      "motif": "chance",
+      "theme": "Choice & fate"
+    },
+    "choice and consequence": {
+      "motif": "choice and consequence",
+      "theme": "Choice & fate"
+    },
+    "consequence of decisions": {
+      "motif": "choice and consequence",
+      "theme": "Choice & fate"
+    },
+    "permanent consequences": {
+      "motif": "choice and consequence",
+      "theme": "Choice & fate"
+    },
+    "moral responsibility": {
+      "motif": "choice and consequence",
+      "theme": "Choice & fate"
+    },
+    "player choice": {
+      "motif": "player choice",
+      "theme": "Choice & fate"
+    },
+    "player agency": {
+      "motif": "player choice",
+      "theme": "Choice & fate"
+    },
+    "player freedom": {
+      "motif": "player choice",
+      "theme": "Choice & fate"
+    },
+    "agency": {
+      "motif": "player choice",
+      "theme": "Choice & fate"
+    },
+    "illusion of choice": {
+      "motif": "player choice",
+      "theme": "Choice & fate"
+    },
+    "moral choice": {
+      "motif": "moral choice",
+      "theme": "Choice & fate"
+    },
+    "moral dilemmas": {
+      "motif": "moral choice",
+      "theme": "Choice & fate"
+    },
+    "good and evil choices": {
+      "motif": "moral choice",
+      "theme": "Choice & fate"
+    },
+    "moral struggle": {
+      "motif": "moral choice",
+      "theme": "Choice & fate"
+    },
+    "moral compromise": {
+      "motif": "moral choice",
+      "theme": "Choice & fate"
+    },
+    "reluctant hero": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "reluctant leadership": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "the chosen one": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "the fairy tale hero": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "heroic archetypes": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "ordinary heroism": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "the common man": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "lone soldier": {
+      "motif": "the reluctant hero",
+      "theme": "Choice & fate"
+    },
+    "good versus evil": {
+      "motif": "good versus evil",
+      "theme": "Morality"
+    },
+    "good and evil": {
+      "motif": "good versus evil",
+      "theme": "Morality"
+    },
+    "light versus darkness": {
+      "motif": "good versus evil",
+      "theme": "Morality"
+    },
+    "light and dark": {
+      "motif": "good versus evil",
+      "theme": "Morality"
+    },
+    "light against darkness": {
+      "motif": "good versus evil",
+      "theme": "Morality"
+    },
+    "love conquers evil": {
+      "motif": "good versus evil",
+      "theme": "Morality"
+    },
+    "moral ambiguity": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "hero or villain": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "the antihero": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "sympathetic villains": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "the hero as the monster": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "protector and killer": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "moral lessons": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "moral code": {
+      "motif": "moral ambiguity",
+      "theme": "Morality"
+    },
+    "redemption": {
+      "motif": "redemption",
+      "theme": "Morality"
+    },
+    "starting over": {
+      "motif": "redemption",
+      "theme": "Morality"
+    },
+    "second chances": {
+      "motif": "redemption",
+      "theme": "Morality"
+    },
+    "can people change": {
+      "motif": "redemption",
+      "theme": "Morality"
+    },
+    "regaining humanity": {
+      "motif": "redemption",
+      "theme": "Morality"
+    },
+    "revenge and redemption": {
+      "motif": "redemption",
+      "theme": "Morality"
+    },
+    "forgiveness": {
+      "motif": "forgiveness",
+      "theme": "Morality"
+    },
+    "reconciliation": {
+      "motif": "forgiveness",
+      "theme": "Morality"
+    },
+    "mercy": {
+      "motif": "forgiveness",
+      "theme": "Morality"
+    },
+    "sacrifice": {
+      "motif": "sacrifice",
+      "theme": "Morality"
+    },
+    "self-sacrifice": {
+      "motif": "sacrifice",
+      "theme": "Morality"
+    },
+    "duty and sacrifice": {
+      "motif": "sacrifice",
+      "theme": "Morality"
+    },
+    "heroism and sacrifice": {
+      "motif": "sacrifice",
+      "theme": "Morality"
+    },
+    "the cost of victory": {
+      "motif": "sacrifice",
+      "theme": "Morality"
+    },
+    "betrayal": {
+      "motif": "betrayal",
+      "theme": "Morality"
+    },
+    "betrayal by authority": {
+      "motif": "betrayal",
+      "theme": "Morality"
+    },
+    "parental betrayal": {
+      "motif": "betrayal",
+      "theme": "Morality"
+    },
+    "lies and deception": {
+      "motif": "lies and deception",
+      "theme": "Morality"
+    },
+    "deception": {
+      "motif": "lies and deception",
+      "theme": "Morality"
+    },
+    "illusion and deception": {
+      "motif": "lies and deception",
+      "theme": "Morality"
+    },
+    "the cost of words": {
+      "motif": "lies and deception",
+      "theme": "Morality"
+    },
+    "secrets": {
+      "motif": "secrets",
+      "theme": "Morality"
+    },
+    "family secrets": {
+      "motif": "secrets",
+      "theme": "Morality"
+    },
+    "hidden truth": {
+      "motif": "secrets",
+      "theme": "Morality"
+    },
+    "war's hidden truths": {
+      "motif": "secrets",
+      "theme": "Morality"
+    },
+    "the search for truth": {
+      "motif": "the search for truth",
+      "theme": "Morality"
+    },
+    "investigation": {
+      "motif": "the search for truth",
+      "theme": "Morality"
+    },
+    "mystery": {
+      "motif": "the search for truth",
+      "theme": "Morality"
+    },
+    "revenge": {
+      "motif": "revenge",
+      "theme": "Morality"
+    },
+    "vengeance": {
+      "motif": "revenge",
+      "theme": "Morality"
+    },
+    "grief and vengeance": {
+      "motif": "revenge",
+      "theme": "Morality"
+    },
+    "infidelity and revenge": {
+      "motif": "revenge",
+      "theme": "Morality"
+    },
+    "greed": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "greed and materialism": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "greed and consumption": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "mutiny and greed": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "land and greed": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "accumulation": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "appetite": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "selfishness": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "ruthlessness": {
+      "motif": "greed",
+      "theme": "Morality"
+    },
+    "code of honor": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "honor and dishonor": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "honor and shame": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "honor and the warrior code": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "loyalty": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "dedication to the job": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "mutual respect between enemies": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "devotion": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "the end of the samurai": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "defending the village": {
+      "motif": "honor",
+      "theme": "Morality"
+    },
+    "kindness": {
+      "motif": "kindness",
+      "theme": "Morality"
+    },
+    "compassion versus ambition": {
+      "motif": "kindness",
+      "theme": "Morality"
+    },
+    "doing good for others": {
+      "motif": "kindness",
+      "theme": "Morality"
+    },
+    "nonviolence": {
+      "motif": "kindness",
+      "theme": "Morality"
+    },
+    "protecting the vulnerable": {
+      "motif": "kindness",
+      "theme": "Morality"
+    },
+    "gratitude": {
+      "motif": "kindness",
+      "theme": "Morality"
+    },
+    "empathy": {
+      "motif": "empathy",
+      "theme": "Morality"
+    },
+    "empathy and unity": {
+      "motif": "empathy",
+      "theme": "Morality"
+    },
+    "love and understanding": {
+      "motif": "empathy",
+      "theme": "Morality"
+    },
+    "tolerance": {
+      "motif": "empathy",
+      "theme": "Morality"
+    },
+    "human cruelty": {
+      "motif": "human cruelty",
+      "theme": "Morality"
+    },
+    "cruelty": {
+      "motif": "human cruelty",
+      "theme": "Morality"
+    },
+    "hatred": {
+      "motif": "human cruelty",
+      "theme": "Morality"
+    },
+    "complicity in evil": {
+      "motif": "human cruelty",
+      "theme": "Morality"
+    },
+    "corruption of the righteous": {
+      "motif": "moral corruption",
+      "theme": "Morality"
+    },
+    "moral descent": {
+      "motif": "moral corruption",
+      "theme": "Morality"
+    },
+    "fallen heroes": {
+      "motif": "moral corruption",
+      "theme": "Morality"
+    },
+    "death of heroes": {
+      "motif": "moral corruption",
+      "theme": "Morality"
+    },
+    "temptation": {
+      "motif": "temptation",
+      "theme": "Morality"
+    },
+    "deal with the devil": {
+      "motif": "temptation",
+      "theme": "Morality"
+    },
+    "desire": {
+      "motif": "temptation",
+      "theme": "Morality"
+    },
+    "hedonism": {
+      "motif": "temptation",
+      "theme": "Morality"
+    },
+    "excess": {
+      "motif": "temptation",
+      "theme": "Morality"
+    },
+    "struggle for purity": {
+      "motif": "temptation",
+      "theme": "Morality"
+    },
+    "love": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "romance": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "innocent love": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "learning about love": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "platonic to romantic bond": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "love and salvation": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "redemptive love": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "finding happiness": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "tenderness": {
+      "motif": "love",
+      "theme": "Love"
+    },
+    "love and loss": {
+      "motif": "love and loss",
+      "theme": "Love"
+    },
+    "grief and lost love": {
+      "motif": "love and loss",
+      "theme": "Love"
+    },
+    "love and longing": {
+      "motif": "love and loss",
+      "theme": "Love"
+    },
+    "longing": {
+      "motif": "love and loss",
+      "theme": "Love"
+    },
+    "unrequited love": {
+      "motif": "love and loss",
+      "theme": "Love"
+    },
+    "impossible love": {
+      "motif": "love and loss",
+      "theme": "Love"
+    },
+    "love and sacrifice": {
+      "motif": "love and loss",
+      "theme": "Love"
+    },
+    "heartbreak": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "heartbreak and loss": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "breakup": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "love and heartbreak": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "expiration of relationships": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "failing love": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "failing relationships": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "troubled love": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "troubled relationships": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "marital strain": {
+      "motif": "heartbreak",
+      "theme": "Love"
+    },
+    "infidelity": {
+      "motif": "infidelity",
+      "theme": "Love"
+    },
+    "betrayal and infidelity": {
+      "motif": "infidelity",
+      "theme": "Love"
+    },
+    "family": {
+      "motif": "family",
+      "theme": "Family"
+    },
+    "family bonds": {
+      "motif": "family",
+      "theme": "Family"
+    },
+    "protecting family": {
+      "motif": "family",
+      "theme": "Family"
+    },
+    "family and domestic contentment": {
+      "motif": "family",
+      "theme": "Family"
+    },
+    "parents as peers": {
+      "motif": "family",
+      "theme": "Family"
+    },
+    "dysfunctional family": {
+      "motif": "dysfunctional family",
+      "theme": "Family"
+    },
+    "family breakdown": {
+      "motif": "dysfunctional family",
+      "theme": "Family"
+    },
+    "broken family": {
+      "motif": "dysfunctional family",
+      "theme": "Family"
+    },
+    "dysfunction": {
+      "motif": "dysfunctional family",
+      "theme": "Family"
+    },
+    "intergenerational conflict": {
+      "motif": "dysfunctional family",
+      "theme": "Family"
+    },
+    "family power struggle": {
+      "motif": "family dynasty",
+      "theme": "Family"
+    },
+    "the patriarch and his heirs": {
+      "motif": "family dynasty",
+      "theme": "Family"
+    },
+    "tragic succession": {
+      "motif": "family dynasty",
+      "theme": "Family"
+    },
+    "family and power": {
+      "motif": "family dynasty",
+      "theme": "Family"
+    },
+    "inherited tragedy": {
+      "motif": "family dynasty",
+      "theme": "Family"
+    },
+    "cursed bloodline": {
+      "motif": "family dynasty",
+      "theme": "Family"
+    },
+    "father and son": {
+      "motif": "father and son",
+      "theme": "Family"
+    },
+    "father and daughter": {
+      "motif": "father and son",
+      "theme": "Family"
+    },
+    "oedipal tension": {
+      "motif": "father and son",
+      "theme": "Family"
+    },
+    "absent father": {
+      "motif": "absent parents",
+      "theme": "Family"
+    },
+    "absent father figures": {
+      "motif": "absent parents",
+      "theme": "Family"
+    },
+    "estranged father": {
+      "motif": "absent parents",
+      "theme": "Family"
+    },
+    "irresponsible father": {
+      "motif": "absent parents",
+      "theme": "Family"
+    },
+    "absent parents": {
+      "motif": "absent parents",
+      "theme": "Family"
+    },
+    "parental neglect": {
+      "motif": "absent parents",
+      "theme": "Family"
+    },
+    "parenthood": {
+      "motif": "parenthood",
+      "theme": "Family"
+    },
+    "parent and child": {
+      "motif": "parenthood",
+      "theme": "Family"
+    },
+    "fear of parenthood": {
+      "motif": "parenthood",
+      "theme": "Family"
+    },
+    "parental search": {
+      "motif": "parenthood",
+      "theme": "Family"
+    },
+    "motherhood": {
+      "motif": "motherhood",
+      "theme": "Family"
+    },
+    "mother and daughter": {
+      "motif": "motherhood",
+      "theme": "Family"
+    },
+    "mother and son": {
+      "motif": "motherhood",
+      "theme": "Family"
+    },
+    "surrogate motherhood": {
+      "motif": "motherhood",
+      "theme": "Family"
+    },
+    "sisters": {
+      "motif": "siblings",
+      "theme": "Family"
+    },
+    "sibling bond": {
+      "motif": "siblings",
+      "theme": "Family"
+    },
+    "search for a sibling": {
+      "motif": "siblings",
+      "theme": "Family"
+    },
+    "missing children": {
+      "motif": "missing children",
+      "theme": "Family"
+    },
+    "missing child": {
+      "motif": "missing children",
+      "theme": "Family"
+    },
+    "kidnapping": {
+      "motif": "missing children",
+      "theme": "Family"
+    },
+    "coming of age": {
+      "motif": "coming of age",
+      "theme": "Youth"
+    },
+    "growing up": {
+      "motif": "coming of age",
+      "theme": "Youth"
+    },
+    "fear of adulthood": {
+      "motif": "coming of age",
+      "theme": "Youth"
+    },
+    "high school as hell": {
+      "motif": "coming of age",
+      "theme": "Youth"
+    },
+    "youth alienation": {
+      "motif": "coming of age",
+      "theme": "Youth"
+    },
+    "hopelessness of youth": {
+      "motif": "coming of age",
+      "theme": "Youth"
+    },
+    "lost innocence": {
+      "motif": "loss of innocence",
+      "theme": "Youth"
+    },
+    "loss of innocence": {
+      "motif": "loss of innocence",
+      "theme": "Youth"
+    },
+    "last days of childhood": {
+      "motif": "loss of innocence",
+      "theme": "Youth"
+    },
+    "childhood adventure": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "childhood wonder": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "childlike openness": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "a child in a strange world": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "children saving the world": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "the secret life of toys": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "emotional attachment to objects": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "objects as comfort": {
+      "motif": "childhood",
+      "theme": "Youth"
+    },
+    "friendship": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "unlikely friendship": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "friendship across difference": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "befriending the outcast": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "outcasts and friendship": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "camaraderie": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "brotherhood": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "friendly rivalry": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "found family": {
+      "motif": "friendship",
+      "theme": "Belonging"
+    },
+    "companionship": {
+      "motif": "companionship",
+      "theme": "Belonging"
+    },
+    "companionship with strangers": {
+      "motif": "companionship",
+      "theme": "Belonging"
+    },
+    "human connection": {
+      "motif": "companionship",
+      "theme": "Belonging"
+    },
+    "connection": {
+      "motif": "companionship",
+      "theme": "Belonging"
+    },
+    "teamwork": {
+      "motif": "teamwork",
+      "theme": "Belonging"
+    },
+    "building together": {
+      "motif": "teamwork",
+      "theme": "Belonging"
+    },
+    "mismatched partners": {
+      "motif": "teamwork",
+      "theme": "Belonging"
+    },
+    "belonging": {
+      "motif": "belonging",
+      "theme": "Belonging"
+    },
+    "community and relationships": {
+      "motif": "belonging",
+      "theme": "Belonging"
+    },
+    "the individual and the group": {
+      "motif": "belonging",
+      "theme": "Belonging"
+    },
+    "home": {
+      "motif": "home",
+      "theme": "Belonging"
+    },
+    "home and homeland": {
+      "motif": "home",
+      "theme": "Belonging"
+    },
+    "longing for home": {
+      "motif": "home",
+      "theme": "Belonging"
+    },
+    "loss of home": {
+      "motif": "home",
+      "theme": "Belonging"
+    },
+    "losing the family home": {
+      "motif": "home",
+      "theme": "Belonging"
+    },
+    "neighborhood and place": {
+      "motif": "home",
+      "theme": "Belonging"
+    },
+    "isolation": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "loneliness": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "solitude": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "urban isolation": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "lack of human contact": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "human absence": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "loneliness and sadness": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "veteran isolation": {
+      "motif": "isolation",
+      "theme": "Belonging"
+    },
+    "alienation": {
+      "motif": "alienation",
+      "theme": "Belonging"
+    },
+    "urban alienation": {
+      "motif": "alienation",
+      "theme": "Belonging"
+    },
+    "social alienation": {
+      "motif": "alienation",
+      "theme": "Belonging"
+    },
+    "disorientation": {
+      "motif": "alienation",
+      "theme": "Belonging"
+    },
+    "the outsider": {
+      "motif": "the outsider",
+      "theme": "Belonging"
+    },
+    "the outcast": {
+      "motif": "the outsider",
+      "theme": "Belonging"
+    },
+    "outsiders and the underground": {
+      "motif": "the outsider",
+      "theme": "Belonging"
+    },
+    "exile": {
+      "motif": "exile",
+      "theme": "Belonging"
+    },
+    "being left behind": {
+      "motif": "exile",
+      "theme": "Belonging"
+    },
+    "confinement": {
+      "motif": "confinement",
+      "theme": "Belonging"
+    },
+    "imprisonment": {
+      "motif": "confinement",
+      "theme": "Belonging"
+    },
+    "walls and confinement": {
+      "motif": "confinement",
+      "theme": "Belonging"
+    },
+    "entrapment": {
+      "motif": "confinement",
+      "theme": "Belonging"
+    },
+    "escaping the trap": {
+      "motif": "confinement",
+      "theme": "Belonging"
+    },
+    "trapped underground": {
+      "motif": "confinement",
+      "theme": "Belonging"
+    },
+    "the sealed vault": {
+      "motif": "confinement",
+      "theme": "Belonging"
+    },
+    "corrupting power": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "corruption of power": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "lust for power": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "the lust for power": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "power at any cost": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "control and abuse of power": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "world domination": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "selfish rulers": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "the puppet ruler": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "courage, wisdom and power": {
+      "motif": "corrupting power",
+      "theme": "Power"
+    },
+    "political corruption": {
+      "motif": "political corruption",
+      "theme": "Power"
+    },
+    "institutional corruption": {
+      "motif": "political corruption",
+      "theme": "Power"
+    },
+    "corrupt institutions": {
+      "motif": "political corruption",
+      "theme": "Power"
+    },
+    "corrupt society": {
+      "motif": "political corruption",
+      "theme": "Power"
+    },
+    "institutional failure": {
+      "motif": "political corruption",
+      "theme": "Power"
+    },
+    "political intrigue": {
+      "motif": "political corruption",
+      "theme": "Power"
+    },
+    "political ideology": {
+      "motif": "political corruption",
+      "theme": "Power"
+    },
+    "authoritarianism": {
+      "motif": "tyranny",
+      "theme": "Power"
+    },
+    "authoritarian state": {
+      "motif": "tyranny",
+      "theme": "Power"
+    },
+    "dystopian control": {
+      "motif": "tyranny",
+      "theme": "Power"
+    },
+    "escape from tyranny": {
+      "motif": "tyranny",
+      "theme": "Power"
+    },
+    "the end of tyranny": {
+      "motif": "tyranny",
+      "theme": "Power"
+    },
+    "state power and secrecy": {
+      "motif": "tyranny",
+      "theme": "Power"
+    },
+    "surveillance": {
+      "motif": "surveillance",
+      "theme": "Power"
+    },
+    "surveillance and privacy": {
+      "motif": "surveillance",
+      "theme": "Power"
+    },
+    "stalking and privacy": {
+      "motif": "surveillance",
+      "theme": "Power"
+    },
+    "conspiracy": {
+      "motif": "conspiracy",
+      "theme": "Power"
+    },
+    "government conspiracy": {
+      "motif": "conspiracy",
+      "theme": "Power"
+    },
+    "government cover-up": {
+      "motif": "conspiracy",
+      "theme": "Power"
+    },
+    "corporate conspiracy": {
+      "motif": "conspiracy",
+      "theme": "Power"
+    },
+    "secret societies": {
+      "motif": "conspiracy",
+      "theme": "Power"
+    },
+    "powerlessness": {
+      "motif": "powerlessness",
+      "theme": "Power"
+    },
+    "lack of control": {
+      "motif": "powerlessness",
+      "theme": "Power"
+    },
+    "illusion of control": {
+      "motif": "powerlessness",
+      "theme": "Power"
+    },
+    "bureaucracy": {
+      "motif": "powerlessness",
+      "theme": "Power"
+    },
+    "anti-establishment rebellion": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "rebellion against society": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "revolt against power": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "oppression and rebellion": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "resistance to oppression": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "resisting empire": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "oppression and unrest": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "uprising of the created": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "chaos and anarchy": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "distrust of authority": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "anti-establishment": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "revolution": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "revolution and its failure": {
+      "motif": "rebellion",
+      "theme": "Power"
+    },
+    "freedom": {
+      "motif": "freedom",
+      "theme": "Power"
+    },
+    "technology and freedom": {
+      "motif": "freedom",
+      "theme": "Power"
+    },
+    "persecution": {
+      "motif": "persecution",
+      "theme": "Power"
+    },
+    "war and persecution": {
+      "motif": "persecution",
+      "theme": "Power"
+    },
+    "genocide": {
+      "motif": "persecution",
+      "theme": "Power"
+    },
+    "the fallen kingdom": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "the fallen order": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "decaying kingdom": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "the invaded kingdom": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "a land under a curse": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "restoring the land": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "restoring order": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "order from chaos": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "the curse": {
+      "motif": "the fallen kingdom",
+      "theme": "Power"
+    },
+    "class divide": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "class conflict": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "class struggle": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "class division": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "class and smell": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "class solidarity": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "upstairs and downstairs": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "race and class": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "gentrification and class": {
+      "motif": "class divide",
+      "theme": "Money & class"
+    },
+    "wealth disparity": {
+      "motif": "wealth and power",
+      "theme": "Money & class"
+    },
+    "wealth and power": {
+      "motif": "wealth and power",
+      "theme": "Money & class"
+    },
+    "urban poverty": {
+      "motif": "poverty",
+      "theme": "Money & class"
+    },
+    "poverty and inequality": {
+      "motif": "poverty",
+      "theme": "Money & class"
+    },
+    "poverty and race": {
+      "motif": "poverty",
+      "theme": "Money & class"
+    },
+    "inner-city life": {
+      "motif": "poverty",
+      "theme": "Money & class"
+    },
+    "money troubles": {
+      "motif": "poverty",
+      "theme": "Money & class"
+    },
+    "debt": {
+      "motif": "poverty",
+      "theme": "Money & class"
+    },
+    "working-class struggle": {
+      "motif": "working class",
+      "theme": "Money & class"
+    },
+    "working-class misery": {
+      "motif": "working class",
+      "theme": "Money & class"
+    },
+    "labor and unions": {
+      "motif": "working class",
+      "theme": "Money & class"
+    },
+    "work and exploitation": {
+      "motif": "working class",
+      "theme": "Money & class"
+    },
+    "bad bosses": {
+      "motif": "working class",
+      "theme": "Money & class"
+    },
+    "consumerism": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "consumer society": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "consumer complacency": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "consumerism and emptiness": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "commodity fetishism": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "body as commodity": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "ownership": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "ownership of the self": {
+      "motif": "consumerism",
+      "theme": "Money & class"
+    },
+    "capitalism": {
+      "motif": "capitalism",
+      "theme": "Money & class"
+    },
+    "anti-capitalism": {
+      "motif": "capitalism",
+      "theme": "Money & class"
+    },
+    "late-stage capitalism": {
+      "motif": "capitalism",
+      "theme": "Money & class"
+    },
+    "capitalist occupation": {
+      "motif": "capitalism",
+      "theme": "Money & class"
+    },
+    "capital and the frontier": {
+      "motif": "capitalism",
+      "theme": "Money & class"
+    },
+    "corporate greed": {
+      "motif": "capitalism",
+      "theme": "Money & class"
+    },
+    "greed and the music industry": {
+      "motif": "capitalism",
+      "theme": "Money & class"
+    },
+    "corporate dystopia": {
+      "motif": "corporate dystopia",
+      "theme": "Money & class"
+    },
+    "corporate absurdity": {
+      "motif": "corporate dystopia",
+      "theme": "Money & class"
+    },
+    "corporate negligence": {
+      "motif": "corporate dystopia",
+      "theme": "Money & class"
+    },
+    "tech founder hubris": {
+      "motif": "corporate dystopia",
+      "theme": "Money & class"
+    },
+    "ambition": {
+      "motif": "ambition",
+      "theme": "Money & class"
+    },
+    "love and ambition": {
+      "motif": "ambition",
+      "theme": "Money & class"
+    },
+    "chasing dreams": {
+      "motif": "ambition",
+      "theme": "Money & class"
+    },
+    "the deferred goal": {
+      "motif": "ambition",
+      "theme": "Money & class"
+    },
+    "the city of dreams": {
+      "motif": "ambition",
+      "theme": "Money & class"
+    },
+    "social mobility": {
+      "motif": "ambition",
+      "theme": "Money & class"
+    },
+    "social commentary": {
+      "motif": "social commentary",
+      "theme": "Society"
+    },
+    "social ills": {
+      "motif": "social commentary",
+      "theme": "Society"
+    },
+    "social problems": {
+      "motif": "social commentary",
+      "theme": "Society"
+    },
+    "cultural satire": {
+      "motif": "social commentary",
+      "theme": "Society"
+    },
+    "a town in crisis": {
+      "motif": "social commentary",
+      "theme": "Society"
+    },
+    "social change": {
+      "motif": "social change",
+      "theme": "Society"
+    },
+    "cultural change": {
+      "motif": "social change",
+      "theme": "Society"
+    },
+    "social upheaval": {
+      "motif": "social change",
+      "theme": "Society"
+    },
+    "the sixties counterculture": {
+      "motif": "social change",
+      "theme": "Society"
+    },
+    "resisting change": {
+      "motif": "social change",
+      "theme": "Society"
+    },
+    "acceptance of change": {
+      "motif": "social change",
+      "theme": "Society"
+    },
+    "racism": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "racial discrimination": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "racial barriers": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "race and exclusion": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "racial justice": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "post-racial myth": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "white liberal hubris": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "white savior trope": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "white saviour": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "missing black americans": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "cool and race": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "fear of the different": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "fear of the other": {
+      "motif": "racism",
+      "theme": "Society"
+    },
+    "cultural imperialism": {
+      "motif": "colonialism",
+      "theme": "Society"
+    },
+    "orientalism": {
+      "motif": "colonialism",
+      "theme": "Society"
+    },
+    "cultural appropriation": {
+      "motif": "colonialism",
+      "theme": "Society"
+    },
+    "colonial resistance": {
+      "motif": "colonialism",
+      "theme": "Society"
+    },
+    "the american dream": {
+      "motif": "the american dream",
+      "theme": "Society"
+    },
+    "satire of american life": {
+      "motif": "the american dream",
+      "theme": "Society"
+    },
+    "american identity": {
+      "motif": "the american dream",
+      "theme": "Society"
+    },
+    "americana": {
+      "motif": "the american dream",
+      "theme": "Society"
+    },
+    "the american road": {
+      "motif": "the american dream",
+      "theme": "Society"
+    },
+    "suburbia": {
+      "motif": "suburbia",
+      "theme": "Society"
+    },
+    "suburban menace": {
+      "motif": "suburbia",
+      "theme": "Society"
+    },
+    "everyday suburban crime": {
+      "motif": "suburbia",
+      "theme": "Society"
+    },
+    "the uncanny small town": {
+      "motif": "suburbia",
+      "theme": "Society"
+    },
+    "murder in a small town": {
+      "motif": "suburbia",
+      "theme": "Society"
+    },
+    "urban decay": {
+      "motif": "urban decay",
+      "theme": "Society"
+    },
+    "abandoned facility": {
+      "motif": "urban decay",
+      "theme": "Society"
+    },
+    "decaying city": {
+      "motif": "urban decay",
+      "theme": "Society"
+    },
+    "the dark city": {
+      "motif": "urban decay",
+      "theme": "Society"
+    },
+    "industrial decay": {
+      "motif": "urban decay",
+      "theme": "Society"
+    },
+    "industrial desolation": {
+      "motif": "urban decay",
+      "theme": "Society"
+    },
+    "industrialization": {
+      "motif": "urban decay",
+      "theme": "Society"
+    },
+    "rural life": {
+      "motif": "rural life",
+      "theme": "Society"
+    },
+    "farm life": {
+      "motif": "rural life",
+      "theme": "Society"
+    },
+    "escape from modern life": {
+      "motif": "rural life",
+      "theme": "Society"
+    },
+    "television and media": {
+      "motif": "media",
+      "theme": "Society"
+    },
+    "cinema and media": {
+      "motif": "media",
+      "theme": "Society"
+    },
+    "violence in media": {
+      "motif": "media",
+      "theme": "Society"
+    },
+    "media gossip": {
+      "motif": "media",
+      "theme": "Society"
+    },
+    "information overload": {
+      "motif": "media",
+      "theme": "Society"
+    },
+    "social media status": {
+      "motif": "media",
+      "theme": "Society"
+    },
+    "cross-cultural exchange": {
+      "motif": "communication",
+      "theme": "Society"
+    },
+    "communication across language": {
+      "motif": "communication",
+      "theme": "Society"
+    },
+    "miscommunication": {
+      "motif": "communication",
+      "theme": "Society"
+    },
+    "language and meaning": {
+      "motif": "communication",
+      "theme": "Society"
+    },
+    "violence": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "brutality": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "culture of violence": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "appetite for violence": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "ritual of violence": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "hidden violence": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "violence and gore": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "desensitization to violence": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "terrorism and fear": {
+      "motif": "violence",
+      "theme": "Violence"
+    },
+    "organized crime": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "crime underworld": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "family and crime": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "gang violence": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "cops and robbers": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "crime and heists": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "crime gone wrong": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "crime and consequences": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "the drug war": {
+      "motif": "organized crime",
+      "theme": "Violence"
+    },
+    "police brutality": {
+      "motif": "police brutality",
+      "theme": "Violence"
+    },
+    "vigilantism": {
+      "motif": "vigilantism",
+      "theme": "Violence"
+    },
+    "domestic violence": {
+      "motif": "abuse",
+      "theme": "Violence"
+    },
+    "abusive mentorship": {
+      "motif": "abuse",
+      "theme": "Violence"
+    },
+    "sexual violence": {
+      "motif": "abuse",
+      "theme": "Violence"
+    },
+    "bodily violation": {
+      "motif": "abuse",
+      "theme": "Violence"
+    },
+    "being hunted": {
+      "motif": "hunter and hunted",
+      "theme": "Violence"
+    },
+    "the hunter and the hunted": {
+      "motif": "hunter and hunted",
+      "theme": "Violence"
+    },
+    "predation": {
+      "motif": "hunter and hunted",
+      "theme": "Violence"
+    },
+    "monster slaying": {
+      "motif": "hunter and hunted",
+      "theme": "Violence"
+    },
+    "myth of the old west": {
+      "motif": "the old west",
+      "theme": "Violence"
+    },
+    "the end of the old west": {
+      "motif": "the old west",
+      "theme": "Violence"
+    },
+    "outlaws": {
+      "motif": "the old west",
+      "theme": "Violence"
+    },
+    "the frontier in space": {
+      "motif": "the old west",
+      "theme": "Violence"
+    },
+    "war": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "war and its victims": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "the horrors of war": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "war and ruin": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "war and violence": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "fantasy and war": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "war and soldiers": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "war's toll": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "war between species": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "child soldiers": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "national defeat": {
+      "motif": "war",
+      "theme": "War"
+    },
+    "militarism": {
+      "motif": "militarism",
+      "theme": "War"
+    },
+    "war and warmongers": {
+      "motif": "militarism",
+      "theme": "War"
+    },
+    "escalation": {
+      "motif": "militarism",
+      "theme": "War"
+    },
+    "the futility of war": {
+      "motif": "the futility of war",
+      "theme": "War"
+    },
+    "futility of war": {
+      "motif": "the futility of war",
+      "theme": "War"
+    },
+    "war and protest": {
+      "motif": "the futility of war",
+      "theme": "War"
+    },
+    "trauma of war": {
+      "motif": "trauma of war",
+      "theme": "War"
+    },
+    "the scars of war": {
+      "motif": "trauma of war",
+      "theme": "War"
+    },
+    "veterans' suffering": {
+      "motif": "trauma of war",
+      "theme": "War"
+    },
+    "nuclear war": {
+      "motif": "nuclear war",
+      "theme": "War"
+    },
+    "nuclear apocalypse": {
+      "motif": "nuclear war",
+      "theme": "War"
+    },
+    "nuclear annihilation": {
+      "motif": "nuclear war",
+      "theme": "War"
+    },
+    "nuclear threat": {
+      "motif": "nuclear war",
+      "theme": "War"
+    },
+    "atomic age optimism": {
+      "motif": "nuclear war",
+      "theme": "War"
+    },
+    "nuclear trauma": {
+      "motif": "nuclear war",
+      "theme": "War"
+    },
+    "the cold war": {
+      "motif": "nuclear war",
+      "theme": "War"
+    },
+    "alien invasion": {
+      "motif": "alien invasion",
+      "theme": "War"
+    },
+    "invasion": {
+      "motif": "alien invasion",
+      "theme": "War"
+    },
+    "alien occupation": {
+      "motif": "alien invasion",
+      "theme": "War"
+    },
+    "galactic threat": {
+      "motif": "alien invasion",
+      "theme": "War"
+    },
+    "faith and doubt": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "faith": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "religion and faith": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "faith and the divine": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "leap of faith": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "the power of belief": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "the power of prayer": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "science and faith": {
+      "motif": "faith and doubt",
+      "theme": "Faith & myth"
+    },
+    "spirituality": {
+      "motif": "spirituality",
+      "theme": "Faith & myth"
+    },
+    "spirituality of the individual": {
+      "motif": "spirituality",
+      "theme": "Faith & myth"
+    },
+    "spiritual darkness": {
+      "motif": "spirituality",
+      "theme": "Faith & myth"
+    },
+    "animism": {
+      "motif": "spirituality",
+      "theme": "Faith & myth"
+    },
+    "music as magic": {
+      "motif": "spirituality",
+      "theme": "Faith & myth"
+    },
+    "religion and its hypocrisy": {
+      "motif": "religious hypocrisy",
+      "theme": "Faith & myth"
+    },
+    "religious hypocrisy": {
+      "motif": "religious hypocrisy",
+      "theme": "Faith & myth"
+    },
+    "preaching and ranting": {
+      "motif": "religious hypocrisy",
+      "theme": "Faith & myth"
+    },
+    "cults": {
+      "motif": "cults",
+      "theme": "Faith & myth"
+    },
+    "cults and religion": {
+      "motif": "cults",
+      "theme": "Faith & myth"
+    },
+    "religious fanaticism": {
+      "motif": "cults",
+      "theme": "Faith & myth"
+    },
+    "false gods": {
+      "motif": "cults",
+      "theme": "Faith & myth"
+    },
+    "the occult": {
+      "motif": "the occult",
+      "theme": "Faith & myth"
+    },
+    "mysticism and the occult": {
+      "motif": "the occult",
+      "theme": "Faith & myth"
+    },
+    "the occult artifact": {
+      "motif": "the occult",
+      "theme": "Faith & myth"
+    },
+    "hell and demons": {
+      "motif": "the occult",
+      "theme": "Faith & myth"
+    },
+    "technology versus demons": {
+      "motif": "the occult",
+      "theme": "Faith & myth"
+    },
+    "nazi villains": {
+      "motif": "the occult",
+      "theme": "Faith & myth"
+    },
+    "myth and religion": {
+      "motif": "myth and folklore",
+      "theme": "Faith & myth"
+    },
+    "myth-making": {
+      "motif": "myth and folklore",
+      "theme": "Faith & myth"
+    },
+    "japanese mythology": {
+      "motif": "myth and folklore",
+      "theme": "Faith & myth"
+    },
+    "dark folklore": {
+      "motif": "myth and folklore",
+      "theme": "Faith & myth"
+    },
+    "fairy tales": {
+      "motif": "myth and folklore",
+      "theme": "Faith & myth"
+    },
+    "cosmic horror": {
+      "motif": "cosmic horror",
+      "theme": "The unknown"
+    },
+    "cosmic doom": {
+      "motif": "cosmic horror",
+      "theme": "The unknown"
+    },
+    "ancient evil": {
+      "motif": "cosmic horror",
+      "theme": "The unknown"
+    },
+    "fear of the unknown": {
+      "motif": "fear of the unknown",
+      "theme": "The unknown"
+    },
+    "the unknowable alien": {
+      "motif": "fear of the unknown",
+      "theme": "The unknown"
+    },
+    "incomprehensible evil": {
+      "motif": "fear of the unknown",
+      "theme": "The unknown"
+    },
+    "the monster beyond": {
+      "motif": "fear of the unknown",
+      "theme": "The unknown"
+    },
+    "unstoppable evil": {
+      "motif": "fear of the unknown",
+      "theme": "The unknown"
+    },
+    "the final girl": {
+      "motif": "fear of the unknown",
+      "theme": "The unknown"
+    },
+    "the uncanny": {
+      "motif": "the uncanny",
+      "theme": "The unknown"
+    },
+    "science and the supernatural": {
+      "motif": "the supernatural",
+      "theme": "The unknown"
+    },
+    "the supernatural sea": {
+      "motif": "the supernatural",
+      "theme": "The unknown"
+    },
+    "the ghost ship": {
+      "motif": "the supernatural",
+      "theme": "The unknown"
+    },
+    "the haunted house": {
+      "motif": "the supernatural",
+      "theme": "The unknown"
+    },
+    "monstrousness": {
+      "motif": "monsters",
+      "theme": "The unknown"
+    },
+    "monstrosity": {
+      "motif": "monsters",
+      "theme": "The unknown"
+    },
+    "giants and scale": {
+      "motif": "monsters",
+      "theme": "The unknown"
+    },
+    "monstrous transformation": {
+      "motif": "monsters",
+      "theme": "The unknown"
+    },
+    "the monstrous feminine": {
+      "motif": "monsters",
+      "theme": "The unknown"
+    },
+    "the undead": {
+      "motif": "monsters",
+      "theme": "The unknown"
+    },
+    "war as a vampire": {
+      "motif": "monsters",
+      "theme": "The unknown"
+    },
+    "body horror": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "bodily transformation": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "biomechanical horror": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "parasitic infection": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "mutation": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "bodily invasion": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "reproduction as horror": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "abjection": {
+      "motif": "body horror",
+      "theme": "The unknown"
+    },
+    "first contact": {
+      "motif": "first contact",
+      "theme": "The unknown"
+    },
+    "alien coexistence": {
+      "motif": "first contact",
+      "theme": "The unknown"
+    },
+    "forbidden knowledge": {
+      "motif": "forbidden knowledge",
+      "theme": "The unknown"
+    },
+    "limits of science": {
+      "motif": "forbidden knowledge",
+      "theme": "The unknown"
+    },
+    "limits of reason": {
+      "motif": "forbidden knowledge",
+      "theme": "The unknown"
+    },
+    "humanity of machines": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "machines and humanity": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "man and machine": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "machine consciousness": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "machine intelligence": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "artificial intelligence": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "origin of consciousness": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "exploited artificial beings": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "artificial love": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "creator and creation": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "women as machines": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "collective consciousness": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "merging of souls": {
+      "motif": "humanity of machines",
+      "theme": "Technology"
+    },
+    "rogue ai": {
+      "motif": "rogue ai",
+      "theme": "Technology"
+    },
+    "danger of ai": {
+      "motif": "rogue ai",
+      "theme": "Technology"
+    },
+    "machine uprising": {
+      "motif": "rogue ai",
+      "theme": "Technology"
+    },
+    "control by machines": {
+      "motif": "rogue ai",
+      "theme": "Technology"
+    },
+    "technology turned against humanity": {
+      "motif": "rogue ai",
+      "theme": "Technology"
+    },
+    "machines consuming people": {
+      "motif": "rogue ai",
+      "theme": "Technology"
+    },
+    "technology versus humanity": {
+      "motif": "technology versus humanity",
+      "theme": "Technology"
+    },
+    "technology and humanity": {
+      "motif": "technology versus humanity",
+      "theme": "Technology"
+    },
+    "technology and the self": {
+      "motif": "technology versus humanity",
+      "theme": "Technology"
+    },
+    "technology and identity": {
+      "motif": "technology versus humanity",
+      "theme": "Technology"
+    },
+    "technology gone wrong": {
+      "motif": "technology versus humanity",
+      "theme": "Technology"
+    },
+    "dangerous technology": {
+      "motif": "technology versus humanity",
+      "theme": "Technology"
+    },
+    "science gone wrong": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "human experimentation": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "the mad scientist": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "playing god": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "experimentation": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "genetic perfection": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "genetic identity": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "ingenuity and folly": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "ingenuity": {
+      "motif": "science gone wrong",
+      "theme": "Technology"
+    },
+    "transhumanism": {
+      "motif": "transhumanism",
+      "theme": "Technology"
+    },
+    "the body as machine": {
+      "motif": "transhumanism",
+      "theme": "Technology"
+    },
+    "cyberpunk": {
+      "motif": "transhumanism",
+      "theme": "Technology"
+    },
+    "hacker culture": {
+      "motif": "hacking",
+      "theme": "Technology"
+    },
+    "hacking and technology": {
+      "motif": "hacking",
+      "theme": "Technology"
+    },
+    "learning to code": {
+      "motif": "hacking",
+      "theme": "Technology"
+    },
+    "environmental destruction": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "environmental damage": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "environmental concern": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "environmental collapse": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "ecological collapse": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "pollution": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "waste and landfill": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "eco-resistance": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "nature and environment": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "machinery against nature": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "scarce resources": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "extinction": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "the last of its kind": {
+      "motif": "environmental destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "nature versus civilization": {
+      "motif": "nature versus civilization",
+      "theme": "Nature & apocalypse"
+    },
+    "nature and technology": {
+      "motif": "nature versus civilization",
+      "theme": "Nature & apocalypse"
+    },
+    "apocalypse": {
+      "motif": "apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "creation and destruction": {
+      "motif": "apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "a world in turmoil": {
+      "motif": "apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "preventing catastrophe": {
+      "motif": "apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "escape from destruction": {
+      "motif": "apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "humanity's self-destruction": {
+      "motif": "humanity's self-destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "cycle of destruction": {
+      "motif": "humanity's self-destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "humanity on the brink": {
+      "motif": "humanity's self-destruction",
+      "theme": "Nature & apocalypse"
+    },
+    "post-apocalypse": {
+      "motif": "post-apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "post-apocalyptic survival": {
+      "motif": "post-apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "life after the apocalypse": {
+      "motif": "post-apocalypse",
+      "theme": "Nature & apocalypse"
+    },
+    "dystopia": {
+      "motif": "dystopia",
+      "theme": "Nature & apocalypse"
+    },
+    "the search for utopia": {
+      "motif": "dystopia",
+      "theme": "Nature & apocalypse"
+    },
+    "dystopian future": {
+      "motif": "dystopia",
+      "theme": "Nature & apocalypse"
+    },
+    "dystopian futures": {
+      "motif": "dystopia",
+      "theme": "Nature & apocalypse"
+    },
+    "urban dystopia": {
+      "motif": "dystopia",
+      "theme": "Nature & apocalypse"
+    },
+    "dystopian city": {
+      "motif": "dystopia",
+      "theme": "Nature & apocalypse"
+    },
+    "fallen civilizations": {
+      "motif": "fallen civilizations",
+      "theme": "Nature & apocalypse"
+    },
+    "extinct civilizations": {
+      "motif": "fallen civilizations",
+      "theme": "Nature & apocalypse"
+    },
+    "ruins of a lost world": {
+      "motif": "fallen civilizations",
+      "theme": "Nature & apocalypse"
+    },
+    "lost civilisation": {
+      "motif": "fallen civilizations",
+      "theme": "Nature & apocalypse"
+    },
+    "history and future of mankind": {
+      "motif": "fallen civilizations",
+      "theme": "Nature & apocalypse"
+    },
+    "fame": {
+      "motif": "fame",
+      "theme": "Art & fame"
+    },
+    "the rise to fame": {
+      "motif": "fame",
+      "theme": "Art & fame"
+    },
+    "fame and mental illness": {
+      "motif": "fame",
+      "theme": "Art & fame"
+    },
+    "media and celebrity": {
+      "motif": "fame",
+      "theme": "Art & fame"
+    },
+    "idol culture": {
+      "motif": "fame",
+      "theme": "Art & fame"
+    },
+    "obsessive fandom": {
+      "motif": "fame",
+      "theme": "Art & fame"
+    },
+    "the artist": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "art versus pop": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "art and the gritty": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "creative conflict": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "unfinished creation": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "the myth of genius": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "technology and creativity": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "sacrificing relationships": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "band breakup": {
+      "motif": "the artist",
+      "theme": "Art & fame"
+    },
+    "music history": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "preserving jazz": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "tribute to musical heritage": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "roots music": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "african rhythms": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "fusing black and white styles": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "rock and funk fusion": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "return to melody": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "southern roots": {
+      "motif": "musical heritage",
+      "theme": "Art & fame"
+    },
+    "therapy through music": {
+      "motif": "music",
+      "theme": "Art & fame"
+    },
+    "music made by machines": {
+      "motif": "music",
+      "theme": "Art & fame"
+    },
+    "improvisation": {
+      "motif": "music",
+      "theme": "Art & fame"
+    },
+    "metafiction": {
+      "motif": "metafiction",
+      "theme": "Art & fame"
+    },
+    "breaking the fourth wall": {
+      "motif": "metafiction",
+      "theme": "Art & fame"
+    },
+    "postmodern pastiche": {
+      "motif": "metafiction",
+      "theme": "Art & fame"
+    },
+    "incomprehensible plots": {
+      "motif": "metafiction",
+      "theme": "Art & fame"
+    },
+    "mature storytelling": {
+      "motif": "metafiction",
+      "theme": "Art & fame"
+    },
+    "noir and art deco": {
+      "motif": "metafiction",
+      "theme": "Art & fame"
+    },
+    "dark humor": {
+      "motif": "dark comedy",
+      "theme": "Art & fame"
+    },
+    "comedy as a mask for pain": {
+      "motif": "dark comedy",
+      "theme": "Art & fame"
+    },
+    "how comedians find material": {
+      "motif": "dark comedy",
+      "theme": "Art & fame"
+    },
+    "breaking convention": {
+      "motif": "breaking convention",
+      "theme": "Art & fame"
+    },
+    "breaking with tradition": {
+      "motif": "breaking convention",
+      "theme": "Art & fame"
+    },
+    "creative freedom": {
+      "motif": "breaking convention",
+      "theme": "Art & fame"
+    },
+    "dream and reality": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "dreams and reality": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "reality and dreams": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "dreams": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "dreams and nightmares": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "dreamscapes": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "dreamscape": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "shared dreaming": {
+      "motif": "dream and reality",
+      "theme": "Reality & dreams"
+    },
+    "reality and illusion": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "hallucination and reality": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "imagination versus reality": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "nature of reality": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "blurred reality": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "ambiguity of reality": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "multiple realities": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "subjective truth": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "ambiguity": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "altered consciousness": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "spiritual ecstasy": {
+      "motif": "reality and illusion",
+      "theme": "Reality & dreams"
+    },
+    "imagination": {
+      "motif": "imagination",
+      "theme": "Reality & dreams"
+    },
+    "pure imagination": {
+      "motif": "imagination",
+      "theme": "Reality & dreams"
+    },
+    "the wonder of imagination": {
+      "motif": "imagination",
+      "theme": "Reality & dreams"
+    },
+    "worlds inside paintings": {
+      "motif": "imagination",
+      "theme": "Reality & dreams"
+    },
+    "separate worlds": {
+      "motif": "other worlds",
+      "theme": "Reality & dreams"
+    },
+    "other dimensions": {
+      "motif": "other worlds",
+      "theme": "Reality & dreams"
+    },
+    "glitch worlds": {
+      "motif": "other worlds",
+      "theme": "Reality & dreams"
+    },
+    "labyrinths": {
+      "motif": "other worlds",
+      "theme": "Reality & dreams"
+    },
+    "infinite possibilities": {
+      "motif": "other worlds",
+      "theme": "Reality & dreams"
+    },
+    "surrealism": {
+      "motif": "surrealism",
+      "theme": "Reality & dreams"
+    },
+    "the surreal everyday": {
+      "motif": "surrealism",
+      "theme": "Reality & dreams"
+    },
+    "surreal experience": {
+      "motif": "surrealism",
+      "theme": "Reality & dreams"
+    },
+    "exploration": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "exploration and discovery": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "space exploration": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "exploring an alien world": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "forbidden land": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "exploration and play": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "space adventure": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "adventure and escapism": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "airports and transit": {
+      "motif": "exploration",
+      "theme": "Adventure"
+    },
+    "escape": {
+      "motif": "escape",
+      "theme": "Adventure"
+    },
+    "escape and rescue": {
+      "motif": "escape",
+      "theme": "Adventure"
+    },
+    "escape and survival": {
+      "motif": "escape",
+      "theme": "Adventure"
+    },
+    "the rescue quest": {
+      "motif": "the quest",
+      "theme": "Adventure"
+    },
+    "rescuing the princess": {
+      "motif": "the quest",
+      "theme": "Adventure"
+    },
+    "the treasure hunt": {
+      "motif": "the quest",
+      "theme": "Adventure"
+    },
+    "treasure hunting": {
+      "motif": "the quest",
+      "theme": "Adventure"
+    },
+    "the maze chase": {
+      "motif": "the quest",
+      "theme": "Adventure"
+    },
+    "turning the tables": {
+      "motif": "the quest",
+      "theme": "Adventure"
+    },
+    "survival": {
+      "motif": "survival",
+      "theme": "Adventure"
+    },
+    "survival and castaways": {
+      "motif": "survival",
+      "theme": "Adventure"
+    },
+    "perseverance": {
+      "motif": "perseverance",
+      "theme": "Adventure"
+    },
+    "climbing as struggle": {
+      "motif": "perseverance",
+      "theme": "Adventure"
+    },
+    "falling and rising": {
+      "motif": "perseverance",
+      "theme": "Adventure"
+    },
+    "self-testing": {
+      "motif": "perseverance",
+      "theme": "Adventure"
+    },
+    "learning by doing": {
+      "motif": "perseverance",
+      "theme": "Adventure"
+    },
+    "clearing space": {
+      "motif": "perseverance",
+      "theme": "Adventure"
+    },
+    "restoration": {
+      "motif": "perseverance",
+      "theme": "Adventure"
+    }
+  },
+  "blurbs": {
+    "isolation": "Being cut off from other people, by choice, circumstance or force.",
+    "humanity of machines": "Machines that think or feel, and whether that makes them people.",
+    "coming of age": "Growing from child to adult, and what is gained and given up on the way.",
+    "the double": "A self split in two: a twin, a shadow, an alter ego or a darker other half.",
+    "memory": "How people remember, forget and rebuild the past, and what that does to who they are.",
+    "grief": "Living with the death or loss of someone loved.",
+    "mortality": "Facing the fact that everyone and everything dies.",
+    "nostalgia": "Longing for an earlier time, often one remembered better than it was.",
+    "madness": "A mind coming apart under pressure, fear or guilt.",
+    "environmental destruction": "The damage people do to the natural world, and the fight to protect it.",
+    "the fallen kingdom": "A once-great realm in decline, and the effort to restore or survive it.",
+    "alienation": "Feeling estranged from society, from others or from one's own life.",
+    "sacrifice": "Giving up something precious, often one's life, for others or a cause.",
+    "rebellion": "Rising up against oppression, empire or authority.",
+    "racism": "Racial prejudice and discrimination, and the struggle for justice.",
+    "betrayal": "Trust broken by a friend, lover, family member or the people in charge.",
+    "time travel": "Moving through time, and the urge to undo or rewrite what happened.",
+    "self-discovery": "Finding out who one really is and learning to accept it.",
+    "reality and illusion": "Uncertainty about what is real and what is imagined or false.",
+    "consumerism": "Buying and owning as a way of life, and the emptiness it can leave.",
+    "faith and doubt": "Belief in a god or higher power, and the questions that test it.",
+    "violence": "Brutality and bloodshed, and how people and cultures come to accept them.",
+    "heartbreak": "Love that ends, falters or turns sour.",
+    "class divide": "The gulf between rich and poor, and the conflict it breeds.",
+    "science gone wrong": "Experiments and inventions that escape their makers' control.",
+    "exploration": "Venturing into unknown lands, worlds or space to discover what is there.",
+    "war": "Armed conflict and what it does to soldiers, civilians and nations.",
+    "redemption": "Making up for past wrongs and earning a second chance.",
+    "gender roles": "What society expects of women and men, and the push against it.",
+    "greed": "Wanting more money, land or things than one needs, whatever the cost.",
+    "organized crime": "Gangs, mobs and heists, and life inside the criminal underworld.",
+    "friendship": "Bonds between friends, including unlikely ones that cross divides.",
+    "identity": "Who someone is, and what happens when that is questioned or lost.",
+    "corrupting power": "The hunger for power and how it corrupts those who hold it.",
+    "honor": "Codes of honour, loyalty and duty.",
+    "revenge": "The drive to pay back a wrong, and what it costs the one who seeks it.",
+    "fame": "Celebrity, its rewards and how it warps the people who chase it.",
+    "addiction": "Dependence on drugs, drink or other habits, and the struggle to break free.",
+    "good versus evil": "A clear struggle between light and darkness, right and wrong.",
+    "urban decay": "Cities and industry left to rot, and the people who live among the ruins.",
+    "paranoia": "Suspicion that others are watching, lying or plotting.",
+    "capitalism": "Markets, profit and the systems built on them, often under critique.",
+    "fate and free will": "Whether lives are written in advance or chosen freely.",
+    "dream and reality": "Dreams that bleed into waking life until the two are hard to tell apart.",
+    "moral ambiguity": "Heroes and villains who are not easy to tell apart.",
+    "love": "Romantic love and its power to change people.",
+    "the artist": "The life, struggles and ego of people who make art.",
+    "musical heritage": "Honouring and remixing the musical traditions that came before.",
+    "dread": "A creeping sense of menace and danger.",
+    "corporate dystopia": "A world run by companies, where profit outranks people.",
+    "perseverance": "Pushing on through failure and hardship.",
+    "ambition": "The hunger to rise, achieve or make it, and what it demands.",
+    "love and loss": "Love shaped by longing, distance or the loss of the beloved.",
+    "nuclear war": "The threat and aftermath of atomic war.",
+    "the reluctant hero": "Ordinary or unwilling people called to act heroically.",
+    "sexuality": "Desire, sex and sexual awakening or repression.",
+    "body horror": "The body invaded, mutated or transformed in grotesque ways.",
+    "childhood": "The wonder, play and adventures of being a child.",
+    "masculinity": "What it means to be a man, and the pressures that come with it.",
+    "spirituality": "A personal search for the sacred outside or beyond religion.",
+    "apocalypse": "The end of the world, or the fight to stop it.",
+    "moral choice": "Hard decisions between right and wrong, with no easy way out.",
+    "temptation": "Desire, pleasure and excess that pull people from what they know is right.",
+    "kindness": "Compassion and doing good for others, even at a cost.",
+    "conspiracy": "Secret plots by governments, companies or hidden groups.",
+    "plague": "Disease and contagion spreading through a population.",
+    "insecurity": "Self-doubt, vulnerability and self-loathing.",
+    "rogue ai": "Artificial intelligence that turns against the people who made it.",
+    "political corruption": "Rot in governments and institutions meant to serve people.",
+    "guilt": "The weight of having done wrong, or of having survived.",
+    "the afterlife": "What waits after death: the underworld, purgatory or the spirit world.",
+    "existentialism": "The search for meaning in a life that may have none.",
+    "confinement": "Being trapped, imprisoned or walled in.",
+    "monsters": "Monsters, monstrous transformation and what makes something monstrous.",
+    "alien invasion": "Beings from elsewhere arriving to conquer, occupy or destroy.",
+    "companionship": "The comfort of company and human connection, even with strangers.",
+    "dysfunctional family": "Families that wound, divide or fall apart.",
+    "regret": "Looking back on mistakes and paths not taken.",
+    "social commentary": "Stories that hold up a mirror to the problems of their society.",
+    "family": "The ties of family and the effort to protect them.",
+    "death and rebirth": "Endings that lead to new beginnings, and life returning from death.",
+    "depression": "Low mood, numbness and the feeling of living on autopilot.",
+    "the unconscious": "The hidden parts of the mind and the desires that drive people.",
+    "technology versus humanity": "Technology that changes, threatens or erodes what makes people human.",
+    "fear of the unknown": "Terror of what cannot be seen, known or stopped.",
+    "the passage of time": "Time moving on, and the changes and decay it brings.",
+    "social change": "Societies shifting, and the people who welcome or resist it.",
+    "the occult": "Demons, dark magic and secret mystical arts.",
+    "metafiction": "Works that play with their own form or speak to the audience.",
+    "home": "Home and homeland, and the pain of losing or leaving them.",
+    "media": "Television, film and news, and how they shape what people think.",
+    "trauma": "Lasting wounds from past harm, and the effort to heal.",
+    "dystopia": "Oppressive future societies and failed utopias.",
+    "the quest": "A journey to rescue someone or find a treasure.",
+    "absent parents": "Parents who are missing, neglectful or estranged.",
+    "time loop": "Time that repeats, and history and cycles that come round again.",
+    "tyranny": "Authoritarian rule and life under a controlling state.",
+    "family dynasty": "Powerful families fighting over inheritance, succession and a family curse.",
+    "poverty": "Life with little money, debt and hardship.",
+    "exile": "Being driven from home or left behind, and living as a stranger.",
+    "cosmic horror": "Ancient, vast forces that dwarf humanity and defy understanding.",
+    "father and son": "The bond, rivalry and legacy between fathers and their children.",
+    "motherhood": "Mothers and their children, and the weight of raising them.",
+    "choice and consequence": "Decisions that ripple outward and cannot be taken back.",
+    "despair": "Deep hopelessness and sorrow.",
+    "imagination": "The power to invent worlds and see beyond the ordinary.",
+    "hope": "Holding on to the belief that things can get better.",
+    "parenthood": "Raising children, and the fears and duties it brings.",
+    "the supernatural": "Ghosts, hauntings and forces beyond natural law.",
+    "mental illness": "Mental illness, its treatment and how society handles it.",
+    "working class": "The lives and struggles of ordinary working people.",
+    "player choice": "Games that hand players the power to shape the story.",
+    "myth and folklore": "Myths, legends and fairy tales, and how they are made.",
+    "other worlds": "Separate dimensions, mazes and worlds that lie beside our own.",
+    "fallen civilizations": "Lost and extinct civilizations and the ruins they left.",
+    "hidden identity": "Disguise, infiltration and people mistaken for someone else.",
+    "suburbia": "The menace and secrets beneath quiet suburbs and small towns.",
+    "the american dream": "The promise and myth of American life and success.",
+    "disillusionment": "Losing faith in ideals and growing cynical.",
+    "masks and personas": "Masks, alter egos and the selves people perform.",
+    "chance": "Coincidence, luck and the accidents that bind lives together.",
+    "obsession": "A fixation that consumes everything else.",
+    "survival": "Staying alive against hostile people, places or nature.",
+    "forgiveness": "Letting go of a wrong, and the reconciliation and mercy that can follow.",
+    "forbidden knowledge": "Things people are not meant to know, and the price of learning them.",
+    "nihilism": "The belief that nothing has meaning or value.",
+    "mind control": "Minds conditioned, programmed or taken over by others.",
+    "music": "Music as a force in itself: healing, improvised or made by machines.",
+    "belonging": "The need to be part of a community or group.",
+    "siblings": "Bonds between brothers and sisters.",
+    "powerlessness": "Being unable to control one's own life or the system around it.",
+    "empathy": "Understanding and feeling with others across difference.",
+    "moral corruption": "Good people and heroes who fall into wrongdoing.",
+    "lies and deception": "Lies and illusions used to manipulate others.",
+    "ennui": "Boredom and aimlessness in everyday life.",
+    "hunter and hunted": "Predators, prey and the chase between them.",
+    "cults": "Cults, false gods and religious fanaticism.",
+    "the old west": "The frontier, its outlaws and the myth built around them.",
+    "immigration": "Leaving one country for another and building a life there.",
+    "communication": "Language, translation and the difficulty of understanding each other.",
+    "abuse": "Abuse of power over others, at home or in private.",
+    "human cruelty": "The cruelty and hatred people inflict on each other.",
+    "black identity": "Black life and identity, and its history of struggle.",
+    "secrets": "Hidden truths and the secrets families and nations keep.",
+    "colonialism": "Empire, cultural domination and resistance to it.",
+    "the uncanny": "The familiar made strange and unsettling.",
+    "freedom": "The desire to live without constraint or control.",
+    "suicide": "Taking one's own life, and the grief left behind.",
+    "humanity's self-destruction": "People bringing ruin on themselves, again and again.",
+    "persecution": "People hunted or destroyed for who they are.",
+    "militarism": "The glorification and escalation of war.",
+    "religious hypocrisy": "Religion that preaches one thing and does another.",
+    "immortality": "The wish to live forever, and its cost.",
+    "missing children": "Children who vanish or are taken.",
+    "dark comedy": "Humour drawn from pain, darkness and despair.",
+    "the outsider": "People who live on the edges of society.",
+    "the search for truth": "Investigating mysteries and uncovering what really happened.",
+    "surveillance": "Being watched, tracked and stripped of privacy.",
+    "transhumanism": "Bodies and minds enhanced or replaced by technology.",
+    "introspection": "Looking inward, seeking calm and self-understanding.",
+    "escape": "Breaking free from danger, captivity or a hostile place.",
+    "trauma of war": "The lasting scars war leaves on veterans and survivors.",
+    "loss of innocence": "The moment childhood innocence is lost for good.",
+    "the futility of war": "War as senseless, wasteful and impossible to win.",
+    "breaking convention": "Breaking with tradition and rules in search of creative freedom.",
+    "teamwork": "Working together and building something as a group.",
+    "hacking": "Hackers, code and the culture around them.",
+    "post-apocalypse": "Life and survival after civilisation has fallen.",
+    "rural life": "Life in the country, on farms and away from modern cities.",
+    "surrealism": "Dreamlike, irrational experiences that unsettle ordinary life.",
+    "national identity": "What a nation believes about itself and its people."
+  }
+}

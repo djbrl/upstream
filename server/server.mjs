@@ -4,8 +4,8 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname } from "node:path";
 import { Database } from "@relate/relate";
-import { room, search, chain, roots, kin, like, visit, likes, liked, suggest, validViewer } from "../lib/graph.mjs";
-import { summaryOf, mediaOf } from "../lib/wiki.mjs";
+import { room, search, chain, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins } from "../lib/graph.mjs";
+import { summaryOf, mediaOf, posterOf } from "../lib/wiki.mjs";
 import { readInto, canRead } from "./read.mjs";
 
 const PORT = Number(process.env.PORT ?? 4500);
@@ -19,6 +19,7 @@ const json = (res, status, body) => {
   res.end(JSON.stringify(body, (_, v) => (typeof v === "bigint" ? Number(v) : v)));
 };
 const QID = /^Q\d+$/;
+const MOTIF_ID = /^[a-z0-9-]{1,60}$/;
 
 // Summaries and free images are fetched the first time a room opens, then kept in the file.
 async function withMedia(r) {
@@ -58,8 +59,17 @@ async function api(req, res, url) {
     if (!r) return json(res, 404, { error: "Not on the map yet." });
     const viewer = req.headers["x-viewer"];
     const full = await withMedia(await withSummary(r));
-    return json(res, 200, { ...full, roots: roots(conn, parts[2]), kin: kin(conn, parts[2]), liked: validViewer(viewer) ? liked(conn, viewer, parts[2]) : false, canRead: canRead() });
+    const q = parts[2];
+    return json(res, 200, { ...full, roots: roots(conn, q), kin: kin(conn, q), motifs: motifsOf(conn, q), twins: twinsOf(conn, q), peers: peers(conn, q), liked: validViewer(viewer) ? liked(conn, viewer, q) : false, canRead: canRead() });
   }
+  // What sits around a work, by medium, and the motifs running through it: asked for separately
+  // because walking three steps out takes longer than the room itself.
+  if (parts[1] === "around" && QID.test(parts[2] ?? "")) return json(res, 200, { reach: reach(conn, parts[2]), motifs: motifsAround(conn, parts[2]) });
+  if (parts[1] === "motif" && MOTIF_ID.test(parts[2] ?? "")) {
+    const m = motif(conn, parts[2]);
+    return m ? json(res, 200, m) : json(res, 404, { error: "No such motif." });
+  }
+  if (parts[1] === "themes") return json(res, 200, { themes: themes(conn), clusters: clusters(conn), twins: topTwins(conn) });
   if (parts[1] === "chain") {
     const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
     if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two works." });
@@ -76,6 +86,21 @@ async function api(req, res, url) {
     if (parts[1] === "like") like(conn, viewer, b.qid, Boolean(b.on));
     else visit(conn, viewer, b.qid, QID.test(b.from ?? "") ? b.from : null);
     return json(res, 200, { ok: true });
+  }
+  if (parts[1] === "posters") {
+    const qids = (url.searchParams.get("q") ?? "").split(",").filter((q) => QID.test(q)).slice(0, 80);
+    const rows = conn.query("UNWIND $qids AS q MATCH (e:Entity {qid: q}) RETURN e.qid AS qid, e.title AS title, e.poster AS poster", { qids }).rows;
+    // Fetched once per work and kept in the file, a few at a time to stay polite to Wikipedia.
+    const missing = rows.filter((r) => r.poster == null);
+    for (let i = 0; i < missing.length; i += 4) {
+      await Promise.all(
+        missing.slice(i, i + 4).map(async (r) => {
+          r.poster = await posterOf(r.title);
+          conn.query("MATCH (e:Entity {qid: $qid}) SET e.poster = $poster", { qid: r.qid, poster: r.poster });
+        }),
+      );
+    }
+    return json(res, 200, Object.fromEntries(rows.map((r) => [r.qid, r.poster || null])));
   }
   if (parts[1] === "random") {
     const rows = conn.query("MATCH (e:Entity {seed: true})-[r:INSPIRED_BY|ADAPTS|SUCCEEDS|REFERENCES]-() WITH e, count(r) AS n WHERE n >= 6 RETURN e.qid AS qid").rows;

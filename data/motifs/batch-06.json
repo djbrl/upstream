@@ -1,0 +1,932 @@
+[
+ {
+  "qid": "Q1041427",
+  "motif": "religion and faith",
+  "evidence": "stated",
+  "quote": "that allowed McMillen to showcase his feelings about both positive and negative aspects of religion"
+ },
+ {
+  "qid": "Q1041427",
+  "motif": "religious fanaticism",
+  "evidence": "depicted",
+  "quote": "Isaac's mother receives a message from God demanding the life of her son as proof of her faith"
+ },
+ {
+  "qid": "Q1041427",
+  "motif": "sacrifice",
+  "evidence": "depicted",
+  "quote": "it still questions her devotion and tells her to sacrifice her son"
+ },
+ {
+  "qid": "Q1041427",
+  "motif": "parental betrayal",
+  "evidence": "depicted",
+  "quote": "She agrees, grabs a butcher's knife from the kitchen, and walks to Isaac's room, preparing to sacrifice him."
+ },
+ {
+  "qid": "Q1041427",
+  "motif": "sin and guilt",
+  "evidence": "depicted",
+  "quote": "corrupted with sin and needs to be saved"
+ },
+ {
+  "qid": "Q1041427",
+  "motif": "childhood trauma",
+  "evidence": "depicted",
+  "quote": "ranging from rejection from his mother and humiliation from his peers to a scenario involving his death"
+ },
+ {
+  "qid": "Q112761982",
+  "motif": "grief",
+  "evidence": "stated",
+  "quote": "scars and ghosts and grief, women without men"
+ },
+ {
+  "qid": "Q112761982",
+  "motif": "family trauma",
+  "evidence": "stated",
+  "quote": "while dealing with his own pain and family trauma"
+ },
+ {
+  "qid": "Q112761982",
+  "motif": "suicide and loss",
+  "evidence": "depicted",
+  "quote": "inherits his family's Italian beef sandwich shop after his older brother Michael's suicide"
+ },
+ {
+  "qid": "Q112761982",
+  "motif": "addiction",
+  "evidence": "stated",
+  "quote": "addiction and intergenerational transfer of maladaptive behaviors"
+ },
+ {
+  "qid": "Q112761982",
+  "motif": "masculinity",
+  "evidence": "stated",
+  "quote": "masculinity and father figures"
+ },
+ {
+  "qid": "Q112761982",
+  "motif": "teamwork",
+  "evidence": "stated",
+  "quote": "team sports and collaboration"
+ },
+ {
+  "qid": "Q112761982",
+  "motif": "gentrification and class",
+  "evidence": "stated",
+  "quote": "gentrification and class warfare"
+ },
+ {
+  "qid": "Q1205051",
+  "motif": "blurred reality",
+  "evidence": "stated",
+  "quote": "The film deals with the blurring of the line between fantasy and reality"
+ },
+ {
+  "qid": "Q1205051",
+  "motif": "fragmented identity",
+  "evidence": "stated",
+  "quote": "exploring the fragmentation of identity and the instability of perception in modern media culture"
+ },
+ {
+  "qid": "Q1205051",
+  "motif": "voyeurism",
+  "evidence": "stated",
+  "quote": "preoccupation with perception, identity, voyeurism, and performance"
+ },
+ {
+  "qid": "Q1205051",
+  "motif": "obsessive fandom",
+  "evidence": "depicted",
+  "quote": "As she becomes a victim of stalking by her obsessive fan, gruesome murders take place"
+ },
+ {
+  "qid": "Q1205051",
+  "motif": "the double",
+  "evidence": "depicted",
+  "quote": "is repeatedly visited by an apparition of her former idol self, who claims to be \"the real Mima.\""
+ },
+ {
+  "qid": "Q1205051",
+  "motif": "idol culture",
+  "evidence": "stated",
+  "quote": "themes related to pop idols and their performances as impacting the gaze"
+ },
+ {
+  "qid": "Q1205051",
+  "motif": "consumer society",
+  "evidence": "stated",
+  "quote": "\"critique of the consumer society of contemporary Japan.\""
+ },
+ {
+  "qid": "Q135465",
+  "motif": "subjective truth",
+  "evidence": "stated",
+  "quote": "Due to its emphasis on the subjectivity of truth and the uncertainty of factual accuracy"
+ },
+ {
+  "qid": "Q135465",
+  "motif": "multiple realities",
+  "evidence": "stated",
+  "quote": "exploration of multiple realities rather than an exposition of a particular truth"
+ },
+ {
+  "qid": "Q135465",
+  "motif": "lies and self-image",
+  "evidence": "stated",
+  "quote": "the dishonest retelling of the events in which everyone shows their ideal self by lying"
+ },
+ {
+  "qid": "Q135465",
+  "motif": "honor and shame",
+  "evidence": "depicted",
+  "quote": "Ashamed of her dishonor, the wife asks Tajōmaru to fight with her husband"
+ },
+ {
+  "qid": "Q135465",
+  "motif": "national defeat",
+  "evidence": "stated",
+  "quote": "Rashomon has been read by some as an allegory of the defeat of Japan at the end of World War II"
+ },
+ {
+  "qid": "Q135465",
+  "motif": "sexual violence",
+  "evidence": "depicted",
+  "quote": "The film depicts the rape of a woman and the murder of her samurai husband"
+ },
+ {
+  "qid": "Q15648198",
+  "motif": "perfectionism",
+  "evidence": "stated",
+  "quote": "The film explores concepts of perfectionism, dedication, and success, and deconstructs the concept of ambition."
+ },
+ {
+  "qid": "Q15648198",
+  "motif": "ambition",
+  "evidence": "stated",
+  "quote": "It focuses on an ambitious music student and aspiring jazz drummer (Teller), who is pushed to his limit by his abusive instructor (Simmons)."
+ },
+ {
+  "qid": "Q15648198",
+  "motif": "abusive mentorship",
+  "evidence": "depicted",
+  "quote": "Fletcher is relentlessly strict and abuses students verbally, physically, and psychologically"
+ },
+ {
+  "qid": "Q15648198",
+  "motif": "obsessive practice",
+  "evidence": "depicted",
+  "quote": "Determined to impress Fletcher, Andrew excessively practices, often until his hands bleed."
+ },
+ {
+  "qid": "Q15648198",
+  "motif": "the myth of genius",
+  "evidence": "stated",
+  "quote": "Whiplash distorted jazz history and promoted a misleading idea of genius"
+ },
+ {
+  "qid": "Q15648198",
+  "motif": "sacrificing relationships",
+  "evidence": "depicted",
+  "quote": "Andrew's single-mindedness toward music leads to him clashing with his family and breaking up with his girlfriend Nicole."
+ },
+ {
+  "qid": "Q16685323",
+  "motif": "moral struggle",
+  "evidence": "stated",
+  "quote": "The design team emphasized southern Louisiana's industrial landscape because it reflected the characters' traits and moral struggles."
+ },
+ {
+  "qid": "Q16685323",
+  "motif": "spiritual darkness",
+  "evidence": "depicted",
+  "quote": "ladder-like crossing elements that symbolized the killer's desire to ascend to a dark spiritual plane"
+ },
+ {
+  "qid": "Q16685323",
+  "motif": "mismatched partners",
+  "evidence": "depicted",
+  "quote": "The story of two mismatched detectives working on a case was described by several critics as a cliché"
+ },
+ {
+  "qid": "Q16685323",
+  "motif": "philosophical pessimism",
+  "evidence": "depicted",
+  "quote": "she described the philosophical monologues as \"dorm-room deep talk\""
+ },
+ {
+  "qid": "Q173643",
+  "motif": "band breakup",
+  "evidence": "depicted",
+  "quote": "By the time the album was released, Lennon had already left the group"
+ },
+ {
+  "qid": "Q173643",
+  "motif": "creative conflict",
+  "evidence": "depicted",
+  "quote": "there were still significant confrontations within the band"
+ },
+ {
+  "qid": "Q173643",
+  "motif": "authenticity",
+  "evidence": "stated",
+  "quote": "felt that it lacked authenticity"
+ },
+ {
+  "qid": "Q173643",
+  "motif": "camaraderie",
+  "evidence": "depicted",
+  "quote": "some of this camaraderie carried over to the Abbey Road sessions"
+ },
+ {
+  "qid": "Q173643",
+  "motif": "endings",
+  "evidence": "depicted",
+  "quote": "It is the last album the group recorded"
+ },
+ {
+  "qid": "Q18149495",
+  "motif": "deal with the devil",
+  "evidence": "depicted",
+  "quote": "make a deal with the Devil to pay casino losses by repossessing the souls of runaway debtors"
+ },
+ {
+  "qid": "Q18149495",
+  "motif": "temptation",
+  "evidence": "depicted",
+  "quote": "the Devil, who tries to tempt them by inviting them to join him if they turn over the soul contracts"
+ },
+ {
+  "qid": "Q18149495",
+  "motif": "gambling",
+  "evidence": "depicted",
+  "quote": "the brothers wander off to the Devil's Casino and begin playing craps"
+ },
+ {
+  "qid": "Q18149495",
+  "motif": "debt",
+  "evidence": "depicted",
+  "quote": "Cuphead accepts the offer but loses by rolling snake eyes"
+ },
+ {
+  "qid": "Q18149495",
+  "motif": "brotherhood",
+  "evidence": "depicted",
+  "quote": "The game follows its titular cup-head character and his brother Mugman"
+ },
+ {
+  "qid": "Q18149495",
+  "motif": "nostalgia",
+  "evidence": "stated",
+  "quote": "Reminiscent of the aesthetics of the 1930s and the Jazz Age"
+ },
+ {
+  "qid": "Q18844729",
+  "motif": "mental illness",
+  "evidence": "depicted",
+  "quote": "Constantly struggling with social anxiety, dissociative identity disorder, clinical depression and drug abuse"
+ },
+ {
+  "qid": "Q18844729",
+  "motif": "paranoia and delusion",
+  "evidence": "depicted",
+  "quote": "Elliot's thought process seems heavily influenced by paranoia and delusion"
+ },
+ {
+  "qid": "Q18844729",
+  "motif": "anti-capitalism",
+  "evidence": "stated",
+  "quote": "the anti-consumerist, anti-establishment, and anti-capitalist spirit of its characters"
+ },
+ {
+  "qid": "Q18844729",
+  "motif": "revolt against power",
+  "evidence": "depicted",
+  "quote": "The group aims to destroy all debt records by encrypting the financial data of E Corp, the largest conglomerate in the world."
+ },
+ {
+  "qid": "Q18844729",
+  "motif": "the double",
+  "evidence": "depicted",
+  "quote": "a main character who has dissociative identity disorder creating a new manifestation of his deceased father in the form of a hacker"
+ },
+ {
+  "qid": "Q18844729",
+  "motif": "social alienation",
+  "evidence": "depicted",
+  "quote": "He connects with people by hacking them, which often leads him to act as a cyber-vigilante."
+ },
+ {
+  "qid": "Q18844729",
+  "motif": "hacker culture",
+  "evidence": "stated",
+  "quote": "he is fascinated by hacker culture"
+ },
+ {
+  "qid": "Q19627426",
+  "motif": "isolation",
+  "evidence": "stated",
+  "quote": "A major theme of the game is isolation and loneliness."
+ },
+ {
+  "qid": "Q19627426",
+  "motif": "paranoia",
+  "evidence": "depicted",
+  "quote": "even innocuous exchanges are filtered through Henry's—and the player's—paranoia"
+ },
+ {
+  "qid": "Q19627426",
+  "motif": "illusion of control",
+  "evidence": "stated",
+  "quote": "grapples with player agency and the illusion of control"
+ },
+ {
+  "qid": "Q19627426",
+  "motif": "masculinity",
+  "evidence": "stated",
+  "quote": "forces players to confront the masculinity they have performed"
+ },
+ {
+  "qid": "Q19627426",
+  "motif": "illness and caregiving",
+  "evidence": "depicted",
+  "quote": "after his wife Julia (Larissa Gallagher) develops early-onset dementia, Henry (Rich Sommer) takes a job as a fire lookout"
+ },
+ {
+  "qid": "Q19627426",
+  "motif": "surveillance",
+  "evidence": "depicted",
+  "quote": "discovers surveillance equipment and typewritten reports detailing his and Delilah's conversations and private lives"
+ },
+ {
+  "qid": "Q202996",
+  "motif": "pre-millennial angst",
+  "evidence": "stated",
+  "quote": "tapping into another feeling felt throughout the UK—pre-millennial angst"
+ },
+ {
+  "qid": "Q202996",
+  "motif": "technology and dread",
+  "evidence": "stated",
+  "quote": "dystopian essay on the darker implications of technology"
+ },
+ {
+  "qid": "Q202996",
+  "motif": "alienation",
+  "evidence": "stated",
+  "quote": "the poster boys for a certain kind of knowing alienation"
+ },
+ {
+  "qid": "Q202996",
+  "motif": "anti-capitalism",
+  "evidence": "stated",
+  "quote": "The band's distaste with the commercialised promotion of OK Computer reinforced their anti-capitalist politics"
+ },
+ {
+  "qid": "Q202996",
+  "motif": "paranoia",
+  "evidence": "stated",
+  "quote": "it roots itself firmly in a world of steel, glass, random-access memory and prickly-skinned paranoia"
+ },
+ {
+  "qid": "Q202996",
+  "motif": "numbness and conformity",
+  "evidence": "stated",
+  "quote": "about a culture of numbness, building docile workers and enforced by self-help regimes and anti-depressants"
+ },
+ {
+  "qid": "Q202996",
+  "motif": "memory and identity",
+  "evidence": "depicted",
+  "quote": "a man who awakens in a Berlin hospital with memory loss and returns to England with doubts that the life he has returned to is his own"
+ },
+ {
+  "qid": "Q214232",
+  "motif": "corporate dystopia",
+  "evidence": "depicted",
+  "quote": "a world-dominating megacorporation headquartered in the city of Midgar, is draining the Planet's Lifestream for energy"
+ },
+ {
+  "qid": "Q214232",
+  "motif": "environmental destruction",
+  "evidence": "depicted",
+  "quote": "weakening the Planet and threatening its existence and all life"
+ },
+ {
+  "qid": "Q214232",
+  "motif": "life force",
+  "evidence": "stated",
+  "quote": "is a flow of spiritual energy that gives life to everything on the Planet"
+ },
+ {
+  "qid": "Q214232",
+  "motif": "eco-resistance",
+  "evidence": "depicted",
+  "quote": "AVALANCHE, an eco-terrorist group seeking Shinra's downfall so the Planet can recover"
+ },
+ {
+  "qid": "Q214232",
+  "motif": "human experimentation",
+  "evidence": "depicted",
+  "quote": "SOLDIER, an elite Shinra fighting force created by enhancing humans with Mako"
+ },
+ {
+  "qid": "Q214232",
+  "motif": "extinction",
+  "evidence": "depicted",
+  "quote": "a near-extinct human tribe which maintains a strong connection to the Planet and the Lifestream"
+ },
+ {
+  "qid": "Q22019785",
+  "motif": "dystopia",
+  "evidence": "stated",
+  "quote": "The player controls a boy in a dystopian world, solving environmental puzzles and avoiding death."
+ },
+ {
+  "qid": "Q22019785",
+  "motif": "mind control",
+  "evidence": "depicted",
+  "quote": "lines of zombie-like people are moved through mind control"
+ },
+ {
+  "qid": "Q22019785",
+  "motif": "human experimentation",
+  "evidence": "depicted",
+  "quote": "scientists perform underwater experiments on bodies"
+ },
+ {
+  "qid": "Q22019785",
+  "motif": "being hunted",
+  "evidence": "depicted",
+  "quote": "he encounters masked guards with flashlights, as well as vehicles with mounted spotlights, and fierce guard dogs"
+ },
+ {
+  "qid": "Q22019785",
+  "motif": "loss of individuality",
+  "evidence": "depicted",
+  "quote": "the Huddle, a monstrous mass of conjoined human bodies"
+ },
+ {
+  "qid": "Q23567",
+  "motif": "survival and castaways",
+  "evidence": "depicted",
+  "quote": "parts Cast Away, Survivor, and Gilligan's Island, with a Lord of the Flies element"
+ },
+ {
+  "qid": "Q23567",
+  "motif": "science and the supernatural",
+  "evidence": "stated",
+  "quote": "mysterious elements ascribed to science fiction or supernatural phenomena"
+ },
+ {
+  "qid": "Q23567",
+  "motif": "fate and coincidence",
+  "evidence": "depicted",
+  "quote": "personal connections (synchronicity) between the characters of which they are often unaware"
+ },
+ {
+  "qid": "Q23567",
+  "motif": "mystery",
+  "evidence": "stated",
+  "quote": "a complex and cryptic storyline, which spawned numerous questions and discussions among viewers"
+ },
+ {
+  "qid": "Q23567",
+  "motif": "the afterlife",
+  "evidence": "depicted",
+  "quote": "the survivors of Oceanic flight 815 are dead and in purgatory"
+ },
+ {
+  "qid": "Q23567",
+  "motif": "human connection",
+  "evidence": "stated",
+  "quote": "a moving character-driven drama with a broad humanistic worldview"
+ },
+ {
+  "qid": "Q25188",
+  "motif": "dreams and reality",
+  "evidence": "stated",
+  "quote": "challenges viewers to sift through multiple layers of (un)reality"
+ },
+ {
+  "qid": "Q25188",
+  "motif": "the unconscious mind",
+  "evidence": "depicted",
+  "quote": "a professional thief who steals information by infiltrating his targets' subconscious"
+ },
+ {
+  "qid": "Q25188",
+  "motif": "implanted ideas",
+  "evidence": "depicted",
+  "quote": "implanting an idea into a target's subconscious"
+ },
+ {
+  "qid": "Q25188",
+  "motif": "second chances",
+  "evidence": "depicted",
+  "quote": "He is offered a chance to have his criminal history erased as payment"
+ },
+ {
+  "qid": "Q25188",
+  "motif": "ambiguity of reality",
+  "evidence": "stated",
+  "quote": "Heated debate has centered on the ambiguity of the ending"
+ },
+ {
+  "qid": "Q25188",
+  "motif": "shared dreaming",
+  "evidence": "stated",
+  "quote": "The idea of movie going as communal dreaming is a century old."
+ },
+ {
+  "qid": "Q27438121",
+  "motif": "redemption",
+  "evidence": "stated",
+  "quote": "the journey of redemption for Arthur"
+ },
+ {
+  "qid": "Q27438121",
+  "motif": "internal conflict",
+  "evidence": "depicted",
+  "quote": "the thoughtful portrayal of Arthur's internal conflicts"
+ },
+ {
+  "qid": "Q27438121",
+  "motif": "national identity",
+  "evidence": "stated",
+  "quote": "against the backdrop of national and cultural identity"
+ },
+ {
+  "qid": "Q27438121",
+  "motif": "illness and mortality",
+  "evidence": "depicted",
+  "quote": "the realistic and unfiltered depiction of tuberculosis"
+ },
+ {
+  "qid": "Q27438121",
+  "motif": "sin and sympathy",
+  "evidence": "depicted",
+  "quote": "noting his sins heightened his sympathy for the character"
+ },
+ {
+  "qid": "Q29300592",
+  "motif": "the fallen kingdom",
+  "evidence": "stated",
+  "quote": "exploring Hallownest, a fallen kingdom plagued by a supernatural disease"
+ },
+ {
+  "qid": "Q29300592",
+  "motif": "madness",
+  "evidence": "depicted",
+  "quote": "a supernatural disease that can control the minds of bugs, driving them to madness and undeath"
+ },
+ {
+  "qid": "Q29300592",
+  "motif": "contagion",
+  "evidence": "depicted",
+  "quote": "overrun with \"The Infection\""
+ },
+ {
+  "qid": "Q29300592",
+  "motif": "sacrifice",
+  "evidence": "depicted",
+  "quote": "creatures made to contain the Infection within their own bodies"
+ },
+ {
+  "qid": "Q29300592",
+  "motif": "dreams",
+  "evidence": "depicted",
+  "quote": "the Radiance began appearing in the dreams of its people, poisoning their minds with the Infection"
+ },
+ {
+  "qid": "Q29300592",
+  "motif": "false gods",
+  "evidence": "depicted",
+  "quote": "worshipped the Radiance, a primordial being who could control the minds of other bugs"
+ },
+ {
+  "qid": "Q39571",
+  "motif": "animism",
+  "evidence": "stated",
+  "quote": "Animism is a major theme in My Neighbor Totoro, according to Eriko Ogihara-Schuck."
+ },
+ {
+  "qid": "Q39571",
+  "motif": "nature and environment",
+  "evidence": "stated",
+  "quote": "The film explores themes such as animism, Shinto symbology, environmentalism, childhood and the joys of rural living."
+ },
+ {
+  "qid": "Q39571",
+  "motif": "childhood wonder",
+  "evidence": "stated",
+  "quote": "full of benign spirituality, prelapsarian innocence and joyous discovery"
+ },
+ {
+  "qid": "Q39571",
+  "motif": "spirituality",
+  "evidence": "depicted",
+  "quote": "Totoro has animistic traits and has kami status because he lives in a camphor tree in a Shinto shrine"
+ },
+ {
+  "qid": "Q39571",
+  "motif": "rural life",
+  "evidence": "stated",
+  "quote": "two young sisters who, after moving with their father to the countryside, experience interactions with friendly wood spirits in postwar Japan"
+ },
+ {
+  "qid": "Q39571",
+  "motif": "the wonder of imagination",
+  "evidence": "stated",
+  "quote": "suggests that the wonder of life and the resources of imagination supply all the adventure you need"
+ },
+ {
+  "qid": "Q47703",
+  "motif": "organized crime",
+  "evidence": "depicted",
+  "quote": "The Godfather presents the gangster's perspective of the Mafia as a response to corrupt society."
+ },
+ {
+  "qid": "Q47703",
+  "motif": "family and power",
+  "evidence": "stated",
+  "quote": "Coppola wanted to have the themes of culture, character, power, and family at the forefront of the film"
+ },
+ {
+  "qid": "Q47703",
+  "motif": "corrupt society",
+  "evidence": "stated",
+  "quote": "the Mafia as a response to corrupt society"
+ },
+ {
+  "qid": "Q47703",
+  "motif": "revenge",
+  "evidence": "stated",
+  "quote": "had the character of Michael Corleone too focused on revenge"
+ },
+ {
+  "qid": "Q47703",
+  "motif": "tragedy",
+  "evidence": "stated",
+  "quote": "it expresses a new tragic realism"
+ },
+ {
+  "qid": "Q47703",
+  "motif": "masculinity",
+  "evidence": "stated",
+  "quote": "allows for unapologetic gender stereotyping (such as when Vito tells a weepy Johnny Fontane to \"act like a man\")"
+ },
+ {
+  "qid": "Q47703",
+  "motif": "immigrant identity",
+  "evidence": "stated",
+  "quote": "to make the film true to Italian culture"
+ },
+ {
+  "qid": "Q53093",
+  "motif": "mental illness",
+  "evidence": "stated",
+  "quote": "praised the way the series was able to tackle issues of mental illness"
+ },
+ {
+  "qid": "Q53093",
+  "motif": "memory and forgetting",
+  "evidence": "depicted",
+  "quote": "he's forgotten so much about who he used to be"
+ },
+ {
+  "qid": "Q53093",
+  "motif": "loneliness and sadness",
+  "evidence": "stated",
+  "quote": "toys with an incredibly sad subtext"
+ },
+ {
+  "qid": "Q53093",
+  "motif": "growing up",
+  "evidence": "stated",
+  "quote": "complimented the show for \"growing up\" with its characters"
+ },
+ {
+  "qid": "Q53093",
+  "motif": "pure imagination",
+  "evidence": "stated",
+  "quote": "is the first cartoon in a long time that is pure imagination"
+ },
+ {
+  "qid": "Q60462338",
+  "motif": "revolution",
+  "evidence": "stated",
+  "quote": "Luna said the series was about the building of a revolution"
+ },
+ {
+  "qid": "Q60462338",
+  "motif": "resisting empire",
+  "evidence": "stated",
+  "quote": "how the disenfranchised can stand up to effect change"
+ },
+ {
+  "qid": "Q60462338",
+  "motif": "migration",
+  "evidence": "stated",
+  "quote": "It's the journey of a migrant, which to me is everything I come from."
+ },
+ {
+  "qid": "Q60462338",
+  "motif": "self-sacrifice",
+  "evidence": "stated",
+  "quote": "he consciously, soberly, without vanity or recognition, sacrificed himself"
+ },
+ {
+  "qid": "Q60462338",
+  "motif": "authoritarianism",
+  "evidence": "stated",
+  "quote": "the Empire is taking over, and it feels like the same thing is happening in reality, too"
+ },
+ {
+  "qid": "Q60462338",
+  "motif": "coming of age",
+  "evidence": "stated",
+  "quote": "The Education of Cassian Andor"
+ },
+ {
+  "qid": "Q60462338",
+  "motif": "lost and cynical",
+  "evidence": "depicted",
+  "quote": "being really revolution-averse, and cynical, and lost, and kind of a mess"
+ },
+ {
+  "qid": "Q6582527",
+  "motif": "nuclear threat",
+  "evidence": "depicted",
+  "quote": "prevent FOXHOUND from using Metal Gear REX, a mecha capable of delivering a nuclear warhead anywhere in the world"
+ },
+ {
+  "qid": "Q6582527",
+  "motif": "the cold war",
+  "evidence": "depicted",
+  "quote": "takes place in an alternate history in which the Cold War continued into the 1990s"
+ },
+ {
+  "qid": "Q6582527",
+  "motif": "genetic identity",
+  "evidence": "depicted",
+  "quote": "confronting his own origins"
+ },
+ {
+  "qid": "Q6582527",
+  "motif": "the double",
+  "evidence": "depicted",
+  "quote": "Liquid Snake (Banjo Ginga/Cam Clarke), leader of a now-terrorist splinter cell of the organization FOXHOUND, and genetic counterpart to Solid Snake"
+ },
+ {
+  "qid": "Q6582527",
+  "motif": "stealth and infiltration",
+  "evidence": "depicted",
+  "quote": "Stealth is optional but highly encouraged"
+ },
+ {
+  "qid": "Q6582527",
+  "motif": "serious ideas",
+  "evidence": "stated",
+  "quote": "one of the most vibrant efforts in gaming history to bring serious ideas to games"
+ },
+ {
+  "qid": "Q732960",
+  "motif": "loneliness",
+  "evidence": "stated",
+  "quote": "themes in the characters of \"loyalty, loneliness and the dark impulses that rise up even when we try our hardest to suppress them\""
+ },
+ {
+  "qid": "Q732960",
+  "motif": "loyalty",
+  "evidence": "stated",
+  "quote": "themes in the characters of \"loyalty, loneliness and the dark impulses that rise up even when we try our hardest to suppress them\""
+ },
+ {
+  "qid": "Q732960",
+  "motif": "hidden violence",
+  "evidence": "stated",
+  "quote": "the dark impulses that rise up even when we try our hardest to suppress them"
+ },
+ {
+  "qid": "Q732960",
+  "motif": "the fairy tale hero",
+  "evidence": "stated",
+  "quote": "a fairy tale that takes Los Angeles as the background"
+ },
+ {
+  "qid": "Q732960",
+  "motif": "moral code",
+  "evidence": "stated",
+  "quote": "Amini's script imposes \"a kind of sideways moral code,\""
+ },
+ {
+  "qid": "Q732960",
+  "motif": "innocent love",
+  "evidence": "stated",
+  "quote": "It was a teenage view of how the world should be – teenage love."
+ },
+ {
+  "qid": "Q732960",
+  "motif": "protector and killer",
+  "evidence": "depicted",
+  "quote": "The Driver protects what is good while at the same time killing degenerate people in violent ways"
+ },
+ {
+  "qid": "Q804554",
+  "motif": "love and heartbreak",
+  "evidence": "stated",
+  "quote": "Blue explores the different facets of relationships against sparse musical backings"
+ },
+ {
+  "qid": "Q804554",
+  "motif": "breakup",
+  "evidence": "depicted",
+  "quote": "Created in the aftermath of her breakup with Graham Nash"
+ },
+ {
+  "qid": "Q804554",
+  "motif": "solitude",
+  "evidence": "depicted",
+  "quote": "Blue was recorded \"in near-seclusion\", due in part to Mitchell's emotional state at the time"
+ },
+ {
+  "qid": "Q804554",
+  "motif": "emotional vulnerability",
+  "evidence": "stated",
+  "quote": "Mitchell would reject the \"confessional\" label many critics would impose on her"
+ },
+ {
+  "qid": "Q847541",
+  "motif": "urban poverty",
+  "evidence": "stated",
+  "quote": "gang rivalries, desolation, and the ravages of urban poverty"
+ },
+ {
+  "qid": "Q847541",
+  "motif": "coming of age",
+  "evidence": "stated",
+  "quote": "highly detailed first-person narratives that deconstruct the troubled life of an inner city teenager"
+ },
+ {
+  "qid": "Q847541",
+  "motif": "escaping the trap",
+  "evidence": "stated",
+  "quote": "gifted writer born into squalor, trying to claw his way out of the trap"
+ },
+ {
+  "qid": "Q847541",
+  "motif": "entrapment",
+  "evidence": "stated",
+  "quote": "My soul was trapped in Queensbridge projects."
+ },
+ {
+  "qid": "Q847541",
+  "motif": "culture of violence",
+  "evidence": "stated",
+  "quote": "respect and criticize the culture of violence that surrounds him"
+ },
+ {
+  "qid": "Q847541",
+  "motif": "neighborhood and place",
+  "evidence": "stated",
+  "quote": "rooted in the intimate specificity of locale"
+ },
+ {
+  "qid": "Q847541",
+  "motif": "bearing witness",
+  "evidence": "stated",
+  "quote": "It was important to me that I told the story that way because I thought that it wouldn't be told if I didn't tell it."
+ },
+ {
+  "qid": "Q970352",
+  "motif": "dreamscape",
+  "evidence": "stated",
+  "quote": "somnambulist dreamscape that melted heavenly shoe-gaze melodies into slow-burn beats"
+ },
+ {
+  "qid": "Q970352",
+  "motif": "melancholy",
+  "evidence": "stated",
+  "quote": "schizoid mix of sonic assault and melodic melancholia"
+ },
+ {
+  "qid": "Q970352",
+  "motif": "lurking menace",
+  "evidence": "stated",
+  "quote": "often with a suggestion of menace lurking at the peripheries"
+ },
+ {
+  "qid": "Q970352",
+  "motif": "calm and relaxation",
+  "evidence": "stated",
+  "quote": "ones that they like to chill out to"
+ },
+ {
+  "qid": "Q970352",
+  "motif": "man and machine",
+  "evidence": "depicted",
+  "quote": "using homemade equipment constructed from synthesisers and drum machines"
+ }
+]

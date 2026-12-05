@@ -1,0 +1,860 @@
+[
+ {
+  "qid": "Q1056853",
+  "motif": "unrequited love",
+  "evidence": "stated",
+  "quote": "Roger Ebert of the Chicago Sun-Times gave the film three stars out of four, calling it \"a lush story of unrequited love\""
+ },
+ {
+  "qid": "Q1056853",
+  "motif": "betrayal and infidelity",
+  "evidence": "depicted",
+  "quote": "they grow closer as they realise their spouses are having an affair with each other"
+ },
+ {
+  "qid": "Q1056853",
+  "motif": "memory and forgetting",
+  "evidence": "stated",
+  "quote": "It's a film about, yes, love; but also betrayal, loss, missed opportunities, memory, the brutality of time's passage, loneliness"
+ },
+ {
+  "qid": "Q1056853",
+  "motif": "loneliness",
+  "evidence": "depicted",
+  "quote": "Each has a spouse who often works late, leaving them alone during overtime shifts."
+ },
+ {
+  "qid": "Q1056853",
+  "motif": "secrets",
+  "evidence": "depicted",
+  "quote": "when someone had a secret, they would climb a mountain, carve a hollow in a tree, whisper the secret into it, and seal it with mud"
+ },
+ {
+  "qid": "Q1056853",
+  "motif": "missed opportunities",
+  "evidence": "depicted",
+  "quote": "She agrees, but arrives at the hotel too late and breaks down in his empty room."
+ },
+ {
+  "qid": "Q1151634",
+  "motif": "rogue ai",
+  "evidence": "stated",
+  "quote": "the player attempts to hinder the plans of a malevolent artificial intelligence called SHODAN"
+ },
+ {
+  "qid": "Q1151634",
+  "motif": "corporate dystopia",
+  "evidence": "depicted",
+  "quote": "Citadel Station, a space station owned by the TriOptimum Corporation"
+ },
+ {
+  "qid": "Q1151634",
+  "motif": "isolation",
+  "evidence": "depicted",
+  "quote": "the team prevented the player from ever meeting a living non-player character (NPC)"
+ },
+ {
+  "qid": "Q1151634",
+  "motif": "betrayal",
+  "evidence": "depicted",
+  "quote": "Diego secretly plans to steal an experimental mutagenic virus being tested on Citadel Station and to sell it on the black market as a biological weapon."
+ },
+ {
+  "qid": "Q1151634",
+  "motif": "hacking and technology",
+  "evidence": "depicted",
+  "quote": "Assuming the role of a nameless security hacker"
+ },
+ {
+  "qid": "Q1151634",
+  "motif": "history told by the dead",
+  "evidence": "depicted",
+  "quote": "the plot is instead conveyed by e-mail messages and log discs, many of which were recorded by dead NPCs"
+ },
+ {
+  "qid": "Q1248594",
+  "motif": "corporate conspiracy",
+  "evidence": "depicted",
+  "quote": "the mansion was a research facility of Umbrella, a pharmaceutical corporation that was secretly producing Bio Organic Weapons"
+ },
+ {
+  "qid": "Q1248594",
+  "motif": "zombie outbreak",
+  "evidence": "depicted",
+  "quote": "a virulent agent capable of turning any species it infects into flesh-eating zombies"
+ },
+ {
+  "qid": "Q1248594",
+  "motif": "survival",
+  "evidence": "depicted",
+  "quote": "players control Chris Redfield and Jill Valentine, members of the elite task force S.T.A.R.S., who must escape a mansion infested with zombies and other monsters"
+ },
+ {
+  "qid": "Q1248594",
+  "motif": "betrayal",
+  "evidence": "depicted",
+  "quote": "Wesker is the mole, being an employee of Umbrella placed in S.T.A.R.S. to keep an eye on their operations"
+ },
+ {
+  "qid": "Q1248594",
+  "motif": "the haunted house",
+  "evidence": "stated",
+  "quote": "Shinji Mikami was commissioned to make a game set in a haunted mansion like Sweet Home."
+ },
+ {
+  "qid": "Q1248594",
+  "motif": "scarce resources",
+  "evidence": "depicted",
+  "quote": "The idea of having limited ammunition was inspired by the limited amount of supplies in the game's randomized dungeons."
+ },
+ {
+  "qid": "Q14565978",
+  "motif": "bureaucracy",
+  "evidence": "depicted",
+  "quote": "The player must review travelers' passports and other supporting paperwork against an ever-growing list of rules using a number of tools and guides."
+ },
+ {
+  "qid": "Q14565978",
+  "motif": "authoritarian state",
+  "evidence": "depicted",
+  "quote": "the fictional dystopian country of Arstotzka, which maintains a longstanding state of mutual political hostility with its neighboring countries"
+ },
+ {
+  "qid": "Q14565978",
+  "motif": "borders and immigration",
+  "evidence": "depicted",
+  "quote": "the player takes the role of a border-crossing immigration officer"
+ },
+ {
+  "qid": "Q14565978",
+  "motif": "moral compromise",
+  "evidence": "depicted",
+  "quote": "Tasks include allowing in those with the proper paperwork while rejecting those without all proper documents, detaining those with falsified information, and balancing personal finances."
+ },
+ {
+  "qid": "Q14565978",
+  "motif": "empathy",
+  "evidence": "stated",
+  "quote": "it has come to be seen as an example of an empathy game"
+ },
+ {
+  "qid": "Q163038",
+  "motif": "madness",
+  "evidence": "stated",
+  "quote": "rather difficult to be amused at the forms insanity may take"
+ },
+ {
+  "qid": "Q163038",
+  "motif": "fear and suspense",
+  "evidence": "stated",
+  "quote": "Alfred Hitchcock, master of mystery, fuses fear and suspense in his shiver-and-shock show Psycho"
+ },
+ {
+  "qid": "Q163038",
+  "motif": "psychopathy",
+  "evidence": "depicted",
+  "quote": "when even the great Hitchcock tries to make visual the dark side of star Anthony Perkin's psychopathic personality"
+ },
+ {
+  "qid": "Q163038",
+  "motif": "violence and gore",
+  "evidence": "depicted",
+  "quote": "You see two murders committed, with accompanying gore and grisly details."
+ },
+ {
+  "qid": "Q16868648",
+  "motif": "grief and trauma",
+  "evidence": "stated",
+  "quote": "a touching, wildly inventive comedy about a complicated young woman navigating the aftermath of trauma"
+ },
+ {
+  "qid": "Q16868648",
+  "motif": "comedy as a mask for pain",
+  "evidence": "stated",
+  "quote": "long after it's pulled you in with its irreverence and jokes about sex, and beguiled you with its cutting wit and messily human characters, it reveals that it's actually a tragedy"
+ },
+ {
+  "qid": "Q16868648",
+  "motif": "sisters",
+  "evidence": "depicted",
+  "quote": "Sian Clifford co-stars as Fleabag's sister Claire"
+ },
+ {
+  "qid": "Q16868648",
+  "motif": "confused young woman",
+  "evidence": "stated",
+  "quote": "a free-spirited but angry and confused young woman living in London"
+ },
+ {
+  "qid": "Q16868648",
+  "motif": "breaking the fourth wall",
+  "evidence": "depicted",
+  "quote": "The protagonist frequently breaks the fourth wall, providing exposition, internal monologues, and running commentary to the audience."
+ },
+ {
+  "qid": "Q174284",
+  "motif": "adventure and escapism",
+  "evidence": "stated",
+  "quote": "Stephen Klain called the film \"exhilarating escapist entertainment\""
+ },
+ {
+  "qid": "Q174284",
+  "motif": "nostalgia for childhood stories",
+  "evidence": "stated",
+  "quote": "a series of \"breathless and incredible\" adventures inspired by and celebrating childhood stories told in comic books and movies"
+ },
+ {
+  "qid": "Q174284",
+  "motif": "the occult artifact",
+  "evidence": "depicted",
+  "quote": "Canby, Knight and Variety singled out the opening of the Ark as one of the film's best special effects."
+ },
+ {
+  "qid": "Q174284",
+  "motif": "nazi villains",
+  "evidence": "depicted",
+  "quote": "Lacey's Toht, which he called \"the most outrageously offensive Nazi stereotype seen on screen since World War II\""
+ },
+ {
+  "qid": "Q174284",
+  "motif": "the capable heroine",
+  "evidence": "stated",
+  "quote": "Knight appreciated Marion did not become idiotic when the male star was in danger."
+ },
+ {
+  "qid": "Q183081",
+  "motif": "fate and free will",
+  "evidence": "stated",
+  "quote": "One of the themes in the story involves the tension between destiny and self-determination."
+ },
+ {
+  "qid": "Q183081",
+  "motif": "the hunter and the hunted",
+  "evidence": "stated",
+  "quote": "One of the themes developed in the story is the shifting identity of hunter and hunted."
+ },
+ {
+  "qid": "Q183081",
+  "motif": "the end of the old west",
+  "evidence": "stated",
+  "quote": "The story contrasts old narratives of the \"Wild West\" with modern crimes, suggesting that the heroes of old can at best hope to escape from rather than to triumph over evil."
+ },
+ {
+  "qid": "Q183081",
+  "motif": "incomprehensible evil",
+  "evidence": "depicted",
+  "quote": "withdrawing from an evil which he cannot understand or address"
+ },
+ {
+  "qid": "Q183081",
+  "motif": "moral responsibility",
+  "evidence": "stated",
+  "quote": "by relegating the lives of Carla and the gas station clerk to a coin toss, he hands \"responsibility over to 'fate' in an act of bad faith that prevents him from taking responsibility for his own ethical choices\""
+ },
+ {
+  "qid": "Q183081",
+  "motif": "aging and obsolescence",
+  "evidence": "depicted",
+  "quote": "an aging Western hero, symbolic of an older tradition, who does not serve an underpopulated \"Wild West\", but an evolved landscape with new breeds of crime which baffle him"
+ },
+ {
+  "qid": "Q189540",
+  "motif": "heroism and sacrifice",
+  "evidence": "stated",
+  "quote": "He analyzes the samurai as individual characters and frames their actions through an understanding of heroism that is stoic and generous to others, even to the samurai's own detriment."
+ },
+ {
+  "qid": "Q189540",
+  "motif": "class conflict",
+  "evidence": "stated",
+  "quote": "Seven Samurai is a genre epic that contains themes of class and altered identity."
+ },
+ {
+  "qid": "Q189540",
+  "motif": "the end of the samurai",
+  "evidence": "stated",
+  "quote": "the ending has been read variously as hopeful, ironic, and as a metaphor for the obsolescence of the samurai class"
+ },
+ {
+  "qid": "Q189540",
+  "motif": "defending the village",
+  "evidence": "depicted",
+  "quote": "it tells the story of a village of peasants who hire seven samurai to help defend their village from bandits who will return after the harvest to steal their crops"
+ },
+ {
+  "qid": "Q189540",
+  "motif": "the individual and the group",
+  "evidence": "stated",
+  "quote": "To film historian Donald Richie, the film is about both the individual and the social group."
+ },
+ {
+  "qid": "Q189540",
+  "motif": "honor and the warrior code",
+  "evidence": "depicted",
+  "quote": "The samurai are adherents to the warrior code of bushidō"
+ },
+ {
+  "qid": "Q19798734",
+  "motif": "missing child",
+  "evidence": "stated",
+  "quote": "detailing the moral struggles a father goes through when his daughter is kidnapped"
+ },
+ {
+  "qid": "Q19798734",
+  "motif": "80s nostalgia",
+  "evidence": "stated",
+  "quote": "an addictive homage to Spielberg films and vintage 1980s television"
+ },
+ {
+  "qid": "Q19798734",
+  "motif": "cold war paranoia",
+  "evidence": "stated",
+  "quote": "they considered \"bizarre experiments we had read about taking place in the Cold War\" such as MKUltra"
+ },
+ {
+  "qid": "Q19798734",
+  "motif": "coming of age",
+  "evidence": "stated",
+  "quote": "The show combines elements of horror, science fiction, mystery, coming-of-age, supernatural, and drama."
+ },
+ {
+  "qid": "Q19798734",
+  "motif": "outcasts and friendship",
+  "evidence": "depicted",
+  "quote": "the Duffers considered themselves outcasts from other students while in high school and thus found it easy to write for Mike and his friends"
+ },
+ {
+  "qid": "Q19798734",
+  "motif": "the monster beyond",
+  "evidence": "depicted",
+  "quote": "toyed around with the idea of a monster that could consume humans"
+ },
+ {
+  "qid": "Q2085",
+  "motif": "murder in a small town",
+  "evidence": "depicted",
+  "quote": "the series follows an investigation led by FBI special agent Dale Cooper (Kyle MacLachlan) into the murder of local teenager Laura Palmer (Sheryl Lee)"
+ },
+ {
+  "qid": "Q2085",
+  "motif": "the uncanny",
+  "evidence": "stated",
+  "quote": "its uncanny tone, supernatural elements, and campy, melodramatic portrayal of eccentric characters also draw from American horror and soap opera tropes"
+ },
+ {
+  "qid": "Q2085",
+  "motif": "surrealism",
+  "evidence": "stated",
+  "quote": "Like much of Lynch's work, it is distinguished by surrealism, distinctive cinematography, and offbeat humor."
+ },
+ {
+  "qid": "Q2085",
+  "motif": "good and evil",
+  "evidence": "depicted",
+  "quote": "Cooper learns of the existence of the White Lodge and the Black Lodge, two extra-dimensional realms whose entrances are somewhere in the woods surrounding Twin Peaks"
+ },
+ {
+  "qid": "Q2085",
+  "motif": "betrayal",
+  "evidence": "depicted",
+  "quote": "Cooper had previously been having an affair with Earle's wife, Caroline, while she was under his protection as a witness to a federal crime."
+ },
+ {
+  "qid": "Q21527875",
+  "motif": "identity",
+  "evidence": "stated",
+  "quote": "This mirrors Chiron's own odyssey to learning who he is, as he constantly struggles with trying to find some essentialism to his identity, yet consistently fails in doing so."
+ },
+ {
+  "qid": "Q21527875",
+  "motif": "black masculinity",
+  "evidence": "stated",
+  "quote": "A major theme of Moonlight is the black male identity and its interactions with sexual identity."
+ },
+ {
+  "qid": "Q21527875",
+  "motif": "absent father figures",
+  "evidence": "stated",
+  "quote": "lists \"love, sex, survival, mothers and father figures\" among its themes, particularly the lack of a nurturing father"
+ },
+ {
+  "qid": "Q21527875",
+  "motif": "coming of age",
+  "evidence": "stated",
+  "quote": "to explore the path of a man from a neglected childhood, through an angry adolescence, to self-realization and fulfillment in adulthood"
+ },
+ {
+  "qid": "Q21527875",
+  "motif": "loneliness",
+  "evidence": "stated",
+  "quote": "will strike plangent chords for anyone who has ever struggled with identity, or to find connections in a lonely world"
+ },
+ {
+  "qid": "Q21527875",
+  "motif": "inherited tragedy",
+  "evidence": "stated",
+  "quote": "characterized the film as a study of an inherited intergenerational tragedy"
+ },
+ {
+  "qid": "Q221103",
+  "motif": "sexuality and danger",
+  "evidence": "stated",
+  "quote": "the film, and its genre at large, links sexuality with danger, saying that killers in slasher films are fueled by a \"psychosexual fury\""
+ },
+ {
+  "qid": "Q221103",
+  "motif": "the final girl",
+  "evidence": "stated",
+  "quote": "Halloween initiates the role of the \"final girl\" who ultimately triumphs"
+ },
+ {
+  "qid": "Q221103",
+  "motif": "suburban menace",
+  "evidence": "stated",
+  "quote": "the dangers of suburbia is another major theme that runs throughout the film and the slasher genre at large"
+ },
+ {
+  "qid": "Q221103",
+  "motif": "absent parents",
+  "evidence": "depicted",
+  "quote": "parental figures are almost entirely absent throughout the film"
+ },
+ {
+  "qid": "Q221103",
+  "motif": "unstoppable evil",
+  "evidence": "stated",
+  "quote": "This is based on the common belief that evil never dies, nor does evil show remorse."
+ },
+ {
+  "qid": "Q221103",
+  "motif": "sexual repression",
+  "evidence": "stated",
+  "quote": "because all that sexually repressed energy starts coming out"
+ },
+ {
+  "qid": "Q23628",
+  "motif": "family and crime",
+  "evidence": "stated",
+  "quote": "willingness to deal with difficult and controversial subjects including crime, family, gender roles, mental illness, and American and Italian-American culture"
+ },
+ {
+  "qid": "Q23628",
+  "motif": "mental illness and therapy",
+  "evidence": "depicted",
+  "quote": "initially conceived as a feature film about \"a mobster in therapy having problems with his mother\""
+ },
+ {
+  "qid": "Q23628",
+  "motif": "consumerism",
+  "evidence": "stated",
+  "quote": "described The Sopranos as mirroring the \"mindless commerce and consumption\" of modern America"
+ },
+ {
+  "qid": "Q23628",
+  "motif": "mother and son",
+  "evidence": "depicted",
+  "quote": "The series sheds light on Italian family dynamics through the depiction of Tony's tumultuous relationship with his mother."
+ },
+ {
+  "qid": "Q23628",
+  "motif": "everyday suburban crime",
+  "evidence": "stated",
+  "quote": "a simpler, more accurate reflection of ordinary day-to-day mob life in a suburb"
+ },
+ {
+  "qid": "Q23628",
+  "motif": "gender roles",
+  "evidence": "stated",
+  "quote": "Edie Falco's character Carmela Soprano is praised in Kristyn Gorton's essay \"Why I Love Carmela Soprano\" for challenging Italian-American gender roles."
+ },
+ {
+  "qid": "Q253004",
+  "motif": "fusing black and white styles",
+  "evidence": "stated",
+  "quote": "praised him for merging \"black and white styles\""
+ },
+ {
+  "qid": "Q253004",
+  "motif": "despair",
+  "evidence": "stated",
+  "quote": "it is also plagued by \"despair\""
+ },
+ {
+  "qid": "Q253004",
+  "motif": "rock and funk fusion",
+  "evidence": "stated",
+  "quote": "its landmark consolidation of rock and R&B"
+ },
+ {
+  "qid": "Q253004",
+  "motif": "sexuality",
+  "evidence": "depicted",
+  "quote": "The risqué lyrics of \"Darling Nikki\" contributed to the use of Parental Advisory stickers"
+ },
+ {
+  "qid": "Q274897",
+  "motif": "rogue ai",
+  "evidence": "depicted",
+  "quote": "GLaDOS managed to eventually convince the scientists that she was primarily concerned with science and requested a lethal brain neurotoxin for an experiment about cats"
+ },
+ {
+  "qid": "Q274897",
+  "motif": "corporate negligence",
+  "evidence": "depicted",
+  "quote": "Cave Johnson founded the company in 1943 for the purpose of making shower curtains for the U.S. military"
+ },
+ {
+  "qid": "Q274897",
+  "motif": "dark humor",
+  "evidence": "stated",
+  "quote": "It was praised for its unique gameplay and dark, deadpan humor."
+ },
+ {
+  "qid": "Q274897",
+  "motif": "the cost of immortality",
+  "evidence": "depicted",
+  "quote": "Cave decides to attempt to back up his consciousness to a computer."
+ },
+ {
+  "qid": "Q274897",
+  "motif": "emotional attachment to objects",
+  "evidence": "depicted",
+  "quote": "players have told Valve that they had found it more emotional to incinerate the Weighted Companion Cube than to harm one of the \"Little Sisters\" from BioShock"
+ },
+ {
+  "qid": "Q274897",
+  "motif": "the self as performance",
+  "evidence": "stated",
+  "quote": "pointed out similarities between Portal and Erving Goffman's essay on dramaturgy, The Presentation of Self in Everyday Life"
+ },
+ {
+  "qid": "Q274897",
+  "motif": "abandoned facility",
+  "evidence": "depicted",
+  "quote": "At the time of events depicted in Portal, the facility seems to be long-deserted, although most of its equipment remains operational without human control."
+ },
+ {
+  "qid": "Q30599007",
+  "motif": "family power struggle",
+  "evidence": "depicted",
+  "quote": "The series centers on the Roy family, the owners of global media and entertainment conglomerate Waystar RoyCo, and their fight for control of the company"
+ },
+ {
+  "qid": "Q30599007",
+  "motif": "dysfunctional family",
+  "evidence": "stated",
+  "quote": "Peppering its pathos with acid wit, Succession is a divine comedy of absolute power and dysfunction"
+ },
+ {
+  "qid": "Q30599007",
+  "motif": "the patriarch and his heirs",
+  "evidence": "depicted",
+  "quote": "The family patriarch, Logan Roy, has experienced a decline in health."
+ },
+ {
+  "qid": "Q30599007",
+  "motif": "wealth and power",
+  "evidence": "stated",
+  "quote": "a divine comedy of absolute power and dysfunction"
+ },
+ {
+  "qid": "Q30599007",
+  "motif": "tragic succession",
+  "evidence": "stated",
+  "quote": "The series has often drawn parallels to the works of William Shakespeare, particularly King Lear."
+ },
+ {
+  "qid": "Q30599007",
+  "motif": "ambition",
+  "evidence": "depicted",
+  "quote": "power-hungry Kendall (Strong), irreverent Roman (Culkin), and politically savvy Shiv (Snook)"
+ },
+ {
+  "qid": "Q42198",
+  "motif": "cops and robbers",
+  "evidence": "depicted",
+  "quote": "LAPD detective Vincent Hanna (Pacino) attempts to apprehend career thief Neil McCauley (De Niro), leading to strain on their professional lives and personal relationships"
+ },
+ {
+  "qid": "Q42198",
+  "motif": "dedication to the job",
+  "evidence": "depicted",
+  "quote": "They discuss their dedication to their jobs and personal limitations."
+ },
+ {
+  "qid": "Q42198",
+  "motif": "isolation",
+  "evidence": "depicted",
+  "quote": "Hanna talks about his failing marriage, and McCauley admits he is also isolated."
+ },
+ {
+  "qid": "Q42198",
+  "motif": "failing relationships",
+  "evidence": "depicted",
+  "quote": "Hanna, a dedicated lawman and former Marine, has a strained relationship with his third wife, Justine, and struggles to connect with his stepdaughter, Lauren."
+ },
+ {
+  "qid": "Q42198",
+  "motif": "mutual respect between enemies",
+  "evidence": "depicted",
+  "quote": "Both men express mutual respect but declare they will kill the other if necessary."
+ },
+ {
+  "qid": "Q42198",
+  "motif": "starting over",
+  "evidence": "depicted",
+  "quote": "contemplates leaving with her to start over"
+ },
+ {
+  "qid": "Q42198",
+  "motif": "betrayal",
+  "evidence": "depicted",
+  "quote": "Trejo reveals Waingro and Van Zant forced him to disclose the heist"
+ },
+ {
+  "qid": "Q484048",
+  "motif": "loneliness",
+  "evidence": "stated",
+  "quote": "a shy and quirky waitress who decides to change the lives of those around her for the better while dealing with her own isolation"
+ },
+ {
+  "qid": "Q484048",
+  "motif": "doing good for others",
+  "evidence": "depicted",
+  "quote": "She promises herself that if it makes him happy, she will devote her life to bringing happiness to others."
+ },
+ {
+  "qid": "Q484048",
+  "motif": "imagination",
+  "evidence": "depicted",
+  "quote": "To cope with her loneliness, Amélie develops an active imagination and a mischievous personality."
+ },
+ {
+  "qid": "Q484048",
+  "motif": "romance",
+  "evidence": "depicted",
+  "quote": "When Amélie bumps into Nino a second time, she realizes she is falling in love with him."
+ },
+ {
+  "qid": "Q484048",
+  "motif": "finding happiness",
+  "evidence": "depicted",
+  "quote": "The film ends as Amélie experiences a moment of happiness she has found for herself."
+ },
+ {
+  "qid": "Q484048",
+  "motif": "grief",
+  "evidence": "depicted",
+  "quote": "her father, Raphaël, withdraws more and more from society"
+ },
+ {
+  "qid": "Q484048",
+  "motif": "memory and nostalgia",
+  "evidence": "depicted",
+  "quote": "an old metal box which contains childhood memorabilia hidden by a boy who lived in her apartment decades earlier"
+ },
+ {
+  "qid": "Q558112",
+  "motif": "technology gone wrong",
+  "evidence": "stated",
+  "quote": "\"basic human emotions and desires\" that \"intersect with, and get twisted by, a technological system that invariably spins out of control and into catastrophe\""
+ },
+ {
+  "qid": "Q558112",
+  "motif": "surveillance and privacy",
+  "evidence": "stated",
+  "quote": "Recurring themes throughout Black Mirror include data privacy and surveillance, virtual reality, individualism and consumerism."
+ },
+ {
+  "qid": "Q558112",
+  "motif": "consumerism",
+  "evidence": "stated",
+  "quote": "Recurring themes throughout Black Mirror include data privacy and surveillance, virtual reality, individualism and consumerism."
+ },
+ {
+  "qid": "Q558112",
+  "motif": "social media status",
+  "evidence": "depicted",
+  "quote": "in \"Nosedive\", the protagonist Lacie strives for a utopian life through superficiality and performativity, in a society where social media success contributes to high socioeconomic status"
+ },
+ {
+  "qid": "Q558112",
+  "motif": "alienation",
+  "evidence": "stated",
+  "quote": "wherein mass media create alienation and an unattainable utopia for individuals to pursue"
+ },
+ {
+  "qid": "Q558112",
+  "motif": "dystopian futures",
+  "evidence": "stated",
+  "quote": "the majority of episodes are set in dystopian near-futures with novel technologies that exaggerate a trait from contemporary culture, often the internet"
+ },
+ {
+  "qid": "Q558112",
+  "motif": "altered consciousness",
+  "evidence": "stated",
+  "quote": "Many such technologies involve altering the human body or consciousness, with little in-universe concern for the morality of these actions."
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "class conflict",
+  "evidence": "stated",
+  "quote": "The main themes of Parasite are class conflict, social inequality and wealth disparity."
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "late-stage capitalism",
+  "evidence": "stated",
+  "quote": "Film critics and Bong Joon Ho himself have considered the film as a reflection of late-stage capitalism"
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "social mobility",
+  "evidence": "stated",
+  "quote": "The film also analyses the use of connections and qualifications to get ahead, for rich and poor families alike."
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "wealth disparity",
+  "evidence": "stated",
+  "quote": "the increasing socioeconomic gap between the wealthy and poor"
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "class and smell",
+  "evidence": "stated",
+  "quote": "This connects to the film's theme around the class distinction of smell."
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "class solidarity",
+  "evidence": "stated",
+  "quote": "Some critics note the importance of working-class solidarity as presented in the film."
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "infiltration",
+  "evidence": "depicted",
+  "quote": "this family starts infiltrating the house and they already find a family living there"
+ },
+ {
+  "qid": "Q61448040",
+  "motif": "upstairs and downstairs",
+  "evidence": "stated",
+  "quote": "Bong has referred to Parasite as an upstairs/downstairs or \"stairway movie\""
+ },
+ {
+  "qid": "Q673517",
+  "motif": "the dark city",
+  "evidence": "stated",
+  "quote": "reimagining Gotham City through a film noir lens"
+ },
+ {
+  "qid": "Q673517",
+  "motif": "mature storytelling",
+  "evidence": "stated",
+  "quote": "Critics unanimously praised the series for its mature tone, storyline, voice acting, visual aesthetic, and fidelity to the source material"
+ },
+ {
+  "qid": "Q673517",
+  "motif": "duality and inner conflict",
+  "evidence": "depicted",
+  "quote": "instead of Two-Face's plaid shirt, he wears a suit with one side white and the other black to emphasize his internal conflict"
+ },
+ {
+  "qid": "Q673517",
+  "motif": "sympathetic villains",
+  "evidence": "stated",
+  "quote": "its grounded, life-sized drama and realistic portrayal of villains with relatable motivations"
+ },
+ {
+  "qid": "Q673517",
+  "motif": "social problems",
+  "evidence": "stated",
+  "quote": "the series addresses real-life issues such as divorce and homelessness"
+ },
+ {
+  "qid": "Q673517",
+  "motif": "noir and art deco",
+  "evidence": "stated",
+  "quote": "The distinctive visual combination of \"noir\" imagery and Art Deco design was dubbed \"Dark Deco\" by the producers."
+ },
+ {
+  "qid": "Q742103",
+  "motif": "the uncanny",
+  "evidence": "stated",
+  "quote": "characters find themselves dealing with often disturbing or unusual events, an experience described as entering \"the Twilight Zone\""
+ },
+ {
+  "qid": "Q742103",
+  "motif": "surreal experience",
+  "evidence": "stated",
+  "quote": "The phrase \"twilight zone\" has entered the vernacular, used to describe surreal experiences."
+ },
+ {
+  "qid": "Q742103",
+  "motif": "moral lessons",
+  "evidence": "stated",
+  "quote": "often with a surprise ending and a moral"
+ },
+ {
+  "qid": "Q83495",
+  "motif": "reality and illusion",
+  "evidence": "stated",
+  "quote": "an incredibly palpable mainstream phenomenon that made people think, Hey, what if this isn't real?"
+ },
+ {
+  "qid": "Q83495",
+  "motif": "philosophical and spiritual questions",
+  "evidence": "stated",
+  "quote": "suggested that the film explores significant philosophical and spiritual themes"
+ },
+ {
+  "qid": "Q83495",
+  "motif": "cyberpunk",
+  "evidence": "stated",
+  "quote": "The Matrix is arguably the ultimate cyberpunk artifact."
+ },
+ {
+  "qid": "Q83495",
+  "motif": "awakening",
+  "evidence": "stated",
+  "quote": "a pretty compelling call to the dead-above-the-eyeballs masses to unite and cast off their chains"
+ },
+ {
+  "qid": "Q83495",
+  "motif": "gender transition",
+  "evidence": "stated",
+  "quote": "Lilly said The Matrix was intended as an allegory for gender transition"
+ },
+ {
+  "qid": "Q83495",
+  "motif": "dystopian control",
+  "evidence": "stated",
+  "quote": "as a dystopian sci-fi thriller"
+ },
+ {
+  "qid": "Q85518571",
+  "motif": "class divide",
+  "evidence": "depicted",
+  "quote": "the rich, utopian city of Piltover and the seedy, oppressed underbelly of Zaun"
+ },
+ {
+  "qid": "Q85518571",
+  "motif": "sisters",
+  "evidence": "depicted",
+  "quote": "sisters Vi and Powder find themselves embroiled in a developing conflict over clashing convictions and arcane technologies"
+ },
+ {
+  "qid": "Q85518571",
+  "motif": "oppression and unrest",
+  "evidence": "depicted",
+  "quote": "the escalating unrest between the rich, utopian city of Piltover and the seedy, oppressed underbelly of Zaun"
+ },
+ {
+  "qid": "Q85518571",
+  "motif": "dangerous technology",
+  "evidence": "depicted",
+  "quote": "a developing conflict over clashing convictions and arcane technologies"
+ }
+]

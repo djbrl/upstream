@@ -1,0 +1,968 @@
+[
+ {
+  "qid": "Q104123",
+  "motif": "cruel coincidence",
+  "evidence": "stated",
+  "quote": "Both dealt heavily in the realm of improbable coincidences and cruel cosmic jokes, a realm that Pulp Fiction makes its own"
+ },
+ {
+  "qid": "Q104123",
+  "motif": "violence",
+  "evidence": "stated",
+  "quote": "Debate about the film spread beyond the review pages, with its violence often being the theme."
+ },
+ {
+  "qid": "Q104123",
+  "motif": "crime underworld",
+  "evidence": "depicted",
+  "quote": "a comedy about blood, guts, violence, strange sex, drugs, fixed fights, dead body disposal, leather freaks and a wristwatch"
+ },
+ {
+  "qid": "Q104123",
+  "motif": "postmodern pastiche",
+  "evidence": "stated",
+  "quote": "Tarantino represents the final triumph of postmodernism, which is to empty the artwork of all content"
+ },
+ {
+  "qid": "Q104123",
+  "motif": "interwoven fates",
+  "evidence": "stated",
+  "quote": "the recursive, interweaving structure of Pulp Fiction"
+ },
+ {
+  "qid": "Q104123",
+  "motif": "cool and race",
+  "evidence": "stated",
+  "quote": "has the ability to signify the ultimate level of hipness for white males who have historically used their perception of black masculinity as the embodiment of cool"
+ },
+ {
+  "qid": "Q11168",
+  "motif": "rescuing the princess",
+  "evidence": "depicted",
+  "quote": "to traverse the Mushroom Kingdom to rescue Princess Toadstool from King Koopa"
+ },
+ {
+  "qid": "Q11168",
+  "motif": "the invaded kingdom",
+  "evidence": "depicted",
+  "quote": "use the magic of their king Bowser to turn the Mushroom People into inanimate objects such as bricks, stones, and horsehair plants"
+ },
+ {
+  "qid": "Q11168",
+  "motif": "learning by doing",
+  "evidence": "stated",
+  "quote": "level design teaches players how a video game works"
+ },
+ {
+  "qid": "Q11168",
+  "motif": "the deferred goal",
+  "evidence": "depicted",
+  "quote": "Thank you Mario! But our princess is in another castle!"
+ },
+ {
+  "qid": "Q11168",
+  "motif": "glitch worlds",
+  "evidence": "depicted",
+  "quote": "The Minus World (or Negative World or World Negative One) is an unbeatable glitch level present in the original NES release."
+ },
+ {
+  "qid": "Q1194825",
+  "motif": "surrogate motherhood",
+  "evidence": "depicted",
+  "quote": "the Metroid has imprinted on Samus, and recognizes her as its \"mother\""
+ },
+ {
+  "qid": "Q1194825",
+  "motif": "sacrifice",
+  "evidence": "depicted",
+  "quote": "Mother Brain rises again and kills the Metroid, but upon death, the Metroid gives Samus the Hyper Beam"
+ },
+ {
+  "qid": "Q1194825",
+  "motif": "exploring an alien world",
+  "evidence": "stated",
+  "quote": "focuses on exploring a sprawling alien world to find power-ups used to reach previously inaccessible areas"
+ },
+ {
+  "qid": "Q1194825",
+  "motif": "escape from destruction",
+  "evidence": "depicted",
+  "quote": "Samus then escapes Zebes as it self-destructs."
+ },
+ {
+  "qid": "Q1194825",
+  "motif": "biomechanical horror",
+  "evidence": "depicted",
+  "quote": "Mother Brain, the biomechanical creature that controls the Zebes systems"
+ },
+ {
+  "qid": "Q1194825",
+  "motif": "the last of its kind",
+  "evidence": "depicted",
+  "quote": "Samus Aran brings the last Metroid to the Ceres space colony for scientific study."
+ },
+ {
+  "qid": "Q13417189",
+  "motif": "love and sacrifice",
+  "evidence": "stated",
+  "quote": "a very simple tale of love and sacrifice"
+ },
+ {
+  "qid": "Q13417189",
+  "motif": "father and daughter",
+  "evidence": "stated",
+  "quote": "the focus on the father-daughter relationship"
+ },
+ {
+  "qid": "Q13417189",
+  "motif": "science and faith",
+  "evidence": "stated",
+  "quote": "explores the relationships among \"science and faith and science and the humanities\""
+ },
+ {
+  "qid": "Q13417189",
+  "motif": "environmental collapse",
+  "evidence": "depicted",
+  "quote": "they're living in this dust bowl that is just completely enveloping this area of the world"
+ },
+ {
+  "qid": "Q13417189",
+  "motif": "space and time",
+  "evidence": "stated",
+  "quote": "a mind-bending opera of space and time with a soul wrapped up in all the science"
+ },
+ {
+  "qid": "Q13417189",
+  "motif": "human nature",
+  "evidence": "stated",
+  "quote": "compared Interstellar to The Treasure of the Sierra Madre (1948) as a film about human nature"
+ },
+ {
+  "qid": "Q155653",
+  "motif": "names and identity",
+  "evidence": "depicted",
+  "quote": "Yubaba controls people by taking their names; if Chihiro completely forgets her name like Haku did, she will never be able to leave the spirit world"
+ },
+ {
+  "qid": "Q155653",
+  "motif": "a child in a strange world",
+  "evidence": "depicted",
+  "quote": "who moves to a new neighborhood and inadvertently enters the world of kami (spirits of Japanese Shinto folklore)"
+ },
+ {
+  "qid": "Q155653",
+  "motif": "greed and consumption",
+  "evidence": "depicted",
+  "quote": "Upon finding a seemingly empty restaurant stocked with food, Chihiro's parents begin to eat."
+ },
+ {
+  "qid": "Q155653",
+  "motif": "the spirit world",
+  "evidence": "depicted",
+  "quote": "enters the world of kami (spirits of Japanese Shinto folklore)"
+ },
+ {
+  "qid": "Q155653",
+  "motif": "coming of age",
+  "evidence": "depicted",
+  "quote": "takes a job working in Yubaba's bathhouse to find a way to free herself and her parents and return to the human world"
+ },
+ {
+  "qid": "Q155653",
+  "motif": "pollution",
+  "evidence": "depicted",
+  "quote": "The spirit of a polluted river"
+ },
+ {
+  "qid": "Q16635326",
+  "motif": "machine consciousness",
+  "evidence": "stated",
+  "quote": "whether \"Ava makes a conscious person feel that the Ava is conscious\""
+ },
+ {
+  "qid": "Q16635326",
+  "motif": "creator and creation",
+  "evidence": "stated",
+  "quote": "both the novel Frankenstein and the movie Ex Machina share the history of a fallible god in a continuous battle against his creation"
+ },
+ {
+  "qid": "Q16635326",
+  "motif": "women as machines",
+  "evidence": "stated",
+  "quote": "Though it equates women with machines (as, in fact, did Alan Turing's original test), Ex Machina does so in order to critique this equation"
+ },
+ {
+  "qid": "Q16635326",
+  "motif": "danger of ai",
+  "evidence": "stated",
+  "quote": "a pessimistic story along the lines of Nick Bostrom's warning of how difficult it will be to successfully control a strategising artificial intelligence"
+ },
+ {
+  "qid": "Q16635326",
+  "motif": "confinement",
+  "evidence": "depicted",
+  "quote": "Ava has a robotic body with the physical form and face of a woman and is confined to her apartment."
+ },
+ {
+  "qid": "Q16635326",
+  "motif": "tech founder hubris",
+  "evidence": "depicted",
+  "quote": "wins an office contest for a one-week visit to the luxurious, isolated home of CEO Nathan Bateman"
+ },
+ {
+  "qid": "Q173626",
+  "motif": "the maze chase",
+  "evidence": "depicted",
+  "quote": "must eat all the dots inside an enclosed maze while avoiding four colored ghosts"
+ },
+ {
+  "qid": "Q173626",
+  "motif": "turning the tables",
+  "evidence": "depicted",
+  "quote": "causes the ghosts to temporarily turn blue and vulnerable, allowing Pac-Man to eat the ghosts for bonus points"
+ },
+ {
+  "qid": "Q173626",
+  "motif": "appetite",
+  "evidence": "depicted",
+  "quote": "derived from the Japanese phrase paku paku taberu, which refers to gobbling something up"
+ },
+ {
+  "qid": "Q17738",
+  "motif": "good versus evil",
+  "evidence": "stated",
+  "quote": "The plot is simple—good against evil—and the film is designed to be all the fun things and fantasy things I remember."
+ },
+ {
+  "qid": "Q17738",
+  "motif": "childhood nostalgia",
+  "evidence": "stated",
+  "quote": "All the books and films and comics that I liked when I was a child."
+ },
+ {
+  "qid": "Q17738",
+  "motif": "heroic archetypes",
+  "evidence": "stated",
+  "quote": "universal archetypes—goodies to root for, baddies to boo, a princess to be rescued and so on"
+ },
+ {
+  "qid": "Q17738",
+  "motif": "the fallen order",
+  "evidence": "depicted",
+  "quote": "established the Jedi-Bendu (later shortened to Jedi) as a moribund group of galactic guardians who had been decimated by their sinister enemies, the Sith"
+ },
+ {
+  "qid": "Q17738",
+  "motif": "space adventure",
+  "evidence": "stated",
+  "quote": "create the \"biggest possible adventure fantasy\" based on the serials and action epics of his childhood"
+ },
+ {
+  "qid": "Q187507",
+  "motif": "control and abuse of power",
+  "evidence": "stated",
+  "quote": "The songs explore themes such as control and the abuse of power."
+ },
+ {
+  "qid": "Q187507",
+  "motif": "alienation",
+  "evidence": "stated",
+  "quote": "The lyrics describe the consequences of alienation, oppression, and feelings of powerlessness."
+ },
+ {
+  "qid": "Q187507",
+  "motif": "powerlessness",
+  "evidence": "stated",
+  "quote": "ominous yet unnamed forces of power wielding total control over helpless human subjects"
+ },
+ {
+  "qid": "Q187507",
+  "motif": "addiction",
+  "evidence": "stated",
+  "quote": "The lyrical theme is cocaine addiction."
+ },
+ {
+  "qid": "Q187507",
+  "motif": "war and soldiers",
+  "evidence": "stated",
+  "quote": "\"Disposable Heroes\" is an anti-war song about a young soldier whose fate is controlled by his superiors."
+ },
+ {
+  "qid": "Q187507",
+  "motif": "religious hypocrisy",
+  "evidence": "stated",
+  "quote": "challenges the hypocrisy of the televangelism that emerged in the 1980s"
+ },
+ {
+  "qid": "Q187507",
+  "motif": "mental institutions",
+  "evidence": "depicted",
+  "quote": "conveys the thoughts of a patient unjustly caged in a mental institution"
+ },
+ {
+  "qid": "Q187507",
+  "motif": "cosmic horror",
+  "evidence": "depicted",
+  "quote": "was inspired by the Cthulhu Mythos created by famed horror writer H.P. Lovecraft"
+ },
+ {
+  "qid": "Q475693",
+  "motif": "revenge",
+  "evidence": "stated",
+  "quote": "Park Chan-Wook's visceral Oldboy is a strange, powerful tale of revenge"
+ },
+ {
+  "qid": "Q475693",
+  "motif": "imprisonment",
+  "evidence": "depicted",
+  "quote": "who is imprisoned for 15 years without knowing the identity of his captor or his captor's motives"
+ },
+ {
+  "qid": "Q475693",
+  "motif": "solitude and madness",
+  "evidence": "depicted",
+  "quote": "Growing deranged from the solitude as years pass"
+ },
+ {
+  "qid": "Q475693",
+  "motif": "conspiracy",
+  "evidence": "depicted",
+  "quote": "Dae-su finds himself trapped in a web of conspiracy and violence"
+ },
+ {
+  "qid": "Q475693",
+  "motif": "suicide",
+  "evidence": "depicted",
+  "quote": "attempts suicide by slitting his wrists"
+ },
+ {
+  "qid": "Q475693",
+  "motif": "brutality",
+  "evidence": "stated",
+  "quote": "a bloody and brutal revenge film immersed in madness and directed with operatic intensity"
+ },
+ {
+  "qid": "Q475693",
+  "motif": "the cost of words",
+  "evidence": "depicted",
+  "quote": "who claims Dae-su was imprisoned for \"talking too much.\""
+ },
+ {
+  "qid": "Q526196",
+  "motif": "mortality",
+  "evidence": "stated",
+  "quote": "it says everything there is to say about mortality and it does it in 10 tracks"
+ },
+ {
+  "qid": "Q526196",
+  "motif": "loss of innocence",
+  "evidence": "stated",
+  "quote": "Its lyrics draw upon themes of death, change, and the loss of childhood innocence"
+ },
+ {
+  "qid": "Q526196",
+  "motif": "grief",
+  "evidence": "depicted",
+  "quote": "inspired by the recent passing of several bandmates' family members during its production"
+ },
+ {
+  "qid": "Q526196",
+  "motif": "a town in crisis",
+  "evidence": "depicted",
+  "quote": "centres around a town struggling with a power outage in the middle of winter"
+ },
+ {
+  "qid": "Q526196",
+  "motif": "hope amid loss",
+  "evidence": "stated",
+  "quote": "empowering and hopeful and euphoric all at once"
+ },
+ {
+  "qid": "Q526196",
+  "motif": "joy in mourning",
+  "evidence": "stated",
+  "quote": "Funerals are generally somber affairs, but the Canadian indie rockers' emotionally charged 2004 debut mostly just made us smile."
+ },
+ {
+  "qid": "Q526196",
+  "motif": "change",
+  "evidence": "stated",
+  "quote": "Its lyrics draw upon themes of death, change, and the loss of childhood innocence"
+ },
+ {
+  "qid": "Q60102",
+  "motif": "nuclear apocalypse",
+  "evidence": "depicted",
+  "quote": "a worldwide nuclear war between the United States and China following a global conflict caused by resource shortages devastated the world and destroyed modern civilization"
+ },
+ {
+  "qid": "Q60102",
+  "motif": "life after the apocalypse",
+  "evidence": "depicted",
+  "quote": "Those on the surface live off the salvage of the old world."
+ },
+ {
+  "qid": "Q60102",
+  "motif": "the sealed vault",
+  "evidence": "depicted",
+  "quote": "one of a number of high-tech underground fallout shelters built to protect survivors"
+ },
+ {
+  "qid": "Q60102",
+  "motif": "mutation",
+  "evidence": "depicted",
+  "quote": "Ghouls — humans heavily mutated by radiation"
+ },
+ {
+  "qid": "Q60102",
+  "motif": "atomic age optimism",
+  "evidence": "stated",
+  "quote": "Vault Boy and his cheerful nature parodied how 1950s media downplayed the perils of nuclear war."
+ },
+ {
+  "qid": "Q60102",
+  "motif": "cults",
+  "evidence": "depicted",
+  "quote": "the Children of the Cathedral, an optimistic religious cult"
+ },
+ {
+  "qid": "Q60102",
+  "motif": "salvaging the past",
+  "evidence": "depicted",
+  "quote": "the Brotherhood of Steel, a quasi-religious military order devoted to finding and restoring pre-war technology"
+ },
+ {
+  "qid": "Q64826862",
+  "motif": "the fallen kingdom",
+  "evidence": "depicted",
+  "quote": "Marika eventually shattered the Elden Ring and disappeared, her demigod children began warring over pieces of the Ring in an event called the Shattering."
+ },
+ {
+  "qid": "Q64826862",
+  "motif": "corruption of power",
+  "evidence": "stated",
+  "quote": "Each demigod possesses a shard of the Ring called a Great Rune, which corrupts them with power."
+ },
+ {
+  "qid": "Q64826862",
+  "motif": "exile",
+  "evidence": "depicted",
+  "quote": "the player character is a Tarnished, one of a group of exiles from the Lands Between who are summoned back after the Shattering"
+ },
+ {
+  "qid": "Q64826862",
+  "motif": "sacrifice",
+  "evidence": "depicted",
+  "quote": "Melina will take the Flame of Ruin and sacrifice herself to set the Erdtree on fire"
+ },
+ {
+  "qid": "Q64826862",
+  "motif": "restoring order",
+  "evidence": "depicted",
+  "quote": "the player must traverse the realm to repair the Elden Ring and become the Elden Lord"
+ },
+ {
+  "qid": "Q64826862",
+  "motif": "choice of fate",
+  "evidence": "depicted",
+  "quote": "Depending on the Tarnished's actions throughout the game, six different endings can then be achieved."
+ },
+ {
+  "qid": "Q71910",
+  "motif": "order from chaos",
+  "evidence": "depicted",
+  "quote": "falling pieces made up of four connected blocks, known as tetrominoes, must be arranged into a stack"
+ },
+ {
+  "qid": "Q71910",
+  "motif": "mounting pressure",
+  "evidence": "depicted",
+  "quote": "keeping the stack from reaching the top, at which point the game ends"
+ },
+ {
+  "qid": "Q71910",
+  "motif": "clearing space",
+  "evidence": "depicted",
+  "quote": "Once a horizontal line of the playfield is filled with blocks, the line disappears, granting points and clearing space."
+ },
+ {
+  "qid": "Q804096",
+  "motif": "experimentation",
+  "evidence": "stated",
+  "quote": "It marked Davis's continuing experimentation with electric instruments"
+ },
+ {
+  "qid": "Q804096",
+  "motif": "breaking with tradition",
+  "evidence": "depicted",
+  "quote": "Davis departed from traditional jazz rhythms in favor of loose, rock-influenced arrangements based on improvisation"
+ },
+ {
+  "qid": "Q804096",
+  "motif": "improvisation",
+  "evidence": "depicted",
+  "quote": "loose, rock-influenced arrangements based on improvisation"
+ },
+ {
+  "qid": "Q846051",
+  "motif": "loneliness",
+  "evidence": "stated",
+  "quote": "Ueda emphasized the motif of a \"lonely hero\" in the game, in keeping with the atmosphere of Ico"
+ },
+ {
+  "qid": "Q846051",
+  "motif": "the cost of victory",
+  "evidence": "stated",
+  "quote": "ensuring that victory over an enemy evoked a conflicted sensation in the player"
+ },
+ {
+  "qid": "Q846051",
+  "motif": "companionship",
+  "evidence": "stated",
+  "quote": "he was interested in the concept of companionship between an AI-controlled character and the player"
+ },
+ {
+  "qid": "Q846051",
+  "motif": "ruins of a lost world",
+  "evidence": "depicted",
+  "quote": "the area contains ruins and remnants of ancient structures, an indication that it had formerly been a settlement"
+ },
+ {
+  "qid": "Q846051",
+  "motif": "forbidden land",
+  "evidence": "depicted",
+  "quote": "It is, however, forbidden to enter the land"
+ },
+ {
+  "qid": "Q846051",
+  "motif": "giants and scale",
+  "evidence": "stated",
+  "quote": "Ueda was keen to achieve a convincing depiction of the colossi's scale"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "learning about love",
+  "evidence": "stated",
+  "quote": "lyrically a concept album about educating oneself on love"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "self-love",
+  "evidence": "stated",
+  "quote": "ultimately love of self on the titular track"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "faith",
+  "evidence": "depicted",
+  "quote": "she frequently read the Bible, from which she sought inspiration for the album's gospel-oriented lyricism"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "heartbreak",
+  "evidence": "depicted",
+  "quote": "\"When It Hurts So Bad\" details anguish caused by unrequited love"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "motherhood",
+  "evidence": "depicted",
+  "quote": "\"To Zion\" reflected Hill prioritizing family over her career, and her decision to have her first child"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "betrayal",
+  "evidence": "depicted",
+  "quote": "were widely speculated to be direct attacks at fellow Fugees members Jean and Pras"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "african american adversity",
+  "evidence": "stated",
+  "quote": "Hill aimed to convey various adversities, particularly those of African Americans"
+ },
+ {
+  "qid": "Q945926",
+  "motif": "self-discovery",
+  "evidence": "stated",
+  "quote": "encourages self-examination and pursuit of one's individual destiny, branding traditional education insufficient"
+ },
+ {
+  "qid": "Q19602856",
+  "motif": "racial discrimination",
+  "evidence": "stated",
+  "quote": "explores a variety of political and personal themes related to race, culture, and discrimination"
+ },
+ {
+  "qid": "Q19602856",
+  "motif": "police brutality",
+  "evidence": "depicted",
+  "quote": "a simple rallying cry for a nation reeling from gun violence and police brutality"
+ },
+ {
+  "qid": "Q19602856",
+  "motif": "depression",
+  "evidence": "stated",
+  "quote": "Lamar revealed that \"U\" was inspired by his own experience of depression and suicidal thoughts."
+ },
+ {
+  "qid": "Q19602856",
+  "motif": "survivor's guilt",
+  "evidence": "stated",
+  "quote": "He also mentioned feelings of survivor's guilt as inspirations for the album."
+ },
+ {
+  "qid": "Q19602856",
+  "motif": "fame",
+  "evidence": "stated",
+  "quote": "while also grappling with his own relationship with fame"
+ },
+ {
+  "qid": "Q19602856",
+  "motif": "hope",
+  "evidence": "stated",
+  "quote": "Lamar described \"Alright\" as a message of hope"
+ },
+ {
+  "qid": "Q19602856",
+  "motif": "black identity",
+  "evidence": "stated",
+  "quote": "He delves into both historical and contemporary views on black identity"
+ },
+ {
+  "qid": "Q202548",
+  "motif": "obsession",
+  "evidence": "stated",
+  "quote": "the central theme of the film is psychological obsession"
+ },
+ {
+  "qid": "Q202548",
+  "motif": "idealized woman",
+  "evidence": "depicted",
+  "quote": "This story of a man who develops a romantic obsession with the image of an enigmatic woman"
+ },
+ {
+  "qid": "Q202548",
+  "motif": "male control and the gaze",
+  "evidence": "stated",
+  "quote": "a tale of male aggression and visual control"
+ },
+ {
+  "qid": "Q202548",
+  "motif": "fear of heights",
+  "evidence": "depicted",
+  "quote": "caused him to develop an extreme fear of heights accompanied by vertigo"
+ },
+ {
+  "qid": "Q202548",
+  "motif": "haunting by the past",
+  "evidence": "depicted",
+  "quote": "Carlotta, who Gavin fears is possessing Madeleine, was Madeleine's great-grandmother."
+ },
+ {
+  "qid": "Q202548",
+  "motif": "suicide",
+  "evidence": "depicted",
+  "quote": "A local historian explains that Carlotta Valdes committed suicide"
+ },
+ {
+  "qid": "Q202548",
+  "motif": "the spiral",
+  "evidence": "stated",
+  "quote": "used spiral motifs in both the title sequence and the movie poster, emphasizing what the documentary Obsessed with Vertigo calls the film's \"psychological vortex\""
+ },
+ {
+  "qid": "Q202548",
+  "motif": "reality and illusion",
+  "evidence": "stated",
+  "quote": "the main narrative of the film is actually imagined by Scottie as he dangles from a building"
+ },
+ {
+  "qid": "Q213911",
+  "motif": "good versus evil",
+  "evidence": "depicted",
+  "quote": "a young Hylian who must stop the evil Gerudo king Ganondorf from conquering the kingdom of Hyrule"
+ },
+ {
+  "qid": "Q213911",
+  "motif": "time travel",
+  "evidence": "depicted",
+  "quote": "Link is able to freely travel between his childhood and the present by placing the Master Sword back in its pedestal"
+ },
+ {
+  "qid": "Q213911",
+  "motif": "coming of age",
+  "evidence": "depicted",
+  "quote": "Link's spirit was then sealed for seven years until he was old enough to wield the Master Sword and defeat Ganondorf"
+ },
+ {
+  "qid": "Q213911",
+  "motif": "the lust for power",
+  "evidence": "depicted",
+  "quote": "the Triforce, a holy relic that gives its holder godlike power"
+ },
+ {
+  "qid": "Q213911",
+  "motif": "courage, wisdom and power",
+  "evidence": "depicted",
+  "quote": "Zelda received the Triforce of Wisdom and Link the Triforce of Courage"
+ },
+ {
+  "qid": "Q213911",
+  "motif": "music as magic",
+  "evidence": "depicted",
+  "quote": "play songs on a magical ocarina"
+ },
+ {
+  "qid": "Q213911",
+  "motif": "the hero's mistake",
+  "evidence": "depicted",
+  "quote": "taunting Link for obtaining the Spiritual Stones for him"
+ },
+ {
+  "qid": "Q217423",
+  "motif": "cosmic horror",
+  "evidence": "stated",
+  "quote": "It draws heavily on gothic fiction and the works of H. Lovecraft"
+ },
+ {
+  "qid": "Q217423",
+  "motif": "invasion",
+  "evidence": "depicted",
+  "quote": "an unforeseen invasion of Earth by a hostile force code-named Quake, which commands a vast army of monsters"
+ },
+ {
+  "qid": "Q217423",
+  "motif": "science gone wrong",
+  "evidence": "depicted",
+  "quote": "teleportation experiments, dubbed Slipgates, that have resulted in an unforeseen invasion of Earth"
+ },
+ {
+  "qid": "Q217423",
+  "motif": "science and the supernatural",
+  "evidence": "depicted",
+  "quote": "The game alternates between futuristic military bases and medieval, gothic environments"
+ },
+ {
+  "qid": "Q217423",
+  "motif": "lone soldier",
+  "evidence": "depicted",
+  "quote": "The player, a soldier, travels through the Slipgates to find and destroy the source of the invasion."
+ },
+ {
+  "qid": "Q217423",
+  "motif": "other dimensions",
+  "evidence": "depicted",
+  "quote": "he began each with a military base from which the player teleports to the respective dimension"
+ },
+ {
+  "qid": "Q23016639",
+  "motif": "race and class",
+  "evidence": "stated",
+  "quote": "examining race, class, identity, the American Dream, existentialism, surrealism, and modern African-American culture through an Afro-Surrealist lens"
+ },
+ {
+  "qid": "Q23016639",
+  "motif": "the american dream",
+  "evidence": "stated",
+  "quote": "examining race, class, identity, the American Dream, existentialism, surrealism, and modern African-American culture through an Afro-Surrealist lens"
+ },
+ {
+  "qid": "Q23016639",
+  "motif": "existentialism",
+  "evidence": "stated",
+  "quote": "examining race, class, identity, the American Dream, existentialism, surrealism, and modern African-American culture through an Afro-Surrealist lens"
+ },
+ {
+  "qid": "Q23016639",
+  "motif": "the surreal everyday",
+  "evidence": "depicted",
+  "quote": "navigate a strange, apparently otherworldly Atlanta hip hop scene"
+ },
+ {
+  "qid": "Q23016639",
+  "motif": "redemption",
+  "evidence": "depicted",
+  "quote": "as he tries to redeem himself in the eyes of his ex-girlfriend Van"
+ },
+ {
+  "qid": "Q23016639",
+  "motif": "money troubles",
+  "evidence": "depicted",
+  "quote": "Earn has no money and no home and consequently alternates between staying with his parents and his ex-girlfriend"
+ },
+ {
+  "qid": "Q23016639",
+  "motif": "the rise to fame",
+  "evidence": "depicted",
+  "quote": "Once he realizes that his cousin is on the verge of stardom"
+ },
+ {
+  "qid": "Q25136235",
+  "motif": "post-racial myth",
+  "evidence": "stated",
+  "quote": "Get Out has been described as critical of post-racial America, the concept of \"colorblindness\", and neoliberalism."
+ },
+ {
+  "qid": "Q25136235",
+  "motif": "white liberal hubris",
+  "evidence": "stated",
+  "quote": "It exposes a liberal ignorance and hubris that has been allowed to fester."
+ },
+ {
+  "qid": "Q25136235",
+  "motif": "body as commodity",
+  "evidence": "depicted",
+  "quote": "Hudson distances himself from the racial context of taking Chris's body, claiming to be only interested in his eyesight and reducing him to an aesthetic"
+ },
+ {
+  "qid": "Q25136235",
+  "motif": "missing black americans",
+  "evidence": "stated",
+  "quote": "The film also depicts the lack of attention on missing black Americans compared to missing White girls and women."
+ },
+ {
+  "qid": "Q25136235",
+  "motif": "white savior trope",
+  "evidence": "stated",
+  "quote": "Peele wrote Rose as a subversion of the White savior trope"
+ },
+ {
+  "qid": "Q25136235",
+  "motif": "suspended identity",
+  "evidence": "stated",
+  "quote": "noting their \"suspension\" between racial and social identities"
+ },
+ {
+  "qid": "Q25136235",
+  "motif": "predation",
+  "evidence": "depicted",
+  "quote": "she hangs photographs of her ex-partners on her wall like hunting trophies"
+ },
+ {
+  "qid": "Q272608",
+  "motif": "reality and dreams",
+  "evidence": "stated",
+  "quote": "viewers are left to decide, between the extremes, what is reality"
+ },
+ {
+  "qid": "Q272608",
+  "motif": "the city of dreams",
+  "evidence": "stated",
+  "quote": "A love story in the city of dreams"
+ },
+ {
+  "qid": "Q272608",
+  "motif": "deception",
+  "evidence": "stated",
+  "quote": "David Lynch uses various methods of deception in Mulholland Drive."
+ },
+ {
+  "qid": "Q272608",
+  "motif": "the double",
+  "evidence": "stated",
+  "quote": "the doppelgänger of multiple characters played by the same actors"
+ },
+ {
+  "qid": "Q272608",
+  "motif": "the uncanny",
+  "evidence": "stated",
+  "quote": "creates the uncanny effect where viewers are presented with familiar characters or situations in altered times or locations"
+ },
+ {
+  "qid": "Q272608",
+  "motif": "humiliation",
+  "evidence": "depicted",
+  "quote": "At Camilla's party, when Diane is most humiliated"
+ },
+ {
+  "qid": "Q272608",
+  "motif": "the unconscious",
+  "evidence": "stated",
+  "quote": "boundaries separating physical reality from the imaginary realities of the unconscious disintegrate"
+ },
+ {
+  "qid": "Q28451532",
+  "motif": "depression and anxiety",
+  "evidence": "stated",
+  "quote": "where her depression and anxiety became too severe to be ignored"
+ },
+ {
+  "qid": "Q28451532",
+  "motif": "self-acceptance",
+  "evidence": "stated",
+  "quote": "Madeline's attempt to rid herself of anxiety by forcing her 'other self' into submission was incorrect and that she instead must learn to exist alongside it"
+ },
+ {
+  "qid": "Q28451532",
+  "motif": "climbing as struggle",
+  "evidence": "stated",
+  "quote": "some considered the mountain-climbing theme to be a metaphor for life's difficulties"
+ },
+ {
+  "qid": "Q28451532",
+  "motif": "recovery without a cure",
+  "evidence": "stated",
+  "quote": "Madeline's struggles were not \"magically better\" after she reached the summit"
+ },
+ {
+  "qid": "Q28451532",
+  "motif": "gender identity",
+  "evidence": "stated",
+  "quote": "a lot of the story of Celeste reflected Thorson's journey through the struggle of understanding her own gender identity"
+ },
+ {
+  "qid": "Q28451532",
+  "motif": "falling and rising",
+  "evidence": "depicted",
+  "quote": "Thorson initially knew she wanted Madeline to fall down the mountain before ultimately reaching the summit"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "light against darkness",
+  "evidence": "stated",
+  "quote": "how the land was saved from darkness by the Shinto sun goddess Amaterasu"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "japanese mythology",
+  "evidence": "stated",
+  "quote": "Ōkami combines Japanese mythology and folklore"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "the power of belief",
+  "evidence": "depicted",
+  "quote": "when Issun gets everyone to believe in Amaterasu before the fifth and final round, she changes into her most powerful form"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "sacrifice",
+  "evidence": "depicted",
+  "quote": "demanding a sacrifice of a young woman every year on the day of the Kamiki Festival"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "a land under a curse",
+  "evidence": "depicted",
+  "quote": "frees Orochi, who escapes and curses the lands, sapping the life from Nippon"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "restoring the land",
+  "evidence": "depicted",
+  "quote": "Amaterasu begins to restore the lands to normal state"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "human evil",
+  "evidence": "depicted",
+  "quote": "Yami has a huge clawed hand, which demonstrates the evil which comes from humans' hands"
+ },
+ {
+  "qid": "Q385184",
+  "motif": "friendship",
+  "evidence": "depicted",
+  "quote": "becoming her true friend, inspiration, and eventually her savior"
+ }
+]

@@ -1,0 +1,938 @@
+[
+ {
+  "qid": "Q101096725",
+  "motif": "divided self",
+  "evidence": "stated",
+  "quote": "a procedure that splits a person's memories between work and their personal life"
+ },
+ {
+  "qid": "Q101096725",
+  "motif": "corporate dystopia",
+  "evidence": "stated",
+  "quote": "the totalitarian dystopia in the 1949 George Orwell novel Nineteen Eighty-Four"
+ },
+ {
+  "qid": "Q101096725",
+  "motif": "work and exploitation",
+  "evidence": "stated",
+  "quote": "Employees are the ones who are expected to give and give and give"
+ },
+ {
+  "qid": "Q101096725",
+  "motif": "lack of control",
+  "evidence": "stated",
+  "quote": "The computers lacked an escape key, as a metaphor for the lack of control the innies have while in Lumon's offices."
+ },
+ {
+  "qid": "Q101096725",
+  "motif": "disorientation",
+  "evidence": "stated",
+  "quote": "give a slight sense of disorientation"
+ },
+ {
+  "qid": "Q101096725",
+  "motif": "memory and forgetting",
+  "evidence": "depicted",
+  "quote": "who has no knowledge of the outside world"
+ },
+ {
+  "qid": "Q106506",
+  "motif": "humanity's self-destruction",
+  "evidence": "stated",
+  "quote": "What's the use of saving life when you see what you do with it?"
+ },
+ {
+  "qid": "Q106506",
+  "motif": "environmental damage",
+  "evidence": "stated",
+  "quote": "Hayward had the film grapple with environmental damage, with waste and pollution visible throughout the film."
+ },
+ {
+  "qid": "Q106506",
+  "motif": "consumerism",
+  "evidence": "stated",
+  "quote": "the film was sceptical of capitalist consumerism"
+ },
+ {
+  "qid": "Q106506",
+  "motif": "technology versus humanity",
+  "evidence": "stated",
+  "quote": "The tension between technology and man is treated as a problem requiring a final resolution."
+ },
+ {
+  "qid": "Q106506",
+  "motif": "political corruption",
+  "evidence": "stated",
+  "quote": "credited the film with exploring the theme of political corruption"
+ },
+ {
+  "qid": "Q106506",
+  "motif": "gender roles",
+  "evidence": "stated",
+  "quote": "considered gender to be one of the film's central themes"
+ },
+ {
+  "qid": "Q106506",
+  "motif": "love and salvation",
+  "evidence": "stated",
+  "quote": "The love story within The Fifth Element was considered one of the main narratives in the film"
+ },
+ {
+  "qid": "Q11572",
+  "motif": "war and its victims",
+  "evidence": "stated",
+  "quote": "to show how war can and does make victims of everyone"
+ },
+ {
+  "qid": "Q11572",
+  "motif": "genocide",
+  "evidence": "stated",
+  "quote": "He arrives to discover his people have been massacred"
+ },
+ {
+  "qid": "Q11572",
+  "motif": "fate and free will",
+  "evidence": "stated",
+  "quote": "philosophical questions surrounding fate, destiny, and free will"
+ },
+ {
+  "qid": "Q11572",
+  "motif": "redemption",
+  "evidence": "stated",
+  "quote": "The character Zuko and his relationship with his father and Uncle Iroh is the main redemption arc of the series"
+ },
+ {
+  "qid": "Q11572",
+  "motif": "corrupting power",
+  "evidence": "stated",
+  "quote": "These situations show the corrupting nature of power and the nuances of good and evil."
+ },
+ {
+  "qid": "Q11572",
+  "motif": "gender equality",
+  "evidence": "stated",
+  "quote": "gender discrimination and female empowerment"
+ },
+ {
+  "qid": "Q11572",
+  "motif": "being yourself",
+  "evidence": "stated",
+  "quote": "it is more important to be oneself than to hew to societal expectations"
+ },
+ {
+  "qid": "Q125772",
+  "motif": "human psyche in space",
+  "evidence": "stated",
+  "quote": "demonstrating and questioning space exploration's impact on the human psyche"
+ },
+ {
+  "qid": "Q125772",
+  "motif": "limits of science",
+  "evidence": "stated",
+  "quote": "the novel Lem describes science's inadequacy in allowing humans to communicate with an alien life form"
+ },
+ {
+  "qid": "Q125772",
+  "motif": "grief and lost love",
+  "evidence": "stated",
+  "quote": "Tarkovsky concentrates on Kelvin's feelings for his wife, Hari"
+ },
+ {
+  "qid": "Q125772",
+  "motif": "emotional crisis",
+  "evidence": "stated",
+  "quote": "the skeleton crew of three scientists have fallen into emotional crises"
+ },
+ {
+  "qid": "Q125772",
+  "motif": "the unknowable alien",
+  "evidence": "stated",
+  "quote": "certain forms, at least, of sentient extra-terrestrial life may operate well outside of human experience and understanding"
+ },
+ {
+  "qid": "Q125772",
+  "motif": "spirituality of the individual",
+  "evidence": "stated",
+  "quote": "He held to a romantic view of the individual able to transform reality through his own spiritual and philosophical strength."
+ },
+ {
+  "qid": "Q125772",
+  "motif": "hallucination and reality",
+  "evidence": "depicted",
+  "quote": "A panel of scientists and military personnel dismissed these visions as hallucinations"
+ },
+ {
+  "qid": "Q150901",
+  "motif": "the passage of time",
+  "evidence": "stated",
+  "quote": "\"Time\" examines the manner in which its passage can control one's life"
+ },
+ {
+  "qid": "Q150901",
+  "motif": "madness",
+  "evidence": "stated",
+  "quote": "the ever-present threat of madness"
+ },
+ {
+  "qid": "Q150901",
+  "motif": "greed and materialism",
+  "evidence": "stated",
+  "quote": "The song mocks greed and consumerism with sarcastic lyrics and cash-related sound effects."
+ },
+ {
+  "qid": "Q150901",
+  "motif": "mortality",
+  "evidence": "stated",
+  "quote": "Clare Torry's soulful metaphor for death, \"The Great Gig in the Sky\""
+ },
+ {
+  "qid": "Q150901",
+  "motif": "war",
+  "evidence": "stated",
+  "quote": "addresses the senseless nature of war"
+ },
+ {
+  "qid": "Q150901",
+  "motif": "fame and mental illness",
+  "evidence": "stated",
+  "quote": "mental illness resulting from the elevation of fame and success above the needs of the self"
+ },
+ {
+  "qid": "Q150901",
+  "motif": "empathy and unity",
+  "evidence": "stated",
+  "quote": "espouses the concepts of otherness and unity while encouraging the listener to recognise the common traits shared by humanity"
+ },
+ {
+  "qid": "Q150901",
+  "motif": "illusion of choice",
+  "evidence": "stated",
+  "quote": "tackles the illusion of choice one has in society"
+ },
+ {
+  "qid": "Q163872",
+  "motif": "escalation",
+  "evidence": "stated",
+  "quote": "They wanted to explore the theme of escalation"
+ },
+ {
+  "qid": "Q163872",
+  "motif": "chaos and anarchy",
+  "evidence": "stated",
+  "quote": "representative of his own \"fear of anarchy\""
+ },
+ {
+  "qid": "Q163872",
+  "motif": "terrorism and fear",
+  "evidence": "stated",
+  "quote": "its complex moral tale about the effects of vigilantism and terrorism on contemporary society"
+ },
+ {
+  "qid": "Q163872",
+  "motif": "fallen heroes",
+  "evidence": "stated",
+  "quote": "you either die a hero or you live long enough to see yourself become the villain"
+ },
+ {
+  "qid": "Q163872",
+  "motif": "corruption of the righteous",
+  "evidence": "stated",
+  "quote": "the Joker, who wants to prove even the most righteous people can be corrupted"
+ },
+ {
+  "qid": "Q163872",
+  "motif": "vigilantism",
+  "evidence": "stated",
+  "quote": "Batman's efforts to end crime provoking unintended consequences and a greater response from criminals"
+ },
+ {
+  "qid": "Q163872",
+  "motif": "duality",
+  "evidence": "stated",
+  "quote": "Dent as having a duality"
+ },
+ {
+  "qid": "Q169226",
+  "motif": "art versus pop",
+  "evidence": "stated",
+  "quote": "praised the album's elevation of pop music to the level of fine art"
+ },
+ {
+  "qid": "Q169226",
+  "motif": "authenticity",
+  "evidence": "stated",
+  "quote": "was critical of the Beatles for sacrificing their authenticity to become \"cloistered composers\""
+ },
+ {
+  "qid": "Q169226",
+  "motif": "cultural change",
+  "evidence": "stated",
+  "quote": "\"a decisive moment in the history of Western civilisation\""
+ },
+ {
+  "qid": "Q17444",
+  "motif": "social alienation",
+  "evidence": "stated",
+  "quote": "the album's lyrical themes include social alienation and frustration, anti-establishment and feminist views, and relationship issues"
+ },
+ {
+  "qid": "Q17444",
+  "motif": "loneliness",
+  "evidence": "stated",
+  "quote": "explores sexism, frustration, loneliness, sickness, and troubled love"
+ },
+ {
+  "qid": "Q17444",
+  "motif": "troubled love",
+  "evidence": "depicted",
+  "quote": "Cobain's dysfunctional relationship with Tobi Vail"
+ },
+ {
+  "qid": "Q17444",
+  "motif": "anti-establishment rebellion",
+  "evidence": "stated",
+  "quote": "It includes anti-establishment views"
+ },
+ {
+  "qid": "Q17444",
+  "motif": "anger and self-hatred",
+  "evidence": "depicted",
+  "quote": "many of which revealed a hatred for himself and others"
+ },
+ {
+  "qid": "Q17444",
+  "motif": "death and emptiness",
+  "evidence": "stated",
+  "quote": "feeling that death void that the person in the song is feeling"
+ },
+ {
+  "qid": "Q183513",
+  "motif": "destiny",
+  "evidence": "stated",
+  "quote": "Buffy wants to live a normal life, but learns to embrace her destiny as the series progresses."
+ },
+ {
+  "qid": "Q183513",
+  "motif": "high school as hell",
+  "evidence": "stated",
+  "quote": "Joss Whedon cited the Hellmouth and \"high school as hell\" as one of the primary metaphors in creating the series"
+ },
+ {
+  "qid": "Q183513",
+  "motif": "reluctant hero",
+  "evidence": "stated",
+  "quote": "She is known as a reluctant hero who wants to live a normal life."
+ },
+ {
+  "qid": "Q183513",
+  "motif": "found family",
+  "evidence": "depicted",
+  "quote": "Buffy surrounds herself with loyal friends who sometimes refer to themselves as the \"Scoobies\""
+ },
+ {
+  "qid": "Q183513",
+  "motif": "strong women",
+  "evidence": "stated",
+  "quote": "a wave of television series from the late 1990s and early 2000s that featured strong female characters"
+ },
+ {
+  "qid": "Q183513",
+  "motif": "good versus evil",
+  "evidence": "depicted",
+  "quote": "Slayers are chosen by fate to battle against vampires, demons, and other forces of darkness."
+ },
+ {
+  "qid": "Q183513",
+  "motif": "coming of age",
+  "evidence": "stated",
+  "quote": "how she would confront them through her battle against evil supernatural forces"
+ },
+ {
+  "qid": "Q189784",
+  "motif": "hell and demons",
+  "evidence": "depicted",
+  "quote": "Over a series of levels, the player discovers that the aliens are demons while hell steadily infects the level design."
+ },
+ {
+  "qid": "Q189784",
+  "motif": "technology versus demons",
+  "evidence": "stated",
+  "quote": "a game about using technology to fight demons"
+ },
+ {
+  "qid": "Q189784",
+  "motif": "alien invasion",
+  "evidence": "depicted",
+  "quote": "scientists on the Moon open a portal to an alien invasion"
+ },
+ {
+  "qid": "Q189784",
+  "motif": "brutality",
+  "evidence": "stated",
+  "quote": "even \"more brutal and fast\" than Wolfenstein"
+ },
+ {
+  "qid": "Q19824616",
+  "motif": "personal transformation",
+  "evidence": "stated",
+  "quote": "Thematically, the record is about the process of personal transformation"
+ },
+ {
+  "qid": "Q19824616",
+  "motif": "growing up",
+  "evidence": "stated",
+  "quote": "The lyrical themes of Currents centre on personal transition and growing older."
+ },
+ {
+  "qid": "Q19824616",
+  "motif": "acceptance of change",
+  "evidence": "stated",
+  "quote": "on the album his reaction to transition is acceptance"
+ },
+ {
+  "qid": "Q19824616",
+  "motif": "breakup",
+  "evidence": "stated",
+  "quote": "Currents has also been frequently characterised as a breakup album."
+ },
+ {
+  "qid": "Q19824616",
+  "motif": "guilt and self-doubt",
+  "evidence": "depicted",
+  "quote": "which consists of guilt and self-questioning"
+ },
+ {
+  "qid": "Q19824616",
+  "motif": "solitude",
+  "evidence": "stated",
+  "quote": "\"The core of Tame Impala is its aura of solitude\""
+ },
+ {
+  "qid": "Q19824616",
+  "motif": "resisting change",
+  "evidence": "stated",
+  "quote": "the part of me that resists change and wants me to stay as I am"
+ },
+ {
+  "qid": "Q20856802",
+  "motif": "chasing dreams",
+  "evidence": "stated",
+  "quote": "meet and fall in love while pursuing their dreams in Los Angeles"
+ },
+ {
+  "qid": "Q20856802",
+  "motif": "love and ambition",
+  "evidence": "depicted",
+  "quote": "the bittersweet happiness of treasuring things that are vanishing"
+ },
+ {
+  "qid": "Q20856802",
+  "motif": "nostalgia for old movies",
+  "evidence": "stated",
+  "quote": "the film's intention to emulate the MGM musical classics"
+ },
+ {
+  "qid": "Q20856802",
+  "motif": "preserving jazz",
+  "evidence": "depicted",
+  "quote": "It's dying on the vine"
+ },
+ {
+  "qid": "Q20856802",
+  "motif": "the unlived future",
+  "evidence": "stated",
+  "quote": "the unrealized future imagined in the climactic dance number"
+ },
+ {
+  "qid": "Q216006",
+  "motif": "fantasy and war",
+  "evidence": "stated",
+  "quote": "the grim realities of war are matched and mirrored by a descent into an underworld populated by fearsomely beautiful monsters"
+ },
+ {
+  "qid": "Q216006",
+  "motif": "the horrors of war",
+  "evidence": "stated",
+  "quote": "with the horrors of both reality and fantasy blended together into an extraordinary, spellbinding fable"
+ },
+ {
+  "qid": "Q216006",
+  "motif": "religion and its hypocrisy",
+  "evidence": "stated",
+  "quote": "a criticism of the Catholic Church"
+ },
+ {
+  "qid": "Q216006",
+  "motif": "imagination versus reality",
+  "evidence": "stated",
+  "quote": "whether or not the fantasy underworld was real or a product of Ofelia's imagination"
+ },
+ {
+  "qid": "Q216006",
+  "motif": "fairy tales",
+  "evidence": "stated",
+  "quote": "a fairy tale of such potency and awesome beauty"
+ },
+ {
+  "qid": "Q216006",
+  "motif": "labyrinths",
+  "evidence": "stated",
+  "quote": "have explored the figure of the god Pan and the symbol of the labyrinth"
+ },
+ {
+  "qid": "Q216006",
+  "motif": "choosing pain or immortality",
+  "evidence": "depicted",
+  "quote": "decide it is better to avoid pain than to be given immortality"
+ },
+ {
+  "qid": "Q222720",
+  "motif": "greed",
+  "evidence": "depicted",
+  "quote": "Desperate for money, Jerry plans to have his wife, Jean, kidnapped."
+ },
+ {
+  "qid": "Q222720",
+  "motif": "crime gone wrong",
+  "evidence": "depicted",
+  "quote": "The plan goes awry when control-freak Wade insists on delivering the ransom himself."
+ },
+ {
+  "qid": "Q222720",
+  "motif": "lies and deception",
+  "evidence": "depicted",
+  "quote": "Reflecting on the lies, Marge returns to Wade's dealership"
+ },
+ {
+  "qid": "Q222720",
+  "motif": "family and domestic contentment",
+  "evidence": "depicted",
+  "quote": "Norm is reassured, and the couple happily anticipates the birth of their child."
+ },
+ {
+  "qid": "Q222720",
+  "motif": "kidnapping",
+  "evidence": "depicted",
+  "quote": "hires two dimwitted criminals (Buscemi and Stormare) to kidnap his wife to extort a ransom from her wealthy father"
+ },
+ {
+  "qid": "Q23733",
+  "motif": "everyday triviality",
+  "evidence": "stated",
+  "quote": "mundane aspects of everyday life like laundry, the buttoning of the top button on one's shirt"
+ },
+ {
+  "qid": "Q23733",
+  "motif": "no growth",
+  "evidence": "stated",
+  "quote": "the \"no hugging, no learning\" rule"
+ },
+ {
+  "qid": "Q23733",
+  "motif": "selfishness",
+  "evidence": "stated",
+  "quote": "I like taking the worst qualities that a person has and trying to make something funny out of it."
+ },
+ {
+  "qid": "Q23733",
+  "motif": "metafiction",
+  "evidence": "stated",
+  "quote": "Jerry is one of many examples of metafiction in the show."
+ },
+ {
+  "qid": "Q23733",
+  "motif": "urban alienation",
+  "evidence": "stated",
+  "quote": "\"thirty-something singles with vague identities, no roots, and conscious indifference to morals.\""
+ },
+ {
+  "qid": "Q23733",
+  "motif": "how comedians find material",
+  "evidence": "stated",
+  "quote": "we want to show how a comedian gets his material"
+ },
+ {
+  "qid": "Q259667",
+  "motif": "drug abuse",
+  "evidence": "stated",
+  "quote": "\"I'm Waiting for the Man\" describes a protagonist's efforts to obtain heroin"
+ },
+ {
+  "qid": "Q259667",
+  "motif": "sadomasochism",
+  "evidence": "stated",
+  "quote": "\"Venus in Furs\" is a nearly literal interpretation of the novella of the same name by Leopold von Sacher-Masoch"
+ },
+ {
+  "qid": "Q259667",
+  "motif": "urban decay",
+  "evidence": "stated",
+  "quote": "explicit lyrics spanning themes of drug abuse, prostitution, sadomasochism and urban life"
+ },
+ {
+  "qid": "Q259667",
+  "motif": "outsiders and the underground",
+  "evidence": "depicted",
+  "quote": "Certain songs were written by Reed as observations of Andy Warhol's \"superstars\"."
+ },
+ {
+  "qid": "Q259667",
+  "motif": "tenderness",
+  "evidence": "depicted",
+  "quote": "\"I'll Be Your Mirror\", inspired by Nico, is a tender and affectionate song"
+ },
+ {
+  "qid": "Q259667",
+  "motif": "art and the gritty",
+  "evidence": "stated",
+  "quote": "he thought joining gritty subject matter and music was \"obvious\""
+ },
+ {
+  "qid": "Q275960",
+  "motif": "galactic threat",
+  "evidence": "depicted",
+  "quote": "where civilization is threatened by a highly advanced machine race known as the Reapers"
+ },
+ {
+  "qid": "Q275960",
+  "motif": "player choice",
+  "evidence": "stated",
+  "quote": "never before has a player had so much freedom to dictate the course of a linear storyline"
+ },
+ {
+  "qid": "Q275960",
+  "motif": "alien coexistence",
+  "evidence": "depicted",
+  "quote": "Races that belong to the Citadel Council include humans, asari, salarians, and turians."
+ },
+ {
+  "qid": "Q275960",
+  "motif": "machine intelligence",
+  "evidence": "depicted",
+  "quote": "a hostile race of networked artificial intelligences called geth"
+ },
+ {
+  "qid": "Q275960",
+  "motif": "space exploration",
+  "evidence": "depicted",
+  "quote": "interstellar travel is possible through the use of mass transit devices called Mass Relays"
+ },
+ {
+  "qid": "Q275960",
+  "motif": "extinct civilizations",
+  "evidence": "depicted",
+  "quote": "a technology believed to have been built by an extinct alien race known as the Protheans"
+ },
+ {
+  "qid": "Q337078",
+  "motif": "mistaken identity",
+  "evidence": "stated",
+  "quote": "is assaulted as a result of mistaken identity and becomes embroiled in a kidnapping and ransom scheme"
+ },
+ {
+  "qid": "Q337078",
+  "motif": "slacker abiding",
+  "evidence": "stated",
+  "quote": "The Dude represents a counter narrative to the post-Reaganomic entrepreneurial rush for \"return on investment\""
+ },
+ {
+  "qid": "Q337078",
+  "motif": "militarism",
+  "evidence": "stated",
+  "quote": "Sobchak's aggressive and impulsive attitude, which always results in catastrophe, is an allegory of neoconservative foreign policy"
+ },
+ {
+  "qid": "Q337078",
+  "motif": "code of honor",
+  "evidence": "stated",
+  "quote": "The Dude is in a sense Philip Marlowe"
+ },
+ {
+  "qid": "Q337078",
+  "motif": "incomprehensible plots",
+  "evidence": "stated",
+  "quote": "having a hopelessly complex plot that's ultimately unimportant"
+ },
+ {
+  "qid": "Q337078",
+  "motif": "commodity fetishism",
+  "evidence": "stated",
+  "quote": "uses the film to explain Karl Marx's commodity fetishism"
+ },
+ {
+  "qid": "Q4267401",
+  "motif": "war and persecution",
+  "evidence": "depicted",
+  "quote": "non-humans are often persecuted for their differences in the northern realms"
+ },
+ {
+  "qid": "Q4267401",
+  "motif": "moral choice",
+  "evidence": "stated",
+  "quote": "players witnessing key events and making consequential choices"
+ },
+ {
+  "qid": "Q4267401",
+  "motif": "parent and child",
+  "evidence": "depicted",
+  "quote": "search for his adopted daughter, Ciri, who is on the run from the Wild Hunt"
+ },
+ {
+  "qid": "Q4267401",
+  "motif": "monster slaying",
+  "evidence": "depicted",
+  "quote": "Geralt of Rivia, a monster slayer for hire known as a Witcher"
+ },
+ {
+  "qid": "Q4267401",
+  "motif": "dark folklore",
+  "evidence": "stated",
+  "quote": "a compilation of dark fantasy short stories"
+ },
+ {
+  "qid": "Q4267401",
+  "motif": "consequence of decisions",
+  "evidence": "stated",
+  "quote": "player decisions in the quests would influence the state of the world"
+ },
+ {
+  "qid": "Q48987695",
+  "motif": "death",
+  "evidence": "depicted",
+  "quote": "providing a cause of death for those deceased or a probable current location for those presumed living"
+ },
+ {
+  "qid": "Q48987695",
+  "motif": "the ghost ship",
+  "evidence": "depicted",
+  "quote": "has reappeared off the coast of England with no known surviving crew or passengers"
+ },
+ {
+  "qid": "Q48987695",
+  "motif": "investigation",
+  "evidence": "depicted",
+  "quote": "reconstruct the events of the voyage, and determine the fates of all sixty souls aboard"
+ },
+ {
+  "qid": "Q48987695",
+  "motif": "the supernatural sea",
+  "evidence": "depicted",
+  "quote": "The mermaids then summon a kraken"
+ },
+ {
+  "qid": "Q48987695",
+  "motif": "mutiny and greed",
+  "evidence": "depicted",
+  "quote": "The three others mutiny, seeking the shells"
+ },
+ {
+  "qid": "Q48987695",
+  "motif": "time frozen at death",
+  "evidence": "depicted",
+  "quote": "enables the user to observe the exact moment of the corpse's death, frozen in time"
+ },
+ {
+  "qid": "Q57270",
+  "motif": "player agency",
+  "evidence": "stated",
+  "quote": "particularly the relationship between the player and the player character, Jack"
+ },
+ {
+  "qid": "Q57270",
+  "motif": "free will and control",
+  "evidence": "stated",
+  "quote": "describing the franchise as disproportionately influential in academic discussions of choice, free will, and control"
+ },
+ {
+  "qid": "Q57270",
+  "motif": "objectivism",
+  "evidence": "stated",
+  "quote": "Stefan Schubert connected the same sequence to the game's use of Objectivism."
+ },
+ {
+  "qid": "Q57270",
+  "motif": "moral choice",
+  "evidence": "stated",
+  "quote": "the \"moral choice\" the game offered to the player (saving or harvesting the little sisters)"
+ },
+ {
+  "qid": "Q57270",
+  "motif": "technology and freedom",
+  "evidence": "stated",
+  "quote": "related this contradiction to the game's broader critique of technological progress and individual freedom"
+ },
+ {
+  "qid": "Q57270",
+  "motif": "conditioning",
+  "evidence": "stated",
+  "quote": "the revelation of Jack's conditioning and Andrew Ryan's death"
+ },
+ {
+  "qid": "Q617046",
+  "motif": "home and homeland",
+  "evidence": "stated",
+  "quote": "Björk wanted Homogenic to have a conceptual focus on her native Iceland."
+ },
+ {
+  "qid": "Q617046",
+  "motif": "nature and technology",
+  "evidence": "stated",
+  "quote": "Björk didn't \"demonize the artificial and assign innocence to the natural.\""
+ },
+ {
+  "qid": "Q617046",
+  "motif": "emotional turmoil",
+  "evidence": "depicted",
+  "quote": "her most emotional, highly charged and groovy record"
+ },
+ {
+  "qid": "Q617046",
+  "motif": "therapy through music",
+  "evidence": "depicted",
+  "quote": "an urgent need to write new songs as a form of therapy"
+ },
+ {
+  "qid": "Q617046",
+  "motif": "stalking and privacy",
+  "evidence": "depicted",
+  "quote": "a media sensation caused by the suicide of Björk's stalker Ricardo López"
+ },
+ {
+  "qid": "Q677274",
+  "motif": "companionship with strangers",
+  "evidence": "stated",
+  "quote": "the sense of companionship created by playing with a stranger"
+ },
+ {
+  "qid": "Q677274",
+  "motif": "smallness and wonder",
+  "evidence": "stated",
+  "quote": "The developers sought to evoke in the player a sense of smallness and wonder"
+ },
+ {
+  "qid": "Q677274",
+  "motif": "fallen civilizations",
+  "evidence": "depicted",
+  "quote": "Art adorns the walls of many areas, describing the rise and fall of the civilization, which also mirrors the player's journey."
+ },
+ {
+  "qid": "Q677274",
+  "motif": "perseverance",
+  "evidence": "depicted",
+  "quote": "A vision shows the traveler crumble before reaching their destination, but the traveler chooses to continue on."
+ },
+ {
+  "qid": "Q677274",
+  "motif": "war and ruin",
+  "evidence": "depicted",
+  "quote": "a war over the civilization's main power source"
+ },
+ {
+  "qid": "Q677274",
+  "motif": "life as a journey",
+  "evidence": "stated",
+  "quote": "a single theme to represent the game's emotional arc throughout the story"
+ },
+ {
+  "qid": "Q753164",
+  "motif": "fear of the unknown",
+  "evidence": "stated",
+  "quote": "the team introduced a \"fear of the unknown\" as a psychological type of horror"
+ },
+ {
+  "qid": "Q753164",
+  "motif": "the occult",
+  "evidence": "stated",
+  "quote": "Toyama, who did not have much experience with horror movies, was influenced by UFOs, the occult, and the works of David Lynch"
+ },
+ {
+  "qid": "Q753164",
+  "motif": "cults and religion",
+  "evidence": "depicted",
+  "quote": "Stumbling upon a cult conducting a rite to revive a deity it worships"
+ },
+ {
+  "qid": "Q753164",
+  "motif": "parental search",
+  "evidence": "depicted",
+  "quote": "The game follows Harry Mason as he searches for his missing adopted daughter"
+ },
+ {
+  "qid": "Q753164",
+  "motif": "the uncanny small town",
+  "evidence": "stated",
+  "quote": "The town of Silent Hill is an interpretation of a small American community as imagined by the Japanese team"
+ },
+ {
+  "qid": "Q753164",
+  "motif": "ambiguity",
+  "evidence": "stated",
+  "quote": "The plot was intentionally made vague and occasionally contradictory to leave its true meaning in the dark"
+ },
+ {
+  "qid": "Q837214",
+  "motif": "depression and despair",
+  "evidence": "stated",
+  "quote": "with mostly downbeat lyrics reflecting Bowie's state of mind"
+ },
+ {
+  "qid": "Q837214",
+  "motif": "addiction and recovery",
+  "evidence": "stated",
+  "quote": "to rid themselves of their drug addictions"
+ },
+ {
+  "qid": "Q837214",
+  "motif": "machines and humanity",
+  "evidence": "stated",
+  "quote": "the sound of Sinatra reproduced by Martian computers"
+ },
+ {
+  "qid": "Q837214",
+  "motif": "urban isolation",
+  "evidence": "stated",
+  "quote": "longer, mostly instrumental tracks, conveying musical observations of Berlin"
+ },
+ {
+  "qid": "Q837214",
+  "motif": "reinvention",
+  "evidence": "stated",
+  "quote": "Low features Bowie's first explorations in electronic and ambient styles."
+ },
+ {
+  "qid": "Q886",
+  "motif": "satire of american life",
+  "evidence": "stated",
+  "quote": "It is a satirical depiction of American life, epitomized by the Simpson family"
+ },
+ {
+  "qid": "Q886",
+  "motif": "dysfunctional family",
+  "evidence": "stated",
+  "quote": "Although the family is dysfunctional, many episodes examine their relationships and bonds with each other"
+ },
+ {
+  "qid": "Q886",
+  "motif": "corrupt institutions",
+  "evidence": "stated",
+  "quote": "The show portrays government and large corporations as evil entities that take advantage of the common worker."
+ },
+ {
+  "qid": "Q886",
+  "motif": "faith and doubt",
+  "evidence": "stated",
+  "quote": "Religion also figures as a recurring theme."
+ },
+ {
+  "qid": "Q886",
+  "motif": "television and media",
+  "evidence": "stated",
+  "quote": "which enables the producers to make jokes about the entertainment industry and the press"
+ },
+ {
+  "qid": "Q886",
+  "motif": "environmental concern",
+  "evidence": "stated",
+  "quote": "By having Homer work in a nuclear power plant, the show can comment on the state of the environment."
+ }
+]

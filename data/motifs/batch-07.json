@@ -1,0 +1,764 @@
+[
+ {
+  "qid": "Q104905",
+  "motif": "consumerism",
+  "evidence": "stated",
+  "quote": "a 90-minute lecture on the dangers of over consumption, big corporations, and the destruction of the environment"
+ },
+ {
+  "qid": "Q104905",
+  "motif": "environmental destruction",
+  "evidence": "stated",
+  "quote": "The film was interpreted as tackling a topical, ecologically-minded agenda"
+ },
+ {
+  "qid": "Q104905",
+  "motif": "waste and landfill",
+  "evidence": "depicted",
+  "quote": "Americans produce nearly 400 million tons of solid waste per year but recycle less than a third of it"
+ },
+ {
+  "qid": "Q104905",
+  "motif": "humanity of machines",
+  "evidence": "stated",
+  "quote": "two robots remind audiences of the beating heart in all of us that yearns for humanity"
+ },
+ {
+  "qid": "Q104905",
+  "motif": "consumer complacency",
+  "evidence": "depicted",
+  "quote": "a flabby mass of peabrained idiots who are literally too fat to walk"
+ },
+ {
+  "qid": "Q104905",
+  "motif": "hope and renewal",
+  "evidence": "depicted",
+  "quote": "When hope arrives in the form of a seedling, the film blossoms into one of the great screen romances"
+ },
+ {
+  "qid": "Q1133204",
+  "motif": "revenge",
+  "evidence": "depicted",
+  "quote": "Guile and Chun-Li entered because of their own vendettas against M. Bison for murdering their respective loved ones"
+ },
+ {
+  "qid": "Q1133204",
+  "motif": "world domination",
+  "evidence": "depicted",
+  "quote": "so that no one can prevent him from global domination"
+ },
+ {
+  "qid": "Q1133204",
+  "motif": "self-testing",
+  "evidence": "depicted",
+  "quote": "Ryu competes to test and prove his own fighting skill"
+ },
+ {
+  "qid": "Q1133204",
+  "motif": "friendly rivalry",
+  "evidence": "depicted",
+  "quote": "Ken, Ryu's best friend, greatest rival and former training partner"
+ },
+ {
+  "qid": "Q1133204",
+  "motif": "national pride",
+  "evidence": "depicted",
+  "quote": "He aims to prove \"Soviet Strength\" is the strongest form of strength"
+ },
+ {
+  "qid": "Q1133204",
+  "motif": "forgotten origins",
+  "evidence": "depicted",
+  "quote": "He enters the tournament to uncover more origins about his forgotten past."
+ },
+ {
+  "qid": "Q1206519",
+  "motif": "restoration",
+  "evidence": "depicted",
+  "quote": "a diminutive prince on a mission to rebuild stars, constellations, and the Moon"
+ },
+ {
+  "qid": "Q1206519",
+  "motif": "irresponsible father",
+  "evidence": "depicted",
+  "quote": "In a drunken stupor, an eccentric, god-like entity called the King of All Cosmos destroys all the stars"
+ },
+ {
+  "qid": "Q1206519",
+  "motif": "accumulation",
+  "evidence": "depicted",
+  "quote": "collecting increasingly larger objects, ranging from thumbtacks to human beings to mountains"
+ },
+ {
+  "qid": "Q1206519",
+  "motif": "cultural satire",
+  "evidence": "stated",
+  "quote": "often both celebrating and satirizing facets of Japanese culture"
+ },
+ {
+  "qid": "Q162255",
+  "motif": "machine uprising",
+  "evidence": "stated",
+  "quote": "The robots become self-aware in the future, reject human authority and determine that the human race needs to be destroyed."
+ },
+ {
+  "qid": "Q162255",
+  "motif": "man and machine",
+  "evidence": "stated",
+  "quote": "Hence the frequent motif of the man machine, from the Six Million Dollar Man to the Terminator or Robocop."
+ },
+ {
+  "qid": "Q162255",
+  "motif": "masculinity",
+  "evidence": "stated",
+  "quote": "To be a man means to have a body plus something symbolic, something which is not ultimately human."
+ },
+ {
+  "qid": "Q162255",
+  "motif": "time travel",
+  "evidence": "depicted",
+  "quote": "a cyborg assassin sent back in time from the post-apocalyptic 2029 to 1984"
+ },
+ {
+  "qid": "Q162255",
+  "motif": "predestination",
+  "evidence": "depicted",
+  "quote": "Realizing that Reese is John's father, Sarah reciprocates his feelings as they have sex, conceiving their son."
+ },
+ {
+  "qid": "Q162255",
+  "motif": "nuclear apocalypse",
+  "evidence": "depicted",
+  "quote": "will gain intelligence and launch a nuclear war against humans"
+ },
+ {
+  "qid": "Q162255",
+  "motif": "self-sacrifice",
+  "evidence": "depicted",
+  "quote": "Reese lodges his last pipe bomb into the Terminator's midsection, blowing it apart at the cost of his own life."
+ },
+ {
+  "qid": "Q168154",
+  "motif": "ritual of violence",
+  "evidence": "stated",
+  "quote": "Leone was far more interested in the rituals preceding violence than in the violence itself."
+ },
+ {
+  "qid": "Q168154",
+  "motif": "capital and the frontier",
+  "evidence": "depicted",
+  "quote": "Railway tycoon Morton hired Frank to intimidate, not murder, McBain."
+ },
+ {
+  "qid": "Q168154",
+  "motif": "land and greed",
+  "evidence": "depicted",
+  "quote": "Jill, as McBain's surviving widow, now owns Sweetwater."
+ },
+ {
+  "qid": "Q182692",
+  "motif": "the darkness within",
+  "evidence": "stated",
+  "quote": "it pushes beyond the others, into the dark places of the soul"
+ },
+ {
+  "qid": "Q182692",
+  "motif": "war's hidden truths",
+  "evidence": "stated",
+  "quote": "It is not about war so much as about how war reveals truths we would be happy never to discover."
+ },
+ {
+  "qid": "Q182692",
+  "motif": "futility of war",
+  "evidence": "stated",
+  "quote": "the purposeless brutality of the war, the absence of military leadership"
+ },
+ {
+  "qid": "Q182692",
+  "motif": "machinery against nature",
+  "evidence": "depicted",
+  "quote": "the imagery of machinery destroying nature"
+ },
+ {
+  "qid": "Q182692",
+  "motif": "cultural imperialism",
+  "evidence": "depicted",
+  "quote": "the US foisting its culture on Vietnam"
+ },
+ {
+  "qid": "Q182692",
+  "motif": "madness",
+  "evidence": "depicted",
+  "quote": "a renegade Special Forces officer who is accused of murder and presumed insane"
+ },
+ {
+  "qid": "Q182692",
+  "motif": "horror and exhilaration",
+  "evidence": "stated",
+  "quote": "unsettling juxtaposition of horror and exhilaration"
+ },
+ {
+  "qid": "Q182692",
+  "motif": "national self-deception",
+  "evidence": "stated",
+  "quote": "the fact that a culture can lie about what's really going on in warfare"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "restoring order",
+  "evidence": "stated",
+  "quote": "a communal exorcism, a ceremony for the restoration of ideological confidence"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "protecting family",
+  "evidence": "stated",
+  "quote": "vulnerability of children and the need to protect and guard them"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "the common man",
+  "evidence": "stated",
+  "quote": "science (represented by Hooper), spiritualism (represented by Quint), and the common man (represented by Brody)"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "denial of death",
+  "evidence": "stated",
+  "quote": "the vain efforts to sanitize and suppress the knowledge of death"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "political cynicism",
+  "evidence": "stated",
+  "quote": "the film does maintain post-Watergate cynicism concerning politics and politicians"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "class division",
+  "evidence": "stated",
+  "quote": "Biskind detects class divisions in the screen version and argues for their significance"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "indiscriminate menace",
+  "evidence": "stated",
+  "quote": "a menace that targets everyone regardless of socioeconomic position"
+ },
+ {
+  "qid": "Q189505",
+  "motif": "ordinary heroism",
+  "evidence": "stated",
+  "quote": "individual action by the one just man is still a viable source for social change"
+ },
+ {
+  "qid": "Q19631660",
+  "motif": "time loop",
+  "evidence": "depicted",
+  "quote": "a planetary system stuck in a 22-minute time loop that resets after the sun goes supernova"
+ },
+ {
+  "qid": "Q19631660",
+  "motif": "exploration and discovery",
+  "evidence": "stated",
+  "quote": "He was inspired to create a game focused on exploration in which the player character was not the center of the game world."
+ },
+ {
+  "qid": "Q19631660",
+  "motif": "lost civilisation",
+  "evidence": "depicted",
+  "quote": "a race that went extinct in the planetary system long before the game begins"
+ },
+ {
+  "qid": "Q19631660",
+  "motif": "isolation",
+  "evidence": "stated",
+  "quote": "emphasizing that the player character is far from their home and alone in space"
+ },
+ {
+  "qid": "Q19631660",
+  "motif": "cosmic doom",
+  "evidence": "depicted",
+  "quote": "the sun abruptly goes supernova, destroying the solar system"
+ },
+ {
+  "qid": "Q19631660",
+  "motif": "death and rebirth",
+  "evidence": "depicted",
+  "quote": "whenever the Hatchling dies, a vision of a Nomai mask appears, and they are sent back in time to the start of the game"
+ },
+ {
+  "qid": "Q20382729",
+  "motif": "language and meaning",
+  "evidence": "stated",
+  "quote": "Arrival is a language lesson masquerading as a blockbuster"
+ },
+ {
+  "qid": "Q20382729",
+  "motif": "first contact",
+  "evidence": "stated",
+  "quote": "the exploration of communication with extraterrestrial intelligence"
+ },
+ {
+  "qid": "Q20382729",
+  "motif": "grief",
+  "evidence": "depicted",
+  "quote": "Linguist Louise Banks's daughter Hannah dies at the age of twelve from an incurable illness."
+ },
+ {
+  "qid": "Q20382729",
+  "motif": "perception of time",
+  "evidence": "depicted",
+  "quote": "Donnelly discovers that the symbol for time is present throughout the message"
+ },
+ {
+  "qid": "Q20382729",
+  "motif": "memory and time",
+  "evidence": "depicted",
+  "quote": "As Banks studies the language, she starts to have flashback-like visions of her daughter."
+ },
+ {
+  "qid": "Q20382729",
+  "motif": "global distrust",
+  "evidence": "depicted",
+  "quote": "communications between the international research teams are terminated as worldwide panic sets in"
+ },
+ {
+  "qid": "Q20382729",
+  "motif": "miscommunication",
+  "evidence": "depicted",
+  "quote": "China interprets this as \"use weapon\", prompting them to break off communications"
+ },
+ {
+  "qid": "Q21500755",
+  "motif": "exploited artificial beings",
+  "evidence": "depicted",
+  "quote": "In 2049 Los Angeles, bioengineered humans known as replicants are still used for slave labor."
+ },
+ {
+  "qid": "Q21500755",
+  "motif": "artificial love",
+  "evidence": "depicted",
+  "quote": "some critics, for example, saw K's romance with Joi as an idea of unrealized potential"
+ },
+ {
+  "qid": "Q21500755",
+  "motif": "social upheaval",
+  "evidence": "depicted",
+  "quote": "uncovers a secret that threatens to destabilize society and the course of civilization"
+ },
+ {
+  "qid": "Q220726",
+  "motif": "gloom",
+  "evidence": "stated",
+  "quote": "Radiohead's \"relentless miserabilism\""
+ },
+ {
+  "qid": "Q23572",
+  "motif": "political intrigue",
+  "evidence": "depicted",
+  "quote": "focusing instead on battles, political intrigue, and character development"
+ },
+ {
+  "qid": "Q23572",
+  "motif": "selfish rulers",
+  "evidence": "stated",
+  "quote": "they usually disregard the well-being of the common people and are guided in their decisions by selfish reasons"
+ },
+ {
+  "qid": "Q23572",
+  "motif": "good and evil",
+  "evidence": "stated",
+  "quote": "Martin explores the relationship between good and evil through the questions of redemption and character change."
+ },
+ {
+  "qid": "Q23572",
+  "motif": "war and violence",
+  "evidence": "stated",
+  "quote": "he wanted to depict war and violence in a realistic way"
+ },
+ {
+  "qid": "Q23572",
+  "motif": "death of heroes",
+  "evidence": "depicted",
+  "quote": "main characters were regularly killed off, and this was credited with developing tension among viewers"
+ },
+ {
+  "qid": "Q23572",
+  "motif": "human cruelty",
+  "evidence": "stated",
+  "quote": "The true horrors of human history derive not from orcs and Dark Lords, but from ourselves"
+ },
+ {
+  "qid": "Q2529000",
+  "motif": "love conquers evil",
+  "evidence": "depicted",
+  "quote": "which allows the party to defeat Giygas with his fatal weaknesses: human emotions and love"
+ },
+ {
+  "qid": "Q2529000",
+  "motif": "hatred",
+  "evidence": "depicted",
+  "quote": "in ten years the world will be engulfed in hatred by an alien force named Giygas"
+ },
+ {
+  "qid": "Q2529000",
+  "motif": "the power of prayer",
+  "evidence": "depicted",
+  "quote": "Paula uses her psychic powers to get aid from the world through prayers"
+ },
+ {
+  "qid": "Q2529000",
+  "motif": "americana",
+  "evidence": "stated",
+  "quote": "EarthBound is themed around an idiosyncratic portrayal of Americana and Western culture"
+ },
+ {
+  "qid": "Q2529000",
+  "motif": "children saving the world",
+  "evidence": "depicted",
+  "quote": "it follows a young boy named Ness and his party of Paula, Jeff and Poo, as they travel the world"
+ },
+ {
+  "qid": "Q2529000",
+  "motif": "the shadow self",
+  "evidence": "depicted",
+  "quote": "Ness then visits Magicant, where Ness fights his personal dark side"
+ },
+ {
+  "qid": "Q2744",
+  "motif": "faith and doubt",
+  "evidence": "stated",
+  "quote": "Mulder and Scully's believer-versus-skeptic dynamic created a TV template"
+ },
+ {
+  "qid": "Q2744",
+  "motif": "government conspiracy",
+  "evidence": "depicted",
+  "quote": "Their investigations uncover what appears to be a government conspiracy to conceal evidence of extraterrestrial life."
+ },
+ {
+  "qid": "Q2744",
+  "motif": "alien invasion",
+  "evidence": "depicted",
+  "quote": "Approximately one-third of the series' episodes follow an overarching narrative concerning a planned alien invasion"
+ },
+ {
+  "qid": "Q2744",
+  "motif": "trust and paranoia",
+  "evidence": "depicted",
+  "quote": "come to trust only each other and a select group of associates"
+ },
+ {
+  "qid": "Q2744",
+  "motif": "the search for truth",
+  "evidence": "depicted",
+  "quote": "the show's catchphrase \"The Truth Is Out There\""
+ },
+ {
+  "qid": "Q2744",
+  "motif": "platonic to romantic bond",
+  "evidence": "depicted",
+  "quote": "Their shared experiences lead to a close platonic bond that eventually develops into a complex romantic relationship."
+ },
+ {
+  "qid": "Q29588607",
+  "motif": "leap of faith",
+  "evidence": "stated",
+  "quote": "explores several characters confronting fear, grief, and uncertainty through the idea of taking \"a leap of faith.\""
+ },
+ {
+  "qid": "Q29588607",
+  "motif": "finding identity",
+  "evidence": "stated",
+  "quote": "Miles Morales struggles to find his identity and constantly feels like an outsider."
+ },
+ {
+  "qid": "Q29588607",
+  "motif": "grief and guilt",
+  "evidence": "depicted",
+  "quote": "Consumed by guilt, Gwen keeps others at a distance to avoid hurting others."
+ },
+ {
+  "qid": "Q29588607",
+  "motif": "father and son",
+  "evidence": "depicted",
+  "quote": "He faces pressure from his father to succeed while also uncertain of his own purpose and talents."
+ },
+ {
+  "qid": "Q29588607",
+  "motif": "belonging",
+  "evidence": "depicted",
+  "quote": "her growing friendship with Miles allows her to open up again, reconnect with others, and slowly rediscover trust and belonging"
+ },
+ {
+  "qid": "Q29588607",
+  "motif": "cynicism and renewal",
+  "evidence": "depicted",
+  "quote": "Parker has been burdened by several tragedies that has left him cynical and bitter"
+ },
+ {
+  "qid": "Q41483",
+  "motif": "greed",
+  "evidence": "stated",
+  "quote": "The main plot concerns their greed as there is a series of double crossings and changing allegiances to get the gold."
+ },
+ {
+  "qid": "Q41483",
+  "motif": "cruelty",
+  "evidence": "stated",
+  "quote": "Negative themes such as cruelty and greed are also given focus and are traits shared by the three leads in the story."
+ },
+ {
+  "qid": "Q41483",
+  "motif": "moral ambiguity",
+  "evidence": "stated",
+  "quote": "replacing the heroic cowboy popularised by John Wayne with morally complex antiheroes"
+ },
+ {
+  "qid": "Q41483",
+  "motif": "myth of the old west",
+  "evidence": "stated",
+  "quote": "the deconstruction of Old West romanticism"
+ },
+ {
+  "qid": "Q41483",
+  "motif": "war's toll",
+  "evidence": "stated",
+  "quote": "Many critics have also noticed the film's anti-war theme."
+ },
+ {
+  "qid": "Q41483",
+  "motif": "violence",
+  "evidence": "stated",
+  "quote": "He has noted the film's theme of emphasis on violence"
+ },
+ {
+  "qid": "Q41483",
+  "motif": "betrayal",
+  "evidence": "depicted",
+  "quote": "in other scenes double-cross him and throw him to the side"
+ },
+ {
+  "qid": "Q478360",
+  "motif": "the drug war",
+  "evidence": "stated",
+  "quote": "particularly resonant because it parallels the war on terror through the chronicling of the war on drugs"
+ },
+ {
+  "qid": "Q478360",
+  "motif": "poverty and race",
+  "evidence": "stated",
+  "quote": "explores race, poverty and 'the death of the American working class,'"
+ },
+ {
+  "qid": "Q478360",
+  "motif": "institutional failure",
+  "evidence": "stated",
+  "quote": "the failure of political systems to help the people they serve, and the tyranny of lost hope"
+ },
+ {
+  "qid": "Q478360",
+  "motif": "inner-city life",
+  "evidence": "stated",
+  "quote": "the plight of inner-city African Americans"
+ },
+ {
+  "qid": "Q547624",
+  "motif": "fame",
+  "evidence": "stated",
+  "quote": "West places an introspective focus on fame"
+ },
+ {
+  "qid": "Q547624",
+  "motif": "excess",
+  "evidence": "stated",
+  "quote": "West's lyrics explore themes of excess, celebrity, grandiosity, self-aggrandizement, self-doubt, romance, escapism, decadence, and sex."
+ },
+ {
+  "qid": "Q547624",
+  "motif": "insecurity",
+  "evidence": "stated",
+  "quote": "He addresses deep personal insecurities"
+ },
+ {
+  "qid": "Q547624",
+  "motif": "self-destruction",
+  "evidence": "depicted",
+  "quote": "He poses a risk of self-destruction with the id"
+ },
+ {
+  "qid": "Q547624",
+  "motif": "consumerism and emptiness",
+  "evidence": "depicted",
+  "quote": "driven by the buzz of consumer culture, despite ultimately being unsatisfied"
+ },
+ {
+  "qid": "Q547624",
+  "motif": "race and exclusion",
+  "evidence": "depicted",
+  "quote": "whose talents are welcomed, but he is excluded for his skin color"
+ },
+ {
+  "qid": "Q547624",
+  "motif": "monstrosity",
+  "evidence": "stated",
+  "quote": "West used My Beautiful Dark Twisted Fantasy to celebrate monstrosity after his troubled year"
+ },
+ {
+  "qid": "Q547624",
+  "motif": "drugs and alcohol",
+  "evidence": "stated",
+  "quote": "also openly acknowledges alcohol and drug usage more than West's previous albums"
+ },
+ {
+  "qid": "Q60834962",
+  "motif": "the chosen one",
+  "evidence": "stated",
+  "quote": "downplays ecology and elements from MENA cultures in favor of the chosen one storytelling trope"
+ },
+ {
+  "qid": "Q60834962",
+  "motif": "orientalism",
+  "evidence": "stated",
+  "quote": "the film has a stronger Orientalization of the Fremen than Lynch's film adaptation"
+ },
+ {
+  "qid": "Q60834962",
+  "motif": "masculinity and femininity",
+  "evidence": "stated",
+  "quote": "Edwardo Pérez explored the depiction of the Fremen, masculinity and femininity, and issues of cultural appropriation in the film."
+ },
+ {
+  "qid": "Q60834962",
+  "motif": "cultural appropriation",
+  "evidence": "stated",
+  "quote": "neglected and appropriated Arabian and Islamic elements which influenced Dune"
+ },
+ {
+  "qid": "Q60834962",
+  "motif": "reluctant leadership",
+  "evidence": "depicted",
+  "quote": "Duke Leto's sympathy during Paul's concerns about being leader"
+ },
+ {
+  "qid": "Q60834962",
+  "motif": "white saviour",
+  "evidence": "stated",
+  "quote": "white man leading a fateful charge"
+ },
+ {
+  "qid": "Q662",
+  "motif": "myth and religion",
+  "evidence": "stated",
+  "quote": "The series features archetypal imagery derived from Shinto cosmology and mystical Judeo-Christian religions and traditions"
+ },
+ {
+  "qid": "Q662",
+  "motif": "depression",
+  "evidence": "stated",
+  "quote": "Neon Genesis Evangelion has been interpreted as a deeply personal expression of Hideaki Anno's own emotional struggles with depression."
+ },
+ {
+  "qid": "Q662",
+  "motif": "the unconscious",
+  "evidence": "stated",
+  "quote": "The psychoanalytic accounts of human behavior put forward by Sigmund Freud and Carl Jung are also prominently featured."
+ },
+ {
+  "qid": "Q662",
+  "motif": "estranged father",
+  "evidence": "depicted",
+  "quote": "summoned to the futuristic city of Tokyo-3 by his estranged father Gendo Ikari"
+ },
+ {
+  "qid": "Q662",
+  "motif": "coming of age",
+  "evidence": "stated",
+  "quote": "his struggle to be free of the Eva as his \"rite of passage\" into manhood"
+ },
+ {
+  "qid": "Q662",
+  "motif": "merging of souls",
+  "evidence": "depicted",
+  "quote": "The merging of all human souls into one through the Human Instrumentality Project"
+ },
+ {
+  "qid": "Q662",
+  "motif": "child soldiers",
+  "evidence": "depicted",
+  "quote": "the reliance on teenage pilots"
+ },
+ {
+  "qid": "Q8119033",
+  "motif": "memory",
+  "evidence": "stated",
+  "quote": "the random way that memories are stored"
+ },
+ {
+  "qid": "Q8119033",
+  "motif": "nostalgia",
+  "evidence": "stated",
+  "quote": "Bangalter said the title encapsulates Daft Punk's interest in the past"
+ },
+ {
+  "qid": "Q8119033",
+  "motif": "humanity of machines",
+  "evidence": "stated",
+  "quote": "if EDM is turning humans into robots, Daft Punk are working hard to make robot pop feel human again"
+ },
+ {
+  "qid": "Q8119033",
+  "motif": "music history",
+  "evidence": "stated",
+  "quote": "as analogue for music's history regarding exploration of genres and tastes"
+ },
+ {
+  "qid": "Q8119033",
+  "motif": "technology and creativity",
+  "evidence": "stated",
+  "quote": "while current technology allows for an unlimited capacity to store recorded material, the content produced by contemporary artists had diminished in quality"
+ },
+ {
+  "qid": "Q8119033",
+  "motif": "memory and forgetting",
+  "evidence": "depicted",
+  "quote": "being lost and not even remembering his own name"
+ },
+ {
+  "qid": "Q847638",
+  "motif": "memory and forgetting",
+  "evidence": "depicted",
+  "quote": "is an immortal man who forgets everything if killed"
+ },
+ {
+  "qid": "Q847638",
+  "motif": "past selves",
+  "evidence": "depicted",
+  "quote": "The Nameless One slowly learns about his previous incarnations and the influence they have had on the world."
+ },
+ {
+  "qid": "Q847638",
+  "motif": "the cost of immortality",
+  "evidence": "depicted",
+  "quote": "Every time he dies, another person in the multiverse dies to fuel his resurrection."
+ },
+ {
+  "qid": "Q847638",
+  "motif": "can people change",
+  "evidence": "stated",
+  "quote": "who asks him \"what can change the nature of a man?\""
+ },
+ {
+  "qid": "Q847638",
+  "motif": "guilt and consequence",
+  "evidence": "depicted",
+  "quote": "a former lover of one of the Nameless One's past incarnations who died as a result of his amoral actions"
+ },
+ {
+  "qid": "Q847638",
+  "motif": "mortality",
+  "evidence": "depicted",
+  "quote": "the embodiment of the Nameless One's mortality"
+ }
+]

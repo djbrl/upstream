@@ -4,7 +4,7 @@ import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
 import { extname } from "node:path";
 import { Database } from "@relate/relate";
-import { room, search, chain, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins } from "../lib/graph.mjs";
+import { room, search, chain, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins, taste, popular } from "../lib/graph.mjs";
 import { summaryOf, mediaOf, posterOf } from "../lib/wiki.mjs";
 import { readInto, canRead } from "./read.mjs";
 
@@ -69,6 +69,12 @@ async function api(req, res, url) {
     const m = motif(conn, parts[2]);
     return m ? json(res, 200, m) : json(res, 404, { error: "No such motif." });
   }
+  if (parts[1] === "taste") {
+    const qids = [...new Set((url.searchParams.get("q") ?? "").split(",").filter((q) => QID.test(q)))].slice(0, 12);
+    const t = qids.length ? taste(conn, qids) : null;
+    return t ? json(res, 200, t) : json(res, 400, { error: "Pick a few works first." });
+  }
+  if (parts[1] === "popular") return json(res, 200, popular(conn));
   if (parts[1] === "themes") return json(res, 200, { themes: themes(conn), clusters: clusters(conn), twins: topTwins(conn) });
   if (parts[1] === "chain") {
     const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];

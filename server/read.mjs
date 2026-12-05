@@ -4,7 +4,7 @@
 // proposes; lib/graph.mjs decides what is kept.
 import { readFile } from "node:fs/promises";
 import Anthropic from "@anthropic-ai/sdk";
-import { readWork, titleOf, get, topicSentences, aboutText, factsOf, worksOf, describe, resolve, slug } from "../lib/wiki.mjs";
+import { readWork, titleOf, get, topicSentences, aboutText, factsOf, worksOf, describe, resolve, slug, fameOf } from "../lib/wiki.mjs";
 import { check, kindOf, writeEntities, writeLinks, writeCredits, writeFacts, writeMotifs, motifNames, themeNames, validMotif, ROLES, TIES } from "../lib/graph.mjs";
 
 const MODEL = process.env.UPSTREAM_MODEL ?? "claude-opus-5-5";
@@ -138,31 +138,41 @@ async function readMotifs(conn, qid, title, kind) {
 const reading = new Map();
 
 // Reads one thing and writes what survives the checks. `say` streams progress to the page.
-export async function readInto(conn, db, qid, say) {
-  if (reading.has(qid)) return reading.get(qid);
+// Anything new from a read gets its fame, so the map can show the best-known first.
+async function fillFame(conn) {
+  const qids = conn.query("MATCH (e:Entity) WHERE e.fame IS NULL RETURN e.qid AS qid LIMIT 400").rows.map((r) => r.qid);
+  if (!qids.length) return;
+  const fame = await fameOf(qids).catch(() => new Map());
+  conn.query("UNWIND $rows AS r MATCH (e:Entity {qid: r.qid}) SET e.fame = r.fame", { rows: qids.map((qid) => ({ qid, fame: fame.get(qid) ?? 0 })) });
+}
+
+export async function readInto(conn, db, qid, say, { more = false } = {}) {
+  const key = more ? `${qid}+` : qid;
+  if (reading.has(key)) return reading.get(key);
   const job = (async () => {
     const node = conn.query("MATCH (e:Entity {qid: $qid}) RETURN e.title AS title, e.kind AS kind", { qid }).rows[0];
     const title = (await titleOf(qid)) ?? node?.title;
     if (!title) throw new Error("This one has no English Wikipedia article.");
     say({ stage: "article", title });
     const kind = node?.kind ?? "other";
-    const motifs = readMotifs(conn, qid, title, kind).catch((e) => (console.error("[motifs]", e.message), []));
-    const kept = WORK_KINDS.has(kind) ? await readWorkInto(conn, qid, title, node, say) : await readTopicInto(conn, qid, title, node, say);
+    const motifs = more ? Promise.resolve([]) : readMotifs(conn, qid, title, kind).catch((e) => (console.error("[motifs]", e.message), []));
+    const { kept, partial } = WORK_KINDS.has(kind) ? { kept: await readWorkInto(conn, qid, title, node, say), partial: false } : await readTopicInto(conn, qid, title, node, say, more);
     const found = await motifs;
     if (found.length) {
       writeMotifs(conn, found);
       say({ stage: "motifs", motifs: found.map((m) => m.motif) });
     }
-    conn.query("MATCH (e:Entity {qid: $qid}) SET e.read = true", { qid });
+    conn.query("MATCH (e:Entity {qid: $qid}) SET e.read = true, e.partial = $partial", { qid, partial });
+    await fillFame(conn);
     db.checkpoint();
     say({ stage: "done", kept, motifs: found.length });
     return kept;
   })();
-  reading.set(qid, job);
+  reading.set(key, job);
   try {
     return await job;
   } finally {
-    reading.delete(qid);
+    reading.delete(key);
   }
 }
 
@@ -215,7 +225,8 @@ async function readWorkInto(conn, qid, title, node, say) {
     const r = await get("https://www.wikidata.org/w/api.php", { action: "wbgetentities", ids: people.slice(0, 50).join("|"), props: "labels|descriptions|claims", languages: "en" });
     for (const [id, e] of Object.entries(r.entities ?? {})) {
       const description = e.descriptions?.en?.value ?? "";
-      entities.push({ qid: id, title: e.labels?.en?.value ?? id, description, year: null, kind: kindOf((e.claims?.P31 ?? []).map((x) => x.mainsnak?.datavalue?.value?.id), description, "person"), seed: false, read: false });
+      if (!e.labels?.en?.value) continue;
+      entities.push({ qid: id, title: e.labels.en.value, description, year: null, kind: kindOf((e.claims?.P31 ?? []).map((x) => x.mainsnak?.datavalue?.value?.id), description, "person"), seed: false, read: false });
     }
   }
   writeEntities(conn, entities);
@@ -226,21 +237,28 @@ async function readWorkInto(conn, qid, title, node, say) {
 
 // A person, band, company, group, school, place or event: structured facts from Wikidata, the works
 // they made, and the ties their article's sentences state.
-async function readTopicInto(conn, qid, title, node, say) {
-  const [doc, facts, made] = await Promise.all([
-    topicSentences(title),
-    factsOf(qid).catch(() => []),
-    MAKERS.has(node?.kind) ? worksOf(qid).catch(() => []) : [],
+// The first read covers the opening of the article, where the ties that matter most are stated, so a
+// person opens in seconds; "Keep reading" (more) reads the rest. Facts and works come with the first.
+const QUICK = 45;
+async function readTopicInto(conn, qid, title, node, say, more) {
+  let [doc, facts, made] = await Promise.all([
+    topicSentences(title, 220),
+    more ? [] : factsOf(qid).catch(() => []),
+    !more && MAKERS.has(node?.kind) ? worksOf(qid).catch(() => []) : [],
   ]);
   if (!doc) throw new Error("Wikipedia has no article by that name.");
+  const partial = !more && doc.sentences.length > QUICK;
+  doc = { ...doc, sentences: more ? doc.sentences.slice(QUICK) : doc.sentences.slice(0, QUICK) };
   const linked = [...new Set(doc.sentences.flatMap((s) => s.links.map((l) => l.title)))];
   const resolved = await resolve([doc.title, ...linked]);
   const selfQid = resolved.get(doc.title)?.qid;
   const factIds = facts.flatMap((f) => [f.from, f.to]).filter((x) => x !== qid);
   const info = await describe([...[...resolved.values()].map((r) => r.qid), ...factIds, ...made.map((w) => w.qid)]);
+  // Only works with an English article: the rest can't be opened, read or even named.
+  made = made.filter((w) => info.get(w.qid)?.english);
   const entity = (q) => {
     const d = info.get(q);
-    return d ? { qid: q, title: d.title, description: d.description, year: d.year, kind: kindOf(d.instanceOf, d.description), seed: false, read: false } : null;
+    return d ? { qid: q, title: d.title, description: d.description, year: d.year, fame: d.fame, kind: kindOf(d.instanceOf, d.description), seed: false, read: false } : null;
   };
 
   const sentences = new Map();
@@ -280,5 +298,5 @@ async function readTopicInto(conn, qid, title, node, say) {
   const { links } = check(proposals, sentences, TIE_KINDS);
 
   writeLinks(conn, links);
-  return links.length + facts.length + made.length;
+  return { kept: links.length + facts.length + made.length, partial };
 }

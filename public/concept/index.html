@@ -113,7 +113,7 @@
     .edge.lit { stroke: var(--ink); stroke-width: 2; stroke-dasharray: 6 6; animation: flow 900ms linear infinite; }
     .stage.focus .edge:not(.lit) { opacity: 0.2; }
     .hitline { fill: none; stroke: transparent; stroke-width: 14; cursor: help; }
-    .node { position: absolute; left: 0; top: 0; width: 120px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; transition: transform 700ms var(--ease), opacity 300ms, filter 300ms; }
+    .node { position: absolute; left: 0; top: 0; width: 140px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; transition: transform 700ms var(--ease), opacity 300ms, filter 300ms; }
     /* With a work picked, the rest steps back so the pick reads at a glance. */
     .stage.chosen :where(.node:not(.picked, .centre)) { opacity: 0.55; }
     .node.new { opacity: 0; }
@@ -132,9 +132,12 @@
     .node.going .disc { animation: going 900ms ease-in-out infinite; }
     .node.deep .disc { width: 44px; height: 44px; font-size: 15px; }
     .node.centre .disc { width: 124px; height: 124px; font-size: 34px; box-shadow: 0 0 0 4px var(--bg), 0 0 0 7px var(--k), 0 24px 60px rgb(0 0 0 / 0.6); }
-    .label { font-size: 13px; font-weight: 600; line-height: 1.15; max-width: 120px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .label { font-size: 13px; font-weight: 600; line-height: 1.2; max-width: 140px; display: -webkit-box; -webkit-line-clamp: 1; -webkit-box-orient: vertical; overflow: hidden; word-break: break-word; }
+    .node .role { margin-top: -4px; max-width: 140px; font-size: 11.5px; line-height: 1.2; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .node.centre .role { margin-top: 2px; max-width: 260px; font-size: 14px; }
+    .node.more .disc { background: var(--raise); color: var(--ink); font-size: 17px; box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--line); }
     .node.deep .label { font-size: 12px; }
-    .node.centre .label { font: 800 22px/1 "Bricolage Grotesque", sans-serif; letter-spacing: -0.02em; max-width: 220px; }
+    .node.centre .label { font: 800 22px/1 "Bricolage Grotesque", sans-serif; letter-spacing: -0.02em; max-width: 220px; -webkit-line-clamp: 2; }
     .node.centre { width: 240px; }
     .yr { font-size: 11px; color: var(--muted); margin-top: -4px; }
     .more { font-size: 11px; color: var(--ink); opacity: 0.7; }
@@ -177,7 +180,11 @@
     .kind { display: inline-flex; gap: 7px; align-items: center; font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
     .kind i { width: 8px; height: 8px; border-radius: 50%; background: var(--k); }
     .panel h2 { margin: 6px 0 0; font: 800 30px/0.98 "Bricolage Grotesque", sans-serif; letter-spacing: -0.03em; }
-    .panel .sum { margin: 16px 0 0; color: #d6d0c3; font-size: 15px; }
+    .panel .sum { margin: 16px 0 0; color: #d6d0c3; font-size: 15px; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .panel .sum.open { display: block; }
+    .panel .more-sum { margin-top: 4px; font-size: 13.5px; font-weight: 600; color: var(--muted); }
+    .panel .more-sum:hover { color: var(--ink); }
+    .panel .known { margin: 6px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.3; }
     .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
     .act { height: 38px; padding: 0 14px; border-radius: 99px; background: rgb(255 255 255 / 0.08); font-size: 14px; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
     .act.main { background: var(--ink); color: var(--bg); font-weight: 600; }
@@ -324,6 +331,23 @@
     const name = (t) => t.replace(/ \((?:\d{4} )?(?:[\w-]+ )?(?:film|video game|game|album|TV series|series|manga|novel|band|song|franchise|book|comics|play|musical|soundtrack|EP|single)\)$/i, "");
     const initials = (t) => name(t).split(/\s+/).filter((w) => /^\w/.test(w)).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
     const meta = (x) => [KIND[x.kind], x.year].filter(Boolean).join(" · ");
+    // A few words on who someone is, from Wikidata's description: "American writer and television
+    // producer (born 1948)" becomes "Writer". Dates, nationality and asides never make it.
+    const DEMONYM = /^(?:[A-Z][a-zé]+(?:an|ian|ese|ish|ch|i|ic|ean|ss|ek|ai)|American|British|Dutch|Swiss|Greek|Thai|Welsh|Irish|Scottish|English|French)(?:-[A-Z][a-z]+)*$/;
+    function short(d) {
+      if (!d) return "";
+      let s = d.replace(/\s*\([^)]*\)/g, "").replace(/\b(born|died|active|founded|established) .*$/i, "").split(/,|;| and | who | which | that | known | best | whose | since /)[0].trim();
+      let words = s.split(/\s+/).filter(Boolean);
+      while (words.length > 1 && (DEMONYM.test(words[0]) || /^(former|defunct|late|retired|\d{4}s?|\d+(st|nd|rd|th)-century)$/i.test(words[0]))) words.shift();
+      const long = () => words.length > 4 || words.join(" ").length > 28;
+      if (long() && words.indexOf("of") > 0) words = words.slice(0, words.indexOf("of"));
+      while (long()) words.shift();
+      if (words.length && /^(of|for|from|in|the|a|an)$/i.test(words[words.length - 1])) words.pop();
+      s = words.join(" ");
+      return s.charAt(0).toUpperCase() + s.slice(1);
+    }
+    const ROLE_OF = { director: "Director of", author: "Author of", composer: "Composer of", developer: "Developer of", creator: "Creator of", screenwriter: "Writer of", designer: "Designer of", performer: "Known for", producer: "Producer of" };
+    const knownFor = (k) => (k ? `${ROLE_OF[k.role] ?? "Known for"} ${name(k.title)}` : "");
     const touch = matchMedia("(hover: none)").matches;
 
     let viewer;
@@ -573,7 +597,7 @@
 
     // ---------- Graph ----------
     const G = { view: null, stage: null, lines: null, els: new Map(), centre: null, pan: { x: 0, y: 0 }, room: null, layout: null, picked: null, panel: null, reading: null, openToken: 0, pickToken: 0, panelToken: 0 };
-    const ROW = 88, GAP = 160;
+    const ROW = 100, GAP = 170;
 
     // Time runs left to right: sources older, descendants newer. Square-root time for the past so
     // centuries fit; a linear scale for the few years after.
@@ -582,7 +606,7 @@
     // writers and directors behind a work are never lost among the films and games.
     const MEDIA_SLOTS = [0, -1, 1, -2, 2];
     const PEOPLE_SLOTS = [0];
-    const DIVIDER = -2 * ROW - 72;
+    const DIVIDER = -2 * ROW - 58;
     const PEOPLE_BASE = -2 * ROW - 128;
     const AXIS = 2 * ROW + 86;
 
@@ -593,7 +617,14 @@
       const cy = w.year ?? madeYears[Math.floor(madeYears.length / 2)] ?? 2000;
       const nodes = new Map([[w.qid, { ...w, dir: 0, depth: 0 }]]);
       const edges = [];
-      for (const d of r.up) {
+      // A crowded map shows the best-known first; the panel keeps the full lists.
+      let hidden = 0;
+      const top = (list, n) => {
+        const sorted = [...list].sort((a, b) => (b.fame ?? 0) - (a.fame ?? 0) || (b.seed ? 1 : 0) - (a.seed ? 1 : 0));
+        hidden += Math.max(0, sorted.length - n);
+        return sorted.slice(0, n);
+      };
+      for (const d of top(r.up, 12)) {
         nodes.set(d.qid, { ...d, dir: -1, depth: 1 });
         edges.push({ old: d.qid, young: w.qid, how: d.how, quote: d.quotes?.[0] });
       }
@@ -614,19 +645,19 @@
           return false;
         });
       }
-      for (const d of r.down) {
+      for (const d of top(r.down, 12)) {
         if (nodes.has(d.qid)) continue;
         nodes.set(d.qid, { ...d, dir: 1, depth: 1 });
         edges.push({ old: w.qid, young: d.qid, how: d.how, quote: d.quotes?.[0] });
       }
       // The hands behind the work sit above it, at its own moment in time.
-      for (const p of r.hands ?? []) {
+      for (const p of top(r.hands ?? [], 6)) {
         if (!p.title || /^Q\d+$/.test(p.title) || nodes.has(p.qid)) continue;
-        nodes.set(p.qid, { qid: p.qid, title: p.title, kind: p.kind ?? "person", dir: 0, depth: 1, maker: true, role: p.role });
+        nodes.set(p.qid, { qid: p.qid, title: p.title, kind: p.kind ?? "person", description: p.description, fame: p.fame, dir: 0, depth: 1, maker: true, role: p.role });
         edges.push({ old: p.qid, young: w.qid, how: "CREDITS", role: p.role });
       }
       // A person's own works sit on the timeline where they came out.
-      for (const d of r.made ?? []) {
+      for (const d of top(r.made ?? [], 12)) {
         if (nodes.has(d.qid)) continue;
         nodes.set(d.qid, { ...d, dir: (d.year ?? cy) < cy ? -1 : 1, depth: 1 });
         edges.push({ old: w.qid, young: d.qid, how: "CREDITS", role: d.role });
@@ -635,10 +666,13 @@
       // timeline. The closest ties come first, and the lane stops before it sprawls.
       const order = ["FAMILY", "MEMBER_OF", "WORKED_WITH", "STUDIED_AT", "WORKED_FOR", "DEPICTS", "TIES"];
       let up = 0;
-      for (const t of [...(r.ties ?? [])].sort((a, b) => order.indexOf(a.how) - order.indexOf(b.how))) {
+      for (const t of [...(r.ties ?? [])].sort((a, b) => order.indexOf(a.how) - order.indexOf(b.how) || (b.fame ?? 0) - (a.fame ?? 0))) {
         if (!t.title || /^Q\d+$/.test(t.title) || nodes.has(t.qid)) continue;
         const lane = WORKISH.has(t.kind) ? "media" : "people";
-        if (lane === "people" && ++up > 14) continue;
+        if (lane === "people" && ++up > 8) {
+          hidden++;
+          continue;
+        }
         const dir = lane === "media" ? (t.year ? Math.sign(t.year - cy) || 1 : 1) : 0;
         nodes.set(t.qid, { ...t, dir, depth: 1, lane });
         edges.push({ old: t.qid, young: w.qid, how: t.how, label: tieWord(t), quote: t.quotes?.[0], tie: true });
@@ -658,7 +692,7 @@
       };
       const list = [...nodes.values()].sort((a, b) => a.depth - b.depth || Math.abs(x(a)) - Math.abs(x(b)));
       const placed = [];
-      const free = (lane, s, nx) => !placed.some((p) => p.lane === lane && p.slot === s && Math.abs(p.x - nx) < (p.qid === w.qid ? 190 : lane === "people" ? 132 : 122));
+      const free = (lane, s, nx) => !placed.some((p) => p.lane === lane && p.slot === s && Math.abs(p.x - nx) < (p.qid === w.qid ? 200 : 150));
       for (const n of list) {
         n.lane = n.qid === w.qid ? "media" : n.lane ?? (PEOPLE.has(n.kind) ? "people" : "media");
         const slots = n.lane === "people" ? PEOPLE_SLOTS : MEDIA_SLOTS;
@@ -666,7 +700,7 @@
         // A crowded spot pushes a work further along its side of the timeline; makers, who sit
         // at the work's own year, spread out to both sides (only left when nothing came after).
         for (let shift = 0; n.slot == null; shift++) {
-          const nx = n.dir ? want + n.dir * shift * 40 : r.down.length ? want + (shift % 2 ? 1 : -1) * Math.ceil(shift / 2) * 64 : want - shift * 64;
+          const nx = n.dir ? want + n.dir * shift * 40 : r.down.length ? want + (shift % 2 ? 1 : -1) * Math.ceil(shift / 2) * 76 : want - shift * 76;
           const s = slots.find((s) => free(n.lane, s, nx));
           if (s != null) (n.x = nx), (n.slot = s);
         }
@@ -674,7 +708,7 @@
         placed.push(n);
       }
       const ticks = [cy, cy + 5, cy + 10, cy - 5, cy - 20, cy - 50, cy - 100, cy - 200, cy - 400].map((t) => ({ t, x: x({ dir: Math.sign(t - cy), year: t }) }));
-      return { nodes, edges, ticks, people: placed.some((n) => n.lane === "people"), minX: Math.min(...placed.map((n) => n.x)), maxX: Math.max(...placed.map((n) => n.x)) };
+      return { nodes, edges, ticks, hidden, people: placed.some((n) => n.lane === "people"), minX: Math.min(...placed.map((n) => n.x)), maxX: Math.max(...placed.map((n) => n.x)) };
     }
 
     // A rough map drawn while the real one loads: the centre and a few works either side of it.
@@ -740,7 +774,7 @@
     function place() {
       const panel = G.panel.classList.contains("open") && innerWidth > 760 ? 436 : 0;
       const cx = (innerWidth - panel) / 2 + G.pan.x;
-      const cy = innerHeight / 2 + 10 + (G.people ? 70 : 0) + G.pan.y;
+      const cy = innerHeight / 2 + 10 + (G.people ? (innerWidth <= 760 ? 110 : 70) : 0) + G.pan.y;
       G.stage.style.transform = `translate(${cx}px, ${cy}px)`;
       // Lane names stay at the left edge, level with the lanes, wherever the map is dragged.
       G.lanes.hidden = !G.people;
@@ -896,15 +930,19 @@
         el.className = `node${middle ? " centre" : ""}${n.depth > 1 ? " deep" : ""}${fresh ? " new" : ""}${G.picked === n.qid && !middle ? " picked" : ""}`;
         el.style.cssText = tone(n.kind);
         el.setAttribute("aria-label", middle ? name(n.title) : `${name(n.title)}${G.picked === n.qid ? ", picked: activate again to go deeper" : ""}`);
-        const half = middle ? 120 : 60;
+        const half = middle ? 120 : 70;
         const top = middle ? 62 : n.depth > 1 ? 22 : 32;
         // A work that is new to the screen grows out of the centre; one already there glides.
         if (fresh) el.style.transform = `translate(${-half}px, ${-top}px) scale(0.6)`;
+        const work = WORKISH.has(n.kind);
+        const role = work ? "" : middle ? knownFor(n.known) || short(n.description) : short(n.description);
+        el.title = name(n.title);
         fill(
           el,
           art("disc", n),
           h("span", { class: "label" }, name(n.title)),
-          n.year && !n.guess ? h("span", { class: "yr" }, String(n.year)) : null,
+          role ? h("span", { class: "role" }, role) : null,
+          n.year && !n.guess && (work || middle) ? h("span", { class: "yr" }, String(n.year)) : null,
           n.more ? h("span", { class: "more" }, `+${n.more} older`) : null,
         );
         requestAnimationFrame(() =>
@@ -921,6 +959,28 @@
         setTimeout(() => el.remove(), 320);
       }
 
+      // Whatever didn't fit waits behind one node at the end of the timeline, opening the full lists.
+      G.moreEl?.remove();
+      G.moreEl = null;
+      if (L.hidden) {
+        const x = L.maxX + 190;
+        G.moreEl = h(
+          "button",
+          { class: "node more", style: `transform: translate(${x - 70}px, -32px)`, "aria-label": `${L.hidden} more`, onclick: (e) => {
+            e.stopPropagation();
+            pick(G.centre);
+            requestAnimationFrame(() => {
+              const all = [...G.panel.querySelectorAll(".group .act")].filter((b) => b.textContent.startsWith("Show all"));
+              const first = all[0]?.closest(".group");
+              all.forEach((b) => b.click());
+              first?.scrollIntoView({ block: "start", behavior: "smooth" });
+            });
+          } },
+          h("span", { class: "disc" }, `+${L.hidden}`),
+          h("span", { class: "label" }, "more"),
+        );
+        G.stage.append(G.moreEl);
+      }
       G.edges = L.edges;
       G.people = L.people;
       place();
@@ -1036,6 +1096,12 @@
       const token = ++G.panelToken;
       postersFor([w.qid, ...r.up.map((d) => d.qid), ...r.down.map((d) => d.qid), ...kin.map((k) => k.qid), ...people.map((p) => p.qid), ...people.flatMap((p) => p.works.slice(0, 4).map((x) => x.qid)), ...(r.made ?? []).map((d) => d.qid)]);
       const centred = w.qid === G.centre;
+      const role = short(w.description), credit = knownFor(w.known);
+      const known = WORKISH.has(w.kind) ? "" : credit.toLowerCase().startsWith(role.toLowerCase()) ? credit : [role, credit].filter(Boolean).join(" · ");
+      // The summary shows its first lines; the rest is one click away.
+      const sum = w.summary ? h("p", { class: "sum" }, w.summary) : null;
+      const sumMore = sum ? h("button", { class: "more-sum", hidden: true, onclick: () => ((sum.classList.toggle("open")), (sumMore.textContent = sum.classList.contains("open") ? "Less" : "More")) }, "More") : null;
+      if (sum) requestAnimationFrame(() => (sumMore.hidden = sum.scrollHeight <= sum.clientHeight + 2));
       const around = h("div", { "aria-busy": "true" }, h("div", { class: "group", "aria-hidden": "true" }, ...bars(30), [0, 1].map(() => h("div", { class: "row ghost" }, h("span", { class: "thumb sk" }), h("span", {}, bars(60, 30))))));
       const heart = h("button", { class: "act", "aria-pressed": String(Boolean(r.liked)), onclick: async () => {
         const on = heart.getAttribute("aria-pressed") !== "true";
@@ -1076,13 +1142,20 @@
         "div",
         { class: "head", style: tone(w.kind) },
         closeButton(),
-        h("div", { class: "top" }, art("poster", w, name(w.title), w.media?.[0]?.src), h("div", { class: "grow" }, h("span", { class: "kind" }, h("i"), meta(w)), h("h2", {}, name(w.title)))),
-        w.summary ? h("p", { class: "sum" }, w.summary) : null,
+        h(
+          "div",
+          { class: "top" },
+          art("poster", w, name(w.title), w.media?.[0]?.src),
+          h("div", { class: "grow" }, h("span", { class: "kind" }, h("i"), meta(w)), h("h2", {}, name(w.title)), known ? h("p", { class: "known" }, known) : null),
+        ),
+        sum,
+        sumMore,
         h(
           "div",
           { class: "acts" },
           centred ? null : h("button", { class: "act main", onclick: () => deeper(w.qid) }, "Go down the rabbit hole ↓"),
           heart,
+          centred && w.partial && r.canRead ? h("button", { class: "act", onclick: (e) => (e.currentTarget.remove(), maybeRead(r, true)) }, "Keep reading") : null,
           w.url ? h("a", { class: "act", href: w.url, target: "_blank", rel: "noopener" }, "Wikipedia ↗") : null,
         ),
       );
@@ -1138,15 +1211,15 @@
     }
 
     // A work nobody has read yet: read its article now and grow the map as links arrive.
-    function maybeRead(r) {
+    function maybeRead(r, more = false) {
       G.reading?.close();
       G.view.classList.remove("growing");
       document.querySelector(".reading")?.remove();
-      if (r.work.read || !r.canRead) return;
-      const chip = h("div", { class: "reading", role: "status" }, h("i"), h("span", {}, `Reading ${name(r.work.title)} on Wikipedia…`));
+      if (!r.canRead || (r.work.read && !more)) return;
+      const chip = h("div", { class: "reading", role: "status" }, h("i"), h("span", {}, `Reading ${more ? "more of " : ""}${name(r.work.title)}…`));
       app.append(chip);
       G.view.classList.add("growing");
-      const es = new EventSource(`/api/read/${r.work.qid}`);
+      const es = new EventSource(`/api/read/${r.work.qid}${more ? "?more=1" : ""}`);
       G.reading = es;
       const stop = () => (es.close(), chip.remove(), G.centre === r.work.qid && G.view.classList.remove("growing"));
       let found = 0, timer;

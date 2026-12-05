@@ -111,7 +111,7 @@ async function api(req, res, url) {
     res.writeHead(200, { "content-type": "text/event-stream", "cache-control": "no-cache", connection: "keep-alive" });
     const say = (event) => res.write(`data: ${JSON.stringify(event)}\n\n`);
     try {
-      await readInto(conn, db, parts[2], say);
+      await readInto(conn, db, parts[2], say, { more: url.searchParams.get("more") === "1" });
     } catch (error) {
       console.error("[read]", error);
       say({ stage: "error", message: error instanceof Error ? error.message : "The reader stopped." });

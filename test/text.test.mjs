@@ -33,8 +33,17 @@ test("addresses read back into the same screen", () => {
   assert.deepEqual(screenOf("/work/nonsense"), { kind: "home" });
 });
 
+test("the for-you page has its own address", () => {
+  assert.deepEqual(screenOf("/you"), { kind: "you" });
+  assert.equal(paths.you(), "/you");
+});
+
 test("concept-era links still land", () => {
   assert.deepEqual(screenOf("/", "?q=Q83495"), { kind: "work", qid: "Q83495" });
   assert.deepEqual(screenOf("/", "?taste=Q1,Q2"), { kind: "picks", qids: ["Q1", "Q2"] });
   assert.deepEqual(screenOf("/", "?t=all"), { kind: "themes", id: "all" });
+});
+
+test("born-elsewhere descriptions keep the role", () => {
+  assert.equal(short("Austrian-born American dancer and actress"), "Dancer");
 });

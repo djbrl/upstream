@@ -8,11 +8,21 @@
   <title>rabbit hole</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/static/app.css" />
 </head>
-<body class="landing">
-  <header class="bar"><a class="mark" href="/" data-home>rabbit hole</a></header>
+<body>
+  <header class="bar"><a class="mark" href="/" data-home>
+    <!-- The logo: a hole drawn in a few rings, with two ears poking out of it. -->
+    <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+      <path d="M12.6 20.5c-1.6-4.6-2-10.4-.6-14.2.7-1.8 2.3-1.6 2.6.3.6 3.6.2 8.8-.6 13.4" />
+      <path d="M17.2 20.2c.4-4.4 1.6-9.6 3.6-12.6 1.1-1.6 2.6-1 2.4.9-.4 3.4-2.2 8-3.8 11.8" />
+      <ellipse cx="16" cy="23" rx="13" ry="5.2" fill="var(--bg)" />
+      <ellipse cx="16" cy="23.6" rx="8.4" ry="3.2" />
+      <ellipse cx="16" cy="24.2" rx="3.6" ry="1.3" fill="currentColor" />
+    </svg>
+    <span class="word">rabbit hole</span>
+  </a></header>
   <main id="app"></main>
   <div class="quote" hidden></div>
   <script type="module" src="/static/js/main.js"></script>

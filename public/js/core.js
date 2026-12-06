@@ -7,8 +7,8 @@ export const bar = document.querySelector(".bar");
 export const touch = matchMedia("(hover: none)").matches;
 
 // Screens finish loading out of order; each bumps its token and drops any answer meant for an
-// older one. pickHook is set while someone is choosing favourites: search adds to the picks.
-export const state = { pickHook: null, pageToken: 0, landToken: 0 };
+// older one.
+export const state = { pageToken: 0, landToken: 0 };
 
 let viewer;
 try {
@@ -113,7 +113,13 @@ export function swap(fn) {
   if (!document.startViewTransition || document.hidden) return fn();
   let ran = false;
   const once = () => ran || ((ran = true), fn());
-  document.startViewTransition(once).finished.catch(() => {}).finally(once);
+  const t = document.startViewTransition(once);
+  // A transition cut short by the next one is normal here, not an error.
+  t.ready.catch(() => {});
+  t.updateCallbackDone.catch(() => {});
+  t.finished.catch(() => {}).finally(once);
+  // A tab that isn't painting never starts the transition; the screen must change regardless.
+  setTimeout(once, 400);
 }
 
 // Every move to another screen goes through the address bar, so back, reload and shared links

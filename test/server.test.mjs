@@ -44,8 +44,13 @@ test("picks need at least one real work", async () => {
 });
 
 test("paths outside the app are refused", async () => {
-  const res = await fetch(`${base}/static/..%2f..%2fpackage.json`);
-  assert.notEqual(res.status, 200);
+  for (const path of ["/static/..%2f..%2fpackage.json", "/static//etc/hosts", "/static/%2fetc%2fhosts"])
+    assert.notEqual((await fetch(base + path)).status, 200, path);
+});
+
+test("other sites cannot call the API", async () => {
+  assert.equal((await fetch(`${base}/api/popular`, { headers: { "sec-fetch-site": "cross-site" } })).status, 403);
+  assert.equal((await fetch(`${base}/api/popular`, { headers: { "sec-fetch-site": "same-origin" } })).status, 200);
 });
 
 test("reading is off without a key", async () => {

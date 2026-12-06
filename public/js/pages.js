@@ -1,7 +1,7 @@
 // Pages that read like articles: a motif and its lineage, every theme, and what someone's picks
 // add up to.
 import { h, svg, fill, bars, tone, api, art, postersFor, showQuote, showNote, hideQuote, swap, app, state, navigate, link, motifTag } from "./core.js";
-import { BRAND, HOW, name, meta, slug, paths } from "./text.js";
+import { BRAND, HOW, name, meta, slug, paths, yearText } from "./text.js";
 import { trail, walked } from "./trail.js";
 import { leaveGraph } from "./graph.js";
 
@@ -24,8 +24,18 @@ function timeline(r) {
   if (works.length < 2) return null;
   const years = works.map((w) => w.year);
   const min = Math.min(...years), max = Math.max(...years);
-  const W = Math.max(Math.min(innerWidth, 1180) - 48, works.length * 74);
-  const sx = (y) => 56 + ((y - min) / Math.max(1, max - min)) * (W - 112);
+  const W = Math.max(Math.min(innerWidth, 1180) - 48, Math.ceil(works.length / 4) * 150);
+  // Half calendar, half order: most works on a motif are recent, and a pure calendar would pile
+  // them up at the right edge, past the screen.
+  const ys = [...new Set(years)].sort((a, b) => a - b);
+  const rank = (y) => {
+    if (ys.length < 2) return 0;
+    const i = ys.findIndex((v) => v >= y);
+    if (i < 0) return 1;
+    if (i === 0) return 0;
+    return (i - 1 + (y - ys[i - 1]) / Math.max(1, ys[i] - ys[i - 1])) / (ys.length - 1);
+  };
+  const sx = (y) => 56 + (((y - min) / Math.max(1, max - min)) * 0.4 + rank(y) * 0.6) * (W - 112);
   const lanes = [];
   const pos = new Map();
   for (const w of [...works].sort((a, b) => a.year - b.year)) {
@@ -43,13 +53,16 @@ function timeline(r) {
   const axis = svg("g", { class: "axis" });
   axis.append(svg("line", { x1: 0, x2: width, y1: base, y2: base }));
   const step = max - min > 120 ? 50 : max - min > 40 ? 10 : 5;
-  for (let t = Math.ceil(min / step) * step; t <= max; t += step) {
+  for (let t = Math.ceil(min / step) * step, last = -Infinity; t <= max; t += step) {
+    // Sparse early decades sit close together on this scale; their labels skip rather than overlap.
+    if (sx(t) - last < 44) continue;
+    last = sx(t);
     const label = svg("text", { x: sx(t), y: base + 18, "text-anchor": "middle" });
     label.textContent = String(t);
     axis.append(svg("line", { x1: sx(t), x2: sx(t), y1: base - 4, y2: base + 4 }), label);
   }
   lines.append(axis);
-  const paths = [];
+  const drawn = [];
   for (const e of r.lineage) {
     const a = pos.get(e.old), b = pos.get(e.young);
     if (!a || !b) continue;
@@ -60,7 +73,7 @@ function timeline(r) {
     const line = e.how === "VIA" ? `${name(b.w.title)} → ${name(e.via)} → ${name(a.w.title)}` : `${name(b.w.title)} ${HOW[e.how] ?? "drew on"} ${name(a.w.title)}`;
     hit.addEventListener("mousemove", (ev) => (e.quote ? showQuote(ev, e.quote, line) : showNote(ev, line)));
     hit.addEventListener("mouseleave", hideQuote);
-    paths.push({ path, a: e.old, b: e.young });
+    drawn.push({ path, a: e.old, b: e.young });
     lines.append(path, hit);
   }
   box.append(lines);
@@ -70,10 +83,10 @@ function timeline(r) {
       { class: "node", style: `${tone(w.kind)}; transform: translate(${x - 52}px, ${y - 28}px)`, onclick: () => navigate(paths.work(w.qid)) },
       art("disc", w),
       h("span", { class: "label" }, name(w.title)),
-      h("span", { class: "yr" }, String(w.year)),
+      h("span", { class: "yr" }, yearText(w.year)),
     );
-    el.addEventListener("mouseenter", () => paths.forEach((p) => p.path.classList.toggle("on", p.a === w.qid || p.b === w.qid)));
-    el.addEventListener("mouseleave", () => paths.forEach((p) => p.path.classList.remove("on")));
+    el.addEventListener("mouseenter", () => drawn.forEach((p) => p.path.classList.toggle("on", p.a === w.qid || p.b === w.qid)));
+    el.addEventListener("mouseleave", () => drawn.forEach((p) => p.path.classList.remove("on")));
     box.append(el);
   }
   return h("div", { class: "mline-wrap" }, box);
@@ -110,14 +123,39 @@ export async function openTaste(qids, fresh = false) {
   qids = qids.filter((q) => /^Q\d+$/.test(q)).slice(0, 12);
   leaveGraph();
   const token = ++state.pageToken;
-  const sheet = sheetFor(h("span", { class: "kicker" }, "Your rabbit hole"), h("span", { class: "sk line big", style: "width: 70%; height: 64px" }), h("span", { class: "sk line big", style: "width: 40%; height: 64px" }), h("h2", {}, ""), ghostCards(6));
-  sheet.classList.add("taste");
+  const sheet = tasteSheet("Your rabbit hole");
   const r = await api(`/api/taste?q=${qids.join(",")}`).catch(() => null);
   if (token !== state.pageToken) return;
   document.body.classList.remove("busy");
   if (!r?.picks) return fill(sheet, h("h1", {}, "Pick a few works first"));
   document.title = `Your rabbit hole · ${BRAND}`;
   walked({ key: "taste", taste: qids.join(","), title: "Your picks" }, fresh || !trail.length);
+  tastePage(sheet, r, "Your rabbit hole");
+}
+
+const tasteSheet = (kicker) => {
+  const sheet = sheetFor(h("span", { class: "kicker" }, kicker), h("span", { class: "sk line big", style: "width: 70%; height: 64px" }), h("span", { class: "sk line big", style: "width: 40%; height: 64px" }), h("h2", {}, ""), ghostCards(6));
+  sheet.classList.add("taste");
+  return sheet;
+};
+
+// Everything you've loved, read together: what it keeps coming back to and where to go next.
+export async function openYou(fresh = false) {
+  leaveGraph();
+  const token = ++state.pageToken;
+  const sheet = tasteSheet("For you");
+  const loved = await api("/api/likes").catch(() => []);
+  const qids = (Array.isArray(loved) ? loved : []).map((x) => x.qid).slice(-24);
+  const r = qids.length ? await api(`/api/taste?q=${qids.join(",")}`).catch(() => null) : null;
+  if (token !== state.pageToken) return;
+  document.body.classList.remove("busy");
+  document.title = `For you · ${BRAND}`;
+  walked({ key: "you", you: true, title: "For you" }, fresh || !trail.length);
+  if (!r?.picks) return fill(sheet, h("span", { class: "kicker" }, "For you"), h("h1", {}, "Nothing loved yet."), h("p", { class: "lede" }, "Press ♥ on what you like, and this page reads it all together."));
+  tastePage(sheet, r, "For you", "Loved");
+}
+
+function tastePage(sheet, r, kicker, pickedTitle = null) {
   const titles = new Map(r.picks.map((p) => [p.qid, name(p.title)]));
   postersFor([...r.picks, ...r.recs].map((x) => x.qid));
   // The headline names what several picks share; one pick's motif only fills a gap.
@@ -126,8 +164,11 @@ export async function openTaste(qids, fresh = false) {
   const words = lead.flatMap((m, i) => [i ? (i === lead.length - 1 ? " and " : ", ") : null, h("em", {}, m.name)]);
   const why = (x) => {
     const parts = [];
+    // Only motifs the named pick really shares, so "like Minecraft" never vouches for organized crime.
     const m = x.motifs.filter((m) => m.from?.length);
-    if (m.length) parts.push(`About ${m.slice(0, 2).map((y) => y.name).join(" and ")}, like ${titles.get(m[0].from[0]) ?? "your picks"}`);
+    const src = m[0]?.from[0];
+    const same = m.filter((y) => y.from.includes(src)).slice(0, 2);
+    if (same.length) parts.push(`About ${same.map((y) => y.name).join(" and ")}, like ${titles.get(src) ?? "your picks"}`);
     const r0 = x.reasons[0];
     const said = { drew: () => `Drew on ${name(r0.from)}`, root: () => `${name(r0.from)} drew on it`, hands: () => `${name(r0.via)} worked on it and ${name(r0.from)}`, kin: () => `Shares ${name(r0.via)} with ${name(r0.from)}` };
     if (r0 && said[r0.why]) parts.push(said[r0.why]());
@@ -137,8 +178,9 @@ export async function openTaste(qids, fresh = false) {
   const step = (n) => h("button", { onclick: () => navigate(paths.work(n.qid)) }, name(n.title));
   fill(
     sheet,
-    h("span", { class: "kicker" }, "Your rabbit hole"),
+    h("span", { class: "kicker" }, kicker),
     h("h1", {}, lead.length ? ["You keep coming back to ", ...words, "."] : "Here's where to start."),
+    pickedTitle ? h("h2", {}, pickedTitle) : null,
     h("div", { class: "picks" }, r.picks.map((p) => h("button", { class: "step", style: tone(p.kind), onclick: () => navigate(paths.work(p.qid)) }, art("dot", p, ""), name(p.title)))),
     h("h2", {}, "Start here"),
     h("div", { class: "cards" }, r.recs.map(rec)),
@@ -150,7 +192,7 @@ export async function openTaste(qids, fresh = false) {
         })))))]
       : null,
     r.meet.length
-      ? [h("h2", {}, "Where your picks meet"), h("div", { class: "meet" }, r.meet.map((x) => h("div", { class: "duo" }, step(x.a), "⇄", step(x.b), x.shared.length ? h("small", {}, `both about ${x.shared.map((m) => m.name).join(", ")}`) : null, x.path ? h("span", { class: "path" }, x.path.flatMap((n, i) => [i ? " › " : null, step(n)])) : null)))]
+      ? [h("h2", {}, pickedTitle ? "Where your loves meet" : "Where your picks meet"), h("div", { class: "meet" }, r.meet.map((x) => h("div", { class: "duo" }, step(x.a), "⇄", step(x.b), x.shared.length ? h("small", {}, `both about ${x.shared.map((m) => m.name).join(", ")}`) : null, x.path ? h("span", { class: "path" }, x.path.flatMap((n, i) => [i ? " › " : null, step(n)])) : null)))]
       : null,
     h("p", {}, link(paths.themes(), { class: "act" }, "Every theme →")),
   );

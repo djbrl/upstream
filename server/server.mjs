@@ -2,17 +2,38 @@
 // writer, because the live reader adds to the same file while people walk it.
 import { createServer } from "node:http";
 import { readFile } from "node:fs/promises";
-import { extname } from "node:path";
+import { extname, resolve, sep } from "node:path";
+import { fileURLToPath } from "node:url";
 import { Database } from "@relate/relate";
-import { room, search, chain, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins, taste, popular } from "../lib/graph.mjs";
-import { summaryOf, mediaOf, posterOf } from "../lib/wiki.mjs";
-import { readInto, canRead } from "./read.mjs";
+import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins, taste, popular, surprises } from "../lib/graph.mjs";
+import { summaryOf, mediaOf, posterOf, lookup, describe } from "../lib/wiki.mjs";
+import { readInto, glanceInto, canRead } from "./read.mjs";
 
 const PORT = Number(process.env.PORT ?? 4500);
 // STORE points the tests at a copy, so they never write to the real file.
 const db = Database.open(process.env.STORE ?? new URL("../graph/upstream.rl", import.meta.url).pathname);
 const conn = db.connect();
-const PUBLIC = new URL("../public/", import.meta.url);
+let surprising = null;
+// What search may offer to read from Wikipedia: works and the people and bands who make them.
+const OFFER = new Set(["film", "game", "album", "song", "series", "book", "comic", "artwork", "franchise", "person", "band"]);
+const looks = [];
+function glances() {
+  const now = Date.now();
+  while (looks.length && now - looks[0] > 3_600_000) looks.shift();
+  if (looks.length >= Number(process.env.GLANCES_PER_HOUR ?? 400)) return false;
+  looks.push(now);
+  return true;
+}
+const reads = [];
+// Each read or added page costs the key's owner; a runaway page or script stops at a few dozen an hour.
+function spend() {
+  const now = Date.now();
+  while (reads.length && now - reads[0] > 3_600_000) reads.shift();
+  if (reads.length >= Number(process.env.READS_PER_HOUR ?? 40)) return false;
+  reads.push(now);
+  return true;
+}
+const ROOT = fileURLToPath(new URL("../public", import.meta.url));
 const TYPES = { ".html": "text/html; charset=utf-8", ".js": "text/javascript", ".css": "text/css", ".svg": "image/svg+xml" };
 
 const json = (res, status, body) => {
@@ -36,9 +57,14 @@ async function body(req) {
   let text = "";
   for await (const chunk of req) {
     text += chunk;
-    if (text.length > 4096) throw new Error("too big");
+    if (text.length > 4096) throw Object.assign(new Error("too big"), { code: "TOO_BIG" });
   }
-  return text ? JSON.parse(text) : {};
+  // A body that isn't JSON is treated as empty, so the route answers 400 for what's missing.
+  try {
+    return text ? JSON.parse(text) : {};
+  } catch {
+    return {};
+  }
 }
 
 async function withSummary(r) {
@@ -64,7 +90,7 @@ async function api(req, res, url) {
     return json(res, 200, { ...full, roots: roots(conn, q), kin: kin(conn, q), motifs: motifsOf(conn, q), twins: twinsOf(conn, q), peers: peers(conn, q), liked: validViewer(viewer) ? liked(conn, viewer, q) : false, canRead: canRead() });
   }
   // What sits around a work, by medium, and the motifs running through it: asked for separately
-  // because walking three steps out takes longer than the room itself.
+  // because walking two steps out takes longer than the room itself.
   if (parts[1] === "around" && QID.test(parts[2] ?? "")) return json(res, 200, { reach: reach(conn, parts[2]), motifs: motifsAround(conn, parts[2]) });
   if (parts[1] === "motif" && MOTIF_ID.test(parts[2] ?? "")) {
     const m = motif(conn, parts[2]);
@@ -76,11 +102,46 @@ async function api(req, res, url) {
     return t ? json(res, 200, t) : json(res, 400, { error: "Pick a few works first." });
   }
   if (parts[1] === "popular") return json(res, 200, popular(conn));
+  // A search that misses the map asks Wikipedia; only offered when a reader can follow it up.
+  if (parts[1] === "lookup") {
+    const q = (url.searchParams.get("q") ?? "").trim().slice(0, 80);
+    if (!canRead() || q.length < 2) return json(res, 200, []);
+    const found = await lookup(q).catch(() => []);
+    const known = new Set(conn.query("UNWIND $qids AS q MATCH (e:Entity {qid: q}) RETURN e.qid AS qid", { qids: found.map((f) => f.qid) }).rows.map((r) => r.qid));
+    // Only pages whose title starts a word with what was typed, and never episodes or index pages:
+    // each pick costs a read and stays on the map.
+    const fold = (t) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
+    const want = fold(q);
+    return json(
+      res,
+      200,
+      found
+        .map((f) => ({ ...f, kind: kindOf([], f.description) }))
+        .filter((f) => !known.has(f.qid) && OFFER.has(f.kind) && !/\b(episode|discography|bibliography|filmography|videography)\b/i.test(`${f.title} ${f.description}`) && (` ${fold(f.title)}`).includes(` ${want}`)),
+    );
+  }
+  // Puts a Wikipedia page on the map so it can be read; its kind comes from Wikidata's classes.
+  if (parts[1] === "add") {
+    if (req.method !== "POST") return json(res, 405, { error: "Use POST." });
+    if (!canRead()) return json(res, 503, { error: "Adding needs a reader." });
+    if (!spend()) return json(res, 429, { error: "That's enough reading for this hour." });
+    const b = await body(req);
+    if (!QID.test(b.qid ?? "")) return json(res, 400, { error: "Which page?" });
+    const e = (await describe([b.qid]).catch(() => new Map())).get(b.qid);
+    if (!e?.english) return json(res, 404, { error: "No English Wikipedia page." });
+    writeEntities(conn, [{ qid: e.qid, title: e.title, description: e.description, year: e.year, kind: kindOf(e.instanceOf, e.description), seed: false, read: false, fame: e.fame }]);
+    return json(res, 200, { qid: e.qid });
+  }
+  if (parts[1] === "surprise") {
+    // Scoring walks every quoted link, so it runs at most once a minute; reads add links meanwhile.
+    if (!surprising || Date.now() - surprising.at > 60_000) surprising = { at: Date.now(), list: surprises(conn) };
+    return json(res, 200, surprising.list);
+  }
   if (parts[1] === "themes") return json(res, 200, { themes: themes(conn), clusters: clusters(conn), twins: topTwins(conn) });
-  if (parts[1] === "chain") {
+  if (parts[1] === "link") {
     const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
     if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two works." });
-    return json(res, 200, chain(conn, a, b) ?? { nodes: [], hops: [] });
+    return json(res, 200, link(conn, a, b) ?? {});
   }
   if (["like", "visit", "for-you", "likes"].includes(parts[1])) {
     const viewer = req.headers["x-viewer"];
@@ -113,12 +174,28 @@ async function api(req, res, url) {
     const rows = conn.query("MATCH (e:Entity {seed: true})-[r:INSPIRED_BY|ADAPTS|SUCCEEDS|REFERENCES]-() WITH e, count(r) AS n WHERE n >= 6 RETURN e.qid AS qid").rows;
     return json(res, 200, rows[Math.floor(Math.random() * rows.length)]);
   }
+  // The quick look at a page's links needs no key and costs nothing but Wikipedia's time, so it
+  // has its own, looser limit.
+  if (parts[1] === "glance" && QID.test(parts[2] ?? "") && req.method === "POST") {
+    if (!glances(parts[2])) return json(res, 429, { error: "That's enough for this hour." });
+    try {
+      const n = await glanceInto(conn, db, parts[2]);
+      staleSearch();
+      return json(res, 200, { found: n });
+    } catch (error) {
+      if (error?.missing) return json(res, 404, { error: "Not on the map." });
+      console.error("[glance]", error);
+      return json(res, 502, { error: "Couldn't reach Wikipedia." });
+    }
+  }
   if (parts[1] === "read" && QID.test(parts[2] ?? "")) {
     if (!canRead()) return json(res, 503, { error: "Reading needs ANTHROPIC_API_KEY in .env." });
+    if (!spend()) return json(res, 429, { error: "That's enough reading for this hour." });
     res.writeHead(200, { "content-type": "text/event-stream", "cache-control": "no-cache", connection: "keep-alive" });
     const say = (event) => res.write(`data: ${JSON.stringify(event)}\n\n`);
     try {
       await readInto(conn, db, parts[2], say, { more: url.searchParams.get("more") === "1" });
+      staleSearch();
     } catch (error) {
       console.error("[read]", error);
       say({ stage: "error", message: error instanceof Error ? error.message : "The reader stopped." });
@@ -131,18 +208,28 @@ async function api(req, res, url) {
 createServer(async (req, res) => {
   const url = new URL(req.url ?? "/", "http://localhost");
   try {
-    if (url.pathname.startsWith("/api/")) return await api(req, res, url);
+    if (url.pathname.startsWith("/api/")) {
+      // Reads spend the owner's credit and most routes write to the file, so another site's page
+      // must not be able to call them through the visitor's browser.
+      const site = req.headers["sec-fetch-site"];
+      if (site && site !== "same-origin" && site !== "none") return json(res, 403, { error: "Not from this site." });
+      return await api(req, res, url);
+    }
     // Links shared while the app was a concept page still arrive; the page itself rewrites them.
     if (url.pathname.startsWith("/static/concept/")) return res.writeHead(301, { location: `/${url.search}` }).end();
     // Every other address is a screen of the app, drawn in the browser from the same page.
-    const file = url.pathname.startsWith("/static/") ? url.pathname.slice(8) : "index.html";
-    if (file.includes("..")) return json(res, 400, { error: "Bad path." });
-    const body = await readFile(new URL(file, PUBLIC));
+    const file = url.pathname.startsWith("/static/") ? decodeURIComponent(url.pathname.slice(8)) : "index.html";
+    // Resolved and checked against the folder, so "//etc/hosts" or encoded dots cannot leave it.
+    const path = resolve(ROOT, file);
+    if (!path.startsWith(ROOT + sep) || path.includes("\0")) return json(res, 400, { error: "Bad path." });
+    const body = await readFile(path);
     res.writeHead(200, { "content-type": TYPES[extname(file)] ?? "application/octet-stream" });
     res.end(body);
   } catch (error) {
     if (error?.code === "ENOENT") return json(res, 404, { error: "Not found." });
+    if (error?.code === "TOO_BIG") return json(res, 413, { error: "Too large." });
     console.error(error);
     json(res, 500, { error: "Something broke." });
   }
-}).listen(PORT, () => console.log(`rabbit hole → http://localhost:${PORT}  (live reading ${canRead() ? "on" : "off: no ANTHROPIC_API_KEY"})`));
+// Local only unless HOST says otherwise: the file and the reader's key are the owner's.
+}).listen(PORT, process.env.HOST ?? "127.0.0.1", () => console.log(`rabbit hole → http://localhost:${PORT}  (live reading ${canRead() ? "on" : "off: no ANTHROPIC_API_KEY"})`));

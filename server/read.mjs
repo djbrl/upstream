@@ -4,8 +4,8 @@
 // proposes; lib/graph.mjs decides what is kept.
 import { readFile } from "node:fs/promises";
 import Anthropic from "@anthropic-ai/sdk";
-import { readWork, titleOf, get, topicSentences, aboutText, factsOf, worksOf, describe, resolve, slug, fameOf } from "../lib/wiki.mjs";
-import { check, kindOf, writeEntities, writeLinks, writeCredits, writeFacts, writeMotifs, motifNames, themeNames, validMotif, ROLES, TIES } from "../lib/graph.mjs";
+import { readWork, titleOf, get, topicSentences, aboutText, factsOf, worksOf, describe, resolve, slug, fameOf, allSentences, glimpse } from "../lib/wiki.mjs";
+import { atomically, check, clip, isHub, kindOf, writeEntities, writeLinks, writeCredits, writeFacts, writeMotifs, motifNames, themeNames, validMotif, ROLES, TIES } from "../lib/graph.mjs";
 
 const MODEL = process.env.UPSTREAM_MODEL ?? "claude-opus-5-5";
 const brief = await readFile(new URL("../docs/extraction-brief.md", import.meta.url), "utf8");
@@ -137,6 +137,97 @@ async function readMotifs(conn, qid, title, kind) {
 
 const reading = new Map();
 
+// The quick look, no model: the works, people and characters a page links to, kept when they are
+// widely known and with the sentence that links them. It takes seconds, so a map opens at once and
+// the slower reading for influence and ties fills in behind it. Nothing here claims influence: it
+// says only that the page mentions them.
+const MENTIONED = new Set([...WORK_KINDS, "person", "band"]);
+const SKIP_TITLE = /^(List of|Category:|File:|Template:|Help:|Portal:|Wikipedia:)|^\d{3,4}(s| in )|^\d{3,4}$/;
+// Ideas, eras and pastimes that a class or a loose description can file as a work.
+const IDEA = /\b(genre|movement|era|period|style|term|concept|mechanics?|type of|form of|tradition|board game|strategy game|not controlled|business model)\b/i;
+// A general idea ("Music video", "Fan art", "Villain") rather than a named thing: names capitalise
+// their words, and a named character's description names where it comes from.
+const SMALL = new Set(["of", "the", "and", "in", "a", "an", "to", "for", "on", "at", "with", "from", "by", "or", "is", "de", "la", "le", "von", "van", "del", "da", "di", "du", "brothers", "sisters", "season", "no", "ga", "wo", "ni", "wa", "e", "as", "till", "until", "vs", "vs."]);
+export function general(title, description, kind) {
+  // People, bands and records name themselves however they like ("k.d. lang", "m b v"), and a
+  // title Wikipedia had to disambiguate is a name by definition.
+  if (/[(.]/.test(title) || ["person", "band"].includes(kind)) return false;
+  // A real record's description names its artist or year ("1991 song by Nirvana").
+  if ((kind === "song" || kind === "album") && /[\p{Lu}\d]/u.test((description ?? "").slice(1))) return false;
+  // Only the main title counts: a subtitle after a colon, or a word after a possessive
+  // ("Frankenstein's monster"), is still part of a name.
+  const words = title.replace(/\s*\(.*\)$/, "").split(":")[0].split(/\s+/);
+  if (words.slice(1).some((w, i) => /^\p{Ll}/u.test(w) && !SMALL.has(w) && !/['’]s$/.test(words[i]))) return true;
+  return false;
+}
+const glancing = new Map();
+export function glanceInto(conn, db, qid) {
+  if (glancing.has(qid)) return glancing.get(qid);
+  const job = (async () => {
+    const node = conn.query("MATCH (e:Entity {qid: $qid}) RETURN e.title AS title, e.kind AS kind", { qid }).rows[0];
+    // Only pages already on the map: anything else would leave what it mentions hanging loose.
+    if (!node) throw Object.assign(new Error("Not on the map."), { missing: true });
+    const title = (await titleOf(qid)) ?? node.title;
+    if (!title) throw new Error("This one has no English Wikipedia article.");
+    const a = await allSentences(title, { tables: true });
+    if (!a) throw new Error("Wikipedia has no article by that name.");
+    // Each linked page once, with how often it comes up and the first sentence that links it.
+    const seen = new Map();
+    for (const s of a.sentences)
+      for (const l of s.links) {
+        if (SKIP_TITLE.test(l.title)) continue;
+        const m = seen.get(l.title) ?? { count: 0, lead: s.section === "Lead" };
+        // A sentence is better evidence than a table row; a row only says which list it's in.
+        if (!m.text && !s.row) m.text = s.text;
+        m.list ??= s.row ? s.section : null;
+        m.count++;
+        seen.set(l.title, m);
+      }
+    const titles = [...seen.keys()].slice(0, 300);
+    const resolved = await resolve(titles);
+    // Wikipedia's own short descriptions rule out places, ideas and consoles before Wikidata is
+    // asked about the rest, which is the slow part.
+    const likely = [...resolved.values()].filter((r) => r.qid !== qid && (!r.description || MENTIONED.has(kindOf([], r.description))));
+    const ids = [...new Set(likely.map((r) => r.qid))];
+    const seenAs = await glimpse(ids).catch(() => null);
+    const info = seenAs
+      ? new Map(likely.filter((r) => seenAs.has(r.qid)).map((r) => [r.qid, { ...seenAs.get(r.qid), qid: r.qid, title: r.title, description: r.description, english: true }]))
+      : await describe(ids);
+    const near = new Set(conn.query("MATCH (:Entity {qid: $qid})--(x:Entity) RETURN DISTINCT x.qid AS qid", { qid }).rows.map((r) => r.qid));
+    const picked = new Map();
+    for (const t of titles) {
+      const r = resolved.get(t);
+      const d = r && info.get(r.qid);
+      if (!d?.english || r.qid === qid || near.has(r.qid) || picked.has(r.qid)) continue;
+      const kind = kindOf(d.instanceOf, d.description);
+      if (!MENTIONED.has(kind) || isHub({ ...d, kind }) || IDEA.test(d.description) || general(d.title, d.description, kind)) continue;
+      // Sitelinks stand in for how widely known something is; characters live inside their
+      // works' articles in most languages, so they need fewer.
+      if (d.fame < (kind === "character" ? 4 : kind === "person" || kind === "band" ? 15 : 6)) continue;
+      const m = seen.get(t);
+      const quote = !m.text ? null : m.text.length > 600 ? clip(m.text, [d.title]) : m.text;
+      picked.set(r.qid, { e: { qid: r.qid, title: d.title, description: d.description, year: d.year, kind, fame: d.fame, seed: false, read: false }, quote, list: quote ? null : m.list, score: Math.log1p(d.fame) + Math.min(3, m.count) * 0.6 + (m.lead ? 1 : 0) });
+    }
+    const keep = [...picked.values()].sort((x, y) => y.score - x.score).slice(0, 18);
+    atomically(conn, () => {
+      writeEntities(conn, keep.map((k) => k.e));
+      // A page first met as a bare link may have been filed as "other"; what it is now known to be wins.
+      conn.query("UNWIND $rows AS r MATCH (e:Entity {qid: r.qid}) WHERE e.kind = 'other' SET e.kind = r.kind", { rows: keep.map((k) => ({ qid: k.e.qid, kind: k.e.kind })) });
+      conn.query(
+        `UNWIND $rows AS r MATCH (a:Entity {qid: $qid}), (b:Entity {qid: r.qid})
+         MERGE (a)-[m:MENTIONS]->(b) SET m.quotes = CASE WHEN r.quote IS NULL THEN [] ELSE [r.quote] END, m.list = r.list, m.evidence = ['mention']`,
+        { qid, rows: keep.map((k) => ({ qid: k.e.qid, quote: k.quote, list: k.list })) },
+      );
+      conn.query("MATCH (e:Entity {qid: $qid}) SET e.glanced = true", { qid });
+    });
+    await fillFame(conn);
+    db.checkpoint();
+    return keep.length;
+  })();
+  glancing.set(qid, job);
+  return job.finally(() => glancing.delete(qid));
+}
+
 // Reads one thing and writes what survives the checks. `say` streams progress to the page.
 // Anything new from a read gets its fame, so the map can show the best-known first.
 async function fillFame(conn) {
@@ -158,11 +249,11 @@ export async function readInto(conn, db, qid, say, { more = false } = {}) {
     const motifs = more ? Promise.resolve([]) : readMotifs(conn, qid, title, kind).catch((e) => (console.error("[motifs]", e.message), []));
     const { kept, partial } = WORK_KINDS.has(kind) ? { kept: await readWorkInto(conn, qid, title, node, say), partial: false } : await readTopicInto(conn, qid, title, node, say, more);
     const found = await motifs;
-    if (found.length) {
-      writeMotifs(conn, found);
-      say({ stage: "motifs", motifs: found.map((m) => m.motif) });
-    }
-    conn.query("MATCH (e:Entity {qid: $qid}) SET e.read = true, e.partial = $partial", { qid, partial });
+    atomically(conn, () => {
+      if (found.length) writeMotifs(conn, found);
+      conn.query("MATCH (e:Entity {qid: $qid}) SET e.read = true, e.partial = $partial", { qid, partial });
+    });
+    if (found.length) say({ stage: "motifs", motifs: found.map((m) => m.motif) });
     await fillFame(conn);
     db.checkpoint();
     say({ stage: "done", kept, motifs: found.length });
@@ -229,10 +320,22 @@ async function readWorkInto(conn, qid, title, node, say) {
       entities.push({ qid: id, title: e.labels.en.value, description, year: null, kind: kindOf((e.claims?.P31 ?? []).map((x) => x.mainsnak?.datavalue?.value?.id), description, "person"), seed: false, read: false });
     }
   }
-  writeEntities(conn, entities);
-  writeLinks(conn, links);
-  writeCredits(conn, credits);
-  return links.length;
+  // What Wikidata says it is based on joins as a fact, whether or not a sentence says so.
+  const sources = [...(await describe(doc.work.basedOn ?? []).catch(() => new Map())).values()].filter((e) => e.english && e.qid !== qid);
+  for (const e of sources) {
+    const kind = kindOf(e.instanceOf, e.description);
+    entities.push({ qid: e.qid, title: e.title, description: e.description, year: e.year, kind, hub: isHub({ ...e, kind }), seed: false, read: false, fame: e.fame });
+  }
+  atomically(conn, () => {
+    writeEntities(conn, entities);
+    writeLinks(conn, links);
+    writeCredits(conn, credits);
+    conn.query(
+      `UNWIND $rows AS r MATCH (a:Entity {qid: $qid}), (b:Entity {qid: r}) MERGE (a)-[l:ADAPTS]->(b) ON CREATE SET l.fact = true, l.evidence = ['fact'], l.quotes = []`,
+      { qid, rows: sources.map((e) => e.qid) },
+    );
+  });
+  return links.length + sources.length;
 }
 
 // A person, band, company, group, school, place or event: structured facts from Wikidata, the works
@@ -278,9 +381,11 @@ async function readTopicInto(conn, qid, title, node, say, more) {
 
   // Facts and works need no reading, so they are written and go on the map first; the page fills
   // in at once while the model reads the article for the rest.
-  writeEntities(conn, entities);
-  writeFacts(conn, facts.filter((f) => (f.from === qid || byQid.has(f.from)) && (f.to === qid || byQid.has(f.to))));
-  writeCredits(conn, made.filter((w) => byQid.has(w.qid)).map((w) => ({ work: w.qid, who: qid, role: w.role })));
+  atomically(conn, () => {
+    writeEntities(conn, entities);
+    writeFacts(conn, facts.filter((f) => (f.from === qid || byQid.has(f.from)) && (f.to === qid || byQid.has(f.to))));
+    writeCredits(conn, made.filter((w) => byQid.has(w.qid)).map((w) => ({ work: w.qid, who: qid, role: w.role })));
+  });
   for (const f of facts) {
     const other = byQid.get(f.from === qid ? f.to : f.from);
     if (other) say({ stage: "door", dir: "tie", door: { qid: other.qid, title: other.title, kind: other.kind, year: other.year, how: f.kind, label: f.label, quotes: [], evidence: ["fact"] } });
@@ -296,7 +401,6 @@ async function readTopicInto(conn, qid, title, node, say, more) {
     proposals = await propose({ system: peopleBrief, schema: TIE_SCHEMA, instruction: "Record the ties in these sentences.", input }, show);
   }
   const { links } = check(proposals, sentences, TIE_KINDS);
-
-  writeLinks(conn, links);
+  atomically(conn, () => writeLinks(conn, links));
   return { kept: links.length + facts.length + made.length, partial };
 }

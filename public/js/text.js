@@ -8,9 +8,12 @@ export const WORKISH = new Set(["film", "game", "album", "song", "series", "book
 
 export const tieWord = (t) => t.label || (t.how === "DEPICTS" && !t.out ? "about it" : TIE[t.how]?.toLowerCase() ?? "");
 export const family = (k) => (k === "song" || k === "band" ? "album" : k);
-export const name = (t) => String(t ?? "").replace(/ \((?:[^()]+ )?(?:film|video game|game|album|TV series|series|manga|novel|band|song|franchise|book|comics|play|musical|soundtrack|EP|single)\)$/i, "");
+// Wikipedia's disambiguation ("Jinx (League of Legends)", "Her (2013 film)") is dropped; a map
+// with two of one name labels them by kind instead.
+export const name = (t) => String(t ?? "").replace(/ \([^()]+\)$/, "");
 export const initials = (t) => name(t).split(/\s+/).filter((w) => /^\w/.test(w)).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
-export const meta = (x) => [KIND[x.kind], x.year].filter(Boolean).join(" · ");
+export const yearText = (y) => (y == null ? "" : y < 0 ? `${-y} BC` : String(y));
+export const meta = (x) => [KIND[x.kind], yearText(x.year)].filter(Boolean).join(" · ");
 export const slug = (n) => n.toLowerCase().normalize("NFKD").replace(/[^\w]+/g, "-").replace(/^-|-$/g, "");
 
 // A few words on who someone is, from Wikidata's description: "American writer and television
@@ -18,11 +21,15 @@ export const slug = (n) => n.toLowerCase().normalize("NFKD").replace(/[^\w]+/g, 
 const DEMONYM = /^(?:[A-Z][a-zé]+(?:an|ian|ese|ish|ch|i|ic|ean|ss|ek|ai)|American|British|Dutch|Swiss|Greek|Thai|Welsh|Irish|Scottish|English|French)(?:-[A-Z][a-z]+)*$/;
 export function short(d) {
   if (!d) return "";
-  let s = d.replace(/\s*\([^)]*\)/g, "").replace(/\b(born|died|active|founded|established) .*$/i, "").split(/,|;| and | who | which | that | known | best | whose | since /)[0].trim();
+  let s = d.replace(/\s*\([^)]*\)/g, "").replace(/^[\w-]+-born\s+/i, "").replace(/\b(born|died|active|founded|established) .*$/i, "").split(/,|;| and | who | which | that | known | best | whose | since /)[0].trim();
   let words = s.split(/\s+/).filter(Boolean);
-  while (words.length > 1 && (DEMONYM.test(words[0]) || /^(former|defunct|late|retired|\d{4}s?|\d+(st|nd|rd|th)-century)$/i.test(words[0]))) words.shift();
+  while (words.length > 1 && ((DEMONYM.test(words[0]) && !/^(Epic|Comic|Classic|Electronic|Graphic|Public|Music|Magic|Panic|Logic|Topic|Tragic|Arabic|Gothic)$/.test(words[0])) || /^(former|defunct|late|retired|\d{4}s?|\d+(st|nd|rd|th)-century)$/i.test(words[0]))) words.shift();
   const long = () => words.length > 4 || words.join(" ").length > 28;
-  if (long() && words.indexOf("of") > 0) words = words.slice(0, words.indexOf("of"));
+  // "Range of Indian religious traditions" is about the traditions, not the range.
+  if (long() && words.indexOf("of") > 0) {
+    const of = words.indexOf("of");
+    words = of === 1 && /^(range|group|set|family|collection|type|kind|form|body|series|system|branch|style|genre)$/i.test(words[0]) ? words.slice(of + 1) : words.slice(0, of);
+  }
   while (long()) words.shift();
   if (words.length && /^(of|for|from|in|the|a|an)$/i.test(words[words.length - 1])) words.pop();
   s = words.join(" ");
@@ -39,6 +46,7 @@ export const paths = {
   motif: (id) => `/motif/${encodeURIComponent(id)}`,
   themes: (id) => (id && id !== "all" ? `/themes/${encodeURIComponent(id)}` : "/themes"),
   picks: (qids) => `/picks/${qids.join(",")}`,
+  you: () => "/you",
 };
 
 // Reads an address back into a screen. The concept's ?q= style links still land where they meant.
@@ -48,10 +56,11 @@ export function screenOf(pathname, search = "") {
   if (p.get("q")) return { kind: "work", qid: p.get("q") };
   if (p.get("m")) return { kind: "motif", id: p.get("m") };
   if (p.get("t")) return { kind: "themes", id: p.get("t") };
-  const [head, arg] = pathname.split("/").filter(Boolean).map(decodeURIComponent);
+  const [head, arg, arg2] = pathname.split("/").filter(Boolean).map(decodeURIComponent);
   if (head === "work" && /^Q\d+$/.test(arg ?? "")) return { kind: "work", qid: arg };
   if (head === "motif" && arg) return { kind: "motif", id: arg };
   if (head === "themes") return { kind: "themes", id: arg ?? "all" };
   if (head === "picks" && arg) return { kind: "picks", qids: arg.split(",") };
+  if (head === "you") return { kind: "you" };
   return { kind: "home" };
 }

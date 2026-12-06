@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { Database } from "@relate/relate";
-import { kindOf, check, search, room, motif, taste, popular, surprises, clip, sameName, chain, pairs } from "../lib/graph.mjs";
+import { kindOf, check, search, room, motif, taste, themeWorks, maker, popular, surprises, clip, sameName } from "../lib/graph.mjs";
 import { storeCopy } from "./store.mjs";
 
 const conn = Database.open(storeCopy()).connect();
@@ -49,12 +49,11 @@ test("crime picks lead to crime, not to pop albums", () => {
 test("recommendations are spread across media and never repeat a pick", () => {
   for (const picks of [SAM, MAYA]) {
     const t = taste(conn, picks);
-    assert.ok(t.recs.length > 0 && t.recs.length <= 12);
+    assert.ok(t.recs.length > 0 && t.recs.length <= 40);
     assert.ok(t.recs.every((r) => !picks.includes(r.qid)));
     const per = {};
     for (const r of t.recs) per[r.kind] = (per[r.kind] ?? 0) + 1;
-    assert.ok(Object.values(per).every((n) => n <= 4), JSON.stringify(per));
-    assert.ok(t.meet.every((m) => !m.path || m.path.length <= 4));
+    assert.ok(Object.values(per).every((n) => n <= 14), JSON.stringify(per));
   }
 });
 
@@ -97,6 +96,12 @@ test("search ranks the better-connected match and folds accents", () => {
   assert.ok(!search(conn, "list of").some((r) => r.title.startsWith("List of")));
   assert.equal(search(conn, "her")[0].qid, "Q1428920"); // Her (2013)
   assert.equal(kindOf([], "Video game series by id Software"), "franchise");
+});
+
+test("search forgives a typo and brings a person's films along", () => {
+  const hits = search(conn, "kubrik");
+  assert.equal(hits[0].title, "Stanley Kubrick");
+  assert.ok(hits.some((h) => h.title === "2001: A Space Odyssey"));
 });
 
 test("a long quote is cut to the clauses about the far end, keeping its verb", () => {
@@ -165,18 +170,6 @@ test("a long quote is cut around the name it is quoted for", () => {
   assert.match(clip(long, ["Half-Life (series)", "Akira"]), /Half-Life/);
 });
 
-test("connections pair two kinds of work a few quoted steps apart", () => {
-  const found = pairs(conn, 3);
-  assert.ok(found.length > 0);
-  for (const p of found) {
-    assert.notEqual(p.a.kind, p.b.kind);
-    const route = chain(conn, p.a.qid, p.b.qid, { influenceOnly: true });
-    assert.ok(route.hops.length >= 3 && route.hops.length <= 5);
-    assert.ok(route.hops.every((h) => h.quote));
-    assert.match(route.cypher, /shortestPath/);
-  }
-});
-
 test("stated influences need the page as the subject, and stop where the clause does", async () => {
   const { statedIn } = await import("../server/read.mjs");
   const s = (text, ...titles) => ({ text, links: titles.map((t) => ({ title: t, text: t })) });
@@ -192,4 +185,22 @@ test("a film's page does not take the novel's influences as its own", async () =
   assert.deepEqual(statedIn(s("The novel in turn drew inspiration from Mary Shelley.", "Mary Shelley"), "Metropolis (1927 film)", "film"), []);
   assert.deepEqual(statedIn(s("The film is based on Mario Puzo's novel.", "Mario Puzo"), "The Godfather", "film").map((x) => x.title), ["Mario Puzo"]);
   assert.deepEqual(statedIn(s("Inspired by a story from Ralph about how Tony, Jackie and Silvio Dante got made, Jackie set it up.", "Silvio Dante"), "The Sopranos", "series"), []);
+});
+
+test("each recommendation says which picks it comes from", () => {
+  const t = taste(conn, MAYA);
+  assert.ok(t.recs.length > 10);
+  assert.ok(t.recs.every((r) => r.because.every((q) => MAYA.includes(q))));
+  assert.ok(t.recs.some((r) => r.because.length >= 2));
+});
+
+test("a theme lists the works that explore it most", () => {
+  const works = themeWorks(conn, "mind");
+  assert.ok(works.length > 5 && works[0].motifs.length >= works.at(-1).motifs.length);
+});
+
+test("only companies that make things count as page links", () => {
+  assert.ok(maker("American video game developer and publisher"));
+  assert.ok(!maker("American daily newspaper"));
+  assert.ok(!maker("video game website"));
 });

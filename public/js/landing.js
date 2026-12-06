@@ -47,13 +47,13 @@ export async function landing() {
   let facts = [];
   const say = () => {
     const f = facts[at++ % facts.length];
-    const line = h("span", { class: "said" }, "Did you know that ", ...f.words(work), "?", f.quote ? h("span", { class: "quoted" }, `“${f.quote}”`) : null);
+    const line = h("span", { class: "said" }, "Did you know that ", ...f.words(work), "?");
     const old = said.firstElementChild;
     said.append(line);
     if (old) old.classList.add("out"), setTimeout(() => old.remove(), 600);
   };
   const wall = h("div", { class: "wall", "aria-hidden": "true" });
-  app.replaceChildren(wall, h("section", { class: "land" }, said, search(true)));
+  app.replaceChildren(wall, h("section", { class: "land" }, said, search(true), h("p", { class: "what" }, "Rabbithole is a Wikipedia-sourced database of films, books, games and music, and the influences between them.")));
   collage(wall, token);
   const mineList = await api("/api/for-you").then(mine).catch(() => []);
   if (token !== state.landToken) return;
@@ -63,7 +63,7 @@ export async function landing() {
   facts = picked.map((f, i) => plain(f, quotes[i]));
   postersFor(facts.flatMap((f) => f.works.map((x) => x.qid)));
   say();
-  const turn = setInterval(() => (token === state.landToken && document.body.classList.contains("landing") ? !document.hidden && say() : clearInterval(turn)), 5200);
+  const turn = setInterval(() => (token === state.landToken && document.body.classList.contains("landing") ? !document.hidden && !document.activeElement?.closest?.(".land .search") && say() : clearInterval(turn)), 5200);
 }
 
 // A few well-known posters, albums and faces peek up from the bottom corners, so the front door

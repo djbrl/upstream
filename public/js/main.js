@@ -5,10 +5,10 @@ import { paths, screenOf } from "./text.js";
 import { has } from "./trail.js";
 import { search } from "./search.js";
 import { open, leaveGraph, closePanel } from "./graph.js";
-import { openMotif, openTaste, openThemes, openYou, openPath } from "./pages.js";
+import { openMotif, openTaste, openThemes, openYou } from "./pages.js";
 import { landing } from "./landing.js";
 
-bar.append(search(false), h("nav", { class: "nav" }, link(paths.path(), {}, "Connections"), link(paths.you(), {}, "For you"), link(paths.themes(), {}, "Themes")));
+bar.append(search(false), h("nav", { class: "nav" }, link(paths.you(), {}, "For you"), link(paths.themes(), {}, "Themes")));
 bar.querySelector("[data-home]").addEventListener("click", (e) => {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
   e.preventDefault();
@@ -24,7 +24,6 @@ function route({ fresh = false, cold = false } = {}) {
   const start = (key) => fresh || (cold && !has(key));
   if (s.kind === "picks") openTaste(s.qids, start("taste"));
   else if (s.kind === "you") openYou(start("you"));
-  else if (s.kind === "path") openPath(s.a, s.b, start(`p:${s.a}-${s.b}`));
   else if (s.kind === "work") open(s.qid, start(s.qid));
   else if (s.kind === "motif") openMotif(s.id, start(`m:${s.id}`));
   else if (s.kind === "themes") openThemes(s.id, start("t"));

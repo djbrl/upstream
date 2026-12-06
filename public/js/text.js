@@ -47,7 +47,6 @@ export const paths = {
   themes: (id) => (id && id !== "all" ? `/themes/${encodeURIComponent(id)}` : "/themes"),
   picks: (qids) => `/picks/${qids.join(",")}`,
   you: () => "/you",
-  path: (a, b) => (a && b ? `/path/${a}/${b}` : "/path"),
 };
 
 // Reads an address back into a screen. The concept's ?q= style links still land where they meant.
@@ -63,6 +62,8 @@ export function screenOf(pathname, search = "") {
   if (head === "themes") return { kind: "themes", id: arg ?? "all" };
   if (head === "picks" && arg) return { kind: "picks", qids: arg.split(",") };
   if (head === "you") return { kind: "you" };
-  if (head === "path") return /^Q\d+$/.test(arg ?? "") && /^Q\d+$/.test(arg2 ?? "") ? { kind: "path", a: arg, b: arg2 } : { kind: "path" };
   return { kind: "home" };
 }
+
+// Quotes are wrapped in marks where they're shown, so marks already round one are taken off.
+export const bare = (q) => (q ?? "").trim().replace(/^["“”'‘’]+|["“”'‘’]+$/g, "");

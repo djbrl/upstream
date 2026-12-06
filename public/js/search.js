@@ -4,7 +4,12 @@ import { name, meta, paths } from "./text.js";
 
 export function search(big) {
   const box = h("div", { class: `search${big ? " big" : ""}` });
-  const input = h("input", { type: "search", placeholder: innerWidth < 500 ? "A film, show or person" : "A film, game, album, show or person", "aria-label": "Search", autocomplete: "off" });
+  const input = h("input", { type: "search", "aria-label": "Search", autocomplete: "off" });
+  // The shorter hint fits a phone; it follows the screen as it turns or resizes.
+  const narrow = matchMedia("(max-width: 499px)");
+  const hint = () => (input.placeholder = narrow.matches ? "A film, show or person" : "A film, game, album, show or person");
+  hint();
+  narrow.addEventListener("change", hint);
   let hits = [], on = 0, list = null, timer, none = false;
   const close = () => (list?.remove(), (list = null));
   const show = (el) => (close(), (list = el), box.append(el));
@@ -19,7 +24,7 @@ export function search(big) {
             "button",
             { class: `hit${i === on ? " on" : ""}`, "data-qid": x.qid, "data-title": x.title, "data-kind": x.kind, onmousedown: (e) => (e.preventDefault(), pick(x)) },
             art("thumb", x),
-            h("span", {}, h("strong", {}, name(x.title)), h("small", {}, x.wiki ? "Not on the map yet · read it" : meta(x))),
+            h("span", {}, h("strong", {}, name(x.title)), h("small", {}, x.wiki ? "From Wikipedia · new to the map" : meta(x))),
           ),
         ),
       ),
@@ -27,13 +32,18 @@ export function search(big) {
   };
   const pick = async (x) => {
     close();
-    input.value = "";
     input.blur();
-    // A page from Wikipedia joins the map first; opening it then reads it like any unread work.
+    // A page from Wikipedia joins the map first, which takes a moment: its name stays in the box
+    // with the spinner going, so the pick is seen to be under way.
     if (x.wiki) {
+      input.value = name(x.title);
+      box.classList.add("busy");
       const added = await api("/api/add", { method: "POST", body: JSON.stringify({ qid: x.qid }) }).catch(() => null);
+      box.classList.remove("busy");
+      input.value = "";
       if (!added) return;
     }
+    input.value = "";
     navigate(paths.work(x.qid), { fresh: true });
   };
   input.addEventListener("input", () => {

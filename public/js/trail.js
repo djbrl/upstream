@@ -11,7 +11,7 @@ try {
 const el = h("nav", { class: "trail", "aria-label": "Your trail" });
 document.body.append(el);
 
-const pathOf = (t) => (t.path ? paths.path(...t.path) : t.you ? paths.you() : t.taste ? paths.picks(t.taste.split(",")) : t.m ? paths.motif(t.m) : t.t ? paths.themes() : paths.work(t.qid));
+const pathOf = (t) => (t.you ? paths.you() : t.taste ? paths.picks(t.taste.split(",")) : t.m ? paths.motif(t.m) : t.t ? paths.themes() : paths.work(t.qid));
 const go = (t) => navigate(pathOf(t));
 export const has = (key) => trail.some((x) => x.key === key);
 export const workStep = (w) => ({ key: w.qid, qid: w.qid, title: w.title, kind: w.kind });
@@ -32,7 +32,7 @@ function draw() {
     h(
       "button",
       { class: `step${i === trail.length - 1 ? " here" : ""}`, style: t.qid ? tone(t.kind) : null, onclick: () => i < trail.length - 1 && go(t), title: t.qid ? name(t.title) : t.title },
-      t.qid ? art("dot", t, "") : h("span", { class: "dot mo", "aria-hidden": "true" }, t.taste || t.you ? "♥" : t.path ? "↔" : t.t ? "◎" : "∿"),
+      t.qid ? art("dot", t, "") : h("span", { class: "dot mo", "aria-hidden": "true" }, t.taste || t.you ? "♥" : t.t ? "◎" : "∿"),
       h("span", {}, t.qid ? name(t.title) : t.title),
     );
   const steps = trail.map((t, i) => ({ t, i }));
@@ -40,7 +40,7 @@ function draw() {
   const shown = steps.length > 5 ? [steps[0], null, ...steps.slice(-3)] : steps;
   fill(
     el,
-    h("button", { class: "back", "aria-label": "Back", disabled: trail.length < 2, onclick: () => trail.length > 1 && go(trail[trail.length - 2]) }, "←"),
+    trail.length < 2 ? null : h("button", { class: "back", "aria-label": "Back", onclick: () => trail.length > 1 && go(trail[trail.length - 2]) }, "←"),
     shown.flatMap((x, k) => [k ? h("span", { class: "sep" }, x ? "›" : "") : null, x ? step(x.t, x.i) : h("span", { class: "fold" }, "…")]),
   );
 }

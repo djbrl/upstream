@@ -1,7 +1,7 @@
 // Pages that read like articles: a motif and its lineage, every theme, and what someone's picks
 // add up to.
 import { h, svg, fill, bars, tone, api, art, postersFor, showQuote, showNote, hideQuote, swap, app, state, navigate, link, motifTag } from "./core.js";
-import { BRAND, HOW, name, meta, slug, paths, yearText, tieWord } from "./text.js";
+import { BRAND, HOW, name, meta, slug, paths, yearText, bare } from "./text.js";
 import { trail, walked } from "./trail.js";
 import { leaveGraph } from "./graph.js";
 
@@ -15,7 +15,7 @@ export function sheetFor(...kids) {
   return sheet;
 }
 const card = (x, sub, quote) =>
-  h("button", { class: "card", style: tone(x.kind), onclick: () => navigate(paths.work(x.qid)) }, art("thumb", x), h("span", {}, h("strong", {}, name(x.title)), sub ? h("small", {}, sub) : null, quote ? h("q", {}, quote) : null));
+  h("button", { class: "card", style: tone(x.kind), onclick: () => navigate(paths.work(x.qid)) }, art("thumb", x), h("span", {}, h("strong", {}, name(x.title)), sub ? h("small", {}, sub) : null, quote ? h("q", {}, bare(quote)) : null));
 const ghostCards = (n) => h("div", { class: "cards" }, Array.from({ length: n }, () => h("div", { class: "card", "aria-hidden": "true" }, h("span", { class: "thumb sk" }), h("span", { class: "grow" }, bars(70, 40, 100, 90)))));
 
 // A motif's works laid out by year, with the influence links between them: its lineage.
@@ -123,18 +123,18 @@ export async function openTaste(qids, fresh = false) {
   qids = qids.filter((q) => /^Q\d+$/.test(q)).slice(0, 12);
   leaveGraph();
   const token = ++state.pageToken;
-  const sheet = tasteSheet("Your rabbit hole");
+  const sheet = tasteSheet();
   const r = await api(`/api/taste?q=${qids.join(",")}`).catch(() => null);
   if (token !== state.pageToken) return;
   document.body.classList.remove("busy");
   if (!r?.picks) return fill(sheet, h("h1", {}, "Pick a few works first"));
   document.title = `Your rabbit hole · ${BRAND}`;
   walked({ key: "taste", taste: qids.join(","), title: "Your picks" }, fresh || !trail.length);
-  tastePage(sheet, r, "Your rabbit hole");
+  tastePage(sheet, r);
 }
 
-const tasteSheet = (kicker) => {
-  const sheet = sheetFor(h("span", { class: "kicker" }, kicker), h("span", { class: "sk line big", style: "width: 70%; height: 64px" }), h("span", { class: "sk line big", style: "width: 40%; height: 64px" }), h("h2", {}, ""), ghostCards(6));
+const tasteSheet = () => {
+  const sheet = sheetFor(h("div", { class: "fy-hero", "aria-hidden": "true" }, h("div", { class: "fy-from" }, h("span", { class: "poster sk" }), h("span", { class: "poster sk" })), h("i", { class: "fy-arrow" }), h("span", { class: "poster big sk" })), h("h2", {}, ""), ghostCards(6));
   sheet.classList.add("taste");
   return sheet;
 };
@@ -143,7 +143,7 @@ const tasteSheet = (kicker) => {
 export async function openYou(fresh = false) {
   leaveGraph();
   const token = ++state.pageToken;
-  const sheet = tasteSheet("For you");
+  const sheet = tasteSheet();
   const loved = await api("/api/likes").catch(() => []);
   const qids = (Array.isArray(loved) ? loved : []).map((x) => x.qid).slice(-24);
   const r = qids.length ? await api(`/api/taste?q=${qids.join(",")}`).catch(() => null) : null;
@@ -151,50 +151,56 @@ export async function openYou(fresh = false) {
   document.body.classList.remove("busy");
   document.title = `For you · ${BRAND}`;
   walked({ key: "you", you: true, title: "For you" }, fresh || !trail.length);
-  if (!r?.picks) return fill(sheet, h("span", { class: "kicker" }, "For you"), h("h1", {}, "Nothing loved yet."), h("p", { class: "lede" }, "Press ♥ on what you like, and this page reads it all together."));
-  tastePage(sheet, r, "For you", "Loved");
+  if (!r?.picks) return fill(sheet, h("p", { class: "lede empty" }, "Press ♥ on anything you like, and this page turns it into recommendations."));
+  tastePage(sheet, r, "Loved");
 }
 
-function tastePage(sheet, r, kicker, pickedTitle = null) {
-  const titles = new Map(r.picks.map((p) => [p.qid, name(p.title)]));
+// One shelf per medium, in the order a person would scan them.
+const SHELVES = [["film", "Films"], ["series", "Series"], ["game", "Games"], ["album", "Music"], ["book", "Books"], ["comic", "Comics"]];
+const shelfOf = (k) => (k === "song" || k === "band" ? "album" : k);
+
+// Leads with one recommendation drawn from two or more of your picks, then a shelf per medium,
+// then the themes behind it all, then what it was worked out from.
+function tastePage(sheet, r, pickedTitle = "Your picks") {
+  const byQid = new Map(r.picks.map((p) => [p.qid, p]));
   postersFor([...r.picks, ...r.recs].map((x) => x.qid));
-  // The headline names what several picks share; one pick's motif only fills a gap.
-  const shared = r.motifs.filter((m) => m.from.length > 1);
-  const lead = (shared.length >= 2 ? shared : [...shared, ...r.motifs.filter((m) => m.from.length === 1)]).slice(0, 3);
-  const words = lead.flatMap((m, i) => [i ? (i === lead.length - 1 ? " and " : ", ") : null, h("em", {}, m.name)]);
+  const go = (x) => () => navigate(paths.work(x.qid));
   const why = (x) => {
-    const parts = [];
-    // Only motifs the named pick really shares, so "like Minecraft" never vouches for organized crime.
-    const m = x.motifs.filter((m) => m.from?.length);
-    const src = m[0]?.from[0];
-    const same = m.filter((y) => y.from.includes(src)).slice(0, 2);
-    if (same.length) parts.push(`About ${same.map((y) => y.name).join(" and ")}, like ${titles.get(src) ?? "your picks"}`);
     const r0 = x.reasons[0];
-    const said = { drew: () => `Drew on ${name(r0.from)}`, root: () => `${name(r0.from)} drew on it`, hands: () => `${name(r0.via)} worked on it and ${name(r0.from)}`, kin: () => `Shares ${name(r0.via)} with ${name(r0.from)}` };
-    if (r0 && said[r0.why]) parts.push(said[r0.why]());
-    return parts.filter(Boolean).join(" · ");
+    const said = r0 && { drew: () => `It drew on ${name(r0.from)}`, root: () => `${name(r0.from)} drew on it`, hands: () => `${name(r0.via)} worked on both`, kin: () => `It shares ${name(r0.via)} with ${name(r0.from)}` }[r0.why];
+    if (said) return said();
+    const m = x.motifs.filter((m) => m.from?.length).slice(0, 2);
+    return m.length ? `Also about ${m.map((y) => y.name).join(" and ")}` : null;
   };
-  const rec = (x) => h("button", { class: "card", style: tone(x.kind), onclick: () => navigate(paths.work(x.qid)) }, art("thumb", x), h("span", {}, h("strong", {}, name(x.title)), h("small", {}, meta(x)), h("span", { class: "why" }, why(x))));
-  const step = (n) => h("button", { onclick: () => navigate(paths.work(n.qid)) }, name(n.title));
+  const top = r.recs.slice(0, 8).find((x) => x.because.length >= 2) ?? r.recs[0];
+  const from = (top?.because ?? []).map((q) => byQid.get(q)).filter(Boolean).slice(0, 3);
+  const hero = top
+    ? h(
+        "section",
+        { class: "fy-hero" },
+        h("div", { class: "fy-from" }, h("small", {}, "You like"), h("div", { class: "fy-stack" }, from.map((p) => h("button", { class: "fy-src", style: tone(p.kind), onclick: go(p), title: name(p.title) }, art("poster", p, name(p.title)), h("span", {}, name(p.title)))))),
+        h("i", { class: "fy-arrow", "aria-hidden": "true" }),
+        h("button", { class: "fy-to", style: tone(top.kind), onclick: go(top) }, art("poster big", top, name(top.title)), h("span", { class: "fy-meta" }, h("small", {}, "Try"), h("strong", {}, name(top.title)), h("span", { class: "kind" }, h("i"), meta(top)), why(top) ? h("span", { class: "why" }, why(top)) : null)),
+      )
+    : null;
+  const card = (x) => {
+    const src = byQid.get(x.because[0]);
+    return h("button", { class: "rcard", style: tone(x.kind), onclick: go(x) }, art("poster", x, name(x.title)), h("strong", {}, name(x.title)), src ? h("small", {}, `Like ${name(src.title)}`) : h("small", {}, meta(x)));
+  };
+  const rest = r.recs.filter((x) => x !== top);
+  const shelves = SHELVES.map(([k, label]) => [label, rest.filter((x) => shelfOf(x.kind) === k).slice(0, 12)]).filter(([, list]) => list.length);
   fill(
     sheet,
-    h("span", { class: "kicker" }, kicker),
-    h("h1", {}, lead.length ? ["You keep coming back to ", ...words, "."] : "Here's where to start."),
-    pickedTitle ? h("h2", {}, pickedTitle) : null,
-    h("div", { class: "picks" }, r.picks.map((p) => h("button", { class: "step", style: tone(p.kind), onclick: () => navigate(paths.work(p.qid)) }, art("dot", p, ""), name(p.title)))),
-    h("h2", {}, "Start here"),
-    h("div", { class: "cards" }, r.recs.map(rec)),
+    hero,
+    shelves.flatMap(([label, list]) => [h("h2", {}, label), h("div", { class: "shelf" }, list.map(card))]),
     r.themes.length
-      ? [h("h2", {}, "Themes to explore"), h("div", { class: "themes" }, r.themes.map((t) => h("section", { class: "theme" }, h("h3", {}, h("button", { onclick: () => navigate(paths.themes(t.id)) }, t.name)), t.blurb ? h("p", {}, t.blurb) : null, h("div", { class: "tags" }, t.motifs.map((m, i) => {
-          const el = motifTag({ id: m.id, name: m.name });
-          if (m.n > 1 || i === 0) el.classList.add("big");
-          return el;
-        })))))]
+      ? [
+          h("h2", {}, "What you keep coming back to"),
+          h("div", { class: "fy-themes" }, r.themes.map((t) => h("button", { class: "fy-theme", onclick: () => navigate(paths.themes(t.id)) }, h("strong", {}, t.name), h("span", {}, t.motifs.slice(0, 3).map((m) => m.name).join(" · "))))),
+        ]
       : null,
-    r.meet.length
-      ? [h("h2", {}, pickedTitle ? "Where your loves meet" : "Where your picks meet"), h("div", { class: "meet" }, r.meet.map((x) => h("div", { class: "duo" }, step(x.a), "⇄", step(x.b), x.shared.length ? h("small", {}, `both about ${x.shared.map((m) => m.name).join(", ")}`) : null, x.path ? h("span", { class: "path" }, x.path.flatMap((n, i) => [i ? " › " : null, step(n)])) : null)))]
-      : null,
-    h("p", {}, link(paths.themes(), { class: "act" }, "Every theme →")),
+    h("h2", {}, pickedTitle),
+    h("div", { class: "picks" }, r.picks.map((p) => h("button", { class: "step", style: tone(p.kind), onclick: go(p) }, art("dot", p, ""), name(p.title)))),
   );
 }
 
@@ -203,105 +209,92 @@ export const twinCard = (t) => {
   return h("div", { class: "twin" }, h("div", { class: "pair" }, side(t.a), h("span", { class: "and", "aria-hidden": "true" }, "⇄"), side(t.b)), h("div", { class: "tags" }, t.motifs.map((n) => h("button", { class: "tag", onclick: () => navigate(paths.motif(slug(n))) }, n))));
 };
 
-// The bird's-eye view: every theme and its motifs, the unlikeliest pairs, and the motifs that
-// keep turning up together.
+// Every theme as a bubble sized by how much explores it. Opening one puts it in the middle with
+// the works that explore it most around it, the way a work's map does.
 export async function openThemes(anchor, fresh = false) {
   leaveGraph();
   const token = ++state.pageToken;
-  const sheet = sheetFor(h("span", { class: "kicker" }, "Bird's-eye"), h("h1", {}, "What it's all about"), h("div", { class: "themes" }, [0, 1, 2, 3, 4, 5].map(() => h("div", { class: "theme", "aria-hidden": "true" }, h("span", { class: "sk line big", style: "width: 50%" }), bars(90, 60), h("div", { class: "tags" }, [0, 1, 2, 3].map(() => h("span", { class: "tag sk" })))))));
-  const r = await api("/api/themes").catch(() => null);
+  const focus = anchor && anchor !== "all" ? anchor : null;
+  const map = h("div", { class: "tmap" });
+  const sheet = sheetFor(map);
+  sheet.classList.add("themes-page");
+  const [r, works] = await Promise.all([api("/api/themes").catch(() => null), focus ? api(`/api/theme/${encodeURIComponent(focus)}`).catch(() => null) : null]);
   if (token !== state.pageToken) return;
   document.body.classList.remove("busy");
-  document.title = `Themes · ${BRAND}`;
-  walked({ key: "t", t: "all", title: "Themes" }, fresh || !trail.length);
   if (!r) return;
-  postersFor(r.twins.flatMap((t) => [t.a.qid, t.b.qid]));
-  fill(
-    sheet,
-    h("span", { class: "kicker" }, "Bird's-eye"),
-    h("h1", {}, "What it's all about"),
-    h(
-      "div",
-      { class: "themes" },
-      r.themes.map((t) =>
-        h("section", { class: "theme", id: `theme-${t.id}` }, h("h3", {}, t.name), t.blurb ? h("p", {}, t.blurb) : null, h("div", { class: "tags" }, t.motifs.slice(0, 18).map((m, i) => {
-          const el = motifTag(m);
-          if (i < 3) el.classList.add("big");
-          return el;
-        }))),
-      ),
-    ),
-    r.twins.length ? [h("h2", {}, "Unlikely twins"), h("div", { class: "twins" }, r.twins.map(twinCard))] : null,
-    r.clusters.length
-      ? [h("h2", {}, "Travel together"), h("div", { class: "pairs" }, r.clusters.map((c) => h("div", { class: "duo" }, h("button", { onclick: () => navigate(paths.motif(c.a)) }, c.aName), "+", h("button", { onclick: () => navigate(paths.motif(c.b)) }, c.bName), h("small", {}, `${c.n} works`))))]
-      : null,
-  );
-  const el = anchor && anchor !== "all" ? document.getElementById(`theme-${anchor}`) : null;
-  if (el) el.classList.add("hl"), requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
+  const themes = r.themes.filter((t) => t.id !== "unsorted");
+  const t = focus && themes.find((x) => x.id === focus);
+  document.title = `${t ? t.name : "Themes"} · ${BRAND}`;
+  walked({ key: "t", t: focus ?? "all", title: t ? t.name : "Themes" }, fresh || !trail.length);
+  postersFor([...themes.flatMap((x) => x.top), ...(works?.works ?? [])].map((x) => x.qid));
+  if (t && works) ring(map, t, works.works);
+  else bubbles(map, themes);
+  fill(sheet, map, t ? h("div", { class: "tags tmotifs" }, t.motifs.slice(0, 14).map((m) => motifTag(m))) : null, !t && r.twins.length ? [h("h2", {}, "Unlikely twins"), h("div", { class: "twins" }, r.twins.map(twinCard))] : null);
 }
 
-// "How are these two connected?": two works far apart on the map, asked as a question first, then
-// the shortest chain of quoted influence between them, one step at a time.
-const VERB = { INSPIRED_BY: ["drew on", "inspired"], ADAPTS: ["adapts", "was adapted into"], SUCCEEDS: ["follows", "was followed by"], REFERENCES: ["references", "is referenced in"], CREDITS: ["worked on", "was made by"] };
-const verbOf = (hop, left) => {
-  const out = hop.from === left.qid;
-  return VERB[hop.how]?.[out ? 0 : 1] ?? tieWord({ how: hop.how, label: hop.label, out });
-};
-let pairList = null;
-const pairKey = (p) => `${p.a.qid}-${p.b.qid}`;
-async function nextPair(skip) {
-  pairList ??= await api("/api/pairs").catch(() => []);
-  let seen = [];
-  try {
-    seen = JSON.parse(sessionStorage.getItem("pairs") ?? "[]");
-  } catch {}
-  const pick = pairList.find((p) => !seen.includes(pairKey(p)) && pairKey(p) !== skip) ?? pairList.find((p) => pairKey(p) !== skip) ?? null;
-  if (pick) {
-    try {
-      sessionStorage.setItem("pairs", JSON.stringify([...seen.filter((k) => k !== pairKey(pick)), pairKey(pick)].slice(-pairList.length + 1)));
-    } catch {}
+let refit = null;
+addEventListener("resize", () => refit?.());
+
+function bubbles(map, themes) {
+  const most = Math.max(...themes.map((t) => t.works));
+  // Wide on a screen, tall on a phone, so the bubbles stay big enough to read.
+  const wide = innerWidth > 760;
+  const [sx, sy, px, py] = wide ? [1.8, 1, 0.993, 0.97] : [1, 1.8, 0.97, 0.993];
+  const nodes = themes.map((t, i) => {
+    const r = 40 + 56 * Math.sqrt(t.works / most);
+    const a = i * 2.39996, d = 30 * Math.sqrt(i);
+    return { t, r, x: Math.cos(a) * d * sx, y: Math.sin(a) * d * sy };
+  });
+  // Push overlapping bubbles apart and draw them inwards, harder across the short side, until they
+  // settle.
+  for (let k = 0; k < 400; k++) {
+    for (const n of nodes) (n.x *= px), (n.y *= py);
+    for (let i = 0; i < nodes.length; i++)
+      for (let j = i + 1; j < nodes.length; j++) {
+        const a = nodes[i], b = nodes[j];
+        const dx = b.x - a.x, dy = b.y - a.y, dist = Math.hypot(dx, dy) || 1, gap = a.r + b.r + 10 - dist;
+        if (gap > 0) {
+          const ux = (dx / dist) * gap * 0.5, uy = (dy / dist) * gap * 0.5;
+          a.x -= ux, a.y -= uy, b.x += ux, b.y += uy;
+        }
+      }
   }
-  return pick;
+  const minX = Math.min(...nodes.map((n) => n.x - n.r)), maxX = Math.max(...nodes.map((n) => n.x + n.r));
+  const minY = Math.min(...nodes.map((n) => n.y - n.r)), maxY = Math.max(...nodes.map((n) => n.y + n.r));
+  const inner = h("div", { class: "tmap-in", style: `width:${maxX - minX}px;height:${maxY - minY}px` });
+  for (const n of nodes) {
+    const size = 2 * n.r;
+    const pics = n.r > 56 ? h("span", { class: "tpics" }, n.t.top.map((w) => art("disc", w, ""))) : null;
+    inner.append(h("button", { class: "bubble", style: `left:${n.x - n.r - minX}px;top:${n.y - n.r - minY}px;width:${size}px;height:${size}px`, onclick: () => navigate(paths.themes(n.t.id)) }, pics, h("strong", {}, n.t.name)));
+  }
+  map.replaceChildren(inner);
+  // Fit the cluster to the page's width; height follows.
+  const fit = () => {
+    if (!map.isConnected) return;
+    const s = Math.min(1, map.clientWidth / (maxX - minX));
+    inner.style.transform = `translateX(${(map.clientWidth - (maxX - minX) * s) / 2}px) scale(${s})`;
+    map.style.height = `${(maxY - minY) * s}px`;
+  };
+  requestAnimationFrame((refit = fit));
 }
 
-export async function openPath(a, b, fresh = false) {
-  leaveGraph();
-  const token = ++state.pageToken;
-  const kicker = () => h("span", { class: "kicker" }, "Connections");
-  const sheet = sheetFor(kicker(), h("h1", {}, bars(80, 50)), h("div", { class: "ends" }, ghostCards(2)));
-  if (!a || !b) {
-    const p = await nextPair();
-    if (token !== state.pageToken) return;
-    if (!p) return document.body.classList.remove("busy"), fill(sheet, kicker(), h("h1", {}, "Nothing to connect yet."));
-    history.replaceState({}, "", paths.path(p.a.qid, p.b.qid));
-    [a, b] = [p.a.qid, p.b.qid];
-  }
-  const r = await api(`/api/path?a=${a}&b=${b}`).catch(() => null);
-  if (token !== state.pageToken) return;
-  document.body.classList.remove("busy");
-  if (!r?.a || !r?.b) return fill(sheet, kicker(), h("h1", {}, "Those two aren't on the map."));
-  const [A, B] = [name(r.a.title), name(r.b.title)];
-  document.title = `${A} and ${B} · ${BRAND}`;
-  walked({ key: `p:${a}-${b}`, path: [a, b], title: `${A} ↔ ${B}` }, fresh || !trail.length);
-  const nodes = r.path?.nodes ?? [r.a, r.b];
-  postersFor(nodes.map((n) => n.qid));
-  const another = h("button", { class: "act", onclick: async () => {
-    const p = await nextPair(`${a}-${b}`);
-    if (p) navigate(paths.path(p.a.qid, p.b.qid));
-  } }, "Another pair");
-  const end = (x) => card(x, meta(x));
-  if (!r.path) return fill(sheet, kicker(), h("h1", {}, ["How are ", h("em", {}, A), " and ", h("em", {}, B), " connected?"]), h("div", { class: "ends" }, end(r.a), end(r.b)), h("p", { class: "lede" }, "No route between these two yet."), h("div", { class: "acts" }, another));
-  // Each stop is a door into its map; each step between two stops is the sentence that proves it.
-  const stop = (n, i) => h("li", { class: "stop", style: `${tone(n.kind)}; --i: ${i * 2}` }, h("button", { onclick: () => navigate(paths.work(n.qid)) }, art("dot", n, ""), h("span", {}, h("strong", {}, name(n.title)), h("small", {}, meta(n)))));
-  const hop = (x, i) => h("li", { class: "hop", style: `--i: ${i * 2 + 1}` }, h("span", { class: "verb" }, `${name(nodes[i].title)} ${verbOf(x, nodes[i])} ${name(nodes[i + 1].title)}`), x.quote ? h("q", {}, x.quote) : null);
-  const route = h("ol", { class: "route" }, nodes.flatMap((n, i) => [stop(n, i), i < r.path.hops.length ? hop(r.path.hops[i], i) : null]));
-  const code = h("details", { class: "cypher" }, h("summary", {}, "Show the Cypher"), h("pre", {}, h("code", {}, `${r.path.cypher}\n\n// $a = "${a}" (${A}), $b = "${b}" (${B})`)));
-  const steps = r.path.hops.length;
-  const show = h("button", { class: "act main", onclick: () => {
-    show.replaceWith(h("p", { class: "lede" }, `${steps} step${steps === 1 ? "" : "s"}, each one quoted from Wikipedia.`));
-    sheet.querySelector(".ends").replaceWith(route);
-    tail.prepend(code);
-  } }, "Show me");
-  const tail = h("div", { class: "acts" }, another);
-  fill(sheet, kicker(), h("h1", {}, ["How are ", h("em", {}, A), " and ", h("em", {}, B), " connected?"]), h("div", { class: "ends" }, end(r.a), h("span", { class: "gap", "aria-hidden": "true" }, "?"), end(r.b)), h("div", { class: "acts" }, show), tail);
+function ring(map, t, works) {
+  const R = 290;
+  const box = 2 * R + 160;
+  const inner = h("div", { class: "tmap-in ring", style: `width:${box}px;height:${box}px` });
+  inner.append(h("button", { class: "hole", style: `left:${box / 2}px;top:${box / 2}px`, title: "Every theme", onclick: () => navigate(paths.themes()) }, h("i"), h("span", { class: "label" }, t.name)));
+  works = works.slice(0, 12);
+  works.forEach((w, i) => {
+    const a = (i / works.length) * 2 * Math.PI - Math.PI / 2;
+    const el = h("button", { class: "tw", style: `${tone(w.kind)};left:${box / 2 + Math.cos(a) * R}px;top:${box / 2 + Math.sin(a) * R}px;animation-delay:${i * 25}ms`, onclick: () => navigate(paths.work(w.qid)), title: w.motifs.join(", ") }, art("disc", w), h("span", { class: "label" }, name(w.title)), h("span", { class: "yr" }, w.motifs[0]));
+    inner.append(el);
+  });
+  map.replaceChildren(inner);
+  const fit = () => {
+    if (!map.isConnected) return;
+    const s = Math.min(1, map.clientWidth / box);
+    inner.style.transform = `translateX(${(map.clientWidth - box * s) / 2}px) scale(${s})`;
+    map.style.height = `${box * s}px`;
+  };
+  requestAnimationFrame((refit = fit));
 }

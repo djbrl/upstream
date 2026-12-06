@@ -1,6 +1,6 @@
 // What every screen shares: building elements, talking to the server, pictures, tooltips and
 // moving between screens.
-import { initials } from "./text.js";
+import { initials, bare } from "./text.js";
 
 export const app = document.querySelector("#app");
 export const bar = document.querySelector(".bar");
@@ -42,11 +42,12 @@ export const tone = (k) => `--k: var(--${["film", "game", "album", "series", "bo
 // Pictures fade in once decoded, over a shimmering box. A picture already seen this visit is
 // shown at once, so re-rendering a panel or a disc never flashes.
 const shown = new Set();
-function img(src) {
+// A picture that fails to load gives way to the box's fallback (initials or a mark), not a hole.
+function img(src, fallback) {
   const el = h("img", { src, alt: "", decoding: "async" });
   if (shown.has(src)) return el.classList.add("in"), (el.style.transition = "none"), el;
   el.addEventListener("load", () => (shown.add(src), el.classList.add("in")), { once: true });
-  el.addEventListener("error", () => el.classList.add("in", "broken"), { once: true });
+  el.addEventListener("error", () => (fallback != null ? (el.parentNode?.classList.remove("has"), el.replaceWith(fallback)) : el.classList.add("in", "broken")), { once: true });
   return el;
 }
 
@@ -77,7 +78,7 @@ let stray = null;
 export function art(cls, x, fallback = initials(x.title), alt) {
   if (posters.has(x.qid)) {
     const src = posters.get(x.qid) ?? alt;
-    return h("span", { class: `${cls}${src ? " has" : ""}`, style: tone(x.kind) }, src ? img(src) : fallback);
+    return h("span", { class: `${cls}${src ? " has" : ""}`, style: tone(x.kind) }, src ? img(src, fallback) : fallback);
   }
   const el = h("span", { class: `${cls} sk`, style: tone(x.kind) });
   waiting.push([el, x.qid, () => art(cls, x, fallback, alt)]);
@@ -102,7 +103,7 @@ const at = (e) => {
 };
 export const showQuote = (e, text, line) => {
   if (!text) return;
-  tip.replaceChildren(`“${text}”`, h("small", {}, line ?? ""));
+  tip.replaceChildren(`“${bare(text)}”`, h("small", {}, line ?? ""));
   at(e);
 };
 export const showNote = (e, text) => (tip.replaceChildren(text), at(e));

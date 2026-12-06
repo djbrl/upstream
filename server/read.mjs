@@ -4,8 +4,8 @@
 // proposes; lib/graph.mjs decides what is kept.
 import { readFile } from "node:fs/promises";
 import Anthropic from "@anthropic-ai/sdk";
-import { readWork, titleOf, get, topicSentences, aboutText, factsOf, worksOf, describe, resolve, slug, fameOf, allSentences, glimpse } from "../lib/wiki.mjs";
-import { atomically, check, clip, named, sameName, isHub, kindOf, writeEntities, writeLinks, writeCredits, writeFacts, writeMotifs, motifNames, themeNames, validMotif, ROLES, TIES } from "../lib/graph.mjs";
+import { readWork, titleOf, get, topicSentences, aboutText, factsOf, worksOf, describe, resolve, slug, fameOf, allSentences, glimpse, classes } from "../lib/wiki.mjs";
+import { atomically, check, clip, named, sameName, isHub, maker, kindOf, writeEntities, writeLinks, writeCredits, writeFacts, writeMotifs, motifNames, themeNames, validMotif, ROLES, TIES } from "../lib/graph.mjs";
 
 // Reading a Wikipedia page for links is extraction work, and every claim is checked against its
 // quote in code, so the cheapest model does it.
@@ -139,7 +139,7 @@ const reading = new Map();
 // widely known and with the sentence that links them. It takes seconds, so a map opens at once and
 // the slower reading for influence and ties fills in behind it. Nothing here claims influence: it
 // says only that the page mentions them.
-const MENTIONED = new Set([...WORK_KINDS, "person", "band"]);
+const MENTIONED = new Set([...WORK_KINDS, "person", "band", "company"]);
 const SKIP_TITLE = /^(List of|Category:|File:|Template:|Help:|Portal:|Wikipedia:)|^\d{3,4}(s| in )|^\d{3,4}$/;
 // Ideas, eras and pastimes that a class or a loose description can file as a work.
 const IDEA = /\b(genre|movement|era|period|style|term|concept|mechanics?|type of|form of|tradition|board game|strategy game|not controlled|business model)\b|^(act|use|sequence|recorded|person|any|process|practice|method|technique|role) /i;
@@ -151,6 +151,7 @@ const reviewer = (description) => /^(critic|journalist|reviewer|columnist)$/i.te
 // Whether a page the article links to is worth showing as mentioned on it.
 export function mentionable(d, kind) {
   if (!MENTIONED.has(kind) || isHub({ ...d, kind }) || IDEA.test(d.description ?? "") || general(d.title, d.description, kind)) return false;
+  if (kind === "company" && !maker(d.description)) return false;
   return !(kind === "person" && reviewer(d.description ?? ""));
 }
 // A general idea ("Music video", "Fan art", "Villain") rather than a named thing: names capitalise
@@ -174,7 +175,10 @@ export function general(title, description, kind) {
 const MADE = new Set([...WORK_KINDS].filter((k) => k !== "character"));
 const STATED = [
   [/\b(inspired by|influenced by|influences (include|included|were|are)|inspirations? (include|included|was|were)|dr[ae]w (on|from|inspiration from)|draws (on|from)|modell?ed (on|after)|homage to|pays? homage|tribute to|derived from)\b/i, "INSPIRED_BY", true],
-  [/\b(based on|adapted from)\b/i, "ADAPTS", true],
+  [/\b(based on|adapted from|remake of|reboot of)\b/i, "ADAPTS", true],
+  [/\b(sequel to|prequel to|spin-?off (of|from)|successor to)\b/i, "SUCCEEDS", true],
+  [/\b(adapted into|adaptations? (include|included|including))\b/i, "ADAPTS", false],
+  [/\b(spawned|followed by|(spin-?offs?|sequels?|prequels?) (include|included|including|such as))\b/i, "SUCCEEDS", false],
   [/\b(influenced|inspired)\b(?! by)|\bcited (it )?as an? (\w+ )?(influence|inspiration)|\binfluence on\b/i, "INSPIRED_BY", false],
 ];
 // The sentence has to be about the page: it opens with the cue ("Inspired by Defense of the
@@ -212,11 +216,67 @@ export function statedIn(sentence, title, kind) {
   }
   return found;
 }
+// What Wikidata and the infobox state outright: what a work is based on, what it follows and what
+// follows it. Free and exact, so a page has its lineage before any model reads it. `works` are
+// {qid, title, kind, year, infobox?}; returns how many links were written.
+const BOX = [[/^based on$/i, "ADAPTS", true], [/^preceded by$/i, "SUCCEEDS", true], [/^followed by$/i, "SUCCEEDS", false], [/^inspired by$/i, "INSPIRED_BY", true], [/^spin-?offs?$/i, "SUCCEEDS", false], [/^series$/i, "SERIES", true]];
+const shelf = (k) => (k === "song" ? "album" : k);
+export async function lineageInto(conn, works) {
+  const info = await classes(works.map((w) => w.qid));
+  const found = [];
+  for (const w of works) {
+    for (const r of info.get(w.qid)?.relations ?? []) found.push({ w, qid: r.qid, how: r.how, out: r.out, quote: null, evidence: "wikidata" });
+    for (const row of w.infobox ?? []) {
+      const rule = BOX.find(([re]) => re.test(row.label));
+      if (rule) for (const t of row.links) found.push({ w, title: t, how: rule[1], out: rule[2], quote: `${row.label}: ${row.text}`.slice(0, 200), evidence: "infobox" });
+    }
+  }
+  const named = await resolve([...new Set(found.filter((f) => f.title).map((f) => f.title))]);
+  for (const f of found) if (f.title) f.qid = named.get(f.title)?.qid;
+  const about = await describe(found.map((f) => f.qid).filter(Boolean));
+  const links = [];
+  const entities = new Map();
+  for (const f of found) {
+    const d = f.qid && about.get(f.qid);
+    if (!d?.english || f.qid === f.w.qid) continue;
+    const kind = kindOf(d.instanceOf, d.description);
+    if (isHub({ ...d, kind })) continue;
+    // "Series: Star Wars" names a franchise; "Series: League of Legends" on a spin-off names the game.
+    if (f.how === "SERIES" && kind === "franchise") continue;
+    // Only a work can be adapted or followed; a person can only have inspired it.
+    const work = MADE.has(kind);
+    if (f.how !== "INSPIRED_BY" && !work) continue;
+    if (f.how === "INSPIRED_BY" && !work && !["person", "band"].includes(kind)) continue;
+    const same = shelf(kind) === shelf(f.w.kind);
+    // Wikidata files a spin-off series as "based on" the show it came from.
+    // On books and records Wikidata's "follows" is often just the next one out, not a sequel; their
+    // infobox's "Preceded by" is the one to trust.
+    if (f.evidence === "wikidata" && f.how === "SUCCEEDS" && ["book", "album", "song"].includes(shelf(f.w.kind))) continue;
+    // A derivative work in the same medium may be a parody or a documentary as easily as a spin-off.
+    const how = f.how === "SERIES" ? "SUCCEEDS" : f.how === "DERIVED" ? (same ? "INSPIRED_BY" : "ADAPTS") : f.how === "ADAPTS" && same && ["series", "game", "comic"].includes(kind) ? "SUCCEEDS" : f.how;
+    const [from, to] = f.out ? [f.w, { qid: f.qid, year: d.year }] : [{ qid: f.qid, year: d.year }, f.w];
+    // A source can't be younger than what came from it; data that says so is wrong somewhere.
+    if (from.year != null && to.year != null && to.year > from.year + 1) continue;
+    entities.set(f.qid, { qid: f.qid, title: d.title, description: d.description, year: d.year, kind, fame: d.fame, seed: false, read: false });
+    links.push({ from: from.qid, to: to.qid, how, quote: f.quote, evidence: f.evidence });
+  }
+  atomically(conn, () => {
+    writeEntities(conn, [...entities.values()]);
+    for (const l of links)
+      conn.query(
+        `MATCH (a:Entity {qid: $from}), (b:Entity {qid: $to}) WHERE NOT (a)-[:INSPIRED_BY|ADAPTS|SUCCEEDS|REFERENCES]-(b)
+         MERGE (a)-[r:${l.how}]->(b) SET r.quotes = CASE WHEN $quote IS NULL THEN [] ELSE [$quote] END, r.evidence = [$evidence], r.fact = true`,
+        { from: l.from, to: l.to, quote: l.quote, evidence: l.evidence },
+      );
+  });
+  return links.length;
+}
+
 const glancing = new Map();
 export function glanceInto(conn, db, qid) {
   if (glancing.has(qid)) return glancing.get(qid);
   const job = (async () => {
-    const node = conn.query("MATCH (e:Entity {qid: $qid}) RETURN e.title AS title, e.kind AS kind", { qid }).rows[0];
+    const node = conn.query("MATCH (e:Entity {qid: $qid}) RETURN e.title AS title, e.kind AS kind, e.year AS year", { qid }).rows[0];
     // Only pages already on the map: anything else would leave what it mentions hanging loose.
     if (!node) throw Object.assign(new Error("Not on the map."), { missing: true });
     const title = (await titleOf(qid)) ?? node.title;
@@ -258,12 +318,12 @@ export function glanceInto(conn, db, qid) {
       if (!mentionable(d, kind)) continue;
       // Sitelinks stand in for how widely known something is; characters live inside their
       // works' articles in most languages, so they need fewer.
-      if (d.fame < (kind === "character" ? 4 : kind === "person" || kind === "band" ? 15 : 6)) continue;
+      if (d.fame < (kind === "character" ? 4 : ["person", "band", "company"].includes(kind) ? 15 : 6)) continue;
       const m = seen.get(t);
       const quote = !m.text ? null : m.text.length > 600 ? clip(m.text, [d.title]) : m.text;
       picked.set(r.qid, { e: { qid: r.qid, title: d.title, description: d.description, year: d.year, kind, fame: d.fame, seed: false, read: false }, quote, list: quote ? null : m.list, score: Math.log1p(d.fame) + Math.min(3, m.count) * 0.6 + (m.lead ? 1 : 0) });
     }
-    const keep = [...picked.values()].sort((x, y) => y.score - x.score).slice(0, 18);
+    const keep = [...picked.values()].sort((x, y) => y.score - x.score).slice(0, 32);
     // What the article says it drew on or led to is kept however little known, as an influence link
     // with the sentence that says so. A full read checks these again.
     const links = [];
@@ -299,9 +359,10 @@ export function glanceInto(conn, db, qid) {
       }
       conn.query("MATCH (e:Entity {qid: $qid}) SET e.glanced = true", { qid });
     });
+    const lineage = MADE.has(node.kind) ? await lineageInto(conn, [{ qid, title, kind: node.kind, year: node.year, infobox: a.infobox }]).catch((e) => (console.error("[lineage]", e), 0)) : 0;
     await fillFame(conn);
     db.checkpoint();
-    return keep.length + links.length;
+    return keep.length + links.length + lineage;
   })();
   glancing.set(qid, job);
   return job.finally(() => glancing.delete(qid));

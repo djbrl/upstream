@@ -13,6 +13,8 @@
     "motifs": "node scripts/load-motifs.mjs",
     "ship": "node scripts/ship.mjs",
     "glance": "node scripts/glance-all.mjs",
+    "lineage": "node scripts/lineage-all.mjs",
+    "recall": "node scripts/recall.mjs --list",
     "check": "node --check server/server.mjs && node --check lib/graph.mjs && node --test test/*.test.mjs"
   },
   "keywords": [],

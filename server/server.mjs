@@ -5,7 +5,7 @@ import { readFile } from "node:fs/promises";
 import { extname, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Database } from "@relate/relate";
-import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins, taste, popular, surprises, chain, pairs } from "../lib/graph.mjs";
+import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, topTwins, taste, themeWorks, popular, surprises } from "../lib/graph.mjs";
 import { summaryOf, mediaOf, posterOf, lookup, describe } from "../lib/wiki.mjs";
 import { readInto, glanceInto, canRead } from "./read.mjs";
 import { liveStore } from "../lib/store.mjs";
@@ -15,7 +15,6 @@ const PORT = Number(process.env.PORT ?? 4500);
 const db = Database.open(process.env.STORE ?? liveStore());
 const conn = db.connect();
 let surprising = null;
-let pairing = null;
 // What search may offer to read from Wikipedia: works and the people and bands who make them.
 const OFFER = new Set(["film", "game", "album", "song", "series", "book", "comic", "artwork", "franchise", "person", "band"]);
 const looks = [];
@@ -139,19 +138,8 @@ async function api(req, res, url) {
     if (!surprising || Date.now() - surprising.at > 60_000) surprising = { at: Date.now(), list: surprises(conn) };
     return json(res, 200, surprising.list);
   }
-  if (parts[1] === "themes") return json(res, 200, { themes: themes(conn), clusters: clusters(conn), twins: topTwins(conn) });
-  // "How are these two connected?": a few pairs at a time, picked afresh every ten minutes.
-  if (parts[1] === "pairs") {
-    if (!pairing || Date.now() - pairing.at > 600_000) pairing = { at: Date.now(), list: pairs(conn) };
-    return json(res, 200, pairing.list);
-  }
-  if (parts[1] === "path") {
-    const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
-    if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two." });
-    const ends = conn.query("UNWIND [$a, $b] AS q MATCH (e:Entity {qid: q}) RETURN e.qid AS qid, e.title AS title, e.kind AS kind, e.year AS year", { a, b }).rows;
-    const end = (q) => ends.find((e) => e.qid === q) ?? null;
-    return json(res, 200, { a: end(a), b: end(b), path: chain(conn, a, b) });
-  }
+  if (parts[1] === "theme" && /^[a-z-]+$/.test(parts[2] ?? "")) return json(res, 200, { works: themeWorks(conn, parts[2]) });
+  if (parts[1] === "themes") return json(res, 200, { themes: themes(conn), twins: topTwins(conn) });
   if (parts[1] === "link") {
     const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
     if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two works." });

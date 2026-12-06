@@ -1,7 +1,7 @@
 // The map: one work in the middle, what it drew on to the left, what it led to on the right, the
 // people behind it above, and a panel with everything about whichever work is picked.
 import { h, svg, fill, bars, tone, api, art, posters, postersFor, showQuote, showNote, hideQuote, swap, app, touch, state, navigate, motifTag } from "./core.js";
-import { BRAND, KIND, yearText, HOW, HOW_BACK, TIE, WORKISH, tieWord, name, meta, short, knownFor, paths } from "./text.js";
+import { BRAND, KIND, yearText, HOW, HOW_BACK, TIE, WORKISH, tieWord, name, meta, short, knownFor, paths, family } from "./text.js";
 import { trail, walked, workStep } from "./trail.js";
 
 const G = { view: null, stage: null, lines: null, els: new Map(), centre: null, pan: { x: 0, y: 0 }, room: null, layout: null, picked: null, panel: null, reading: null, openToken: 0, pickToken: 0, panelToken: 0 };
@@ -21,7 +21,7 @@ const AXIS = 2 * ROW + 86;
 // influence, so it takes no side of the axis and no line to the centre.
 const PAGE_BASE = AXIS + 130, PAGE_COLS = 6, PAGE_STEP = 150;
 
-function layout(r) {
+function timeline(r) {
   const w = r.work;
   // A person has no year of their own; centre them on the middle of what they made.
   const madeYears = (r.made ?? []).map((d) => d.year).filter(Boolean).sort((a, b) => a - b);
@@ -144,6 +144,88 @@ function layout(r) {
   return { nodes, edges, ticks, hidden, page: page.length > 0, people: placed.some((n) => n.lane === "people"), minX: Math.min(...placed.map((n) => n.x)), maxX: Math.max(...placed.map((n) => n.x)) };
 }
 
+// Rings: the work in the middle, then what is closest to it in its own medium, then other
+// media, then people, then ideas. "In" shows what went into it, "out" what came out of it.
+const IDEAS = new Set(["other", "place", "event", "group", "school"]);
+// The readable ring sits this far out, wider only when it has many works; the next waits RING_GAP further.
+const RING = 210;
+const RING_MAX = 250;
+const RING_GAP = 180;
+// Neighbours sit this far apart along their ring, so a few make a tight arc and many close the ring.
+const SPACING = 128;
+const CAPS = [10, 12, 12, 12];
+function layout(r) {
+  const w = r.work;
+  const out = G.dir === "out";
+  const nodes = new Map([[w.qid, { ...w, depth: 0, x: 0, y: 0 }]]);
+  const found = new Map();
+  // One entry per neighbour, keeping the strongest reason it's here.
+  const add = (d, strength, edge) => {
+    if (!d?.qid || d.qid === w.qid || (d.title ?? "").startsWith("Q")) return;
+    const had = found.get(d.qid);
+    if (had && had.strength >= strength) return;
+    found.set(d.qid, { d, strength, edge });
+  };
+  for (const d of out ? r.down : r.up) add(d, 3, out ? { old: w.qid, young: d.qid, how: d.how, quote: d.quotes?.[0] } : { old: d.qid, young: w.qid, how: d.how, quote: d.quotes?.[0] });
+  if (!out) for (const p of r.hands ?? []) add(p, 2, { old: p.qid, young: w.qid, how: "CREDITS", role: p.role });
+  else for (const m of r.made ?? []) add(m, 2, { old: w.qid, young: m.qid, how: "CREDITS", role: m.role });
+  for (const t of r.ties ?? []) add(t, 2, { old: t.qid, young: w.qid, tie: true, label: tieWord(t), quote: t.quotes?.[0] });
+  for (const n of r.near ?? []) if (n.out !== out) add(n, 1, { old: n.qid, young: w.qid, tie: true, near: true, label: out ? "mentions it" : "on its page", quote: n.quotes?.[0] });
+  const cap = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+  if (!out) for (const m of r.motifs ?? []) add({ qid: `m:${m.id}`, title: cap(m.name), description: m.themeName ?? "Motif", kind: "motif", motif: m.id, fame: m.others }, 1, { old: `m:${m.id}`, young: w.qid, tie: true, label: "about it", quote: m.quote });
+  const fam = family(w.kind);
+  const ringOf = (d) => (d.kind === "motif" || d.hub || IDEAS.has(d.kind) ? "ideas" : WORKISH.has(d.kind) ? (family(d.kind) === fam ? "same" : "works") : PEOPLE.has(d.kind) || d.kind === "character" ? (family(d.kind) === fam ? "same" : "people") : "ideas");
+  // A person's first ring is other people; a work's is its own medium.
+  const order = ["same", "works", "people", "ideas"];
+  const rings = order.map(() => []);
+  for (const f of found.values()) rings[order.indexOf(ringOf(f.d))].push(f);
+  const used = rings.map((list) => list.sort((a, b) => b.strength - a.strength || (b.d.fame ?? 0) - (a.d.fame ?? 0))).filter((l) => l.length);
+  const edges = [];
+  const circles = [];
+  let hidden = 0;
+  // You're always looking at one ring, at reading size. Scrolling out turns everything inside it
+  // into a single hole at the centre and brings the next ring in around it; the ring after that
+  // waits outside as an outline.
+  const shown = Math.max(1, Math.min(used.length, G.shown ?? 1));
+  const ring = (keep, R, depth, flags) => {
+    const n = keep.length;
+    let step = SPACING / R;
+    // Past two thirds of the way round, an arc reads as a broken ring; it closes instead.
+    const full = n * step >= (2 * Math.PI * 2) / 3;
+    // Every arc opens from the top, so the rings read as one set of orbits.
+    const mid = -Math.PI / 2;
+    if (full) step = (2 * Math.PI) / n;
+    const angle = (j) => (full ? mid + j * step : mid + (j - (n - 1) / 2) * step);
+    keep.forEach((f, j) => {
+      const a = angle(j);
+      nodes.set(f.d.qid, { ...f.d, depth, x: Math.round(Math.cos(a) * R), y: Math.round(Math.sin(a) * R), ...flags });
+    });
+    circles.push({ r: R, full, from: angle(0) - step / 2, to: angle(n - 1) + step / 2, veiled: Boolean(flags.veiled) });
+  };
+  // A ring is as wide as its works need, within what still reads at one zoom.
+  const radius = (n) => Math.max(RING, Math.min(RING_MAX, (n * SPACING) / (2 * Math.PI)));
+  let R = 0;
+  used.forEach((list, i) => {
+    const keep = list.slice(0, CAPS[i]);
+    hidden += list.length - keep.length;
+    // Pictures first, so the gaps gather at one end; then like with like, the closest first.
+    const pic = (f) => (posters.get(f.d.qid) ? 0 : 1);
+    const group = (d) => (d.kind === "motif" ? "~" : d.kind ?? "");
+    keep.sort((a, b) => pic(a) - pic(b) || group(a.d).localeCompare(group(b.d)) || b.strength - a.strength || (b.d.fame ?? 0) - (a.d.fame ?? 0));
+    for (const f of keep) if (!f.d.description) f.d = { ...f.d, description: KIND[f.d.kind] || "Idea" };
+    for (const f of keep) edges.push(f.edge);
+    if (i + 1 < shown) for (const f of keep) nodes.set(f.d.qid, { ...f.d, depth: i + 1, x: 0, y: 0, sunk: true });
+    else if (i + 1 === shown) ring(keep, (R = radius(keep.length)), i + 1, {});
+    else if (i === shown) ring(keep, (R = R + RING_GAP + radius(keep.length) - RING), i + 1, { veiled: true });
+    else for (const f of keep) nodes.set(f.d.qid, { ...f.d, depth: i + 1, x: 0, y: 0, far: true });
+  });
+  if (shown > 1) nodes.set(w.qid, { ...nodes.get(w.qid), sunk: true });
+  // Arcs open from the top, so the middle of the readable ring sits above the centre.
+  const ys = [...nodes.values()].filter((n) => !n.sunk && !n.far && !n.veiled).map((n) => n.y).concat(0);
+  const mid = (Math.min(...ys) - 40 + Math.max(...ys) + 70) / 2;
+  return { radial: true, nodes, edges, circles, ticks: [], hidden: 0, more: hidden, page: false, people: false, minX: -R, maxX: R, minY: -R, maxY: R, mid, rings: used.length, shown, hole: shown > 1 ? w : null };
+}
+
 function ensureGraph() {
   if (G.view) return;
   G.stage = h("div", { class: "stage" });
@@ -151,6 +233,15 @@ function ensureGraph() {
   G.stage.append(G.lines);
   G.view = h("div", { class: "view" }, G.stage);
   G.panel = h("aside", { class: "panel", "aria-label": "Details" });
+  const side = (dir, label) => h("button", { "aria-pressed": String((G.dir ?? "in") === dir), onclick: (e) => {
+    G.dir = dir;
+    for (const b of G.dirs.children) b.setAttribute("aria-pressed", String(b === e.currentTarget));
+    if (G.room) showRings(1);
+  } }, label);
+  G.dirs = h("div", { class: "dirs" }, side("in", "What went into it"), side("out", "What came out of it"));
+  G.zoomer = h("div", { class: "zoomer" }, h("button", { "aria-label": "Zoom out", onclick: () => wider(1) }, "−"), h("button", { "aria-label": "Zoom in", onclick: () => wider(-1) }, "+"));
+  G.hint = h("button", { class: "wider", hidden: true, onclick: () => wider(1) }, "Scroll to go deeper");
+  G.gauge = h("div", { class: "gauge", hidden: true });
   G.lanes = h("div", { class: "lanes", hidden: true }, h("span", {}, "People & places"), h("span", {}, "Works"), h("button", { class: "to-page", onclick: () => ((G.pan = { x: G.pan.x, y: -1e4 }), place()) }, "On its page"));
   // Drag anywhere that isn't a work to pan along the timeline.
   let drag = null;
@@ -177,8 +268,27 @@ function ensureGraph() {
   });
   G.view.addEventListener("wheel", (e) => {
     e.preventDefault();
+    // A pinch on a trackpad arrives as a wheel with ctrlKey; ⌘ or Ctrl with a mouse wheel too.
+    if (G.radial && (e.ctrlKey || e.metaKey)) return zoomBy(Math.exp(-e.deltaY * 0.01), e.clientX, e.clientY);
+    // A plain scroll fills the depth gauge; only a full gauge steps out a ring (or back in), so a
+    // reflex flick doesn't throw you out of where you are.
+    if (G.radial) {
+      const L = G.layout;
+      if (!L || performance.now() < (G.stepUntil ?? 0)) return;
+      let p = Math.max(-1, Math.min(1, (G.pull ?? 0) + e.deltaY / PULL));
+      if ((p > 0 && L.shown >= L.rings) || (p < 0 && L.shown <= 1)) p = 0;
+      G.pull = p;
+      gauge(p);
+      clearTimeout(G.pullReset);
+      G.pullReset = setTimeout(() => ((G.pull = 0), gauge(0)), 380);
+      if (Math.abs(p) < 1) return;
+      G.stepUntil = performance.now() + 700;
+      G.pull = 0;
+      showRings(L.shown + Math.sign(p));
+      return;
+    }
     G.stage.classList.add("free");
-    G.pan = { x: G.pan.x - (e.deltaX || e.deltaY), y: G.pan.y };
+    G.pan = G.radial ? { x: G.pan.x - e.deltaX, y: G.pan.y - e.deltaY } : { x: G.pan.x - (e.deltaX || e.deltaY), y: G.pan.y };
     place();
     clearTimeout(G.wheel);
     G.wheel = setTimeout(() => G.stage.classList.remove("free"), 120);
@@ -186,14 +296,84 @@ function ensureGraph() {
   addEventListener("resize", () => place());
 }
 
+// Zooming keeps the point under the cursor (or the middle of the screen) where it is.
+function zoomBy(f, x, y) {
+  const before = G.zoom ?? 1;
+  G.zoom = Math.max(0.5, Math.min(2.6, before * f));
+  f = G.zoom / before;
+  if (f === 1) return;
+  const { cx, cy } = place();
+  x ??= cx;
+  y ??= cy;
+  G.pan.x += (x - cx) * (1 - f);
+  G.pan.y += (y - cy) * (1 - f);
+  G.stage.classList.add("free");
+  place();
+  clearTimeout(G.zooming);
+  G.zooming = setTimeout(() => G.stage.classList.remove("free"), 120);
+}
+addEventListener("keydown", (e) => {
+  if (!G.radial || !document.body.classList.contains("graphing") || e.target.closest?.("input, textarea")) return;
+  if (e.key === "+" || e.key === "=") wider(-1);
+  else if (e.key === "-" || e.key === "_") wider(1);
+  else if (e.key === "0") showRings(1);
+});
+
+// The map opens on the first ring. Scrolling out sinks it into a hole at the centre and brings
+// the next ring in at the same size; scrolling in climbs back out. Past either end it zooms freely.
+function wider(by) {
+  const L = G.layout;
+  if (!L?.radial) return;
+  if (by > 0 && L.shown < L.rings) return showRings(L.shown + 1);
+  if (by < 0 && L.shown > 1 && (G.zoom ?? 1) <= 1) return showRings(L.shown - 1);
+  // Past the last ring (or inside the first) the buttons zoom freely.
+  zoomBy(by > 0 ? 0.8 : 1.25);
+}
+function showRings(n) {
+  if (!G.room || !G.layout?.radial) return;
+  G.shown = n;
+  G.zoom = 1;
+  G.layout = layout(G.room);
+  draw(G.layout, G.centre);
+  G.pan = { x: 0, y: 0 };
+  G.pan.y = -G.layout.mid * place().k;
+  place();
+}
+
+// The depth gauge: a dot for each ring, the current one filled, and between them a line that
+// fills as you scroll towards the next. Clicking a dot goes straight to that ring.
+const PULL = 360;
+function drawGauge(L) {
+  G.gauge.hidden = !L.radial || L.rings < 2;
+  G.gauge.replaceChildren();
+  G.segs = [];
+  for (let i = 1; i <= L.rings; i++) {
+    if (i > 1) G.gauge.append(G.segs[G.segs.push(h("i", { class: "seg" })) - 1]);
+    G.gauge.append(h("button", { class: `dot${i === L.shown ? " on" : ""}`, "aria-label": `Ring ${i}`, onclick: () => showRings(i) }));
+  }
+}
+function gauge(p) {
+  const shown = G.layout?.shown ?? 1;
+  G.segs?.forEach((seg, i) => {
+    const mine = p > 0 ? i === shown - 1 : p < 0 ? i === shown - 2 : false;
+    seg.classList.toggle("up", p < 0);
+    seg.style.setProperty("--p", mine ? Math.abs(p) : 0);
+  });
+}
+
 // The centre sits in the middle of whatever the panel leaves free.
 function place() {
   const panel = G.panel.classList.contains("open") && innerWidth > 760 ? 436 : 0;
   // A phone sees the map from further away, so the works either side of the centre are on screen.
-  const k = innerWidth <= 760 ? Math.max(0.55, Math.min(1, innerWidth / 640)) : 1;
+  // One zoom for every ring: the readable ring fills the screen, whichever ring it is.
+  const k = G.radial ? Math.max(0.42, Math.min(1.15, (Math.min(innerWidth - panel, innerHeight - 170) - 60) / (2 * RING_MAX + 190))) * (G.zoom ?? 1) : innerWidth <= 760 ? Math.max(0.55, Math.min(1, innerWidth / 640)) : 1;
   // Dragging stops where the map ends: its first and last works can reach the screen's edge,
   // but no empty timeline beyond them. A map narrower than the screen stays put.
-  if (G.bounds) {
+  if (G.bounds && G.radial) {
+    const lim = G.reach * k + Math.max(0, (G.zoom ?? 1) - 1) * 200;
+    G.pan.x = Math.max(-lim, Math.min(lim, G.pan.x));
+    G.pan.y = Math.max(-lim, Math.min(lim, G.pan.y));
+  } else if (G.bounds) {
     const W = innerWidth - panel, pad = innerWidth <= 760 ? 70 : 110;
     const lo = W - pad - G.bounds.maxX * k - W / 2, hi = pad - G.bounds.minX * k - W / 2;
     G.pan.x = lo > hi ? (lo + hi) / 2 : Math.min(hi, Math.max(lo, G.pan.x));
@@ -201,7 +381,7 @@ function place() {
     G.pan.y = Math.min(260, Math.max(G.page ? -(PAGE_BASE + 2 * ROW + 140 - innerHeight / 2) : -260, G.pan.y));
   }
   const cx = (innerWidth - panel) / 2 + G.pan.x;
-  const cy = innerHeight / 2 + 10 + (G.people ? (innerWidth <= 760 ? 110 : 70) : 0) + G.pan.y;
+  const cy = innerHeight / 2 + (G.radial ? 40 : 10) + (G.people ? (innerWidth <= 760 ? 110 : 70) : 0) + G.pan.y;
   G.stage.style.transform = `translate(${cx}px, ${cy}px) scale(${k})`;
   // Lane names stay at the left edge, level with the lanes, wherever the map is dragged.
   G.lanes.hidden = !G.people && !G.page;
@@ -252,10 +432,9 @@ export async function open(qid, fresh = false) {
     Object.assign(G, { layout: null, people: false, centre: null, picked: null, bounds: null, pan: { x: 0, y: 0 } });
     G.stage.classList.remove("chosen", "focus");
     G.panel.classList.remove("open");
-    if (innerWidth > 760) sketchPanel(null);
     swap(() => {
       document.body.className = "graphing";
-      app.replaceChildren(G.view, G.lanes, G.panel);
+      app.replaceChildren(G.view, G.lanes, G.dirs, G.hint, G.gauge, G.zoomer, G.panel);
       place();
     });
   }
@@ -273,14 +452,15 @@ export async function open(qid, fresh = false) {
   G.view.classList.add("diving");
   // On a phone the panel would sit over the work while it loads.
   if (innerWidth <= 760) (G.panelToken++, G.panel.classList.remove("open"));
-  Object.assign(G, { bounds: null, pan: { x: 0, y: 0 } });
+  Object.assign(G, { bounds: null, pan: { x: 0, y: 0 }, zoom: 1 });
   place();
   const status = h("span", { class: "status" });
-  const wait = setTimeout(() => el.append(h("span", { class: "wait", "aria-hidden": "true" }), status), 250);
+  const wait = setTimeout(showLoader, 250);
+  const stopWait = () => (clearTimeout(wait), hideLoader());
   let r = await api(`/api/room/${qid}`).catch(() => ({ error: true }));
-  if (token !== G.openToken) return clearTimeout(wait);
+  if (token !== G.openToken) return stopWait();
   if (r.error) {
-    clearTimeout(wait);
+    stopWait();
     G.view.classList.remove("diving");
     if (G.layout && from) draw(G.layout, from);
     // Arriving straight at an address the map doesn't know: say so instead of an empty screen.
@@ -292,19 +472,22 @@ export async function open(qid, fresh = false) {
   // opens on that, and the slower reading for influence fills it in afterwards.
   let failed = false;
   if (!r.work.glanced) {
-    status.textContent = "Looking through its page…";
     failed = !(await api(`/api/glance/${qid}`, { method: "POST" }).catch(() => null));
-    if (token !== G.openToken) return clearTimeout(wait);
+    if (token !== G.openToken) return stopWait();
     r = await api(`/api/room/${qid}`).catch(() => r);
-    if (token !== G.openToken) return clearTimeout(wait);
+    if (token !== G.openToken) return stopWait();
   }
-  // Even a known work takes the length of the slide, so the step down is felt.
-  await new Promise((res) => setTimeout(res, Math.max(0, 700 - (performance.now() - started))));
-  if (token !== G.openToken) return clearTimeout(wait);
-  clearTimeout(wait);
+  // Even a known work takes the length of the slide, so the step down is felt. Meanwhile the
+  // neighbours' pictures are fetched, since the rings put those with pictures first.
+  const around = [r.up, r.down, r.hands, r.made, r.ties, r.near].flatMap((l) => (l ?? []).map((d) => d.qid));
+  const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+  await Promise.all([sleep(Math.max(0, 700 - (performance.now() - started))), Promise.race([postersFor(around), sleep(1500)])]);
+  if (token !== G.openToken) return stopWait();
+  stopWait();
   G.view.classList.remove("diving");
   api("/api/visit", { method: "POST", body: JSON.stringify({ qid: r.work.qid, from }) }).catch(() => {});
   G.room = r;
+  G.shown = 1;
   const L = layout(r);
   G.layout = L;
   document.title = `${name(r.work.title)} · ${BRAND}`;
@@ -315,16 +498,51 @@ export async function open(qid, fresh = false) {
   postersFor([...L.nodes.keys(), ...(r.kin ?? []).map((k) => k.qid), ...trail.map((t) => t.qid)]);
   walked(workStep(r.work), fresh || !trail.length);
   draw(L, r.work.qid);
-  const room = (innerWidth - (innerWidth > 760 ? 436 : 0)) / 2 - 150;
-  G.pan = { x: Math.max(-room, Math.min(room, -(L.minX + L.maxX) / 2)), y: 0 };
-  place();
-  // On a phone the panel would cover the new map, so it steps aside and waits for a tap there.
-  if (innerWidth > 760) showPanel(r);
-  else (G.panelToken++, G.panel.classList.remove("open"));
+  showRings(1);
+  // The rings get the whole screen; the panel waits for a click on something.
+  G.panelToken++;
+  G.panel.classList.remove("open");
   // A read that just failed is not tried again on the spot; it would only fail, and cost, twice.
   // A failed look isn't followed by a paid read: if Wikipedia didn't answer, the reader can't either.
   if (failed && !r.work.read) G.els.get(r.work.qid)?.append(h("span", { class: "status" }, "Couldn't reach Wikipedia just now"));
   else maybeRead(r);
+}
+
+// A page seen for the first time takes a few seconds: the logo draws itself under the centre,
+// and something true from the graph turns over underneath to read meanwhile.
+const LOGO = [
+  ["path", { class: "ear", d: "M12.6 20.5c-1.6-4.6-2-10.4-.6-14.2.7-1.8 2.3-1.6 2.6.3.6 3.6.2 8.8-.6 13.4" }],
+  ["path", { class: "ear", d: "M17.2 20.2c.4-4.4 1.6-9.6 3.6-12.6 1.1-1.6 2.6-1 2.4.9-.4 3.4-2.2 8-3.8 11.8" }],
+  ["ellipse", { class: "rim", cx: 16, cy: 23, rx: 13, ry: 5.2 }],
+  ["ellipse", { class: "rim", cx: 16, cy: 23.6, rx: 8.4, ry: 3.2 }],
+  ["ellipse", { class: "rim deep", cx: 16, cy: 24.2, rx: 3.6, ry: 1.3 }],
+];
+let sayings = null;
+function showLoader() {
+  hideLoader();
+  const logo = svg("svg", { viewBox: "0 0 32 32", class: "logo", "aria-hidden": "true" });
+  for (const [tag, attrs] of LOGO) logo.append(svg(tag, { ...attrs, pathLength: 1 }));
+  const said = h("p", { class: "said" });
+  G.loader = h("div", { class: "loader", role: "status" }, logo, said);
+  app.append(G.loader);
+  let at = Math.floor(Math.random() * 24);
+  const turn = async () => {
+    sayings ??= api("/api/surprise").catch(() => []);
+    const list = await sayings;
+    if (!G.loader?.contains(said) || !list.length) return;
+    const f = list[at++ % list.length];
+    said.replaceChildren(h("q", {}, f.quote), h("small", {}, [h("u", {}, name(f.b.title)), ` ${f.verb} `, h("u", {}, name(f.c.title))]));
+    said.classList.remove("in");
+    void said.offsetWidth;
+    said.classList.add("in");
+  };
+  turn();
+  G.loaderTurn = setInterval(turn, 4200);
+}
+function hideLoader() {
+  clearInterval(G.loaderTurn);
+  G.loader?.remove();
+  G.loader = null;
 }
 
 // First click on a work looks at it; a second click on the same work goes down into it.
@@ -345,11 +563,22 @@ function nodeEl(n) {
   el.addEventListener("click", (e) => {
     e.stopPropagation();
     const q = el.dataset.qid;
+    if (q.startsWith("m:")) return navigate(paths.motif(q.slice(2)));
     if (q !== G.centre && G.picked === q) deeper(q);
     else pick(q);
   });
   el.addEventListener("mouseenter", () => trace(el.dataset.qid));
-  el.addEventListener("mouseleave", () => trace(null));
+  el.addEventListener("mouseleave", () => (trace(null), hideQuote()));
+  el.addEventListener("mousemove", (ev) => {
+    if (!G.radial) return;
+    const q = el.dataset.qid;
+    const e = G.edges?.find((x) => (x.old === q || x.young === q) && q !== G.centre);
+    if (!e) return;
+    const a = G.layout.nodes.get(e.old), b = G.layout.nodes.get(e.young);
+    if (e.how === "CREDITS") return showNote(ev, `${name(a.title)} · ${e.role ?? "made it"}`);
+    const line = e.tie ? `${name(a.title)} · ${e.label}` : `${name(b.title)} ${HOW[e.how] ?? "drew on"} ${name(a.title)}`;
+    e.quote ? showQuote(ev, e.quote, line) : showNote(ev, line);
+  });
   G.stage.append(el);
   G.els.set(n.qid, el);
   return el;
@@ -365,7 +594,7 @@ function draw(L, centre) {
     if (fresh) el = nodeEl(n);
     el.classList.remove("gone");
     const middle = n.qid === centre;
-    el.className = `node${middle ? " centre" : ""}${n.depth > 1 ? " deep" : ""}${n.lane === "page" ? " mention" : ""}${fresh ? " new" : ""}${G.picked === n.qid && !middle ? " picked" : ""}`;
+    el.className = `node${middle ? " centre" : ""}${n.depth > 1 ? " deep" : ""}${n.lane === "page" ? " mention" : ""}${n.kind === "motif" ? " idea" : ""}${n.veiled ? " veiled" : ""}${n.sunk ? " sunk" : ""}${n.far ? " far" : ""}${fresh ? " new" : ""}${G.picked === n.qid && !middle ? " picked" : ""}`;
     el.style.cssText = tone(n.kind);
     el.setAttribute("aria-label", middle ? name(n.title) : `${name(n.title)}${G.picked === n.qid ? ", picked: activate again to go deeper" : ""}`);
     const half = middle ? 120 : 70;
@@ -375,14 +604,19 @@ function draw(L, centre) {
     const work = WORKISH.has(n.kind);
     const role = work ? "" : middle ? knownFor(n.known) || short(n.description) : short(n.description);
     el.title = name(n.title);
-    fill(
-      el,
-      art("disc", n),
-      h("span", { class: "label" }, n.shown ?? name(n.title)),
-      role ? h("span", { class: "role" }, role) : null,
-      n.year && !n.guess && (work || middle) ? h("span", { class: "yr" }, yearText(n.year)) : null,
-      n.more ? h("span", { class: "more" }, `+${n.more} older`) : null,
-    );
+    // Refilling rebuilds the picture too, so a node that only moves keeps what it has.
+    const key = `${middle}|${n.title}|${role}|${n.year}|${n.more}|${n.shown}`;
+    if (el.dataset.fill !== key) {
+      el.dataset.fill = key;
+      fill(
+        el,
+        art("disc", n),
+        h("span", { class: "label" }, n.shown ?? name(n.title)),
+        role ? h("span", { class: "role" }, role) : null,
+        n.year && !n.guess && (work || middle) ? h("span", { class: "yr" }, yearText(n.year)) : null,
+        n.more ? h("span", { class: "more" }, `+${n.more} older`) : null,
+      );
+    }
     requestAnimationFrame(() =>
       requestAnimationFrame(() => {
         el.classList.remove("new");
@@ -420,18 +654,40 @@ function draw(L, centre) {
     G.stage.append(G.moreEl);
   }
   G.bounds = { minX: L.minX - 70, maxX: (L.hidden ? L.maxX + 190 : L.maxX) + 70 };
+  G.radial = Boolean(L.radial);
+  G.reach = L.radial ? L.maxY + 70 : 0;
   G.edges = L.edges;
   G.people = L.people;
   G.page = L.page;
   place();
   G.lines.replaceChildren();
+  if (L.radial) {
+    const rings = svg("g", { class: "rings" });
+    for (const c of L.circles) {
+      const band = `band${c.veiled ? " veiled" : ""}`;
+      const p = (a) => `${(Math.cos(a) * c.r).toFixed(1)},${(Math.sin(a) * c.r).toFixed(1)}`;
+      rings.append(c.full ? svg("circle", { class: band, cx: 0, cy: 0, r: c.r }) : svg("path", { class: band, d: `M${p(c.from)} A${c.r},${c.r} 0 ${c.to - c.from > Math.PI ? 1 : 0} 1 ${p(c.to)}` }));
+    }
+    G.lines.append(rings);
+  }
+  G.hint.hidden = !L.radial || L.shown >= L.rings;
+  drawGauge(L);
+  // Where you came from, sunk into one hole: click it to climb back out a ring.
+  G.holeEl?.remove();
+  G.holeEl = null;
+  if (L.hole) {
+    const mark = svg("svg", { viewBox: "2 17 28 13", class: "pit", "aria-hidden": "true" });
+    for (const [tag, attrs] of LOGO.filter(([, a]) => a.class !== "ear")) mark.append(svg(tag, attrs));
+    G.holeEl = h("button", { class: "hole", "aria-label": `Back out to ${name(L.hole.title)}`, onclick: (e) => (e.stopPropagation(), wider(-1)) }, mark, h("span", { class: "label" }, name(L.hole.title)));
+    G.stage.append(G.holeEl);
+  }
   const base = AXIS;
   const axis = svg("g", { class: "axis" });
   if (L.people) {
     axis.append(svg("line", { class: "divider", x1: L.minX - 80, x2: L.maxX + 80, y1: DIVIDER, y2: DIVIDER }));
   }
   if (L.page) axis.append(svg("line", { class: "divider", x1: L.minX - 80, x2: L.maxX + 80, y1: PAGE_BASE - 80, y2: PAGE_BASE - 80 }));
-  axis.append(svg("line", { x1: L.minX - 80, x2: L.maxX + 80, y1: base, y2: base }));
+  if (!L.radial) axis.append(svg("line", { x1: L.minX - 80, x2: L.maxX + 80, y1: base, y2: base }));
   for (const t of L.ticks) {
     if (t.x < L.minX - 40 || t.x > L.maxX + 40) continue;
     axis.append(svg("line", { x1: t.x, x2: t.x, y1: base - 4, y2: base + 4 }));
@@ -439,11 +695,15 @@ function draw(L, centre) {
     label.textContent = String(t.t);
     axis.append(label);
   }
-  G.lines.append(axis);
+  if (!L.radial) G.lines.append(axis);
+  G.edges = L.edges;
+  // On rings the centre is what everything links to, so lines would only repeat it; a hover on the
+  // node itself says how it's linked.
+  if (L.radial) return;
   for (const e of L.edges) {
     const a = L.nodes.get(e.old), b = L.nodes.get(e.young);
     const mid = (a.x + b.x) / 2;
-    const d = `M${a.x},${a.y} C${mid},${a.y} ${mid},${b.y} ${b.x},${b.y}`;
+    const d = L.radial ? `M${a.x},${a.y} L${b.x},${b.y}` : `M${a.x},${a.y} C${mid},${a.y} ${mid},${b.y} ${b.x},${b.y}`;
     const credit = e.how === "CREDITS";
     const path = svg("path", { d, class: `edge${credit ? " credit" : ""}${e.tie ? " tie" : ""}${e.near ? " near" : ""}` });
     const hit = svg("path", { d, class: "hitline" });
@@ -460,6 +720,7 @@ function draw(L, centre) {
 function trace(qid) {
   for (const p of G.lines.querySelectorAll(".edge.lit")) p.classList.remove("lit");
   for (const el of G.els.values()) el.classList.remove("lit");
+  if (G.radial) return;
   G.stage.classList.toggle("focus", Boolean(qid && qid !== G.centre));
   if (!qid || qid === G.centre) return;
   const lit = new Set([qid]);
@@ -632,11 +893,6 @@ function showPanel(r) {
     around,
   );
   aroundFor(w.qid, around, token, row, group);
-  // The colour wash behind the header waits for the poster rather than guessing at it.
-  postersFor([w.qid]).then(() => {
-    const src = posters.get(w.qid) ?? w.media?.[0]?.src;
-    if (token === G.panelToken && src) head.prepend(h("div", { class: "glow", style: `background-image: url("${src}")` }));
-  });
   G.panel.scrollTop = 0;
   G.panel.classList.add("open");
   place();
@@ -691,7 +947,7 @@ function maybeRead(r, more = false) {
     if (e.stage === "done" || e.stage === "error") {
       stop();
       refresh();
-      if (G.picked == null || G.picked === r.work.qid) api(`/api/room/${r.work.qid}`).then((next) => G.centre === r.work.qid && showPanel(next));
+      if (G.panel.classList.contains("open") && (G.picked == null || G.picked === r.work.qid)) api(`/api/room/${r.work.qid}`).then((next) => G.centre === r.work.qid && showPanel(next));
     }
   };
   es.onerror = stop;

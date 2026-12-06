@@ -1,5 +1,5 @@
 // Words only: names, kinds and short descriptions. No DOM here, so the tests can load it too.
-export const BRAND = "rabbit hole";
+export const BRAND = "rabbithole";
 export const KIND = { film: "Film", game: "Game", album: "Album", song: "Song", band: "Band", series: "Series", book: "Book", comic: "Comic", person: "Person", company: "Studio", character: "Character", artwork: "Artwork", franchise: "Franchise", group: "Group", school: "School", place: "Place", event: "Event", other: "" };
 export const HOW = { INSPIRED_BY: "drew on", ADAPTS: "adapts", SUCCEEDS: "follows", REFERENCES: "references" };
 export const HOW_BACK = { INSPIRED_BY: "drew on this", ADAPTS: "adapts this", SUCCEEDS: "follows this", REFERENCES: "references this" };

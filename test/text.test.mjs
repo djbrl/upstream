@@ -47,3 +47,8 @@ test("concept-era links still land", () => {
 test("born-elsewhere descriptions keep the role", () => {
   assert.equal(short("Austrian-born American dancer and actress"), "Dancer");
 });
+
+test("a connection has its own address", () => {
+  assert.deepEqual(screenOf(paths.path("Q1", "Q2")), { kind: "path", a: "Q1", b: "Q2" });
+  assert.deepEqual(screenOf("/path"), { kind: "path" });
+});

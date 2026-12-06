@@ -291,3 +291,29 @@ button.kicker:hover { color: var(--ink); }
   body:not(.landing) .bar .nav a { font-size: 13px; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
+
+/* Connections: a pair asked as a question, then the route between them. */
+.sheet h1 em { font-style: normal; color: var(--body); }
+.ends { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 18px; max-width: 760px; margin-top: 34px; }
+.ends .cards { grid-column: 1 / -1; }
+.ends .gap { font: 600 40px "Inter Tight", sans-serif; color: var(--muted); }
+.ends .card .thumb { width: 72px; }
+.route { list-style: none; margin: 34px 0 0; padding: 0; max-width: 760px; }
+.route li { animation: rise 450ms both var(--ease); animation-delay: calc(var(--i) * 260ms); }
+.route .stop button { display: flex; align-items: center; gap: 14px; padding: 8px 14px 8px 8px; border-radius: 99px; background: var(--card); text-align: left; transition: background 150ms; }
+.route .stop button:hover { background: var(--raise); }
+.route .stop .dot { flex: none; width: 44px; height: 44px; border-radius: 50%; overflow: hidden; background: var(--k); display: grid; place-items: center; color: #fff; font: 600 13px "Inter Tight", sans-serif; }
+.route .stop .dot img { width: 100%; height: 100%; object-fit: cover; }
+.route .stop strong { display: block; font-weight: 600; line-height: 1.2; }
+.route .stop small { color: var(--muted); font-size: 12.5px; }
+.route .hop { margin: 0 0 0 29px; padding: 14px 0 14px 28px; border-left: 1px dashed var(--line); }
+.route .hop .verb { display: block; color: var(--muted); font-size: 13px; }
+.route .hop q { display: block; margin-top: 6px; max-width: 620px; color: var(--body); font-size: 15px; line-height: 1.45; quotes: "“" "”"; }
+.cypher { flex-basis: 100%; margin-bottom: 8px; color: var(--muted); font-size: 14px; }
+.cypher summary { cursor: pointer; width: max-content; }
+.cypher summary:hover { color: var(--ink); }
+.cypher pre { margin: 12px 0 0; padding: 16px; border-radius: 12px; background: var(--card); color: var(--body); font: 13px/1.5 ui-monospace, Menlo, monospace; overflow-x: auto; }
+@media (max-width: 640px) {
+  .ends { grid-template-columns: 1fr; }
+  .ends .gap { display: none; }
+}

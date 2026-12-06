@@ -5,7 +5,7 @@
 import { readFile } from "node:fs/promises";
 import Anthropic from "@anthropic-ai/sdk";
 import { readWork, titleOf, get, topicSentences, aboutText, factsOf, worksOf, describe, resolve, slug, fameOf, allSentences, glimpse } from "../lib/wiki.mjs";
-import { atomically, check, clip, isHub, kindOf, writeEntities, writeLinks, writeCredits, writeFacts, writeMotifs, motifNames, themeNames, validMotif, ROLES, TIES } from "../lib/graph.mjs";
+import { atomically, check, clip, named, sameName, isHub, kindOf, writeEntities, writeLinks, writeCredits, writeFacts, writeMotifs, motifNames, themeNames, validMotif, ROLES, TIES } from "../lib/graph.mjs";
 
 const MODEL = process.env.UPSTREAM_MODEL ?? "claude-opus-5-5";
 const brief = await readFile(new URL("../docs/extraction-brief.md", import.meta.url), "utf8");
@@ -144,7 +144,17 @@ const reading = new Map();
 const MENTIONED = new Set([...WORK_KINDS, "person", "band"]);
 const SKIP_TITLE = /^(List of|Category:|File:|Template:|Help:|Portal:|Wikipedia:)|^\d{3,4}(s| in )|^\d{3,4}$/;
 // Ideas, eras and pastimes that a class or a loose description can file as a work.
-const IDEA = /\b(genre|movement|era|period|style|term|concept|mechanics?|type of|form of|tradition|board game|strategy game|not controlled|business model)\b/i;
+const IDEA = /\b(genre|movement|era|period|style|term|concept|mechanics?|type of|form of|tradition|board game|strategy game|not controlled|business model)\b|^(act|use|sequence|recorded|person|any|process|practice|method|technique|role) /i;
+// Reviewers come up on every page they reviewed, which says nothing about the work.
+// A description names the main role first: "film critic and author" is a reviewer, "writer and
+// critic" (Poe) is not.
+const ROLE = /\b(critic|journalist|reviewer|columnist|author|writer|poet|novelist|filmmaker|director|screenwriter|composer|musician|artist|publisher|producer|cartoonist|academic|scholar|philosopher)\b/i;
+const reviewer = (description) => /^(critic|journalist|reviewer|columnist)$/i.test(description.match(ROLE)?.[1] ?? "");
+// Whether a page the article links to is worth showing as mentioned on it.
+export function mentionable(d, kind) {
+  if (!MENTIONED.has(kind) || isHub({ ...d, kind }) || IDEA.test(d.description ?? "") || general(d.title, d.description, kind)) return false;
+  return !(kind === "person" && reviewer(d.description ?? ""));
+}
 // A general idea ("Music video", "Fan art", "Villain") rather than a named thing: names capitalise
 // their words, and a named character's description names where it comes from.
 const SMALL = new Set(["of", "the", "and", "in", "a", "an", "to", "for", "on", "at", "with", "from", "by", "or", "is", "de", "la", "le", "von", "van", "del", "da", "di", "du", "brothers", "sisters", "season", "no", "ga", "wo", "ni", "wa", "e", "as", "till", "until", "vs", "vs."]);
@@ -160,6 +170,50 @@ export function general(title, description, kind) {
   if (words.slice(1).some((w, i) => /^\p{Ll}/u.test(w) && !SMALL.has(w) && !/['’]s$/.test(words[i]))) return true;
   return false;
 }
+// Sentences that say outright where a page drew from or what it led to. Only links after the cue
+// count, and only when no link comes before it: "The Matrix was inspired by Akira" on some third
+// page is about The Matrix, not the page being looked at.
+const MADE = new Set([...WORK_KINDS].filter((k) => k !== "character"));
+const STATED = [
+  [/\b(inspired by|influenced by|influences (include|included|were|are)|inspirations? (include|included|was|were)|dr[ae]w (on|from|inspiration from)|draws (on|from)|modell?ed (on|after)|homage to|pays? homage|tribute to|derived from)\b/i, "INSPIRED_BY", true],
+  [/\b(based on|adapted from)\b/i, "ADAPTS", true],
+  [/\b(influenced|inspired)\b(?! by)|\bcited (it )?as an? (\w+ )?(influence|inspiration)|\binfluence on\b/i, "INSPIRED_BY", false],
+];
+// The sentence has to be about the page: it opens with the cue ("Inspired by Defense of the
+// Ancients, …"), with a few lowercase words ("Older influences include"), "It" or "The film", or
+// with the page's own name.
+const ABOUT_IT = /^(it|its|this|the (story|plot|setting|soundtrack|score|music|title|premise|concept))\b/i;
+// "The novel in turn drew on…" on a film's page is about the book it came from, so "the film"
+// counts only on a film's page.
+const KIND_WORDS = { film: "film|movie", game: "game", album: "album|record", song: "song|single", series: "series|show|programme", book: "novel|book", comic: "manga|comic|series", franchise: "series|franchise" };
+// A list of what it drew on ends where the clause does: "based on King's novel and stars Shelley
+// Duvall" is not based on Shelley Duvall.
+const CLAUSE_END = /[;(]|\s[–—]\s|\b(and )?(stars?|starring|directed|produced|written|released|while|but|which|who|whose|although|after|before|following|when|where|during)\b/i;
+export function statedIn(sentence, title, kind) {
+  const found = [];
+  for (const [re, how, out] of STATED) {
+    const m = sentence.text.match(re);
+    if (!m) continue;
+    const cue = m.index;
+    const before = sentence.text.slice(0, cue).trim();
+    const bare = (title ?? "").replace(/\s*\(.*\)$/, "");
+    const lead = /^(older|other|early|earlier|further|additional|major|key|main|another|some|many|its)(\s+[a-z]+){0,2}$/i.test(before);
+    const short = before.length <= 45;
+    const itself = ABOUT_IT.test(before) || (KIND_WORDS[kind] && new RegExp(`^(the|this) (${KIND_WORDS[kind]})\\b`, "i").test(before));
+    if (before && !lead && !(short && itself) && !(short && bare && before.toLowerCase().startsWith(bare.toLowerCase()))) return [];
+    const at = (l) => sentence.text.indexOf(l.text);
+    if (sentence.links.some((l) => l.text && at(l) >= 0 && at(l) < cue)) return [];
+    const after = sentence.text.slice(cue + m[0].length);
+    // "Inspired by X, the duo worked with Y": when the cue opens the sentence, its first comma ends it.
+    const end = before ? after.search(CLAUSE_END) : after.search(/,/);
+    const stop = cue + m[0].length + (end >= 0 ? end : after.length);
+    // "a video game based on Akira for the Amiga": the page itself is the source, not the Amiga.
+    const self = (l) => title && named(title.replace(/\s*\(.*\)$/, ""), sentence.text.slice(cue + m[0].length, at(l)));
+    for (const l of sentence.links) if (at(l) > cue && at(l) < stop && at(l) - cue < 120 && !self(l)) found.push({ title: l.title, how, out });
+    return found;
+  }
+  return found;
+}
 const glancing = new Map();
 export function glanceInto(conn, db, qid) {
   if (glancing.has(qid)) return glancing.get(qid);
@@ -173,7 +227,9 @@ export function glanceInto(conn, db, qid) {
     if (!a) throw new Error("Wikipedia has no article by that name.");
     // Each linked page once, with how often it comes up and the first sentence that links it.
     const seen = new Map();
-    for (const s of a.sentences)
+    const stated = new Map();
+    for (const s of a.sentences) {
+      if (!s.row && MADE.has(node.kind)) for (const x of statedIn(s, title, node.kind)) if (!stated.has(x.title)) stated.set(x.title, { ...x, quote: s.text });
       for (const l of s.links) {
         if (SKIP_TITLE.test(l.title)) continue;
         const m = seen.get(l.title) ?? { count: 0, lead: s.section === "Lead" };
@@ -183,6 +239,7 @@ export function glanceInto(conn, db, qid) {
         m.count++;
         seen.set(l.title, m);
       }
+    }
     const titles = [...seen.keys()].slice(0, 300);
     const resolved = await resolve(titles);
     // Wikipedia's own short descriptions rule out places, ideas and consoles before Wikidata is
@@ -200,7 +257,7 @@ export function glanceInto(conn, db, qid) {
       const d = r && info.get(r.qid);
       if (!d?.english || r.qid === qid || near.has(r.qid) || picked.has(r.qid)) continue;
       const kind = kindOf(d.instanceOf, d.description);
-      if (!MENTIONED.has(kind) || isHub({ ...d, kind }) || IDEA.test(d.description) || general(d.title, d.description, kind)) continue;
+      if (!mentionable(d, kind)) continue;
       // Sitelinks stand in for how widely known something is; characters live inside their
       // works' articles in most languages, so they need fewer.
       if (d.fame < (kind === "character" ? 4 : kind === "person" || kind === "band" ? 15 : 6)) continue;
@@ -209,6 +266,21 @@ export function glanceInto(conn, db, qid) {
       picked.set(r.qid, { e: { qid: r.qid, title: d.title, description: d.description, year: d.year, kind, fame: d.fame, seed: false, read: false }, quote, list: quote ? null : m.list, score: Math.log1p(d.fame) + Math.min(3, m.count) * 0.6 + (m.lead ? 1 : 0) });
     }
     const keep = [...picked.values()].sort((x, y) => y.score - x.score).slice(0, 18);
+    // What the article says it drew on or led to is kept however little known, as an influence link
+    // with the sentence that says so. A full read checks these again.
+    const links = [];
+    for (const [t, x] of stated) {
+      const r = resolved.get(t);
+      const d = r && info.get(r.qid);
+      if (!d?.english || r.qid === qid) continue;
+      const kind = kindOf(d.instanceOf, d.description);
+      if (!mentionable(d, kind) || d.fame < 2 || sameName(d.title, node.title ?? title)) continue;
+      // Something drawn from a person ("based on the novel by Yasutaka Tsutsui") drew on them; only
+      // a work can be adapted. And a person is what drew on the page, never what it led to.
+      const how = x.how === "ADAPTS" && !MADE.has(kind) ? "INSPIRED_BY" : x.how;
+      if (!x.out && !MADE.has(kind)) continue;
+      links.push({ e: { qid: r.qid, title: d.title, description: d.description, year: d.year, kind, fame: d.fame, seed: false, read: false }, how, out: x.out, quote: x.quote.length > 600 ? clip(x.quote, [d.title]) : x.quote });
+    }
     atomically(conn, () => {
       writeEntities(conn, keep.map((k) => k.e));
       // A page first met as a bare link may have been filed as "other"; what it is now known to be wins.
@@ -218,11 +290,20 @@ export function glanceInto(conn, db, qid) {
          MERGE (a)-[m:MENTIONS]->(b) SET m.quotes = CASE WHEN r.quote IS NULL THEN [] ELSE [r.quote] END, m.list = r.list, m.evidence = ['mention']`,
         { qid, rows: keep.map((k) => ({ qid: k.e.qid, quote: k.quote, list: k.list })) },
       );
+      writeEntities(conn, links.map((k) => k.e));
+      for (const k of links) {
+        const [from, to] = k.out ? [qid, k.e.qid] : [k.e.qid, qid];
+        conn.query(
+          `MATCH (a:Entity {qid: $from}), (b:Entity {qid: $to}) WHERE NOT (a)-[:INSPIRED_BY|ADAPTS|SUCCEEDS|REFERENCES]-(b)
+           MERGE (a)-[r:${k.how}]->(b) SET r.quotes = [$quote], r.evidence = ['pattern']`,
+          { from, to, quote: k.quote },
+        );
+      }
       conn.query("MATCH (e:Entity {qid: $qid}) SET e.glanced = true", { qid });
     });
     await fillFame(conn);
     db.checkpoint();
-    return keep.length;
+    return keep.length + links.length;
   })();
   glancing.set(qid, job);
   return job.finally(() => glancing.delete(qid));

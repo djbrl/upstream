@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { Database } from "@relate/relate";
-import { kindOf, check, search, room, motif, taste, popular, surprises, clip, sameName } from "../lib/graph.mjs";
+import { kindOf, check, search, room, motif, taste, popular, surprises, clip, sameName, chain, pairs } from "../lib/graph.mjs";
 import { storeCopy } from "./store.mjs";
 
 const conn = Database.open(storeCopy()).connect();
@@ -132,4 +132,64 @@ test("a page's mentions keep named things and drop general ideas", async () => {
   const { general } = await import("../server/read.mjs");
   for (const [t, d, k] of [["Music video", "Short film integrating a song", "film"], ["Concept album", "album unified by a theme", "album"], ["Fan art", "Artwork based on a work", "artwork"]]) assert.ok(general(t, d, k), t);
   for (const [t, d, k] of [["Harley Quinn", "Fictional character in DC Comics", "character"], ["Gone with the Wind", "1939 film", "film"], ["Come as You Are", "1991 song by Nirvana", "song"], ["Guillermo del Toro", "Mexican filmmaker", "person"], ["Frankenstein's monster", "Fictional character", "character"], ["Demon Slayer: Kimetsu no Yaiba", "Japanese manga series", "comic"]]) assert.ok(!general(t, d, k), t);
+});
+
+test("charts, magazines, awards and consoles are never works, whatever Wikidata files them as", () => {
+  const ALBUM = ["Q482994"];
+  assert.notEqual(kindOf(ALBUM, "American weekly album chart published by Billboard magazine"), "album");
+  assert.equal(kindOf([], "British music, film, gaming and culture website"), "company");
+  assert.equal(kindOf([], "Category of film award"), "event");
+  assert.equal(kindOf([], "Home video game console by Sony"), "other");
+  assert.equal(kindOf([], "1999 film about a newspaper", "film"), "film");
+});
+
+test("reviewers and ideas are not shown as mentioned, writers who also reviewed are", async () => {
+  const { mentionable } = await import("../server/read.mjs");
+  assert.ok(!mentionable({ title: "Roger Ebert", description: "American film critic and author (1942–2013)" }, "person"));
+  assert.ok(!mentionable({ title: "Cutscene", description: "Sequence in a video game that is not interactive" }, "game"));
+  assert.ok(mentionable({ title: "Edgar Allan Poe", description: "American writer and critic (1809–1849)" }, "person"));
+  assert.ok(mentionable({ title: "Jinx", description: "Character from League of Legends" }, "character"));
+});
+
+test("the quick look reads stated influences, and only when the page is the one saying them", async () => {
+  const { statedIn } = await import("../server/read.mjs");
+  const s = (text, ...titles) => ({ text, links: titles.map((t) => ({ title: t, text: t })) });
+  assert.deepEqual(statedIn(s("Inspired by Defense of the Ancients, Riot's founders made a game.", "Defense of the Ancients"), "League of Legends"), [{ title: "Defense of the Ancients", how: "INSPIRED_BY", out: true }]);
+  assert.deepEqual(statedIn(s("Akira has been cited as a major influence on The Matrix.", "The Matrix"), "Akira")[0], { title: "The Matrix", how: "INSPIRED_BY", out: false });
+  assert.deepEqual(statedIn(s("The Matrix was inspired by Ghost in the Shell.", "The Matrix", "Ghost in the Shell"), "Akira"), []);
+  assert.deepEqual(statedIn(s("A video game based on Akira was released for the Amiga.", "Amiga"), "Akira (1988 film)"), []);
+});
+
+test("a long quote is cut around the name it is quoted for", () => {
+  const long = `Akira has been cited as a major influence on films such as ${Array.from({ length: 30 }, (_, i) => `Film Number${i}`).join(", ")}, and games such as Half-Life.`;
+  assert.match(clip(long, ["Half-Life (series)", "Akira"]), /Half-Life/);
+});
+
+test("connections pair two kinds of work a few quoted steps apart", () => {
+  const found = pairs(conn, 3);
+  assert.ok(found.length > 0);
+  for (const p of found) {
+    assert.notEqual(p.a.kind, p.b.kind);
+    const route = chain(conn, p.a.qid, p.b.qid, { influenceOnly: true });
+    assert.ok(route.hops.length >= 3 && route.hops.length <= 5);
+    assert.ok(route.hops.every((h) => h.quote));
+    assert.match(route.cypher, /shortestPath/);
+  }
+});
+
+test("stated influences need the page as the subject, and stop where the clause does", async () => {
+  const { statedIn } = await import("../server/read.mjs");
+  const s = (text, ...titles) => ({ text, links: titles.map((t) => ({ title: t, text: t })) });
+  assert.deepEqual(statedIn(s("Harrison was inspired to write it by Abbey Road.", "Abbey Road"), "James Taylor (album)"), []);
+  assert.deepEqual(statedIn(s("Inspired by their love of anime, the duo worked with Leiji Matsumoto.", "Leiji Matsumoto"), "Discovery", "album"), []);
+  assert.deepEqual(statedIn(s("It is based on the 1977 novel by Stephen King and stars Shelley Duvall.", "Stephen King", "Shelley Duvall"), "The Shining (film)", "film").map((x) => x.title), ["Stephen King"]);
+  assert.deepEqual(statedIn(s("Older influences include the play No Exit.", "No Exit"), "Severance").map((x) => x.title), ["No Exit"]);
+});
+
+test("a film's page does not take the novel's influences as its own", async () => {
+  const { statedIn } = await import("../server/read.mjs");
+  const s = (text, ...titles) => ({ text, links: titles.map((t) => ({ title: t, text: t })) });
+  assert.deepEqual(statedIn(s("The novel in turn drew inspiration from Mary Shelley.", "Mary Shelley"), "Metropolis (1927 film)", "film"), []);
+  assert.deepEqual(statedIn(s("The film is based on Mario Puzo's novel.", "Mario Puzo"), "The Godfather", "film").map((x) => x.title), ["Mario Puzo"]);
+  assert.deepEqual(statedIn(s("Inspired by a story from Ralph about how Tony, Jackie and Silvio Dante got made, Jackie set it up.", "Silvio Dante"), "The Sopranos", "series"), []);
 });

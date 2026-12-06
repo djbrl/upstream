@@ -11,6 +11,8 @@
     "load": "node scripts/load.mjs",
     "motif-text": "node scripts/motif-text.mjs",
     "motifs": "node scripts/load-motifs.mjs",
+    "ship": "node scripts/ship.mjs",
+    "glance": "node scripts/glance-all.mjs",
     "check": "node --check server/server.mjs && node --check lib/graph.mjs && node --test test/*.test.mjs"
   },
   "keywords": [],

@@ -20,7 +20,7 @@ before(async () => {
 after(() => server?.kill());
 
 test("every screen's address serves the app", async () => {
-  for (const path of ["/", "/work/Q83495", "/motif/organized-crime", "/themes", "/picks/Q83495,Q662"]) {
+  for (const path of ["/", "/work/Q83495", "/motif/organized-crime", "/themes", "/picks/Q83495,Q662", "/path/Q83495/Q662", "/path"]) {
     const res = await fetch(base + path);
     assert.equal(res.status, 200, path);
     assert.match(await res.text(), /\/static\/js\/main\.js/);

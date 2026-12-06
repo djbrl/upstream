@@ -5,15 +5,17 @@ import { readFile } from "node:fs/promises";
 import { extname, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Database } from "@relate/relate";
-import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins, taste, popular, surprises } from "../lib/graph.mjs";
+import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, clusters, topTwins, taste, popular, surprises, chain, pairs } from "../lib/graph.mjs";
 import { summaryOf, mediaOf, posterOf, lookup, describe } from "../lib/wiki.mjs";
 import { readInto, glanceInto, canRead } from "./read.mjs";
+import { liveStore } from "../lib/store.mjs";
 
 const PORT = Number(process.env.PORT ?? 4500);
-// STORE points the tests at a copy, so they never write to the real file.
-const db = Database.open(process.env.STORE ?? new URL("../graph/upstream.rl", import.meta.url).pathname);
+// The app works on a local copy of the shipped graph; STORE points the tests at their own copy.
+const db = Database.open(process.env.STORE ?? liveStore());
 const conn = db.connect();
 let surprising = null;
+let pairing = null;
 // What search may offer to read from Wikipedia: works and the people and bands who make them.
 const OFFER = new Set(["film", "game", "album", "song", "series", "book", "comic", "artwork", "franchise", "person", "band"]);
 const looks = [];
@@ -102,14 +104,15 @@ async function api(req, res, url) {
     return t ? json(res, 200, t) : json(res, 400, { error: "Pick a few works first." });
   }
   if (parts[1] === "popular") return json(res, 200, popular(conn));
-  // A search that misses the map asks Wikipedia; only offered when a reader can follow it up.
+  // A search that misses the map asks Wikipedia. Adding is free: the quick look maps the page
+  // without a model, and a reader, when there is one, fills in behind it.
   if (parts[1] === "lookup") {
     const q = (url.searchParams.get("q") ?? "").trim().slice(0, 80);
-    if (!canRead() || q.length < 2) return json(res, 200, []);
+    if (q.length < 2) return json(res, 200, []);
     const found = await lookup(q).catch(() => []);
     const known = new Set(conn.query("UNWIND $qids AS q MATCH (e:Entity {qid: q}) RETURN e.qid AS qid", { qids: found.map((f) => f.qid) }).rows.map((r) => r.qid));
     // Only pages whose title starts a word with what was typed, and never episodes or index pages:
-    // each pick costs a read and stays on the map.
+    // each pick stays on the map.
     const fold = (t) => t.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
     const want = fold(q);
     return json(
@@ -123,8 +126,7 @@ async function api(req, res, url) {
   // Puts a Wikipedia page on the map so it can be read; its kind comes from Wikidata's classes.
   if (parts[1] === "add") {
     if (req.method !== "POST") return json(res, 405, { error: "Use POST." });
-    if (!canRead()) return json(res, 503, { error: "Adding needs a reader." });
-    if (!spend()) return json(res, 429, { error: "That's enough reading for this hour." });
+    if (!glances()) return json(res, 429, { error: "That's enough adding for this hour." });
     const b = await body(req);
     if (!QID.test(b.qid ?? "")) return json(res, 400, { error: "Which page?" });
     const e = (await describe([b.qid]).catch(() => new Map())).get(b.qid);
@@ -138,6 +140,18 @@ async function api(req, res, url) {
     return json(res, 200, surprising.list);
   }
   if (parts[1] === "themes") return json(res, 200, { themes: themes(conn), clusters: clusters(conn), twins: topTwins(conn) });
+  // "How are these two connected?": a few pairs at a time, picked afresh every ten minutes.
+  if (parts[1] === "pairs") {
+    if (!pairing || Date.now() - pairing.at > 600_000) pairing = { at: Date.now(), list: pairs(conn) };
+    return json(res, 200, pairing.list);
+  }
+  if (parts[1] === "path") {
+    const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
+    if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two." });
+    const ends = conn.query("UNWIND [$a, $b] AS q MATCH (e:Entity {qid: q}) RETURN e.qid AS qid, e.title AS title, e.kind AS kind, e.year AS year", { a, b }).rows;
+    const end = (q) => ends.find((e) => e.qid === q) ?? null;
+    return json(res, 200, { a: end(a), b: end(b), path: chain(conn, a, b) });
+  }
   if (parts[1] === "link") {
     const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
     if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two works." });

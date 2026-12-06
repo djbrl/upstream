@@ -1,7 +1,7 @@
 // Pages that read like articles: a motif and its lineage, every theme, and what someone's picks
 // add up to.
 import { h, svg, fill, bars, tone, api, art, postersFor, showQuote, showNote, hideQuote, swap, app, state, navigate, link, motifTag } from "./core.js";
-import { BRAND, HOW, name, meta, slug, paths, yearText } from "./text.js";
+import { BRAND, HOW, name, meta, slug, paths, yearText, tieWord } from "./text.js";
 import { trail, walked } from "./trail.js";
 import { leaveGraph } from "./graph.js";
 
@@ -238,4 +238,70 @@ export async function openThemes(anchor, fresh = false) {
   );
   const el = anchor && anchor !== "all" ? document.getElementById(`theme-${anchor}`) : null;
   if (el) el.classList.add("hl"), requestAnimationFrame(() => el.scrollIntoView({ block: "start" }));
+}
+
+// "How are these two connected?": two works far apart on the map, asked as a question first, then
+// the shortest chain of quoted influence between them, one step at a time.
+const VERB = { INSPIRED_BY: ["drew on", "inspired"], ADAPTS: ["adapts", "was adapted into"], SUCCEEDS: ["follows", "was followed by"], REFERENCES: ["references", "is referenced in"], CREDITS: ["worked on", "was made by"] };
+const verbOf = (hop, left) => {
+  const out = hop.from === left.qid;
+  return VERB[hop.how]?.[out ? 0 : 1] ?? tieWord({ how: hop.how, label: hop.label, out });
+};
+let pairList = null;
+const pairKey = (p) => `${p.a.qid}-${p.b.qid}`;
+async function nextPair(skip) {
+  pairList ??= await api("/api/pairs").catch(() => []);
+  let seen = [];
+  try {
+    seen = JSON.parse(sessionStorage.getItem("pairs") ?? "[]");
+  } catch {}
+  const pick = pairList.find((p) => !seen.includes(pairKey(p)) && pairKey(p) !== skip) ?? pairList.find((p) => pairKey(p) !== skip) ?? null;
+  if (pick) {
+    try {
+      sessionStorage.setItem("pairs", JSON.stringify([...seen.filter((k) => k !== pairKey(pick)), pairKey(pick)].slice(-pairList.length + 1)));
+    } catch {}
+  }
+  return pick;
+}
+
+export async function openPath(a, b, fresh = false) {
+  leaveGraph();
+  const token = ++state.pageToken;
+  const kicker = () => h("span", { class: "kicker" }, "Connections");
+  const sheet = sheetFor(kicker(), h("h1", {}, bars(80, 50)), h("div", { class: "ends" }, ghostCards(2)));
+  if (!a || !b) {
+    const p = await nextPair();
+    if (token !== state.pageToken) return;
+    if (!p) return document.body.classList.remove("busy"), fill(sheet, kicker(), h("h1", {}, "Nothing to connect yet."));
+    history.replaceState({}, "", paths.path(p.a.qid, p.b.qid));
+    [a, b] = [p.a.qid, p.b.qid];
+  }
+  const r = await api(`/api/path?a=${a}&b=${b}`).catch(() => null);
+  if (token !== state.pageToken) return;
+  document.body.classList.remove("busy");
+  if (!r?.a || !r?.b) return fill(sheet, kicker(), h("h1", {}, "Those two aren't on the map."));
+  const [A, B] = [name(r.a.title), name(r.b.title)];
+  document.title = `${A} and ${B} · ${BRAND}`;
+  walked({ key: `p:${a}-${b}`, path: [a, b], title: `${A} ↔ ${B}` }, fresh || !trail.length);
+  const nodes = r.path?.nodes ?? [r.a, r.b];
+  postersFor(nodes.map((n) => n.qid));
+  const another = h("button", { class: "act", onclick: async () => {
+    const p = await nextPair(`${a}-${b}`);
+    if (p) navigate(paths.path(p.a.qid, p.b.qid));
+  } }, "Another pair");
+  const end = (x) => card(x, meta(x));
+  if (!r.path) return fill(sheet, kicker(), h("h1", {}, ["How are ", h("em", {}, A), " and ", h("em", {}, B), " connected?"]), h("div", { class: "ends" }, end(r.a), end(r.b)), h("p", { class: "lede" }, "No route between these two yet."), h("div", { class: "acts" }, another));
+  // Each stop is a door into its map; each step between two stops is the sentence that proves it.
+  const stop = (n, i) => h("li", { class: "stop", style: `${tone(n.kind)}; --i: ${i * 2}` }, h("button", { onclick: () => navigate(paths.work(n.qid)) }, art("dot", n, ""), h("span", {}, h("strong", {}, name(n.title)), h("small", {}, meta(n)))));
+  const hop = (x, i) => h("li", { class: "hop", style: `--i: ${i * 2 + 1}` }, h("span", { class: "verb" }, `${name(nodes[i].title)} ${verbOf(x, nodes[i])} ${name(nodes[i + 1].title)}`), x.quote ? h("q", {}, x.quote) : null);
+  const route = h("ol", { class: "route" }, nodes.flatMap((n, i) => [stop(n, i), i < r.path.hops.length ? hop(r.path.hops[i], i) : null]));
+  const code = h("details", { class: "cypher" }, h("summary", {}, "Show the Cypher"), h("pre", {}, h("code", {}, `${r.path.cypher}\n\n// $a = "${a}" (${A}), $b = "${b}" (${B})`)));
+  const steps = r.path.hops.length;
+  const show = h("button", { class: "act main", onclick: () => {
+    show.replaceWith(h("p", { class: "lede" }, `${steps} step${steps === 1 ? "" : "s"}, each one quoted from Wikipedia.`));
+    sheet.querySelector(".ends").replaceWith(route);
+    tail.prepend(code);
+  } }, "Show me");
+  const tail = h("div", { class: "acts" }, another);
+  fill(sheet, kicker(), h("h1", {}, ["How are ", h("em", {}, A), " and ", h("em", {}, B), " connected?"]), h("div", { class: "ends" }, end(r.a), h("span", { class: "gap", "aria-hidden": "true" }, "?"), end(r.b)), h("div", { class: "acts" }, show), tail);
 }

@@ -3,11 +3,12 @@
 // Dune (2021) leads to the novel even where its article never says so in a quotable sentence.
 // Run with the server stopped; --dry prints what would change.
 import { Database } from "@relate/relate";
+import { liveStore } from "../lib/store.mjs";
 import { kindOf, isHub, writeEntities } from "../lib/graph.mjs";
 import { classes, describe } from "../lib/wiki.mjs";
 
 const args = process.argv.slice(2);
-const db = Database.open(args.find((a) => !a.startsWith("--")) ?? new URL("../graph/upstream.rl", import.meta.url).pathname);
+const db = Database.open(args.find((a) => !a.startsWith("--")) ?? liveStore());
 const conn = db.connect();
 const dry = args.includes("--dry");
 const WORKS = ["film", "game", "album", "song", "series", "book", "comic", "artwork", "franchise"];

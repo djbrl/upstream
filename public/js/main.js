@@ -22,7 +22,7 @@ bar.querySelector("[data-home]").addEventListener("click", (e) => {
 function route({ fresh = false, cold = false } = {}) {
   const s = screenOf(location.pathname, location.search);
   // Concept-era ?q= links are rewritten to the address the screen has now.
-  if (location.search) history.replaceState({}, "", s.kind === "home" ? "/" : { work: () => paths.work(s.qid), motif: () => paths.motif(s.id), themes: () => paths.themes(s.id), hole: () => paths.hole(s.qids), bookmarks: () => paths.bookmarks() }[s.kind]());
+  if (location.search) history.replaceState({}, "", s.kind === "home" ? "/" : { work: () => paths.work(s.qid), motif: () => paths.motif(s.id), themes: () => paths.themes(s.id), hole: () => paths.hole(s.qids), bookmarks: () => paths.bookmarks(), ask: () => paths.ask(s.q) }[s.kind]());
   const start = (key) => fresh || (cold && !has(key));
   // The nav marks the section you're in.
   for (const a of bar.querySelectorAll(".nav a")) a.toggleAttribute("aria-current", { ask: "/ask", bookmarks: "/bookmarks", themes: "/themes", motif: "/themes" }[s.kind] === a.getAttribute("href"));

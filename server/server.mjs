@@ -27,11 +27,12 @@ function glances() {
   return true;
 }
 const asks = [];
-// Each question is a few model calls on the key's owner, so they are capped like reads.
+// Each question is a few model calls on the key's owner, so they are capped by the hour and the day.
 function asking() {
   const now = Date.now();
-  while (asks.length && now - asks[0] > 3_600_000) asks.shift();
-  if (asks.length >= Number(process.env.ASKS_PER_HOUR ?? 30)) return false;
+  while (asks.length && now - asks[0] > 86_400_000) asks.shift();
+  if (asks.length >= Number(process.env.ASKS_PER_DAY ?? 200)) return false;
+  if (asks.filter((t) => now - t < 3_600_000).length >= Number(process.env.ASKS_PER_HOUR ?? 30)) return false;
   asks.push(now);
   return true;
 }
@@ -242,7 +243,8 @@ async function api(req, res, url) {
     res.writeHead(200, { "content-type": "text/event-stream", "cache-control": "no-cache", connection: "keep-alive" });
     const say = (event) => res.write(`data: ${JSON.stringify(event)}\n\n`);
     try {
-      await ask(conn, q, say);
+      // A visitor who leaves stops the agent, so nobody pays for answers no one reads.
+      await ask(conn, q, say, () => res.destroyed);
     } catch (error) {
       console.error("[ask]", error);
       say({ stage: "error", message: "The agent stopped. Try again." });

@@ -655,19 +655,69 @@ body:not(.graphing) .back-explore { display: none; }
 .meet-mark.up .lbl, .meet-spot.up .lbl { top: auto; bottom: calc(100% + 4px); }
 
 /* Ask: a question, the steps the agent took through the graph, and an answer with its sources. */
-.ask .ask-form { display: flex; gap: 8px; margin: 28px 0 14px; max-width: 760px; }
-.ask .ask-form input { flex: 1; min-width: 0; height: 52px; padding: 0 22px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 17px; outline: none; }
-.ask .ask-form input:focus { border-color: var(--ink); }
-.ask .ask-form .act { height: 52px; padding: 0 24px; }
-.ask .steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 6px; max-width: 760px; color: var(--muted); font-size: 14px; }
-.ask .steps li::before { content: "→ "; }
-.ask .steps li.busy { animation: pulse 1.4s infinite; }
-.ask .steps pre { margin: 6px 0 4px; padding: 10px 12px; border-radius: 10px; background: var(--card); color: var(--body); font: 12.5px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; }
-.ask .answer { max-width: 760px; }
-.ask .said p { font-size: 19px; line-height: 1.55; color: var(--ink); text-wrap: pretty; }
-.ask .said a.work { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
-.ask .cite { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin: 0 1px 0 3px; padding: 0 5px; border-radius: 99px; background: var(--soft); font-size: 11.5px; font-weight: 600; vertical-align: 2px; }
+
+/* Ask. One centred column: the question, the walk drawn as it happens, the answer, the proof. */
+.asking .bar .search { display: none; }
+.ask { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 120px 0 96px; display: grid; justify-items: center; text-align: center; }
+.ask-empty { min-height: 100svh; align-content: center; padding-top: 72px; gap: 22px; }
+.ask h1 { margin: 0; max-width: 640px; font: 600 clamp(28px, 3.4vw, 40px)/1.12 "Inter Tight", sans-serif; letter-spacing: -0.025em; text-wrap: balance; }
+.ask-form { position: relative; width: min(640px, 100%); }
+.ask-form input { width: 100%; height: 58px; padding: 0 64px 0 26px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 17px; outline: none; transition: border-color 150ms, background 150ms; }
+.ask-form input:focus { border-color: var(--ink); background: var(--bg); }
+.ask-form .go { position: absolute; top: 7px; right: 7px; width: 44px; height: 44px; border-radius: 50%; background: var(--ink); color: var(--bg); font-size: 19px; }
+.ask-qs { display: grid; gap: 4px; width: min(640px, 100%); }
+.ask-q { display: flex; align-items: center; gap: 14px; padding: 8px 14px 8px 8px; border-radius: 16px; text-align: left; font-size: 15.5px; color: var(--body); transition: background 150ms, color 150ms; }
+.ask-q:hover { background: var(--card); color: var(--ink); }
+.ask-q .disc { flex: none; width: 38px; height: 38px; font-size: 12px; box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--k); }
+.ask-q .arrow { flex: none; width: 38px; text-align: center; color: var(--muted); }
+
+.walk { position: relative; width: 100%; aspect-ratio: 760 / 380; margin: 28px 0 4px; }
+.walk-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.walk-lines path { fill: none; stroke: var(--ink); stroke-width: 1.5; }
+.walk-lines .trail { stroke: var(--line); stroke-dasharray: 3 5; animation: fade 400ms both; }
+.walk-lines .cited { stroke-width: 2; animation: draw 700ms both var(--ease); stroke-dasharray: 1000; }
+.walk-lines .hit { stroke: transparent; stroke-width: 16; pointer-events: stroke; cursor: help; }
+@keyframes draw { from { stroke-dashoffset: 1000; } to { stroke-dashoffset: 0; } }
+.walk-node { position: absolute; left: var(--x); top: var(--y); translate: -50% -50%; display: grid; justify-items: center; animation: pop 450ms both var(--ease); transition: left 700ms var(--ease), top 700ms var(--ease), opacity 300ms; }
+.walk-node .disc { width: 58px; height: 58px; font-size: 16px; }
+.walk:not(.settled) .walk-node .disc { width: 44px; height: 44px; font-size: 13px; }
+.walk-node .lbl { position: absolute; top: calc(100% + 6px); width: max-content; max-width: 130px; padding: 1px 6px; border-radius: 6px; background: rgb(255 255 255 / 0.92); font-size: 12px; font-weight: 600; line-height: 1.25; color: var(--ink); text-wrap: balance; }
+.walk:not(.settled) .walk-node .lbl { font-weight: 500; color: var(--muted); }
+.walk-node:hover .disc { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--k), 0 0 0 10px rgb(17 17 17 / 0.056); }
+@keyframes pop { from { opacity: 0; scale: 0.6; } }
+.walk-rabbit { position: absolute; left: var(--x); top: var(--y); z-index: 2; width: 30px; height: 30px; translate: -50% -150%; color: var(--ink); transition: left 550ms var(--ease), top 550ms var(--ease); animation: hop 900ms infinite ease-in-out; pointer-events: none; }
+.walk-rabbit svg { width: 100%; height: 100%; }
+@keyframes hop { 50% { transform: translateY(-6px); } }
+.ask-status { margin: 10px 0 0; font-size: 14.5px; color: var(--muted); animation: pulse 1.6s infinite; }
+.ask-status.done { animation: none; color: var(--body); }
+
+.ask-answer { width: min(640px, 100%); text-align: left; }
+.ask .said p { margin: 18px 0 0; font-size: 19px; line-height: 1.6; color: var(--ink); text-wrap: pretty; }
+.ask .said .named { color: var(--ink); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: rgb(17 17 17 / 0.25); white-space: nowrap; }
+.ask .said .named:hover { text-decoration-color: var(--ink); }
+.ask .said .inl { display: inline-block; width: 0.8em; height: 1.06em; margin-right: 0.24em; vertical-align: -0.16em; border-radius: 0.14em; overflow: hidden; background: var(--k); }
+.ask .said .inl img { width: 100%; height: 100%; object-fit: cover; }
+.ask .cite { display: inline-grid; place-items: center; min-width: 18px; height: 18px; margin: 0 1px 0 2px; padding: 0 4px; border-radius: 99px; background: var(--soft); font-size: 10.5px; font-weight: 700; vertical-align: 3px; }
 .ask .cite:hover { background: var(--ink); color: var(--bg); }
-.ask .sources { margin: 28px 0 0; padding: 20px 0 0 22px; border-top: 1px solid var(--line); display: grid; gap: 12px; font-size: 14.5px; }
-.ask .sources li > span a { color: var(--ink); font-weight: 600; text-decoration: none; }
-.ask .sources q, .ask .sources small { display: block; margin-top: 3px; color: var(--muted); }
+.proofs { list-style: none; margin: 34px 0 0; padding: 0; display: grid; gap: 18px; }
+.proofs li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; scroll-margin: 120px; }
+.proofs .n { margin-top: 5px; font-size: 11px; font-weight: 700; color: var(--muted); }
+.proofs q { display: block; font: var(--quote); font-size: 19px; line-height: 1.45; color: var(--ink); quotes: "“" "”"; text-wrap: pretty; }
+.proofs small { display: block; margin-top: 5px; font-size: 12.5px; color: var(--muted); }
+.proofs small + small { margin-top: 2px; }
+.proofs .plain small { margin-top: 2px; font-size: 14px; color: var(--body); }
+.ask-after > .btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 22px; border-radius: 99px; background: var(--ink); color: var(--bg); font-weight: 600; font-size: 15px; }
+.ask-after { display: grid; justify-items: center; gap: 22px; width: min(640px, 100%); margin-top: 40px; }
+.ask-after .ask-qs { text-align: left; }
+.ask-how { width: min(640px, 100%); margin-top: 36px; text-align: left; font-size: 13.5px; color: var(--muted); }
+.ask-how summary { cursor: pointer; width: max-content; }
+.ask-how ol { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+.ask-how pre { margin: 6px 0 4px; padding: 10px 12px; border-radius: 10px; background: var(--card); color: var(--body); font: 12px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; }
+@media (max-width: 760px) {
+  .ask { padding-top: 150px; }
+  .ask-empty { padding-top: 90px; }
+  .walk { aspect-ratio: 760 / 520; }
+  .walk-node .disc { width: 44px; height: 44px; }
+  .walk-node .lbl { max-width: 90px; font-size: 10.5px; }
+  .ask .said p { font-size: 17.5px; }
+}

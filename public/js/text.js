@@ -53,6 +53,7 @@ export const paths = {
 // Reads an address back into a screen. The concept's ?q= style links still land where they meant.
 export function screenOf(pathname, search = "") {
   const p = new URLSearchParams(search);
+  if (/^\/ask\/?$/.test(pathname) && p.get("q")) return { kind: "ask", q: p.get("q") };
   if (p.get("taste")) return { kind: "bookmarks" };
   if (p.get("q")) return { kind: "work", qid: p.get("q") };
   if (p.get("m")) return { kind: "motif", id: p.get("m") };

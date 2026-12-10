@@ -1,12 +1,33 @@
 # rabbit hole
 
-A map of what culture drew on. Every film, game, album, book and series on it links to what it took from and what it led to, and each link carries the sentence from Wikipedia that says so. Search for something you love and follow it as far as it goes: from *Akira* to Kanye West's "Stronger", from *Beowulf* to *Jaws*.
+A map of what culture drew on, where every link carries the Wikipedia sentence that proves it.
 
 Built on [Relate](https://github.com/relatedb/relate), Neo4j's embedded graph database, for the Relate by Neo4j hackathon.
 
 **Live:** https://rabbithole-map.vercel.app
 
-## Try it in two minutes
+## Use case
+
+Recommendations tell you what is similar. They don't tell you where something came from, or what it led to. Rabbit Hole does: every film, game, album, book and series on it links to what it took from and what it led to, and each link carries the sentence from Wikipedia that says so. Search for something you love and follow it as far as it goes: from *Akira* to Kanye West's "Stronger", from *Beowulf* to *Jaws*.
+
+The relationships that matter:
+
+- **Influence**, from a later work to its source (`INSPIRED_BY`, `ADAPTS`, `SUCCEEDS`, `REFERENCES`), each backed by a verbatim quote.
+- **Credits**, from a person or studio to a work, which join works through the people behind them.
+- **Motifs and themes**, which join works about the same things even when neither drew on the other.
+
+The answers worth having take several hops across media, such as how two things you love are connected, or which works share sources without ever touching. That is a graph question.
+
+## How it uses Relate
+
+- **Mode:** single file, [`graph/upstream.rl`](graph/upstream.rl).
+- **Why this mode:**
+  - *It ships with the repo.* Clone it and the full graph is there, with no server to install or dump to restore.
+  - *The app writes to it as you browse.* Opening a page nobody has looked at yet adds that page's links straight away. Single-file mode gives us transactions and a durable store without running a database server.
+  - *It is easy to copy.* Tests run on a temporary copy, and `npm run ship` produces a clean copy to commit.
+- **What the graph models:** works, people, studios, characters and ideas as `Entity` nodes, joined by quoted influence links, credits and other stated ties, plus the motifs and themes they explore. Full schema in [The graph](#the-graph); the Cypher behind each feature in [Queries that do the work](#queries-that-do-the-work).
+
+## Setup and run
 
 Needs Node 24. No API key.
 
@@ -32,15 +53,11 @@ And from your own agent:
 
 8. **Open the repo in Claude Code.** [`.mcp.json`](.mcp.json) adds the Rabbit Hole MCP server, so you can ask Claude about the graph directly. See [Agents on the graph](#agents-on-the-graph).
 
-## Relate mode: single file
+## Where the data lives
 
-The whole graph is one file, [`graph/upstream.rl`](graph/upstream.rl), checked in so you can open and query it yourself. We chose single-file mode because:
-
-- **It ships with the repo.** Clone it and the full graph is there, with no server to install or dump to restore.
-- **The app writes to it as you browse.** Opening a page nobody has looked at yet adds that page's links straight away. Single-file mode gives us transactions and a durable store without running a database server.
-- **It is easy to copy.** Tests run on a temporary copy, and `npm run ship` produces a clean copy to commit.
-
-When the app runs, it works on `graph/live.rl`, a local copy made the first time it starts. Anything it reads stays in that copy. `npm run ship` copies the live graph back to `graph/upstream.rl` and leaves out viewers and their walk counts, so the checked-in file holds no one's browsing. Bookmarks and saved paths never reach the server's store at all: they live in your browser, with an export to a file.
+- **[`graph/upstream.rl`](graph/upstream.rl)** is the persistent Relate store, checked in so you can open and query it yourself (see the command at the end of [Queries that do the work](#queries-that-do-the-work)).
+- **`graph/live.rl`** is the app's working copy, made the first time it starts and not committed. Anything the app reads while you browse stays in that copy. `npm run ship` copies it back to `graph/upstream.rl` and leaves out viewers and their walk counts, so the checked-in file holds no one's browsing.
+- **Bookmarks and saved paths** never reach the server's store at all: they live in your browser, with an export to a file.
 
 ## The graph
 

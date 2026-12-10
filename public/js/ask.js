@@ -150,7 +150,16 @@ const telling = (q) => Boolean(q) && bare(q).length > 24 && /\b(\w{3,}ed|is|was|
 // Sources sharing one sentence are shown once, with every link it backs. Links with no sentence worth
 // showing fold together when they share an end: "Nioh, The Surge and Titan Souls drew on Dark Souls".
 const list = (xs) => (xs.length < 2 ? xs.join("") : `${xs.slice(0, -1).join(", ")} and ${xs.at(-1)}`);
-const span = (ns) => (ns.length > 2 && ns.at(-1) - ns[0] === ns.length - 1 ? `${ns[0]}–${ns.at(-1)}` : ns.join(","));
+// Source numbers as short runs: 1,2,3,8,9,10 reads as 1–3,8–10.
+const span = (ns) => {
+  const runs = [];
+  for (const n of [...ns].sort((a, b) => a - b)) {
+    const r = runs.at(-1);
+    if (r && n === r[1] + 1) r[1] = n;
+    else runs.push([n, n]);
+  }
+  return runs.map(([a, b]) => (b - a >= 2 ? `${a}–${b}` : a === b ? `${a}` : `${a},${b}`)).join(",");
+};
 function proofs(links, numbers) {
   const groups = [];
   for (const l of links) {

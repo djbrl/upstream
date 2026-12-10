@@ -700,8 +700,8 @@ body:not(.graphing) .back-explore { display: none; }
 .ask .cite { display: inline-grid; place-items: center; min-width: 18px; height: 18px; margin: 0 1px 0 2px; padding: 0 4px; border-radius: 99px; background: var(--soft); font-size: 10.5px; font-weight: 700; vertical-align: 3px; }
 .ask .cite:hover { background: var(--ink); color: var(--bg); }
 .proofs { list-style: none; margin: 34px 0 0; padding: 0; display: grid; gap: 18px; }
-.proofs li { display: grid; grid-template-columns: 22px 1fr; gap: 10px; scroll-margin: 120px; }
-.proofs .n { margin-top: 5px; font-size: 11px; font-weight: 700; color: var(--muted); }
+.proofs li { display: grid; grid-template-columns: minmax(22px, max-content) 1fr; gap: 10px; scroll-margin: 120px; }
+.proofs .n { max-width: 44px; overflow-wrap: anywhere; margin-top: 5px; font-size: 11px; font-weight: 700; color: var(--muted); }
 .proofs q { display: block; font: var(--quote); font-size: 19px; line-height: 1.45; color: var(--ink); quotes: "“" "”"; text-wrap: pretty; }
 .proofs small { display: block; margin-top: 5px; font-size: 12.5px; color: var(--muted); }
 .proofs small + small { margin-top: 2px; }

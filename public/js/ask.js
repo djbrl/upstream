@@ -101,9 +101,16 @@ function walkMap() {
     } else {
       place(node(works.get(hub)), W / 2, H / 2 - 10);
       const rest = ids.filter((q) => q !== hub);
+      // Even steps along the ellipse, not even angles: equal angles bunch the discs up at its flat ends.
+      const at = (t) => [W / 2 + Math.cos(t) * 290, H / 2 - 10 + Math.sin(t) * 130];
+      const pts = Array.from({ length: 721 }, (_, k) => at(-Math.PI / 2 + (k / 720) * 2 * Math.PI));
+      const run = [0];
+      for (let k = 1; k < pts.length; k++) run.push(run[k - 1] + Math.hypot(pts[k][0] - pts[k - 1][0], pts[k][1] - pts[k - 1][1]));
+      let k = 0;
       rest.forEach((q, i) => {
-        const t = -Math.PI / 2 + ((i + 0.5) / rest.length) * 2 * Math.PI;
-        place(node(works.get(q)), W / 2 + Math.cos(t) * 290, H / 2 - 10 + Math.sin(t) * 130);
+        const want = ((i + 0.5) / rest.length) * run.at(-1);
+        while (run[k] < want) k++;
+        place(node(works.get(q)), ...pts[k]);
       });
     }
     lines.replaceChildren();

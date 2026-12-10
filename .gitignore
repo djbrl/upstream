@@ -6,3 +6,4 @@ data/motif-batches/
 public/mock/
 .local/
 graph/live.rl
+graph/*.before-*.rl

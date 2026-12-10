@@ -139,4 +139,4 @@ export const link = (path, { fresh, ...attrs }, ...kids) =>
     navigate(path, { fresh });
   } }, ...kids);
 
-export const motifTag = (m, title) => h("button", { class: "tag", title: title ?? null, onclick: () => navigate(`/motif/${encodeURIComponent(m.id)}`) }, m.name, m.others || m.n ? h("small", {}, String(m.others ?? m.n)) : null);
+export const motifTag = (m, title) => h("button", { class: "tag", title: title ?? null, onclick: () => navigate(`/motif/${encodeURIComponent(m.id)}`) }, m.name);

@@ -272,6 +272,72 @@ export async function lineageInto(conn, works) {
   return links.length;
 }
 
+// Who made a work, beyond the one name Wikidata usually holds: its producers, cast, illustrator,
+// the guests its track listing features and the cover artist its page names, from Wikidata, the
+// infobox and stated sentences. Also its genres, which For you clusters by. Free, no model.
+// `works` are {qid, title, kind, infobox?, guests?, sentences?}; returns how many credits were written.
+const CREDIT_BOX = [
+  [/^directed by$|^director\(s\)$/i, "director"],
+  [/^(written|screenplay|story) by$|^writer\(s\)$/i, "screenwriter"],
+  [/^starring$|^voices of$/i, "cast", 6],
+  [/^music by$|^composer\(s\)$/i, "composer"],
+  [/^producers?$|^produced by$|^producer\(s\)$/i, "producer", 8],
+  [/^developer\(s\)$/i, "developer"],
+  [/^designer\(s\)$/i, "designer"],
+  [/^artists?$|^artist\(s\)$|^illustrat(or|ed by)$/i, "illustrator"],
+  [/^author$/i, "author"],
+  [/^created by$|^creator\(s\)$/i, "creator"],
+  [/^cover artist$/i, "cover art"],
+];
+// "guest appearances from Dwele, T-Pain…"; "interior artwork designed by Takashi Murakami".
+const GUEST = /\bguest (appearances?|vocals|verses?|features?|spots?)\b|\bfeatures? (vocals|guest)/i;
+const COVER = /\b(cover art|cover artwork|album cover|artwork|album art|cover)\b[^.]*\b(designed|created|painted|drawn|illustrated|photographed|shot|by)\b/i;
+export async function creditsInto(conn, works) {
+  const info = await classes(works.map((w) => w.qid));
+  const found = [];
+  for (const w of works) {
+    const c = info.get(w.qid);
+    for (const [role, ids] of Object.entries(c?.credits ?? {})) for (const qid of ids) found.push({ w, qid, role });
+    for (const row of w.infobox ?? []) {
+      const rule = CREDIT_BOX.find(([re]) => re.test(row.label));
+      if (rule) for (const t of row.links.slice(0, rule[2] ?? 4)) found.push({ w, title: t, role: rule[1] });
+    }
+    for (const t of (w.guests ?? []).slice(0, 12)) found.push({ w, title: t, role: "featured" });
+    for (const s of w.sentences ?? []) {
+      const role = GUEST.test(s.text) ? "featured" : COVER.test(s.text) ? "cover art" : null;
+      if (role) for (const l of s.links.slice(0, 8)) found.push({ w, title: l.title, role });
+    }
+  }
+  const named = await resolve([...new Set(found.filter((f) => f.title).map((f) => f.title))]);
+  for (const f of found) if (f.title) f.qid = named.get(f.title)?.qid;
+  const genreIds = [...new Set(works.flatMap((w) => info.get(w.qid)?.genres ?? []))];
+  const about = await describe([...found.map((f) => f.qid).filter(Boolean), ...genreIds]);
+  const entities = new Map();
+  const credits = new Map();
+  for (const f of found) {
+    const d = f.qid && about.get(f.qid);
+    if (!d?.english || f.qid === f.w.qid) continue;
+    const kind = kindOf(d.instanceOf, d.description);
+    // Only people and bands made it; a studio can develop or produce, but a label or a town can't.
+    if (!(["person", "band"].includes(kind) || (kind === "company" && ["developer", "producer"].includes(f.role) && maker(d.description)))) continue;
+    entities.set(f.qid, { qid: f.qid, title: d.title, description: d.description, year: null, kind, fame: d.fame, seed: false, read: false });
+    const key = `${f.w.qid}|${f.qid}`;
+    // One credit per person: the first role found is the one the page leads with.
+    if (!credits.has(key)) credits.set(key, { work: f.w.qid, who: f.qid, role: f.role });
+  }
+  const genres = works.map((w) => ({ qid: w.qid, genres: (info.get(w.qid)?.genres ?? []).map((g) => about.get(g)?.title).filter(Boolean).slice(0, 12) })).filter((g) => g.genres.length);
+  atomically(conn, () => {
+    writeEntities(conn, [...entities.values()]);
+    // A role already on the map stays; this only adds who was missing.
+    conn.query(
+      `UNWIND $rows AS r MATCH (w:Entity {qid: r.work}), (p:Entity {qid: r.who}) WHERE NOT (w)-[:CREDITS]->(p) CREATE (w)-[:CREDITS {role: r.role}]->(p)`,
+      { rows: [...credits.values()] },
+    );
+    conn.query(`UNWIND $rows AS r MATCH (w:Entity {qid: r.qid}) SET w.genres = r.genres`, { rows: genres });
+  });
+  return credits.size;
+}
+
 const glancing = new Map();
 export function glanceInto(conn, db, qid) {
   if (glancing.has(qid)) return glancing.get(qid);
@@ -360,6 +426,7 @@ export function glanceInto(conn, db, qid) {
       conn.query("MATCH (e:Entity {qid: $qid}) SET e.glanced = true", { qid });
     });
     const lineage = MADE.has(node.kind) ? await lineageInto(conn, [{ qid, title, kind: node.kind, year: node.year, infobox: a.infobox }]).catch((e) => (console.error("[lineage]", e), 0)) : 0;
+    if (MADE.has(node.kind)) await creditsInto(conn, [{ qid, title, kind: node.kind, infobox: a.infobox, guests: a.guests, sentences: a.sentences.filter((s) => !s.row) }]).catch((e) => console.error("[credits]", e));
     await fillFame(conn);
     db.checkpoint();
     return keep.length + links.length + lineage;

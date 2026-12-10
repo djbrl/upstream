@@ -5,7 +5,7 @@ import { readFile } from "node:fs/promises";
 import { extname, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Database } from "@relate/relate";
-import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, topTwins, taste, themeWorks, popular, surprises } from "../lib/graph.mjs";
+import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, topTwins, taste, themeWorks, popular, surprises, islands, chain, next, meet } from "../lib/graph.mjs";
 import { summaryOf, mediaOf, posterOf, lookup, describe } from "../lib/wiki.mjs";
 import { readInto, glanceInto, canRead } from "./read.mjs";
 import { liveStore } from "../lib/store.mjs";
@@ -100,7 +100,7 @@ async function api(req, res, url) {
   if (parts[1] === "taste") {
     const qids = [...new Set((url.searchParams.get("q") ?? "").split(",").filter((q) => QID.test(q)))].slice(0, 12);
     const t = qids.length ? taste(conn, qids) : null;
-    return t ? json(res, 200, t) : json(res, 400, { error: "Pick a few works first." });
+    return t ? json(res, 200, { ...t, map: islands(conn, t.picks, t.recs) }) : json(res, 400, { error: "Pick a few works first." });
   }
   if (parts[1] === "popular") return json(res, 200, popular(conn));
   // A search that misses the map asks Wikipedia. Adding is free: the quick look maps the page
@@ -144,6 +144,24 @@ async function api(req, res, url) {
     const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
     if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two works." });
     return json(res, 200, link(conn, a, b) ?? {});
+  }
+  // Where to go next from anything on the map, for the explorer.
+  if (parts[1] === "next" && QID.test(parts[2] ?? "")) {
+    const from = url.searchParams.get("from");
+    const n = next(conn, parts[2], 24, true, QID.test(from ?? "") ? from : null);
+    return n ? json(res, 200, n) : json(res, 404, { error: "Not on the map." });
+  }
+  // Where a list of bookmarks meet. Bookmarks live in the browser; the list is sent, used and forgotten.
+  if (parts[1] === "meet") {
+    const qids = [...new Set((url.searchParams.get("q") ?? "").split(","))].filter((q) => QID.test(q)).slice(0, 24);
+    if (qids.length < 2) return json(res, 200, { marks: [], meetings: [] });
+    return json(res, 200, meet(conn, qids));
+  }
+  // The shortest chain between any two things on the map, each hop with the line that proves it.
+  if (parts[1] === "chain") {
+    const [a, b] = [url.searchParams.get("a"), url.searchParams.get("b")];
+    if (!QID.test(a ?? "") || !QID.test(b ?? "")) return json(res, 400, { error: "Pick two things." });
+    return json(res, 200, chain(conn, a, b) ?? {});
   }
   if (["like", "visit", "for-you", "likes"].includes(parts[1])) {
     const viewer = req.headers["x-viewer"];

@@ -2,7 +2,7 @@
   color-scheme: light;
   --bg: #ffffff; --ink: #111111; --muted: #6e6e6e; --line: #e3e3e3; --card: #f4f4f4; --raise: #ebebeb; --soft: rgb(17 17 17 / 0.05); --body: #3a3a3a;
   --film: #ff4d2e; --game: #4a72ff; --album: #00b874; --series: #9a55ff; --book: #e8ae00;
-  --comic: #ff4fa3; --person: #6f6a60; --company: #6f6a60; --other: #9a958b;
+  --comic: #ff4fa3; --person: #6f6a60; --company: #6f6a60; --other: #8a7bb0;
   --group: #ff8a3d; --school: #3fc1d9; --place: #a3c94a; --event: #e5484d;
   --ghost: #f1f1f1; --ghost-hi: #e6e6e6;
   --panel: 420px; --ease: cubic-bezier(.2,.8,.2,1);
@@ -22,6 +22,9 @@ img.broken { visibility: hidden; }
 
 .bar { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; gap: 20px; padding: 16px 24px; transition: background 300ms; }
 .graphing .bar { background: linear-gradient(var(--bg) 60%, transparent); }
+/* The fade stops above the path chips: it hides graph labels behind the nav, never the path. */
+.holing .bar { background: linear-gradient(var(--bg) 75%, transparent); pointer-events: none; }
+.holing .bar > * { pointer-events: auto; }
 /* A thin sweep along the top while a map is on its way. */
 .bar::after { content: ""; position: absolute; top: 0; left: 0; width: 30vw; height: 2px; background: linear-gradient(90deg, transparent, var(--ink), transparent); opacity: 0; pointer-events: none; }
 .busy .bar::after { opacity: 0.8; animation: sweep 1.1s linear infinite; }
@@ -137,9 +140,10 @@ img.broken { visibility: hidden; }
 .trail { position: fixed; z-index: 19; top: 72px; left: 24px; right: 460px; display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; }
 .landing .trail { display: none; }
 .trail .back { flex: none; width: 36px; height: 36px; border-radius: 50%; background: var(--ink); color: var(--bg); font-size: 18px; font-weight: 600; }
-.trail .step { flex: none; display: inline-flex; align-items: center; gap: 7px; height: 32px; padding: 0 12px 0 4px; border-radius: 99px; background: var(--raise); font-size: 13px; color: var(--muted); }
+/* Same chip as the explorer's path: grey, with black for where you are. */
+.trail .step { flex: none; display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px 0 5px; border-radius: 99px; background: var(--card); font-size: 13px; font-weight: 600; color: var(--body); }
 .trail .step:hover { color: var(--ink); }
-.trail .step.here { color: var(--ink); background: rgb(17 17 17 / 0.084); cursor: default; }
+.trail .step.here { color: #fff; background: var(--ink); cursor: default; }
 .trail .dot { flex: none; width: 24px; height: 24px; border-radius: 50%; overflow: hidden; background: var(--k); }
 .trail .dot img { width: 100%; height: 100%; object-fit: cover; }
 .trail .sep, .trail .fold { flex: none; color: var(--muted); font-size: 13px; }
@@ -166,6 +170,9 @@ img.broken { visibility: hidden; }
 .acts { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .act { height: 38px; padding: 0 16px; border-radius: 99px; background: var(--accent); color: var(--on-accent); font-size: 14px; font-weight: 600; transition: opacity 150ms; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
 .act:hover { opacity: 0.82; }
+/* Black is for the one main action and for where you are; everything else is grey. */
+.act.quiet { background: var(--card); color: var(--ink); }
+.act.quiet[aria-pressed="true"] { background: var(--ink); color: var(--on-accent); }
 .group { padding: 4px 22px 18px; }
 .group h3 { margin: 10px 0 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .row { display: flex; width: 100%; align-items: center; gap: 12px; padding: 7px; margin: 0 -7px; border-radius: 12px; text-align: left; }
@@ -188,12 +195,13 @@ img.broken { visibility: hidden; }
 .edge.tie { stroke-dasharray: 1 4; stroke-linecap: round; }
 .bar .nav { display: flex; gap: 18px; }
 .bar .nav a { font-size: 14.5px; font-weight: 600; color: var(--body); text-decoration: none; white-space: nowrap; }
-.bar .nav a:hover, .bar .nav a[aria-current] { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; }
+.bar .nav a:hover, .bar .nav a[aria-current="page"] { color: var(--ink); text-decoration: underline; text-underline-offset: 5px; }
 .sheet .lede { color: var(--muted); font-size: 17px; }
 .edge.near { opacity: .45; }
 
 /* Motif and theme pages: ordinary scrolling pages under the bar and the trail. */
-.page .bar { background: linear-gradient(var(--bg) 78%, transparent); padding-bottom: 66px; pointer-events: none; }
+/* A short fade: enough to tuck content under the bar, never over a page title. */
+.page .bar { background: linear-gradient(var(--bg) 80%, transparent); padding-bottom: 18px; pointer-events: none; }
 .page .bar > * { pointer-events: auto; }
 .page .trail { z-index: 21; right: 24px; }
 .sheet { max-width: 1180px; margin: 0 auto; padding: 136px 24px 80px; animation: rise 500ms both var(--ease); }
@@ -262,7 +270,7 @@ button.kicker:hover { color: var(--ink); }
   /* Off the landing the search needs the room; the logo alone still says home. */
   body:not(.landing) .mark .word { display: none; }
   .land { gap: 32px; padding: 96px 16px; }
-  .fact { font-size: clamp(27px, 7.6vw, 38px); }
+  .fact { font-size: clamp(27px, 7.6vw, 38px); height: auto; min-height: 150px; }
   .fact .named { white-space: normal; }
   .search.big input { height: 58px; font-size: 17px; padding-left: 22px; }
   .panel { top: auto; left: 8px; right: 8px; bottom: 8px; width: auto; max-height: 62vh; transform: translateY(calc(100% + 16px)); }
@@ -307,7 +315,8 @@ body:not(.graphing) .dirs { display: none; }
 .loader .said.in { animation: rise 500ms both var(--ease); }
 .loader .said q { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font: var(--quote); font-size: 20px; line-height: 1.4; color: var(--body); quotes: "“" "”"; }
 .loader .said small { display: block; margin-top: 8px; font-size: 12.5px; color: var(--muted); }
-.loader .said u { text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.loader .said b { font-weight: 600; color: var(--body); }
+.loader .what { margin: 0; font-size: 14px; font-weight: 600; }
 @keyframes draw { to { stroke-dashoffset: 0; } }
 @keyframes fill-in { 60%, 100% { fill-opacity: 1; } }
 @keyframes peek { from { transform: translateY(6px) scaleY(0.7); } to { transform: none; } }
@@ -337,7 +346,11 @@ body:not(.graphing) .gauge { display: none; }
 .key { position: fixed; z-index: 5; left: 24px; bottom: 30px; display: flex; gap: 14px; white-space: nowrap; font-size: 12.5px; color: var(--body); }
 .key span { display: inline-flex; align-items: center; gap: 6px; }
 .key i { width: 9px; height: 9px; border-radius: 50%; background: var(--k); }
-body:not(.graphing) .key { display: none; }
+body:not(.graphing) .key:not(.hole-key) { display: none; }
+/* Ideas are hollow, so they never read as one more grey beside People. */
+.key [data-k="other"] i { background: none; box-shadow: inset 0 0 0 2px var(--k); }
+.hole-key { left: auto; right: 24px; bottom: 24px; }
+@media (max-width: 760px) { .hole-key { display: none; } }
 @media (max-width: 760px) { .gauge span { display: none; } .key { bottom: 74px; flex-wrap: wrap; max-width: calc(100vw - 32px); } }
 
 /* Why this one sits on the map: the link to the centre, in the source's words. */
@@ -365,64 +378,278 @@ body.lost :is(.dirs, .key, .gauge) { display: none; }
   .gauge button.on span { display: inline; }
 }
 
-/* For you: one recommendation from what you like, then a shelf per medium. */
-.taste .poster { display: grid; place-items: end start; width: 100%; aspect-ratio: 2 / 3; border-radius: 12px; overflow: hidden; background: var(--k); padding: 10px; color: #fff; font: 600 15px/1 "Inter Tight", sans-serif; text-align: left; }
-.taste .poster.has { padding: 0; }
-.taste .poster img { width: 100%; height: 100%; object-fit: cover; }
-.fy-hero { display: grid; grid-template-columns: auto 120px minmax(0, 1fr); align-items: center; gap: 28px; min-height: 380px; }
-.fy-from { display: grid; gap: 10px; }
-.fy-from small, .fy-meta small { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
-.fy-stack { display: flex; gap: 12px; }
-.fy-src { display: grid; gap: 8px; width: 132px; text-align: left; }
-.fy-src span { font-size: 13.5px; font-weight: 600; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.fy-src:hover .poster { transform: translateY(-3px); }
-.fy-arrow { position: relative; height: 2px; background: var(--ink); }
-.fy-arrow::after { content: ""; position: absolute; right: -1px; top: -5px; border: 6px solid transparent; border-left: 9px solid var(--ink); border-right: 0; }
-.fy-to { display: flex; gap: 28px; align-items: center; text-align: left; }
-.fy-to .poster.big { flex: none; width: 240px; border-radius: 16px; box-shadow: 0 24px 50px -24px rgb(0 0 0 / 0.45); transition: transform 250ms var(--ease); }
-.fy-to:hover .poster.big { transform: translateY(-4px); }
-.fy-meta { display: grid; gap: 10px; max-width: 360px; }
-.fy-meta strong { font: 600 clamp(30px, 3.4vw, 46px)/1 "Inter Tight", sans-serif; letter-spacing: -0.035em; }
-.fy-meta .why { font-size: 15px; color: var(--body); line-height: 1.4; }
-.fy-hero[aria-hidden] .poster { width: 132px; }
-.fy-hero[aria-hidden] .poster.big { width: 240px; }
-.taste .poster, .fy-src .poster { transition: transform 250ms var(--ease); }
-.shelf { display: grid; grid-auto-flow: column; grid-auto-columns: 148px; gap: 16px; overflow-x: auto; padding-bottom: 8px; scroll-snap-type: x proximity; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
-.rcard { display: grid; gap: 4px; align-content: start; text-align: left; scroll-snap-align: start; }
-.rcard .poster { margin-bottom: 6px; }
-.rcard:hover .poster { transform: translateY(-3px); }
-.rcard strong { font-size: 14px; font-weight: 600; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-.rcard small { font-size: 12.5px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.fy-themes { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
-.fy-theme { display: grid; gap: 6px; padding: 18px 20px; border-radius: 18px; background: var(--card); text-align: left; transition: background 150ms; }
-.fy-theme:hover { background: var(--raise); }
-.fy-theme strong { font: 600 24px/1 "Inter Tight", sans-serif; letter-spacing: -0.03em; }
-.fy-theme span { font-size: 13.5px; color: var(--muted); }
+/* For you: islands by genre, seen from above, with lines only where two islands meet. */
 .lede.empty { margin-top: 40px; }
 
 /* Themes: bubbles sized by how much explores them; one opened is a ring of its works. */
-.tmap { position: relative; width: 100%; overflow: hidden; }
-.tmap-in { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .bubble { position: absolute; display: grid; place-content: center; justify-items: center; gap: 8px; border-radius: 50%; background: var(--card); box-shadow: 0 0 0 1px var(--line); text-align: center; padding: 10px; transition: transform 250ms var(--ease), box-shadow 200ms, background 200ms; animation: fade 500ms both; }
 .bubble:hover { transform: scale(1.05); background: var(--bg); box-shadow: 0 0 0 2px var(--ink); z-index: 1; }
 .bubble strong { font: 600 15px/1.1 "Inter Tight", sans-serif; letter-spacing: -0.01em; }
 .bubble .tpics { display: flex; }
 .bubble .disc { width: 34px; height: 34px; box-shadow: 0 0 0 2px var(--card); font-size: 0; }
 .bubble .disc + .disc { margin-left: -8px; }
-.tmap .ring .hole { position: absolute; }
 .tw { position: absolute; width: 130px; transform: translate(-65px, -32px); display: grid; justify-items: center; gap: 4px; text-align: center; animation: fade 500ms both; }
 .tw .label { margin-top: 8px; font-size: 14px; font-weight: 600; line-height: 1.2; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .tw .yr { font-size: 12px; color: var(--muted); }
 .tw:hover .disc { transform: scale(1.08); }
 .tmotifs { justify-content: center; margin-top: 8px; }
 
+/* The explorer: one sheet that grows as you open things, path heavy, what's next named. */
+.holing .trail { display: none; }
+.hole-view { position: fixed; inset: 0; overflow: hidden; cursor: grab; touch-action: none; background: var(--bg); }
+.hole-view.dragging { cursor: grabbing; }
+.hole-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.hole-world.glide { transition: transform 600ms var(--ease); }
+.hole-view.dragging .hole-world, .hole-world.glide { will-change: transform; }
+.hole-lines { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: visible; }
+.hole-lines path:not(.hitline) { fill: none; stroke: var(--ink); stroke-width: 1; opacity: 0.12; transition: opacity 200ms, stroke-width 200ms; }
+.hole-lines path.here { opacity: 0.4; stroke-width: 1.3; }
+/* Only the way you went and what's around where you are keep their lines; older fans go quiet. */
+.hole-lines path:not(.hitline):not(.here):not(.way) { opacity: 0; }
+.hole-lines path.loop { stroke-dasharray: 3 4; }
+.hole-lines .hitline { pointer-events: none; }
+.hole-lines .hitline.live { pointer-events: stroke; }
+/* The way you went: every turn drawn, the route to where you are heaviest. */
+.hole-lines path.way { opacity: 0.35; stroke: var(--ink); stroke-width: 3; stroke-linecap: round; }
+.hole-lines path.way.route { opacity: 1; stroke-width: 5; }
+.hole-world.lit .hole-lines path.on { opacity: 0.9; stroke-width: 1.8; }
+.hn { position: absolute; display: grid; justify-items: center; transform: translate(-50%, -50%); transition: opacity 250ms; animation: fade 450ms both; contain: layout style; }
+.hn .ring { display: grid; width: 44px; height: 44px; transition: width 450ms var(--ease), height 450ms var(--ease); }
+.hn.focus .ring { width: 112px; height: 112px; }
+.hn.path .ring { width: 78px; height: 78px; }
+.hn.opened .ring { width: 64px; height: 64px; }
+.hn.near .ring { width: 58px; height: 58px; }
+/* Every disc carries its kind's colour, as on the map; where you are and the way here add ink. */
+.hn .disc { width: 100%; height: 100%; font-size: 14px; box-shadow: 0 0 0 2.5px var(--bg), 0 0 0 4.5px var(--k); }
+.hn.focus .disc { box-shadow: 0 0 0 3px var(--bg), 0 0 0 6px var(--k), 0 0 0 8.5px var(--bg), 0 0 0 11px var(--ink); }
+.hn.path .disc { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--k), 0 0 0 7px var(--bg), 0 0 0 9px var(--ink); }
+.hn.opened .disc { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--k), 0 0 0 7px var(--bg), 0 0 0 8.5px color-mix(in srgb, var(--ink) 35%, var(--bg)); }
+.hn:hover .disc { transform: scale(1.08); }
+.hn .cap { position: absolute; top: calc(100% + 9px); left: 50%; transform: translateX(-50%); width: 150px; display: grid; justify-items: center; gap: 2px; text-align: center; pointer-events: none; }
+.hn .label { font-size: 13px; font-weight: 600; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.hn .why { font-size: 11.5px; color: var(--muted); line-height: 1.2; }
+.hn.failed .why { color: var(--ink); font-weight: 600; }
+.hn.focus .cap { width: 210px; top: calc(100% + 14px); }
+.hn.focus .label { font-size: 17px; letter-spacing: -0.01em; }
+.hn.far { opacity: 0.4; }
+.hn.far .cap { display: none; }
+.hn.far:hover { opacity: 1; z-index: 3; }
+.hn.far:hover .cap { display: grid; }
+.hn:hover { z-index: 3; }
+.hn.busy .disc { animation: breathe 900ms ease-in-out infinite alternate; }
+@keyframes breathe { to { transform: scale(0.9); opacity: 0.6; } }
+.hole-bar { position: fixed; z-index: 19; top: 76px; left: 24px; right: 24px; display: flex; align-items: center; gap: 16px; pointer-events: none; }
+.hole-bar > * { pointer-events: auto; }
+.hole-path { flex: 1; min-width: 0; display: flex; align-items: center; gap: 6px; overflow-x: auto; scrollbar-width: none; }
+.hole-tools { flex: none; position: relative; display: flex; gap: 6px; }
+.hole-bar .more { display: none; }
+/* One outlined pill for every tool: path tools, bookmark export, the way back to all themes. */
+.tool { height: 34px; padding: 0 14px; border-radius: 99px; background: var(--bg); box-shadow: inset 0 0 0 1px var(--line); font-size: 13px; font-weight: 600; }
+.tool:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.saved-list { position: absolute; right: 0; top: 44px; width: 300px; max-height: 360px; overflow-y: auto; padding: 6px; border-radius: 16px; background: var(--bg); box-shadow: 0 0 0 1px var(--line), 0 20px 50px -26px rgb(0 0 0 / 0.35); }
+.saved-list[hidden] { display: none; }
+.saved-row { display: flex; align-items: center; gap: 4px; }
+.saved-row .open { flex: 1; min-width: 0; display: grid; text-align: left; padding: 8px 10px; border-radius: 10px; }
+.saved-row .open:hover { background: var(--card); }
+.saved-row strong { font-size: 13.5px; font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.saved-row small { font-size: 11.5px; color: var(--muted); }
+.saved-row .x, .share-card .x { width: 30px; height: 30px; border-radius: 50%; color: var(--muted); font-size: 18px; }
+.saved-row .x:hover { background: var(--card); color: var(--ink); }
+.saved-list .none { padding: 12px; font-size: 13px; color: var(--muted); }
+.to-map { position: absolute; z-index: 4; white-space: nowrap; transform: translate(-20%, -50%); height: 32px; padding: 0 13px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 12.5px; font-weight: 600; box-shadow: 0 0 0 2.5px var(--bg); }
+.to-map:hover { transform: translate(-20%, -50%) scale(1.06); }
+/* Sharing a path: the route as a chain, each step with why it follows. */
+.share-sheet { position: fixed; inset: 0; z-index: 40; width: 100vw; height: 100vh; max-width: none; max-height: none; margin: 0; border: 0; display: grid; place-items: center; padding: 24px; background: rgb(255 255 255 / 0.7); backdrop-filter: blur(6px); animation: fade 250ms both; }
+.share-sheet:not([open]) { display: none; }
+.share-sheet::backdrop { background: transparent; }
+.share-card { position: relative; width: min(440px, 100%); max-height: calc(100vh - 48px); overflow-y: auto; padding: 28px; border-radius: 24px; background: var(--bg); box-shadow: 0 0 0 1px var(--line), 0 30px 80px -30px rgb(0 0 0 / 0.4); }
+.share-card .x { position: absolute; top: 14px; right: 14px; }
+.share-card .count { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.share-card h2 { margin: 6px 0 20px; font: 600 26px/1.1 "Inter Tight", sans-serif; letter-spacing: -0.02em; }
+.share-card h2 i { font: italic 400 24px "IM Fell English", serif; color: var(--muted); }
+.chain { list-style: none; margin: 0; padding: 0; }
+.chain .stop { display: flex; align-items: center; gap: 12px; width: 100%; padding: 4px; border-radius: 12px; text-align: left; }
+.chain .stop:hover { background: var(--card); }
+.chain .stop .disc { flex: none; width: 46px; height: 46px; font-size: 13px; }
+.chain .stop strong { display: block; font-size: 15px; font-weight: 600; line-height: 1.2; }
+.chain .stop small { font-size: 12px; color: var(--muted); }
+.chain .link { margin: 4px 0 4px 22px; padding: 8px 0 8px 22px; border-left: 2.5px solid var(--ink); font-size: 12.5px; color: var(--body); line-height: 1.3; }
+.chain .link:empty { padding: 6px 0; }
+.chain .link .dir { margin-right: 6px; color: var(--ink); }
+.share-card .acts { display: flex; gap: 8px; margin-top: 22px; }
+.share-card .btn { height: 40px; padding: 0 18px; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 600; font-size: 14px; }
+.share-card .ghost { height: 40px; padding: 0 16px; border-radius: 99px; background: var(--card); font-weight: 600; font-size: 14px; }
+.hole-path i { font-style: normal; color: var(--muted); }
+.hole-path .crumb { flex: none; display: flex; align-items: center; gap: 8px; height: 34px; padding: 0 12px 0 5px; border-radius: 99px; background: var(--card); font-size: 13px; font-weight: 600; color: var(--body); }
+.hole-path .crumb.here { background: var(--ink); color: #fff; }
+.hole-path .dot { width: 24px; height: 24px; border-radius: 50%; overflow: hidden; background: var(--k); }
+.hole-path .dot img { width: 100%; height: 100%; object-fit: cover; }
+.hole-card[hidden] { display: none; }
+.hole-card .shut { position: absolute; top: 10px; right: 10px; width: 28px; height: 28px; border-radius: 50%; font-size: 18px; line-height: 1; color: var(--muted); }
+.hole-card .top { padding-right: 26px; }
+.hole-card .shut:hover { background: var(--card); color: var(--ink); }
+.hole-card { position: fixed; z-index: 19; left: 24px; bottom: 24px; width: 340px; max-height: calc(100vh - 150px); overflow-y: auto; padding: 16px; border-radius: 20px; background: var(--bg); box-shadow: 0 0 0 1px var(--line), 0 20px 50px -26px rgb(0 0 0 / 0.35); }
+.hole-card:empty { display: none; }
+.hole-card .top { display: flex; gap: 14px; align-items: center; }
+.hole-card .poster { flex: none; width: 54px; aspect-ratio: 2 / 3; border-radius: 8px; overflow: hidden; background: var(--k); display: grid; place-items: center; color: #fff; font-weight: 600; }
+.hole-card .poster img { width: 100%; height: 100%; object-fit: cover; }
+.hole-card strong { display: block; font: 600 19px/1.1 "Inter Tight", sans-serif; letter-spacing: -0.02em; }
+.hole-card small { font-size: 12.5px; color: var(--muted); }
+.hole-card .acts { display: flex; gap: 8px; margin-top: 14px; }
+.hole-card .body { display: grid; gap: 10px; margin-top: 12px; }
+.hole-card .body:empty { display: none; }
+.hole-card .body .sk.line { height: 11px; border-radius: 6px; }
+.hole-card .body .sk.short { width: 60%; }
+.hole-card .who { font-size: 13px; font-weight: 600; color: var(--body); }
+.hole-card .sum { font-size: 13.5px; line-height: 1.45; color: var(--body); display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+.hole-card .ties { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.hole-card .tie { display: flex; align-items: center; gap: 8px; padding: 5px 8px 5px 5px; border-radius: 12px; background: var(--card); text-align: left; font-size: 12.5px; font-weight: 600; line-height: 1.15; min-width: 0; }
+.hole-card .tie:hover { background: color-mix(in srgb, var(--ink) 8%, var(--card)); }
+.hole-card .tie > span:last-child { min-width: 0; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.hole-card .tie small { display: block; font-size: 10.5px; font-weight: 500; color: var(--muted); }
+.hole-card .dot { flex: none; width: 26px; height: 26px; border-radius: 50%; overflow: hidden; background: var(--k); }
+.hole-card .dot img { width: 100%; height: 100%; object-fit: cover; }
+.hole-card .btn { height: 38px; padding: 0 16px; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 600; font-size: 13.5px; }
+.hole-card .ghost { display: inline-flex; align-items: center; height: 38px; padding: 0 14px; border-radius: 99px; background: var(--card); font-weight: 600; font-size: 13.5px; }
+.hole-card .ghost[hidden] { display: none; }
+:is(.hole-card, .bm-card, .share-card) .ghost { text-decoration: none; color: var(--ink); }
+.hole-card .lost { margin: 0; font-size: 14px; }
+.hole-card .top { cursor: default; }
+.hole-card .ghost[aria-pressed="true"] { background: var(--ink); color: #fff; }
 @media (max-width: 760px) {
-  .fy-hero { grid-template-columns: 1fr; gap: 18px; min-height: 0; }
-  .fy-arrow { width: 2px; height: 36px; margin-left: 40px; }
-  .fy-arrow::after { right: auto; top: auto; left: -5px; bottom: -1px; border: 6px solid transparent; border-top: 9px solid var(--ink); border-bottom: 0; }
-  .fy-src { width: 96px; }
-  .fy-to { gap: 16px; align-items: flex-end; }
-  .fy-to .poster.big { width: 150px; }
-  .shelf { grid-auto-columns: 120px; }
+  .hole-bar { top: 118px; left: 16px; right: 16px; flex-wrap: wrap; gap: 8px; }
+  .hole-bar .more { display: inline-flex; flex: none; width: 34px; padding: 0; justify-content: center; font-size: 18px; }
+  .hole-tools { display: none; flex-basis: 100%; overflow-x: auto; scrollbar-width: none; }
+  .hole-tools.open { display: flex; }
+  .saved-list { position: fixed; left: 16px; right: 16px; top: 206px; width: auto; }
+  .hole-card { left: 12px; right: 12px; bottom: 12px; width: auto; padding: 12px; }
+  .hole-card .top { gap: 10px; }
+  .hole-card .poster { width: 40px; }
+  .hole-card strong { font-size: 16px; }
+  .hole-card .acts { margin-top: 10px; }
+  .hole-card :is(.btn, .ghost) { height: 34px; }
+  .hole-card { max-height: 46vh; }
+  .hole-card .top { cursor: pointer; }
+  .hole-card.min :is(.body, .acts) { display: none; }
+  .hole-card .sum { -webkit-line-clamp: 3; }
+  .hole-card .ties { display: flex; overflow-x: auto; scrollbar-width: none; }
+  .hole-card .tie { flex: none; max-width: 170px; }
 }
-.taste .poster:not(.has):not(.sk) { background: color-mix(in srgb, var(--k) 14%, var(--bg)); color: color-mix(in srgb, var(--k) 70%, var(--ink)); font-size: 17px; }
+
+/* The work map: every ring at once, a faint circle and name for each. */
+.orbits circle { fill: none; stroke: var(--ink); stroke-opacity: 0.09; stroke-width: 1.2; }
+.orbits text { font: 600 13px "Inter Tight", sans-serif; letter-spacing: 0.06em; text-transform: uppercase; fill: var(--body); paint-order: stroke; stroke: var(--bg); stroke-width: 6px; stroke-linejoin: round; pointer-events: none; }
+/* Back to the explorer sits at the bottom, away from the map's own history at the top. */
+.back-explore { position: fixed; z-index: 21; left: 24px; bottom: 64px; height: 40px; padding: 0 18px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 13.5px; font-weight: 600; box-shadow: 0 10px 30px -14px rgb(0 0 0 / 0.5); }
+body:not(.graphing) .back-explore { display: none; }
+.trail .label { flex: none; font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-right: 4px; }
+@media (max-width: 760px) {
+  .back-explore { left: 16px; bottom: 112px; height: 36px; font-size: 12.5px; }
+}
+.gauge[hidden] { display: none; }
+
+@media (max-width: 760px) { .sugg-row { grid-template-columns: repeat(2, 1fr); gap: 12px; } }
+
+/* The themes map's canvas. */
+.tmap { position: relative; width: 100%; overflow: hidden; }
+.tmap-in { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.tmap .ring .hole { position: absolute; }
+
+/* Bookmarks: a plain list, one opens at a time to say what it is. */
+.marks-head { display: flex; align-items: end; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.marks-tools { display: flex; gap: 8px; padding-bottom: 14px; }
+
+.marks .tool:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+.marks .status { min-height: 20px; margin: 0 0 8px; font-size: 13px; color: var(--muted); }
+.bm-list, .trip-list { display: grid; border-top: 1px solid var(--line); }
+.bm, .trip { border-bottom: 1px solid var(--line); }
+.bm-row { display: flex; align-items: center; gap: 14px; width: 100%; padding: 12px 4px; text-align: left; }
+.bm-row:hover strong { text-decoration: underline; text-underline-offset: 3px; }
+.bm-row .thumb { flex: none; width: 40px; height: 56px; border-radius: 6px; overflow: hidden; background: var(--k); display: grid; place-items: center; color: #fff; font: 600 13px "Inter Tight", sans-serif; }
+.bm-row .thumb img { width: 100%; height: 100%; object-fit: cover; }
+.bm-row strong { display: block; font-size: 16px; font-weight: 600; }
+.bm-row small { font-size: 13px; color: var(--muted); }
+.bm-card { display: grid; gap: 14px; padding: 0 4px 20px 58px; max-width: 760px; }
+.bm-card[hidden] { display: none; }
+.bm-card .sum { margin: 0; font-size: 15px; line-height: 1.5; color: var(--body); }
+.bm-card .ties { display: flex; flex-wrap: wrap; gap: 6px; }
+.bm-card .tie { display: flex; align-items: center; gap: 8px; padding: 5px 12px 5px 5px; border-radius: 12px; background: var(--card); text-align: left; font-size: 13px; font-weight: 600; line-height: 1.15; }
+.bm-card .tie small { display: block; font-size: 11px; font-weight: 500; color: var(--muted); }
+.bm-card .dot { flex: none; width: 26px; height: 26px; border-radius: 50%; overflow: hidden; background: var(--k); }
+.bm-card .dot img { width: 100%; height: 100%; object-fit: cover; }
+.bm-card .acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.bm-card .btn { height: 38px; padding: 0 16px; border-radius: 99px; background: var(--ink); color: #fff; font-weight: 600; font-size: 13.5px; }
+.bm-card .ghost { display: inline-flex; align-items: center; height: 38px; padding: 0 14px; border-radius: 99px; background: var(--card); font-weight: 600; font-size: 13.5px; }
+.trip { display: flex; align-items: center; gap: 4px; }
+.trip-open { flex: 1; display: grid; padding: 12px 4px; text-align: left; }
+.trip-open strong { font-size: 15px; font-weight: 600; }
+.trip-open small { font-size: 12.5px; color: var(--muted); }
+.trip .x { width: 32px; height: 32px; border-radius: 50%; color: var(--muted); font-size: 18px; }
+.trip .x:hover { background: var(--card); color: var(--ink); }
+@media (max-width: 760px) { .bm-card { padding-left: 4px; } }
+
+.status .undo { margin-left: 6px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+
+.fact .named { text-decoration-color: color-mix(in srgb, currentColor 60%, transparent); }
+.page-head { display: grid; justify-items: start; gap: 6px; margin-bottom: 8px; }
+.page-head h1 { margin: 0; font-size: clamp(34px, 4vw, 48px); }
+.page-head .intro { margin: 0; max-width: 560px; font-size: 15px; line-height: 1.45; color: var(--muted); }
+.page-head .tool { margin-bottom: 6px; }
+.themes-page { padding-top: 112px; }
+
+/* Where bookmarks meet: a lead card that says one thing, beside a map of all of them. */
+/* The card and map fill one screen, leaving a strip of the list below so it reads as scrollable. */
+.sheet.marks { padding-top: 96px; }
+.marks h1 { font-size: clamp(34px, 4vw, 48px); margin-bottom: 4px; }
+.marks .status:empty { min-height: 0; margin: 0; }
+.meet { display: grid; grid-template-columns: minmax(260px, 340px) 1fr; gap: 40px; align-items: center; height: max(420px, calc(100svh - 96px - 96px - 140px)); margin: 4px 0 24px; }
+.marks .meet + h2 { margin-top: 0; }
+.meet-card { display: grid; gap: 14px; align-content: start; }
+.meet-card .kicker { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.meet-who { display: flex; align-items: end; gap: 12px; }
+.meet-who .poster { width: 96px; aspect-ratio: 3 / 4; border-radius: 12px; overflow: hidden; background: var(--k); display: grid; place-items: center; color: #fff; font: 600 22px "Inter Tight", sans-serif; box-shadow: 0 18px 40px -22px rgb(0 0 0 / 0.5); }
+.meet-who .poster img { width: 100%; height: 100%; object-fit: cover; }
+.meet-who small { color: var(--muted); font-size: 13px; }
+.meet-line { margin: 0; font: 500 24px/1.25 "Inter Tight", sans-serif; letter-spacing: -0.02em; color: var(--body); text-wrap: balance; }
+.meet-line strong { color: var(--ink); font-weight: 700; }
+.meet-line b { color: var(--ink); font-weight: 600; }
+.meet-card .acts { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.meet-card .btn { height: 38px; padding: 0 18px; border-radius: 99px; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; }
+.meet-card .ghost { height: 38px; padding: 0 16px; border-radius: 99px; background: var(--card); font-size: 14px; font-weight: 600; }
+.meet-card .ghost[aria-pressed="true"] { background: var(--ink); color: #fff; }
+.meet-step { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); }
+.meet-step button { width: 30px; height: 30px; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--line); }
+.meet-step button:hover { box-shadow: inset 0 0 0 1.5px var(--ink); }
+/* Discs scale with the map, so a phone gets the same picture, smaller. */
+.meet-map { position: relative; height: 100%; max-width: 100%; aspect-ratio: 760 / 660; justify-self: center; container-type: inline-size; }
+.meet-map.sk { border-radius: 50%; }
+.meet-lines { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.meet-lines path { fill: none; stroke: var(--ink); stroke-width: 1.2; opacity: 0.12; transition: opacity 250ms, stroke-width 250ms; }
+.meet-lines path.on { opacity: 1; stroke-width: 2.6; }
+.meet-mark, .meet-spot { position: absolute; transform: translate(-50%, -50%); display: grid; justify-items: center; gap: 6px; }
+.meet-mark .disc { width: 6.6cqw; height: 6.6cqw; font-size: 2cqw; }
+.meet-mark .lbl, .meet-spot .lbl { position: absolute; top: calc(100% + 2px); width: 120px; text-align: center; font-size: 12px; font-weight: 600; line-height: 1.15; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; pointer-events: none; }
+.meet-spot .disc { width: calc(var(--r) / 7.6 * 1cqw); height: calc(var(--r) / 7.6 * 1cqw); font-size: 18px; transition: transform 250ms var(--ease), box-shadow 250ms; }
+.meet-spot .lbl { color: var(--muted); }
+.meet-map.picking .meet-mark:not(.on), .meet-map.picking .meet-spot:not(.on) { opacity: 0.42; transition: opacity 250ms; }
+.meet-mark.on .disc { box-shadow: 0 0 0 3px var(--bg), 0 0 0 5px var(--k), 0 0 0 7px var(--bg), 0 0 0 9px var(--ink); }
+.meet-spot.on .disc { transform: scale(1.12); box-shadow: 0 0 0 3px var(--bg), 0 0 0 6px var(--ink), 0 18px 40px -14px rgb(0 0 0 / 0.45); }
+.meet-spot.on .lbl { color: var(--ink); }
+.meet-spot:hover { opacity: 1 !important; }
+@media (max-width: 860px) { .sheet.marks { padding-top: 150px; } .meet { grid-template-columns: 1fr; height: auto; gap: 20px; } .meet-map { height: auto; width: 100%; } .meet-line { font-size: 20px; } .meet-map .disc { box-shadow: 0 0 0 2px var(--bg), 0 0 0 3.5px var(--k); } .meet-mark .lbl, .meet-spot .lbl { max-width: 92px; font-size: 10.5px; } }
+/* A phone shows only the names in the current meeting; the rest are pictures. */
+@media (max-width: 860px) {
+  .meet-map.picking .meet-spot:not(.on) .lbl, .meet-map.picking .meet-mark:not(.on) .lbl { display: none; }
+  .meet-who .poster { width: 64px; }
+  .meet-card { gap: 10px; }
+}
+
+/* Button icons. */
+.ico { width: 17px; height: 17px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+.ico .fill { fill: currentColor; }
+:is(.btn, .ghost, .act):has(.ico) { display: inline-flex; align-items: center; gap: 7px; }
+/* Map names: a white backing so a line passing behind never cuts through the letters. */
+.meet-mark .lbl, .meet-spot .lbl { width: max-content; max-width: 140px; padding: 1px 6px; border-radius: 6px; background: rgb(255 255 255 / 0.92); z-index: 1; }
+.meet-mark, .meet-spot { z-index: 1; }
+.meet-spot.on, .meet-mark.on { z-index: 2; }
+.meet-mark.up .lbl, .meet-spot.up .lbl { top: auto; bottom: calc(100% + 4px); }

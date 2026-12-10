@@ -2,7 +2,8 @@
 // people behind it above, and a panel with everything about whichever work is picked.
 import { h, svg, fill, bars, tone, api, art, posters, postersFor, showQuote, showNote, hideQuote, swap, app, touch, state, navigate, motifTag } from "./core.js";
 import { BRAND, KIND, yearText, HOW, HOW_BACK, TIE, WORKISH, tieWord, name, meta, short, knownFor, paths, bare } from "./text.js";
-import { trail, walked, workStep } from "./trail.js";
+import { trail, walked, workStep, has } from "./trail.js";
+import { bookmarkButton } from "./keep.js";
 
 const G = { view: null, stage: null, lines: null, els: new Map(), centre: null, pan: { x: 0, y: 0 }, room: null, layout: null, picked: null, panel: null, reading: null, openToken: 0, pickToken: 0, panelToken: 0 };
 const ROW = 100, GAP = 170;
@@ -154,8 +155,13 @@ const RING = 210;
 const RING_MAX = 250;
 // Neighbours sit this far apart along their ring, so a few make a tight arc and many close the ring.
 const SPACING = 128;
-// A level holds what one ring can show at reading size.
+// Neighbouring groups share a ring while together they fit this many; a group is never cut below
+// GROUP_MAX, since every ring is on the map at once and the outer ones have room.
 const PER_LEVEL = 12;
+const MIN_LEVEL = 4;
+const GROUP_MAX = 30;
+// Each ring sits at least this far outside the one before.
+const RING_STEP = 165;
 const LEVEL_NAMES = { drew: "Drew on", led: "Led to", ties: "Close ties", ideas: "Ideas" };
 const later = (n, w) => n.year != null && w.year != null && n.year > w.year;
 function layout(r) {
@@ -187,25 +193,24 @@ function layout(r) {
   const names = { ...LEVEL_NAMES, made: out ? "Made" : "Made by", page: out ? "Mentions it" : "On its page" };
   const rings = order.map(() => []);
   for (const f of found.values()) rings[order.indexOf(relOf(f))].push(f);
-  // Groups become levels. Neighbouring groups share a level while they fit in one readable ring,
-  // so a page with little on it is one map, and only a big one is split into levels to scroll.
+  // Groups become rings, all on the map together. Neighbouring groups share a ring while they fit
+  // in one, and a ring of one or two works always joins its neighbour.
   const levels = [];
   let hidden = 0;
   rings.forEach((list, g) => {
     if (!list.length) return;
     list.sort((a, b) => b.strength - a.strength || (b.d.fame ?? 0) - (a.d.fame ?? 0));
-    const keep = list.slice(0, PER_LEVEL).map((f) => ({ ...f, g }));
+    const keep = list.slice(0, GROUP_MAX).map((f) => ({ ...f, g }));
     hidden += list.length - keep.length;
     const last = levels.at(-1);
-    if (last && last.keep.length + keep.length <= PER_LEVEL) last.keep.push(...keep), last.names.push(names[order[g]]);
+    const small = keep.length < MIN_LEVEL || (last && last.keep.length < MIN_LEVEL);
+    if (last && (small || last.keep.length + keep.length <= PER_LEVEL)) last.keep.push(...keep), last.names.push(names[order[g]]);
     else levels.push({ keep, names: [names[order[g]]] });
   });
   const used = levels.map((l) => l.keep);
   const edges = [];
-  // You're always looking at one ring, at reading size. Scrolling out turns everything inside it
-  // into a single hole at the centre and brings the next ring in around it.
-  const shown = Math.max(1, Math.min(used.length, G.shown ?? 1));
-  const ring = (keep, R, depth) => {
+  const rings_ = [];
+  const ring = (keep, R) => {
     const n = keep.length;
     let step = SPACING / R;
     // Past two thirds of the way round, an arc reads as a broken ring; it closes instead.
@@ -213,14 +218,17 @@ function layout(r) {
     // Every arc opens from the top, so the rings read as one set of orbits.
     const mid = -Math.PI / 2;
     if (full) step = (2 * Math.PI) / n;
-    const angle = (j) => (full ? mid + j * step : mid + (j - (n - 1) / 2) * step);
-    keep.forEach((f, j) => {
-      const a = angle(j);
-      nodes.set(f.d.qid, { ...f.d, depth, x: Math.round(Math.cos(a) * R), y: Math.round(Math.sin(a) * R) });
+    const angles = keep.map((f, j) => (full ? mid + j * step : mid + (j - (n - 1) / 2) * step));
+    keep.forEach((f, j) => nodes.set(f.d.qid, { ...f.d, depth: rings_.length + 1, x: Math.round(Math.cos(angles[j]) * R), y: Math.round(Math.sin(angles[j]) * R) }));
+    // The ring's name goes in its widest gap, so it never sits on a work.
+    const sorted = angles.map((a) => ((a % (2 * Math.PI)) + 2 * Math.PI) % (2 * Math.PI)).sort((x, y) => x - y);
+    let gapAt = mid + Math.PI, widest = -1;
+    sorted.forEach((a, j) => {
+      const b = j + 1 < sorted.length ? sorted[j + 1] : sorted[0] + 2 * Math.PI;
+      if (b - a > widest) (widest = b - a), (gapAt = (a + b) / 2);
     });
+    rings_.push({ R, at: gapAt });
   };
-  // A ring is as wide as its works need, within what still reads at one zoom.
-  const radius = (n) => Math.max(RING, Math.min(RING_MAX, (n * SPACING) / (2 * Math.PI)));
   let R = 0;
   used.forEach((keep, i) => {
     // Group by group; within one, pictures first so the gaps gather at one end, then like with
@@ -230,17 +238,14 @@ function layout(r) {
     keep.sort((a, b) => a.g - b.g || pic(a) - pic(b) || group(a.d).localeCompare(group(b.d)) || b.strength - a.strength || (b.d.fame ?? 0) - (a.d.fame ?? 0));
     for (const f of keep) if (!f.d.description) f.d = { ...f.d, description: KIND[f.d.kind] || "Idea" };
     for (const f of keep) edges.push(f.edge);
-    if (i + 1 < shown) for (const f of keep) nodes.set(f.d.qid, { ...f.d, depth: i + 1, x: 0, y: 0, sunk: true });
-    else if (i + 1 === shown) ring(keep, (R = radius(keep.length)), i + 1);
-    else for (const f of keep) nodes.set(f.d.qid, { ...f.d, depth: i + 1, x: 0, y: 0, far: true });
+    // Each ring as wide as its works need, and always clear of the one inside it.
+    R = Math.max(i ? R + RING_STEP : RING, (keep.length * SPACING) / (2 * Math.PI));
+    ring(keep, R);
   });
-  if (shown > 1) nodes.set(w.qid, { ...nodes.get(w.qid), sunk: true });
-  // The readable ring and its centre sit in the middle of the screen, whichever way its arc opens.
-  const seen = [...nodes.values()].filter((n) => !n.sunk && !n.far);
-  const xs = seen.map((n) => n.x), ys = seen.map((n) => n.y);
-  const mid = (Math.min(...ys) - 40 + Math.max(...ys) + 60) / 2;
-  const midX = (Math.min(...xs) + Math.max(...xs)) / 2;
-  return { radial: true, nodes, edges, ticks: [], hidden: 0, more: hidden, page: false, people: false, minX: -R, maxX: R, minY: -R, maxY: R, mid, midX, rings: used.length, names: levels.map((l) => l.names.join(" · ")), shown, hole: shown > 1 ? w : null };
+  const names_ = levels.map((l) => l.names.join(" · "));
+  rings_.forEach((r, i) => (r.name = names_[i]));
+  const first = rings_[0]?.R ?? RING;
+  return { radial: true, nodes, edges, ticks: [], hidden: 0, more: hidden, page: false, people: false, minX: -R, maxX: R, minY: -R, maxY: R, mid: 0, midX: 0, rings: used.length, ringsAt: rings_, first, outer: Math.max(R, RING), names: names_, shown: 1, hole: null };
 }
 
 function ensureGraph() {
@@ -257,17 +262,47 @@ function ensureGraph() {
   } }, label);
   G.dirs = h("div", { class: "dirs" }, side("in", "What went into it"), side("out", "What came out of it"));
   G.gauge = h("div", { class: "gauge", hidden: true });
+  // Back to the explorer sheet you came from, with this work on it.
+  G.back = h("button", { class: "back-explore", onclick: () => {
+    const { qids = [], at } = state.hole ?? {};
+    // The map's work joins the sheet if it isn't on it, and is where you land; otherwise you land
+    // back where you were.
+    if (G.centre && !qids.includes(G.centre)) navigate(paths.hole([...qids, G.centre]));
+    else navigate(paths.hole(qids.length ? qids : [G.centre], qids.length ? at : undefined));
+  } }, "← Back to explore");
   G.key = h("div", { class: "key" });
   G.lanes = h("div", { class: "lanes", hidden: true }, h("span", {}, "People & places"), h("span", {}, "Works"), h("button", { class: "to-page", onclick: () => ((G.pan = { x: G.pan.x, y: -1e4 }), place()) }, "On its page"));
   // Drag anywhere that isn't a work to pan along the timeline.
   let drag = null;
+  // Two fingers pinch the rings in and out.
+  const fingers = new Map();
+  let spread = 0;
+  const apart = () => {
+    const [a, b] = [...fingers.values()];
+    return Math.hypot(a.x - b.x, a.y - b.y);
+  };
   G.view.addEventListener("pointerdown", (e) => {
-    if (e.target.closest(".node, .hole, button")) return;
+    if (e.pointerType === "touch") fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (fingers.size === 2) return void ((spread = apart()), (drag = null));
+  });
+  G.view.addEventListener("pointermove", (e) => {
+    if (!fingers.has(e.pointerId)) return;
+    fingers.set(e.pointerId, { x: e.clientX, y: e.clientY });
+    if (fingers.size !== 2 || !G.radial) return;
+    const now = apart(), [a, b] = [...fingers.values()];
+    if (spread) zoomBy(now / spread, (a.x + b.x) / 2, (a.y + b.y) / 2);
+    spread = now;
+  });
+  const lift = (e) => (fingers.delete(e.pointerId), (spread = 0));
+  G.view.addEventListener("pointerup", lift);
+  G.view.addEventListener("pointercancel", lift);
+  G.view.addEventListener("pointerdown", (e) => {
+    if (fingers.size > 1 || e.target.closest(".node, .hole, button")) return;
     drag = { x: e.clientX, y: e.clientY, px: G.pan.x, py: G.pan.y, moved: false };
     G.view.setPointerCapture(e.pointerId);
   });
   // On a phone there's no wheel: an up or down swipe steps a level instead of panning.
-  const swipes = (e) => e.pointerType === "touch" && G.layout?.radial && G.layout.rings > 1;
+  const swipes = () => false;
   G.view.addEventListener("pointermove", (e) => {
     if (!drag) return;
     const dx = e.clientX - drag.x, dy = e.clientY - drag.y;
@@ -281,8 +316,6 @@ function ensureGraph() {
   });
   G.view.addEventListener("pointerup", (e) => {
     if (drag && !drag.moved) pick(null);
-    const [dx, dy] = drag ? [e.clientX - drag.x, e.clientY - drag.y] : [0, 0];
-    if (drag?.moved && swipes(e) && Math.abs(dy) > 60 && Math.abs(dy) > Math.abs(dx)) wider(dy < 0 ? 1 : -1);
     drag = null;
     G.view.classList.remove("dragging");
     G.stage.classList.remove("free");
@@ -290,23 +323,8 @@ function ensureGraph() {
   G.view.addEventListener("wheel", (e) => {
     e.preventDefault();
     // A pinch on a trackpad arrives as a wheel with ctrlKey; ⌘ or Ctrl with a mouse wheel too.
-    if (G.radial && (e.ctrlKey || e.metaKey)) return zoomBy(Math.exp(-e.deltaY * 0.01), e.clientX, e.clientY);
-    // A plain scroll adds up; only a deliberate amount steps a level deeper (or back up), so a
-    // reflex flick doesn't throw you out of where you are.
-    if (G.radial) {
-      const L = G.layout;
-      if (!L || performance.now() < (G.stepUntil ?? 0)) return;
-      let p = Math.max(-1, Math.min(1, (G.pulled ?? 0) + e.deltaY / PULL));
-      if ((p > 0 && L.shown >= L.rings) || (p < 0 && L.shown <= 1)) p = 0;
-      G.pulled = p;
-      clearTimeout(G.pullReset);
-      G.pullReset = setTimeout(() => (G.pulled = 0), 380);
-      if (Math.abs(p) < 1) return;
-      G.stepUntil = performance.now() + 700;
-      G.pulled = 0;
-      showRings(L.shown + Math.sign(p));
-      return;
-    }
+    // On the rings, any scroll zooms around the pointer; a pinch comes in with ctrlKey and moves more.
+    if (G.radial) return zoomBy(Math.exp(-e.deltaY * (e.ctrlKey ? 0.01 : 0.0022)), e.clientX, e.clientY);
     G.stage.classList.add("free");
     G.pan = G.radial ? { x: G.pan.x - e.deltaX, y: G.pan.y - e.deltaY } : { x: G.pan.x - (e.deltaX || e.deltaY), y: G.pan.y };
     place();
@@ -319,7 +337,7 @@ function ensureGraph() {
 // Zooming keeps the point under the cursor (or the middle of the screen) where it is.
 function zoomBy(f, x, y) {
   const before = G.zoom ?? 1;
-  G.zoom = Math.max(0.5, Math.min(2.6, before * f));
+  G.zoom = Math.max(0.2, Math.min(2.6, before * f));
   f = G.zoom / before;
   if (f === 1) return;
   const { cx, cy } = place();
@@ -334,49 +352,43 @@ function zoomBy(f, x, y) {
 }
 addEventListener("keydown", (e) => {
   if (!G.radial || !document.body.classList.contains("graphing") || e.target.closest?.("input, textarea, .panel, .hits")) return;
-  // Arrows and Page keys step between levels; + and − zoom.
-  if (e.key === "ArrowDown" || e.key === "PageDown") e.preventDefault(), wider(1);
-  else if (e.key === "ArrowUp" || e.key === "PageUp") e.preventDefault(), wider(-1);
-  else if (e.key === "+" || e.key === "=") zoomBy(1.25);
+  // + and − zoom; 0 goes back to the first view.
+  if (e.key === "+" || e.key === "=") zoomBy(1.25);
   else if (e.key === "-" || e.key === "_") zoomBy(0.8);
   else if (e.key === "0") showRings(1);
 });
 
-// The map opens on the first ring. Scrolling out sinks it into a hole at the centre and brings
-// the next ring in at the same size; scrolling in climbs back out. Past either end it zooms freely.
-function wider(by) {
-  const L = G.layout;
-  if (!L?.radial) return;
-  if (by > 0 && L.shown < L.rings) return showRings(L.shown + 1);
-  if (by < 0 && L.shown > 1) return showRings(L.shown - 1);
-}
-function showRings(n) {
+// The map opens close enough to read the inner rings, with the outer ones in view as far as
+// they fit; scrolling zooms out to the rest.
+function showRings() {
   if (!G.room || !G.layout?.radial) return;
-  G.shown = n;
-  G.zoom = 1;
   G.layout = layout(G.room);
   draw(G.layout, G.centre);
+  G.zoom = 1;
   G.pan = { x: 0, y: 0 };
   const { k } = place();
-  G.pan = { x: -G.layout.midX * k, y: -G.layout.mid * k };
+  const panel = G.panel.classList.contains("open") && innerWidth > 760 ? 436 : 0;
+  const all = (Math.min(innerWidth - panel, innerHeight - 170) - 40) / (2 * G.layout.outer + 190);
+  // Never so far out that names can't be read: outer rings that don't fit wait for a scroll or pinch.
+  const floor = innerWidth <= 760 ? 0.72 : 0.86;
+  G.zoom = Math.max(floor / k, Math.min(1, all / k));
   place();
 }
 
 // The levels, down the left: a dot and a name for each, the current one filled. Clicking one
 // goes straight there.
-const PULL = 360;
 function drawGauge(L) {
   const many = L.radial && L.rings > 1;
-  G.gauge.hidden = !many;
+  G.gauge.hidden = true;
   G.gauge.replaceChildren(...(many ? L.names.map((label, i) => h("button", { class: i + 1 === L.shown ? "on" : "", onclick: () => showRings(i + 1) }, h("i"), h("span", {}, label))) : []));
 }
 
 // What the colours mean: one entry for each colour on the map.
-const KEY = [["film", "Films"], ["series", "Series"], ["game", "Games"], ["album", "Music"], ["book", "Books"], ["comic", "Comics"], ["person", "People"], ["group", "Groups"], ["school", "Movements"], ["place", "Places"], ["event", "Events"], ["other", "Ideas"]];
-const keyOf = (kind) => (kind === "song" || kind === "band" ? "album" : kind === "company" ? "person" : KEY.some(([k]) => k === kind) ? kind : "other");
+export const KEY = [["film", "Films"], ["series", "Series"], ["game", "Games"], ["album", "Music"], ["book", "Books"], ["comic", "Comics"], ["person", "People"], ["group", "Groups"], ["school", "Movements"], ["place", "Places"], ["event", "Events"], ["other", "Ideas"]];
+export const keyOf = (kind) => (kind === "song" || kind === "band" ? "album" : kind === "company" ? "person" : KEY.some(([k]) => k === kind) ? kind : "other");
 function drawKey(L) {
   const here = new Set([...L.nodes.values()].filter((n) => !n.sunk && !n.far).map((n) => keyOf(n.kind)));
-  G.key.replaceChildren(...KEY.filter(([k]) => here.has(k)).map(([k, label]) => h("span", { style: tone(k) }, h("i"), label)));
+  G.key.replaceChildren(...KEY.filter(([k]) => here.has(k)).map(([k, label]) => h("span", { style: tone(k), "data-k": k }, h("i"), label)));
 }
 
 // The centre sits in the middle of whatever the panel leaves free.
@@ -384,7 +396,7 @@ function place() {
   const panel = G.panel.classList.contains("open") && innerWidth > 760 ? 436 : 0;
   // A phone sees the map from further away, so the works either side of the centre are on screen.
   // One zoom for every ring: the readable ring fills the screen, whichever ring it is.
-  const k = G.radial ? Math.max(0.42, Math.min(1.15, (Math.min(innerWidth - panel, innerHeight - 170) - 60) / (2 * RING_MAX + 190))) * (G.zoom ?? 1) : innerWidth <= 760 ? Math.max(0.55, Math.min(1, innerWidth / 640)) : 1;
+  const k = G.radial ? Math.max(0.42, Math.min(1.15, (Math.min(innerWidth - panel, innerHeight - 170) - 60) / (2 * (G.layout?.first ?? RING_MAX) + 190))) * (G.zoom ?? 1) : innerWidth <= 760 ? Math.max(0.55, Math.min(1, innerWidth / 640)) : 1;
   // Dragging stops where the map ends: its first and last works can reach the screen's edge,
   // but no empty timeline beyond them. A map narrower than the screen stays put.
   if (G.bounds && G.radial) {
@@ -440,6 +452,8 @@ export async function open(qid, fresh = false) {
   state.pageToken++;
   const from = G.centre;
   const hint = G.layout?.nodes.get(qid) ?? (press?.qid === qid ? press : { qid });
+  // The history goes on only while each map opens from one it's on; anything else starts it again.
+  const related = Boolean(G.layout?.nodes.has(qid)) && document.body.classList.contains("graphing");
   const first = !G.view || !document.body.classList.contains("graphing");
   ensureGraph();
   if (first) {
@@ -452,7 +466,7 @@ export async function open(qid, fresh = false) {
     G.panel.classList.remove("open");
     swap(() => {
       document.body.className = "graphing";
-      app.replaceChildren(G.view, G.lanes, G.dirs, G.gauge, G.key, G.panel);
+      app.replaceChildren(G.view, G.lanes, G.dirs, G.gauge, G.key, G.back, G.panel);
       place();
     });
   }
@@ -476,7 +490,7 @@ export async function open(qid, fresh = false) {
   Object.assign(G, { bounds: null, pan: { x: 0, y: 0 }, zoom: 1 });
   place();
   const status = h("span", { class: "status" });
-  const wait = setTimeout(showLoader, 250);
+  const wait = setTimeout(() => showLoader(hint.title), 250);
   const stopWait = () => (clearTimeout(wait), hideLoader());
   let r = await api(`/api/room/${qid}`).catch(() => ({ error: true }));
   if (token !== G.openToken) return stopWait();
@@ -521,7 +535,7 @@ export async function open(qid, fresh = false) {
   G.stage.classList.remove("chosen");
   // Every picture the map and panel will want, asked for together; each box fills as it lands.
   postersFor([...L.nodes.keys(), ...(r.kin ?? []).map((k) => k.qid), ...trail.map((t) => t.qid)]);
-  walked(workStep(r.work), fresh || !trail.length);
+  walked(workStep(r.work), fresh || !trail.length || !(related || has(qid)));
   draw(L, r.work.qid);
   showRings(1);
   // The rings get the whole screen; the panel waits for a click on something.
@@ -543,12 +557,13 @@ const LOGO = [
   ["ellipse", { class: "rim deep", cx: 16, cy: 24.2, rx: 3.6, ry: 1.3 }],
 ];
 let sayings = null;
-function showLoader() {
+function showLoader(title) {
   hideLoader();
   const logo = svg("svg", { viewBox: "0 0 32 32", class: "logo", "aria-hidden": "true" });
   for (const [tag, attrs] of LOGO) logo.append(svg(tag, { ...attrs, pathLength: 1 }));
   const said = h("p", { class: "said" });
-  G.loader = h("div", { class: "loader", role: "status" }, logo, said);
+  // It says what it's opening, so a slow first look never reads as stuck.
+  G.loader = h("div", { class: "loader", role: "status" }, logo, title ? h("p", { class: "what" }, `Opening ${name(title)}…`) : null, said);
   app.append(G.loader);
   let at = Math.floor(Math.random() * 24);
   const turn = async () => {
@@ -556,7 +571,7 @@ function showLoader() {
     const list = await sayings;
     if (!G.loader?.contains(said) || !list.length) return;
     const f = list[at++ % list.length];
-    said.replaceChildren(h("q", {}, bare(f.quote)), h("small", {}, [h("u", {}, name(f.b.title)), ` ${f.verb} `, h("u", {}, name(f.c.title))]));
+    said.replaceChildren(h("q", {}, bare(f.quote)), h("small", {}, [h("b", {}, name(f.b.title)), ` ${f.verb} `, h("b", {}, name(f.c.title))]));
     said.classList.remove("in");
     void said.offsetWidth;
     said.classList.add("in");
@@ -689,13 +704,6 @@ function draw(L, centre) {
   G.lines.replaceChildren();
   drawGauge(L);
   drawKey(L);
-  // Where you came from, sunk into one hole: click it to climb back out a ring.
-  G.holeEl?.remove();
-  G.holeEl = null;
-  if (L.hole) {
-    G.holeEl = h("button", { class: "hole", "aria-label": `Back out to ${name(L.hole.title)}`, onclick: (e) => (e.stopPropagation(), wider(-1)) }, h("i"), h("span", { class: "label" }, name(L.hole.title)));
-    G.stage.append(G.holeEl);
-  }
   const base = AXIS;
   const axis = svg("g", { class: "axis" });
   if (L.people) {
@@ -713,8 +721,13 @@ function draw(L, centre) {
   if (!L.radial) G.lines.append(axis);
   G.edges = L.edges;
   // On rings the centre is what everything links to, so lines would only repeat it; a hover on the
-  // node itself says how it's linked.
-  if (L.radial) return;
+  // node itself says how it's linked. A faint circle marks each ring.
+  if (L.radial) {
+    const g = svg("g", { class: "orbits" });
+    for (const o of L.ringsAt ?? []) g.append(svg("circle", { r: o.R, cx: 0, cy: 0 }));
+    G.lines.append(g);
+    return;
+  }
   for (const e of L.edges) {
     const a = L.nodes.get(e.old), b = L.nodes.get(e.young);
     const mid = (a.x + b.x) / 2;
@@ -834,12 +847,7 @@ function showPanel(r) {
   const sumMore = sum ? h("button", { class: "more-sum", hidden: true, onclick: () => ((sum.classList.toggle("open")), (sumMore.textContent = sum.classList.contains("open") ? "Less" : "More")) }, "More") : null;
   if (sum) requestAnimationFrame(() => (sumMore.hidden = sum.scrollHeight <= sum.clientHeight + 2));
   const around = h("div", { "aria-busy": "true" }, h("div", { class: "group", "aria-hidden": "true" }, ...bars(30), [0, 1].map(() => h("div", { class: "row ghost" }, h("span", { class: "thumb sk" }), h("span", {}, bars(60, 30))))));
-  const heart = h("button", { class: "act", "aria-pressed": String(Boolean(r.liked)), onclick: async () => {
-    const on = heart.getAttribute("aria-pressed") !== "true";
-    heart.setAttribute("aria-pressed", String(on));
-    heart.lastChild.textContent = on ? "Loved" : "Love it";
-    await api("/api/like", { method: "POST", body: JSON.stringify({ qid: w.qid, on }) });
-  } }, "♥ ", h("span", {}, r.liked ? "Loved" : "Love it"));
+  const heart = bookmarkButton(h("button", { class: "act quiet" }), w);
   const row = (x, sub, opts = {}) =>
     h(
       "button",
@@ -888,14 +896,14 @@ function showPanel(r) {
     h(
       "div",
       { class: "acts" },
-      centred ? null : h("button", { class: "act main", onclick: () => deeper(w.qid) }, "Go down the rabbit hole ↓"),
+      centred ? null : h("button", { class: "act main", onclick: () => deeper(w.qid) }, "Its details ↓"),
       heart,
       centred && w.partial && r.canRead ? h("button", { class: "act", onclick: (e) => (e.currentTarget.remove(), maybeRead(r, true)) }, "Keep reading") : null,
-      w.url ? h("a", { class: "act", href: w.url, target: "_blank", rel: "noopener" }, "Wikipedia ↗") : null,
+      w.url ? h("a", { class: "act quiet", href: w.url, target: "_blank", rel: "noopener" }, "Wikipedia ↗") : null,
     ),
     // Without a reader, an unread page only has the links other pages gave it; say so, so a thin
     // map reads as unexplored rather than broken.
-    !w.read && !r.canRead ? h("p", { class: "unread" }, "Not read for influences yet: these are the links on its page.") : null,
+    !w.read && !r.canRead ? h("p", { class: "unread" }, "Page links only") : null,
     centred && w.read && WORKISH.has(w.kind) && !r.up.length && !r.down.length ? h("p", { class: "unread" }, "No influences found on its page yet.") : null,
   );
   fill(

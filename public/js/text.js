@@ -36,7 +36,7 @@ export function short(d) {
   return s.charAt(0).toUpperCase() + s.slice(1);
 }
 
-const ROLE_OF = { director: "Director of", author: "Author of", composer: "Composer of", developer: "Developer of", creator: "Creator of", screenwriter: "Writer of", designer: "Designer of", performer: "Known for", producer: "Producer of" };
+const ROLE_OF = { director: "Director of", author: "Author of", composer: "Composer of", developer: "Developer of", creator: "Creator of", screenwriter: "Writer of", designer: "Designer of", performer: "Known for", producer: "Producer of", featured: "Featured on", "cover art": "Cover art for", illustrator: "Illustrator of", lyricist: "Lyricist of", cast: "In" };
 export const knownFor = (k) => (k ? `${ROLE_OF[k.role] ?? "Known for"} ${name(k.title)}` : "");
 
 // One address per screen.
@@ -45,14 +45,14 @@ export const paths = {
   work: (qid) => `/work/${qid}`,
   motif: (id) => `/motif/${encodeURIComponent(id)}`,
   themes: (id) => (id && id !== "all" ? `/themes/${encodeURIComponent(id)}` : "/themes"),
-  picks: (qids) => `/picks/${qids.join(",")}`,
-  you: () => "/you",
+  bookmarks: () => "/bookmarks",
+  hole: (qids, at) => `/hole/${qids.join(",")}${at && at !== qids.at(-1) ? `#${at}` : ""}`,
 };
 
 // Reads an address back into a screen. The concept's ?q= style links still land where they meant.
 export function screenOf(pathname, search = "") {
   const p = new URLSearchParams(search);
-  if (p.get("taste")) return { kind: "picks", qids: p.get("taste").split(",") };
+  if (p.get("taste")) return { kind: "bookmarks" };
   if (p.get("q")) return { kind: "work", qid: p.get("q") };
   if (p.get("m")) return { kind: "motif", id: p.get("m") };
   if (p.get("t")) return { kind: "themes", id: p.get("t") };
@@ -60,8 +60,8 @@ export function screenOf(pathname, search = "") {
   if (head === "work" && /^Q\d+$/.test(arg ?? "")) return { kind: "work", qid: arg };
   if (head === "motif" && arg) return { kind: "motif", id: arg };
   if (head === "themes") return { kind: "themes", id: arg ?? "all" };
-  if (head === "picks" && arg) return { kind: "picks", qids: arg.split(",") };
-  if (head === "you") return { kind: "you" };
+  if (head === "you" || head === "bookmarks" || head === "picks") return { kind: "bookmarks" };
+  if (head === "hole" && arg) return { kind: "hole", qids: arg.split(",") };
   return { kind: "home" };
 }
 

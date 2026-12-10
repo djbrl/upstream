@@ -2,7 +2,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { Database } from "@relate/relate";
-import { kindOf, check, search, room, motif, taste, themeWorks, maker, popular, surprises, clip, sameName } from "../lib/graph.mjs";
+import { kindOf, check, search, room, motif, taste, themeWorks, maker, familyOf, islands, next, popular, surprises, clip, sameName, meet } from "../lib/graph.mjs";
 import { storeCopy } from "./store.mjs";
 
 const conn = Database.open(storeCopy()).connect();
@@ -203,4 +203,54 @@ test("only companies that make things count as page links", () => {
   assert.ok(maker("American video game developer and publisher"));
   assert.ok(!maker("American daily newspaper"));
   assert.ok(!maker("video game website"));
+});
+
+test("genres fold into a family a reader would group by", () => {
+  assert.equal(familyOf(["Hip-hop", "Pop rap", "Alternative hip-hop"], "album"), "Hip-hop & R&B");
+  assert.equal(familyOf(["Heist film", "Science fiction film", "Thriller film", "science fiction action film"], "film"), "Science fiction");
+  assert.equal(familyOf(["Action role-playing game", "Soulslike", "dark fantasy video game"], "game"), "Fantasy");
+  // Nothing known about its genre: its medium stands in.
+  assert.equal(familyOf([], "game"), "Games");
+});
+
+test("the for-you map only draws links between different families", () => {
+  const t = taste(conn, MAYA);
+  const m = islands(conn, t.picks, t.recs);
+  for (const q of [...MAYA, ...t.recs.map((r) => r.qid)]) assert.ok(m.family[q]);
+  for (const l of m.links) assert.notEqual(m.family[l.a], m.family[l.b]);
+  assert.ok(m.links.every((l) => !["SUCCEEDS", "ADAPTS"].includes(l.how)));
+  assert.ok(m.links.length <= 14);
+});
+
+test("the explorer always has somewhere to go, led by the same kind", () => {
+  const r = next(conn, "Q1166232", 24); // Dark Souls
+  assert.ok(r.next.length >= 12);
+  const first = r.next.slice(0, 12);
+  // Mostly games, but other media keep a few of the first seats.
+  assert.ok(first.filter((n) => n.kind === "game").length >= 6);
+  assert.ok(first.some((n) => n.kind !== "game"));
+  assert.ok(first.every((n) => n.qid !== "Q1166232"));
+});
+
+test("a thin page in the explorer still leads somewhere", () => {
+  const thin = conn.query(
+    `MATCH (w:Entity) WHERE w.kind IN ['film', 'series', 'game'] AND w.year IS NOT NULL AND coalesce(w.fame, 0) > 20
+     OPTIONAL MATCH (w)-[r]-() WITH w, count(r) AS links WHERE links <= 3 RETURN w.qid AS qid LIMIT 1`,
+  ).rows[0];
+  assert.ok(thin);
+  assert.ok(next(conn, thin.qid, 24).next.length >= 6);
+  // Even with nothing known about it, something comes next.
+  assert.ok(next(conn, "Q653916", 24).next.length >= 6);
+});
+
+test("bookmarks meet at things that touch two or more of them, never at a bookmark", () => {
+  const qids = ["Q18558978", "Q184843", "Q1166232", "Q605249", "Q1905968"]; // Berserk, Blade Runner, Dark Souls, Do Androids Dream, Akira
+  const r = meet(conn, qids);
+  assert.equal(r.marks.length, qids.length);
+  assert.ok(r.meetings.length >= 2);
+  for (const m of r.meetings) {
+    assert.ok(!qids.includes(m.qid));
+    assert.ok(new Set(m.links.map((l) => l.qid)).size >= 2);
+    assert.ok(m.links.every((l) => qids.includes(l.qid) && l.verb));
+  }
 });

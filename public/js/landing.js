@@ -42,7 +42,7 @@ export async function landing() {
   document.title = BRAND;
   const token = ++state.landToken;
   const said = h("h1", { class: "fact", "aria-live": "polite" });
-  const work = (x) => link(paths.work(x.qid), { class: "named", fresh: true, style: tone(x.kind), "data-qid": x.qid, "data-title": x.title, "data-kind": x.kind }, art("inl", x, ""), name(x.title));
+  const work = (x) => link(paths.hole([x.qid]), { class: "named", fresh: true, style: tone(x.kind), "data-qid": x.qid, "data-title": x.title, "data-kind": x.kind }, art("inl", x, ""), name(x.title));
   let at = Math.floor(Math.random() * 5);
   let facts = [];
   const say = () => {
@@ -63,7 +63,7 @@ export async function landing() {
   facts = picked.map((f, i) => plain(f, quotes[i]));
   postersFor(facts.flatMap((f) => f.works.map((x) => x.qid)));
   say();
-  const turn = setInterval(() => (token === state.landToken && document.body.classList.contains("landing") ? !document.hidden && !document.activeElement?.closest?.(".land .search") && say() : clearInterval(turn)), 5200);
+  const turn = setInterval(() => (token === state.landToken && document.body.classList.contains("landing") ? !document.hidden && !document.activeElement?.closest?.(".land .search") && !document.querySelector(".fact:hover") && say() : clearInterval(turn)), 5200);
 }
 
 // A few well-known posters, albums and faces peek up from the bottom corners, so the front door
@@ -91,6 +91,6 @@ async function collage(wall, token) {
   PEEK.forEach(([qid, title, kind, side, inset, sink, turn, width], i) => {
     if (!got.get(qid)) return;
     const style = `${side}: ${inset}px; bottom: ${sink}px; width: ${width}px; --turn: ${turn}deg; animation-delay: ${i * 50}ms, ${-i * 1.7}s`;
-    wall.append(link(paths.work(qid), { class: `tile ${kind}`, fresh: true, tabindex: "-1", style, "data-qid": qid, "data-title": title, "data-kind": kind }, h("img", { src: got.get(qid), alt: "", class: "in" })));
+    wall.append(link(paths.hole([qid]), { class: `tile ${kind}`, fresh: true, tabindex: "-1", style, "data-qid": qid, "data-title": title, "data-kind": kind }, h("img", { src: got.get(qid), alt: "", class: "in" })));
   });
 }

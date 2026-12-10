@@ -28,19 +28,25 @@ test("addresses read back into the same screen", () => {
   assert.deepEqual(screenOf(paths.motif("organized-crime")), { kind: "motif", id: "organized-crime" });
   assert.deepEqual(screenOf(paths.themes()), { kind: "themes", id: "all" });
   assert.deepEqual(screenOf(paths.themes("violence")), { kind: "themes", id: "violence" });
-  assert.deepEqual(screenOf(paths.picks(["Q1", "Q2"])), { kind: "picks", qids: ["Q1", "Q2"] });
+  assert.deepEqual(screenOf(paths.bookmarks()), { kind: "bookmarks" });
+  assert.deepEqual(screenOf(paths.hole(["Q1", "Q2"])), { kind: "hole", qids: ["Q1", "Q2"] });
   assert.deepEqual(screenOf("/", ""), { kind: "home" });
   assert.deepEqual(screenOf("/work/nonsense"), { kind: "home" });
 });
 
-test("the for-you page has its own address", () => {
-  assert.deepEqual(screenOf("/you"), { kind: "you" });
-  assert.equal(paths.you(), "/you");
+test("old for-you and picks addresses land on bookmarks", () => {
+  assert.deepEqual(screenOf("/you"), { kind: "bookmarks" });
+  assert.deepEqual(screenOf("/picks/Q1,Q2"), { kind: "bookmarks" });
+});
+
+test("a path's address says where you are only when it isn't the last step", () => {
+  assert.equal(paths.hole(["Q1", "Q2"], "Q2"), "/hole/Q1,Q2");
+  assert.equal(paths.hole(["Q1", "Q2"], "Q1"), "/hole/Q1,Q2#Q1");
 });
 
 test("concept-era links still land", () => {
   assert.deepEqual(screenOf("/", "?q=Q83495"), { kind: "work", qid: "Q83495" });
-  assert.deepEqual(screenOf("/", "?taste=Q1,Q2"), { kind: "picks", qids: ["Q1", "Q2"] });
+  assert.deepEqual(screenOf("/", "?taste=Q1,Q2"), { kind: "bookmarks" });
   assert.deepEqual(screenOf("/", "?t=all"), { kind: "themes", id: "all" });
 });
 

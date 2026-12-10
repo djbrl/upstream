@@ -56,3 +56,10 @@ test("other sites cannot call the API", async () => {
 test("reading is off without a key", async () => {
   assert.equal((await fetch(`${base}/api/read/Q83495`)).status, 503);
 });
+
+test("asking is off without a key, and says so", async () => {
+  assert.deepEqual(await (await fetch(`${base}/api/ask/on`)).json(), { on: false });
+  assert.equal((await fetch(`${base}/api/ask?q=hi`)).status, 400);
+  assert.equal((await fetch(`${base}/api/ask?q=${encodeURIComponent("Why does Dark Souls feel like Berserk?")}`)).status, 503);
+  assert.equal((await fetch(`${base}/ask/${encodeURIComponent("Why?")}`)).status, 200);
+});

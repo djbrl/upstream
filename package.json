@@ -16,7 +16,8 @@
     "lineage": "node scripts/lineage-all.mjs",
     "credits": "node scripts/credits-all.mjs",
     "recall": "node scripts/recall.mjs --list",
-    "check": "node --check server/server.mjs && node --check lib/graph.mjs && node --test test/*.test.mjs"
+    "check": "node --check server/server.mjs && node --check lib/graph.mjs && node --test test/*.test.mjs",
+    "mcp": "node server/mcp.mjs"
   },
   "keywords": [],
   "author": "",

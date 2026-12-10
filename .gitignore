@@ -7,3 +7,5 @@ public/mock/
 .local/
 graph/live.rl
 graph/*.before-*.rl
+.vercel
+.env*

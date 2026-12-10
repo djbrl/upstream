@@ -8,6 +8,7 @@ import { Database } from "@relate/relate";
 import { writeEntities, kindOf, staleSearch, link, room, search, roots, kin, like, visit, likes, liked, suggest, validViewer, motifsOf, twinsOf, peers, reach, motifsAround, motif, themes, topTwins, taste, themeWorks, popular, surprises, islands, chain, next, meet } from "../lib/graph.mjs";
 import { summaryOf, mediaOf, posterOf, lookup, describe } from "../lib/wiki.mjs";
 import { readInto, glanceInto, canRead } from "./read.mjs";
+import { ask, canAsk } from "./ask.mjs";
 import { liveStore } from "../lib/store.mjs";
 
 const PORT = Number(process.env.PORT ?? 4500);
@@ -23,6 +24,15 @@ function glances() {
   while (looks.length && now - looks[0] > 3_600_000) looks.shift();
   if (looks.length >= Number(process.env.GLANCES_PER_HOUR ?? 400)) return false;
   looks.push(now);
+  return true;
+}
+const asks = [];
+// Each question is a few model calls on the key's owner, so they are capped like reads.
+function asking() {
+  const now = Date.now();
+  while (asks.length && now - asks[0] > 3_600_000) asks.shift();
+  if (asks.length >= Number(process.env.ASKS_PER_HOUR ?? 30)) return false;
+  asks.push(now);
   return true;
 }
 const reads = [];
@@ -219,6 +229,23 @@ async function api(req, res, url) {
     } catch (error) {
       console.error("[read]", error);
       say({ stage: "error", message: error instanceof Error ? error.message : "The reader stopped." });
+    }
+    return res.end();
+  }
+  // A question answered by an agent walking the graph; its steps stream as it takes them.
+  if (parts[1] === "ask") {
+    if (parts[2] === "on") return json(res, 200, { on: canAsk() });
+    const q = (url.searchParams.get("q") ?? "").trim().slice(0, 300);
+    if (q.length < 3) return json(res, 400, { error: "Ask a question." });
+    if (!canAsk()) return json(res, 503, { error: "Asking needs ANTHROPIC_API_KEY in .env." });
+    if (!asking()) return json(res, 429, { error: "That's enough questions for this hour." });
+    res.writeHead(200, { "content-type": "text/event-stream", "cache-control": "no-cache", connection: "keep-alive" });
+    const say = (event) => res.write(`data: ${JSON.stringify(event)}\n\n`);
+    try {
+      await ask(conn, q, say);
+    } catch (error) {
+      console.error("[ask]", error);
+      say({ stage: "error", message: "The agent stopped. Try again." });
     }
     return res.end();
   }

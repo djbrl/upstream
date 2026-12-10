@@ -653,3 +653,21 @@ body:not(.graphing) .back-explore { display: none; }
 .meet-mark, .meet-spot { z-index: 1; }
 .meet-spot.on, .meet-mark.on { z-index: 2; }
 .meet-mark.up .lbl, .meet-spot.up .lbl { top: auto; bottom: calc(100% + 4px); }
+
+/* Ask: a question, the steps the agent took through the graph, and an answer with its sources. */
+.ask .ask-form { display: flex; gap: 8px; margin: 28px 0 14px; max-width: 760px; }
+.ask .ask-form input { flex: 1; min-width: 0; height: 52px; padding: 0 22px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--ink); font: inherit; font-size: 17px; outline: none; }
+.ask .ask-form input:focus { border-color: var(--ink); }
+.ask .ask-form .act { height: 52px; padding: 0 24px; }
+.ask .steps { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 6px; max-width: 760px; color: var(--muted); font-size: 14px; }
+.ask .steps li::before { content: "→ "; }
+.ask .steps li.busy { animation: pulse 1.4s infinite; }
+.ask .steps pre { margin: 6px 0 4px; padding: 10px 12px; border-radius: 10px; background: var(--card); color: var(--body); font: 12.5px/1.5 ui-monospace, Menlo, monospace; white-space: pre-wrap; }
+.ask .answer { max-width: 760px; }
+.ask .said p { font-size: 19px; line-height: 1.55; color: var(--ink); text-wrap: pretty; }
+.ask .said a.work { color: var(--ink); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.ask .cite { display: inline-grid; place-items: center; min-width: 20px; height: 20px; margin: 0 1px 0 3px; padding: 0 5px; border-radius: 99px; background: var(--soft); font-size: 11.5px; font-weight: 600; vertical-align: 2px; }
+.ask .cite:hover { background: var(--ink); color: var(--bg); }
+.ask .sources { margin: 28px 0 0; padding: 20px 0 0 22px; border-top: 1px solid var(--line); display: grid; gap: 12px; font-size: 14.5px; }
+.ask .sources li > span a { color: var(--ink); font-weight: 600; text-decoration: none; }
+.ask .sources q, .ask .sources small { display: block; margin-top: 3px; color: var(--muted); }

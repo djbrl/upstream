@@ -1,0 +1,9 @@
+node_modules
+graph/live.rl
+graph/*.before-*.rl
+.local
+.env
+data/motifs
+data/motif-batches
+public/mock
+.env.local

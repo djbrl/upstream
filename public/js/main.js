@@ -8,8 +8,9 @@ import { open, leaveGraph, closePanel } from "./graph.js";
 import { openMotif, openThemes, openBookmarks } from "./pages.js";
 import { landing } from "./landing.js";
 import { openHole } from "./hole.js";
+import { openAsk } from "./ask.js";
 
-bar.append(search(false), h("nav", { class: "nav" }, link(paths.bookmarks(), {}, "Bookmarks"), link(paths.themes(), {}, "Themes")));
+bar.append(search(false), h("nav", { class: "nav" }, link(paths.ask(), {}, "Ask"), link(paths.bookmarks(), {}, "Bookmarks"), link(paths.themes(), {}, "Themes")));
 bar.querySelector("[data-home]").addEventListener("click", (e) => {
   if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
   e.preventDefault();
@@ -24,9 +25,10 @@ function route({ fresh = false, cold = false } = {}) {
   if (location.search) history.replaceState({}, "", s.kind === "home" ? "/" : { work: () => paths.work(s.qid), motif: () => paths.motif(s.id), themes: () => paths.themes(s.id), hole: () => paths.hole(s.qids), bookmarks: () => paths.bookmarks() }[s.kind]());
   const start = (key) => fresh || (cold && !has(key));
   // The nav marks the section you're in.
-  for (const a of bar.querySelectorAll(".nav a")) a.toggleAttribute("aria-current", { bookmarks: "/bookmarks", themes: "/themes", motif: "/themes" }[s.kind] === a.getAttribute("href"));
+  for (const a of bar.querySelectorAll(".nav a")) a.toggleAttribute("aria-current", { ask: "/ask", bookmarks: "/bookmarks", themes: "/themes", motif: "/themes" }[s.kind] === a.getAttribute("href"));
   for (const a of bar.querySelectorAll(".nav a[aria-current]")) a.setAttribute("aria-current", "page");
-  if (s.kind === "hole") openHole(s.qids, fresh, location.hash.slice(1));
+  if (s.kind === "ask") openAsk(s.q);
+  else if (s.kind === "hole") openHole(s.qids, fresh, location.hash.slice(1));
   else if (s.kind === "bookmarks") {
     // Old For you and picks addresses land on bookmarks.
     if (location.pathname !== paths.bookmarks()) history.replaceState({}, "", paths.bookmarks());

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rabbit-hole": {
+      "command": "node",
+      "args": ["server/mcp.mjs"]
+    }
+  }
+}

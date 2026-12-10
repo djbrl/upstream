@@ -46,6 +46,7 @@ export const paths = {
   motif: (id) => `/motif/${encodeURIComponent(id)}`,
   themes: (id) => (id && id !== "all" ? `/themes/${encodeURIComponent(id)}` : "/themes"),
   bookmarks: () => "/bookmarks",
+  ask: (q) => (q ? `/ask/${encodeURIComponent(q)}` : "/ask"),
   hole: (qids, at) => `/hole/${qids.join(",")}${at && at !== qids.at(-1) ? `#${at}` : ""}`,
 };
 
@@ -62,6 +63,7 @@ export function screenOf(pathname, search = "") {
   if (head === "themes") return { kind: "themes", id: arg ?? "all" };
   if (head === "you" || head === "bookmarks" || head === "picks") return { kind: "bookmarks" };
   if (head === "hole" && arg) return { kind: "hole", qids: arg.split(",") };
+  if (head === "ask") return { kind: "ask", q: arg ?? "" };
   return { kind: "home" };
 }
 

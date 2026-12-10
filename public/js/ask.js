@@ -145,6 +145,13 @@ function words(text, numbers, links, kinds) {
 }
 
 // A quote is worth showing big only when it says something; "Die Hard (1988)" is just a name.
+// The model sometimes answers in bullets despite the prompt. Each bullet becomes its own sentence;
+// other line breaks are just wrapping.
+const flat = (p) => {
+  const lines = p.split(/\n/).map((l) => l.trim()).filter(Boolean);
+  if (!lines.some((l) => /^[-•*]\s+/.test(l))) return lines.join(" ");
+  return lines.map((l) => l.replace(/^[-•*]\s+/, "")).map((l) => (/[.!?:]$/.test(l) ? l : `${l}.`)).join(" ");
+};
 const telling = (q) => Boolean(q) && bare(q).length > 24 && /\b(\w{3,}ed|is|was|are|were|cited|inspir\w*|influenc\w*|dr[ae]ws?|drawn|based|homage|nods?|borrow\w*|took|takes|adapt\w*|model\w*)\b/i.test(bare(q).replace(/\([^)]*\)/g, ""));
 
 // Sources sharing one sentence are shown once, with every link it backs. Links with no sentence worth
@@ -255,7 +262,7 @@ export function openAsk(question = "") {
     const hub = map.settle(e.links);
     fill(
       out,
-      h("div", { class: "said" }, e.text.split(/\n{2,}/).map((p) => h("p", {}, words(p.replace(/\s*\n\s*[-•*]\s+/g, ", ").replace(/:\s*,\s*/g, ": ").replace(/\s*\n\s*/g, " "), numbers, links, kinds)))),
+      h("div", { class: "said" }, e.text.split(/\n{2,}/).map((p) => h("p", {}, words(flat(p), numbers, links, kinds)))),
       e.links.length ? proofs(e.links, numbers) : null,
     );
     fill(
